@@ -63,7 +63,15 @@ MAX_GOALS = 10                    # matriz de resultados 0..10
 # A Pinnacle é usada só como referência de preço. Vantagens mínimas validadas no backtest:
 MIN_EDGE = {"1x2": 0.03, "dc": 0.03, "ou": 0.02, "ah": 0.02}
 SAFE_MIN_PROB = 0.70              # "mais prováveis"
-MAX_VALUE_ODDS = 8.0
+# Intervalo de odds das apostas de valor. Odds altas (azarões, empates) só acrescentavam ruído: no backtest
+# 2018–26, todas as odds = +1.2% ± 2.1%; só 1.40–3.20 = +5.6% ± 1.8%.
+VALUE_ODDS_MIN = 1.40
+VALUE_ODDS_MAX = 3.20
+
+# ---------------------------------------------------------------- analista IA (grátis: Gemini / Groq)
+ANALYST_MAX_PER_RUN = 25          # jogos analisados por execução (cabe nos limites grátis)
+ANALYST_REFRESH_HOURS = 20        # refaz a análise de um jogo ao fim de 20 h (notícias novas)
+HIGHLIGHTS_MIN, HIGHLIGHTS_MAX = 3, 5   # destaques do dia
 KELLY_FRACTION = 0.25
 KELLY_CAP = 0.03                  # máximo 3% da banca por aposta
 SHARP_BOOK = "pinnacle"

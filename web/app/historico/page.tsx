@@ -1,5 +1,5 @@
 import EquityCurve from "@/components/EquityCurve";
-import { MARKET_NAMES, compLabel, fmtDateTime, history, odd, pct, signedPct } from "@/lib/data";
+import { MARKET_NAMES, VERDICT_BADGE, VERDICT_LABEL, compLabel, fmtDateTime, history, odd, pct, signedPct } from "@/lib/data";
 import type { Agg } from "@/lib/data";
 
 export const metadata = { title: "Histórico — Apostas IA" };
@@ -58,6 +58,15 @@ export default function Historico() {
         <AggTable title="Por competição" rows={summary.by_comp} label={compLabel} />
         <AggTable title="Por mercado" rows={summary.by_market} label={(k) => MARKET_NAMES[k] ?? k} />
       </div>
+      {summary.by_verdict && Object.keys(summary.by_verdict).length > 0 && (
+        <div className="grid">
+          <AggTable title="Pelo veredito do analista" rows={summary.by_verdict} label={(k) => VERDICT_LABEL[k] ?? "Sem análise"} />
+          {summary.highlights && summary.highlights.n > 0 && (
+            <AggTable title="Destaques do dia" rows={{ destaques: summary.highlights }} label={() => "Destaques"} />
+          )}
+        </div>
+      )}
+      <p className="small muted">As apostas vetadas não contam no rendimento principal: são registadas à parte para sabermos se o veto do analista ajuda ou atrapalha.</p>
       <h2>Todas as apostas</h2>
       {sorted.length === 0 ? <div className="card muted">Ainda não há apostas registadas.</div> : (
         <div className="table-wrap">
@@ -67,7 +76,11 @@ export default function Historico() {
               {sorted.map((h) => (
                 <tr key={h.pick_id}>
                   <td className="teams"><div className="small muted">{fmtDateTime(h.kickoff)} · {compLabel(h.comp)}</div>{h.home} – {h.away}</td>
-                  <td>{h.label}</td>
+                  <td>
+                    {h.label}{" "}
+                    {h.highlight && <span className="badge green">Destaque</span>}{" "}
+                    {h.verdict && <span className={`badge ${VERDICT_BADGE[h.verdict]}`} title={h.verdict_reason ?? ""}>{VERDICT_LABEL[h.verdict]}</span>}
+                  </td>
                   <td className="num">{odd(h.min_odd)}</td>
                   <td className="num">{h.best ? `${odd(h.best.odd)} ${h.best.book}` : "—"}</td>
                   <td className="num">{signedPct(h.edge)}</td>

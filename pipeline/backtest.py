@@ -23,7 +23,7 @@ def _strategy(d: pd.DataFrame, sharp, close, soft, outcomes, edge) -> pd.DataFra
     P, C = _devig(d, sharp), _devig(d, close)
     O = d[soft].to_numpy(float)
     ev = P * O - 1
-    ok = (ev >= edge) & (O <= config.MAX_VALUE_ODDS)
+    ok = (ev >= edge) & (O >= config.VALUE_ODDS_MIN) & (O <= config.VALUE_ODDS_MAX)
     evm = np.where(ok, ev, -9)
     j = evm.argmax(1)
     bet = evm.max(1) > -9

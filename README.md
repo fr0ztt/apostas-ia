@@ -4,8 +4,11 @@ Site (em português) com apostas de valor no futebol: Liga Portugal, La Liga 1 e
 Bundesliga 1 e 2, Serie A e B, Liga dos Campeões, Liga Europa e Liga Conferência.
 
 **Como funciona:** as odds da Pinnacle, sem margem, dão a probabilidade justa de cada resultado. Para cada aposta o site mostra a
-**odd mínima** (odd justa + 2–3%). Se a tua casa pagar essa odd ou mais, a aposta tem valor. Um modelo estatístico próprio
-(Dixon-Coles + Elo + LightGBM + ClubElo nas taças) dá golos e cantos esperados e os mercados sem odd de referência.
+**odd mínima** (odd justa + 2–3%). Se a tua casa pagar essa odd ou mais, a aposta tem valor. Só entram odds entre 1.40 e 3.20.
+Um **analista de IA grátis** (Gemini ou Groq) lê as estatísticas e as notícias de cada jogo, explica a lógica de cada aposta
+(momento, estilo e abordagem de cada equipa) e pode vetá-la; as 3–5 melhores aparecem como destaques do dia.
+Um modelo estatístico próprio (Dixon-Coles + Elo + LightGBM + ClubElo nas taças) dá golos e cantos esperados e os mercados sem
+odd de referência.
 Os detalhes e o backtest estão na página **Como funciona** do site.
 
 ## Estrutura
@@ -23,19 +26,25 @@ web/                 site Next.js (export estático) servido pela Vercel
 
 1. **GitHub, segredo da API de odds:** no repositório, *Settings → Secrets and variables → Actions → New repository secret*.
    Nome `ODDS_API_KEY`, valor a tua chave do The Odds API.
-2. **Vercel:** *Add New → Project →* importa este repositório.
+2. **Analista IA (grátis, recomendado):**
+   - **Gemini:** entra em https://aistudio.google.com/apikey com uma conta Google, clica *Create API key* e guarda-a no GitHub
+     como segredo `GEMINI_API_KEY`. Não precisa de cartão.
+   - **Groq (opcional, alternativa se o Gemini falhar):** https://console.groq.com/keys, *Create API Key*, segredo `GROQ_API_KEY`.
+   - Sem nenhuma das duas, o site funciona com uma análise automática só com estatísticas (sem notícias nem veredito).
+   - Nos planos grátis, o Google pode usar os pedidos para melhorar os produtos dele. Aqui só seguem estatísticas e títulos de notícias públicas.
+3. **Vercel:** *Add New → Project →* importa este repositório.
    - **Root Directory:** `web`
    - Framework: Next.js (detetado automaticamente). Não é preciso mudar mais nada.
-3. **Primeira execução:** no GitHub, *Actions → Atualização diária → Run workflow*, com "Recalcular o backtest" ligado.
+4. **Primeira execução:** no GitHub, *Actions → Atualização diária → Run workflow*, com "Recalcular o backtest" ligado.
    A primeira vez demora mais (descarrega todo o histórico). Depois corre sozinho todos os dias às 07:23 UTC.
-4. **(Opcional) Deploy hook:** se a Vercel não fizer deploy depois dos commits automáticos do bot, cria um hook na Vercel
+5. **(Opcional) Deploy hook:** se a Vercel não fizer deploy depois dos commits automáticos do bot, cria um hook na Vercel
    (*Project → Settings → Git → Deploy Hooks*, branch `main`) e guarda o URL como segredo `VERCEL_DEPLOY_HOOK` no GitHub.
 
 ## Correr localmente
 
 ```bash
 python -m venv .venv && .venv/bin/pip install -r requirements.txt
-ODDS_API_KEY=a_tua_chave .venv/bin/python -m pipeline.run_daily   # --no-odds para não gastar créditos
+ODDS_API_KEY=... GEMINI_API_KEY=... .venv/bin/python -m pipeline.run_daily   # --no-odds para não gastar créditos
 cd web && npm install && npm run dev                               # http://localhost:3000
 ```
 

@@ -35,7 +35,31 @@ export default function ComoFunciona() {
         banca no topo da página; fica guardada só no teu navegador.
       </p>
 
-      <h2>3. Teste histórico (2018–2026)</h2>
+      <h2>3. Só odds &quot;normais&quot;</h2>
+      <p>
+        Só sugerimos apostas com odds entre {(meta.odds_range ?? [1.4, 3.2])[0].toFixed(2)} e {(meta.odds_range ?? [1.4, 3.2])[1].toFixed(2)}.
+        As apostas de valor com odds altas (azarões, empates) acertam pouco e trazem muita variância: no teste histórico, com todas as odds
+        o rendimento era +1.2% ± 2.1% (pode ser sorte); só com odds entre 1.40 e 3.20 passa para cerca de +5.6% ± 1.8%.
+      </p>
+
+      <h2>4. A lógica por trás de cada aposta: o analista</h2>
+      <p>
+        Para cada jogo com aposta de valor, um analista de IA lê as estatísticas (classificação, forma, golos, remates, cantos,
+        desempenho em casa e fora, confrontos diretos, descanso) e as notícias dos últimos dias (lesões, castigos, treinador,
+        rotação, motivação). Depois escreve, como faria uma pessoa, o momento e o estilo de cada equipa, a abordagem provável a
+        este jogo e os fatores decisivos, e dá um veredito sobre cada aposta: <span className="badge green">Confirmada</span>{" "}
+        <span className="badge blue">Neutra</span> ou <span className="badge red">Vetada</span>.
+      </p>
+      <ul>
+        <li>O analista <b>não cria apostas</b>: só explica as que têm valor pelo preço e pode vetá-las quando há uma razão concreta.</li>
+        <li>O mercado reage às notícias muito depressa, por isso não está provado que o veto melhore o rendimento. As vetadas ficam no
+          histórico à parte para medirmos isso com dados reais.</li>
+        <li>Usa modelos de IA gratuitos ({meta.analyst && meta.analyst !== "automatico" ? meta.analyst.replace(":", " · ") : "Gemini ou Groq"}).
+          Quando não estão disponíveis, aparece uma análise automática só com estatísticas, sem veredito.</li>
+        <li>A IA pode enganar-se ou ter informação desatualizada sobre um clube. As fontes das notícias estão sempre na página do jogo.</li>
+      </ul>
+
+      <h2>5. Teste histórico (2018–2026)</h2>
       <p className="muted">
         Simulação com odds reais de sexta-feira antes de cada jogo (dados football-data.co.uk), 1 unidade por aposta, nas 11 ligas.
         &quot;Melhor odd&quot; é a melhor odd entre todas as casas listadas; &quot;Bet365&quot; representa uma casa comum.
@@ -84,11 +108,11 @@ export default function ComoFunciona() {
         </div>
       )}
 
-      <h2>4. O que isto quer (e não quer) dizer</h2>
+      <h2>6. O que isto quer (e não quer) dizer</h2>
       <ul>
         <li>As apostas tiveram <b>CLV positivo em todos os mercados</b>: bateram a odd de fecho da Pinnacle. É o sinal mais fiável de vantagem real.</li>
-        <li>No rendimento, os golos e o handicap asiático à melhor odd foram positivos; o 1X2 ficou perto de zero. O total combinado é positivo
-          mas pequeno e dentro da margem de erro: <b>não há garantia de lucro</b>, e há épocas negativas.</li>
+        <li>Com o intervalo de odds, os três mercados foram positivos à melhor odd e o total fica cerca de 3 erros-padrão acima de zero.
+          Mesmo assim <b>não há garantia de lucro</b>: há épocas negativas e o futuro pode ser diferente do passado.</li>
         <li>A &quot;melhor odd&quot; histórica inclui casas que não existem em Portugal. Na prática vais ter menos apostas, porque só contam as
           que a tua casa paga acima da odd mínima.</li>
         <li>As casas recreativas limitam as contas que ganham com regularidade. Se isso acontecer, é sinal de que estás a apostar bem.</li>
@@ -97,7 +121,7 @@ export default function ComoFunciona() {
         <li>As odds mudam ao longo do dia. Confirma sempre a odd no momento de apostar.</li>
       </ul>
 
-      <h2>5. O modelo estatístico (a &quot;força&quot; de cada equipa)</h2>
+      <h2>7. O modelo estatístico (a &quot;força&quot; de cada equipa)</h2>
       <p>
         Cada equipa tem uma força de ataque e de defesa, estimada com os resultados dos últimos 3 anos (os jogos recentes pesam mais), ajustada
         à liga e ao fator casa, e um rating Elo. Nas taças europeias combinamos estes valores com o ClubElo. Um modelo de aprendizagem
@@ -120,10 +144,11 @@ export default function ComoFunciona() {
         </>
       )}
 
-      <h2>6. Dados</h2>
+      <h2>8. Dados</h2>
       <p className="small muted">
         Resultados e estatísticas: football-data.co.uk. Odds: The Odds API (região europeia; a Betano e a Bwin não estão disponíveis, Betclic
-        e 888sport aparecem nas versões internacionais). Taças europeias: openfootball e ClubElo. Atualizado automaticamente todos os dias.
+        e 888sport aparecem nas versões internacionais). Taças europeias: openfootball e ClubElo. Notícias: Google News e Bing News (RSS).
+        Análise: modelos de IA gratuitos (Gemini, Groq). Atualizado automaticamente todos os dias.
       </p>
     </>
   );

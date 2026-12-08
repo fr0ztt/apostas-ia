@@ -94,6 +94,9 @@ def match(name: str, candidates: list[str], threshold: float = 0.62) -> str | No
 
 def match_strict(name: str, candidates: list[str]) -> str | None:
     """Para taças: só aceita correspondências quase certas (evita ligar clubes estrangeiros a clubes nossos)."""
+    alias = manual_aliases().get(name)
+    if alias is not None and alias in candidates:
+        return alias
     if name in candidates:
         return name
     scored = sorted(((similarity(name, c), c) for c in candidates), reverse=True)
@@ -137,4 +140,9 @@ class TeamMap:
         hit = match_strict(name, list(known))
         if hit:
             return known[hit]
+        # segunda tentativa: nomes do football-data de todos os países (também só correspondências quase certas)
+        fd_all = {fd: cc for cc, names in self.fd_by_country.items() for fd in names}
+        hit = match_strict(name, list(fd_all))
+        if hit:
+            return hit, fd_all[hit]
         return None, None

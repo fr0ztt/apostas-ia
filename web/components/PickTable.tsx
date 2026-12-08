@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { Stake } from "./Bankroll";
-import { MARKET_NAMES, compLabel, dayKey, fmtDateTime, fmtDay, odd, pct, signedPct } from "@/lib/format";
+import { MARKET_NAMES, VERDICT_BADGE, VERDICT_LABEL, compLabel, dayKey, fmtDateTime, fmtDay, odd, pct, signedPct } from "@/lib/format";
 import type { Pick } from "@/lib/data";
 
 export default function PickTable({ picks, mode, limit }: { picks: Pick[]; mode: "value" | "safe"; limit?: number }) {
@@ -66,14 +66,18 @@ export default function PickTable({ picks, mode, limit }: { picks: Pick[]; mode:
             </thead>
             <tbody>
               {rows.map((p) => (
-                <tr key={p.id + p.key} className={mode === "value" && p.value_ref ? "value" : ""}>
+                <tr key={p.id + p.key} className={p.verdict === "veto" ? "vetoed" : mode === "value" && p.value_ref ? "value" : ""}>
                   <td className="teams">
                     <div className="small muted">{fmtDateTime(p.kickoff)} · {compLabel(p.comp)}</div>
                     <Link href={`/jogo/${p.id}/`}>{p.home} – {p.away}</Link>
                   </td>
                   <td>
-                    {p.label}
+                    {p.label}{" "}
+                    {mode === "value" && p.verdict && (
+                      <span className={`badge ${VERDICT_BADGE[p.verdict]}`} title={p.verdict_reason ?? ""}>{VERDICT_LABEL[p.verdict]}</span>
+                    )}
                     <div className="small muted">{MARKET_NAMES[p.market] ?? p.market}</div>
+                    {p.verdict === "veto" && p.verdict_reason && <div className="small neg">{p.verdict_reason}</div>}
                   </td>
                   <td className="num">{pct(p.p)}</td>
                   <td className="num">{odd(p.fair)}</td>

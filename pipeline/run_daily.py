@@ -12,13 +12,14 @@ from datetime import datetime, timezone
 import numpy as np
 import pandas as pd
 
-from . import backtest, config, history, walkforward
+from . import analyst, backtest, config, context, history, walkforward
 from .features import build_features
 from .models import combiner
 from .models.cups import CupModel, calibrate
+from .models.elo import run_elo
 from .models.ratings import fit_ratings
 from .names import TeamMap
-from .predict import DomesticModel, build_matches, build_picks
+from .predict import DomesticModel, build_combos, build_matches, build_picks
 from .sources import clubelo, footballdata, openfootball
 from .sources.oddsapi import OddsAPI, load_snapshots, parse_time
 
@@ -107,10 +108,20 @@ def main(fetch_odds: bool = True, force_backtest: bool = False) -> None:
     picks = build_picks(matches)
     log.info("jogos: %d | valor: %d | prováveis: %d", len(matches), len(picks["value"]), len(picks["safe"]))
 
+    # 7b. contexto, notícias e analista IA (explica e pode vetar); destaques do dia
+    _, elo_now = run_elo(df, {c.key: c.tier for c in config.DOMESTIC})
+    contexts = context.build_contexts(df, matches, tm, season, elo_now)
+    an = analyst.analyse(matches, picks, contexts, now)
+    log.info("analista: %s", an)
+    not_vetoed = [p for p in picks["value"] if p.get("verdict") != "veto"]
+    picks["highlights"] = analyst.highlights(picks["value"], now)
+    picks["combos"] = build_combos(not_vetoed)
+
     # 8. histórico
     hist = history.load()
     settled = history.settle(hist, df, api if api.key else None, now)
-    added = history.record(hist, picks["value"], {m["id"]: m for m in matches}, now)
+    added = history.record(hist, picks["value"], {m["id"]: m for m in matches}, now,
+                           {p["id"] + "|" + p["key"] for p in picks["highlights"]})
     history.save(hist)
     log.info("histórico: +%d novas, %d liquidadas", added, settled)
 
@@ -128,13 +139,24 @@ def main(fetch_odds: bool = True, force_backtest: bool = False) -> None:
             "clubelo": elo is not None,
             "competitions": [{"key": c.key, "name": c.name, "flag": c.flag, "tier": c.tier} for c in config.COMPETITIONS],
             "min_edge": config.MIN_EDGE, "kelly_fraction": config.KELLY_FRACTION, "kelly_cap": config.KELLY_CAP,
-            "user_books": config.USER_BOOKS}
+            "user_books": config.USER_BOOKS,
+            "odds_range": [config.VALUE_ODDS_MIN, config.VALUE_ODDS_MAX],
+            "analyst": _analyst_source(matches)}
     _write("meta.json", meta)
     _write("matches.json", matches)
     _write("picks.json", picks)
     _write("history.json", {"summary": history.summary(hist), "items": sorted(hist, key=lambda h: h["kickoff"], reverse=True)})
     tm.save()
     api.save_state()
+
+
+def _analyst_source(matches: list[dict]) -> str | None:
+    """Fornecedor da maioria das análises mostradas (ou "automatico" se nenhuma foi feita por IA)."""
+    srcs = [m["analysis"]["source"] for m in matches if m.get("analysis")]
+    ia = [s for s in srcs if s != "automatico"]
+    if ia:
+        return max(set(ia), key=ia.count)
+    return "automatico" if srcs else None
 
 
 def oos_model_probs(train: pd.DataFrame) -> pd.DataFrame:

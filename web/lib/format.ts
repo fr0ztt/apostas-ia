@@ -29,4 +29,11 @@ export function fmtTime(iso: string): string {
 export const pct = (x: number | null | undefined, d = 1) => (x == null ? "—" : `${(x * 100).toFixed(d)}%`);
 export const signedPct = (x: number | null | undefined, d = 1) => (x == null ? "—" : `${x > 0 ? "+" : ""}${(x * 100).toFixed(d)}%`);
 export const odd = (x: number | null | undefined) => (x == null ? "—" : x.toFixed(2));
+export const VERDICT_LABEL: Record<string, string> = { confirma: "Confirmada", neutro: "Neutra", veto: "Vetada" };
+export const VERDICT_BADGE: Record<string, string> = { confirma: "green", neutro: "blue", veto: "red" };
+export function analystLabel(source: string | null | undefined): string {
+  if (!source || source === "automatico") return "análise automática (sem IA)";
+  const [prov, model] = source.split(":");
+  return `${prov === "gemini" ? "Gemini" : prov === "groq" ? "Groq" : prov} (${model})`;
+}
 export const compLabel = (k: string) => (compByKey[k] ? `${compByKey[k].flag} ${compByKey[k].name}` : k);

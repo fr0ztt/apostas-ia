@@ -125,7 +125,7 @@ def _sharp_entry(key, market, group, label, p_mkt, p_model, books, getter, line=
     min_odd = fair * (1 + edge_min)
     ref, best = _soft_prices(books, getter)
     best_odd = best["odd"] if best else None
-    value = bool(best_odd and best_odd >= min_odd and best_odd <= config.MAX_VALUE_ODDS)
+    value = bool(best_odd and best_odd >= min_odd and config.VALUE_ODDS_MIN <= best_odd <= config.VALUE_ODDS_MAX)
     return {
         "key": key, "market": market, "group": group, "label": label, "line": line, "side": side,
         "source": "pinnacle", "p": _r(p_mkt), "p_model": _r(p_model), "fair": _r(fair, 3), "min_odd": _r(min_odd, 3),

@@ -30,9 +30,20 @@ def save(hist: list[dict]) -> None:
     HISTORY_FILE.write_text(json.dumps(hist, ensure_ascii=False, indent=0), encoding="utf-8")
 
 
-def record(hist: list[dict], value_picks: list[dict], matches_by_id: dict[str, dict], now: datetime) -> int:
-    known = {h["pick_id"] for h in hist}
+def record(hist: list[dict], value_picks: list[dict], matches_by_id: dict[str, dict], now: datetime,
+           highlight_ids: set[str] | None = None) -> int:
+    """Regista apostas novas. Até ao início do jogo, atualiza o veredito do analista e se é destaque
+    (fica o último estado antes do jogo, que é o que o site mostrou por último)."""
+    highlight_ids = highlight_ids or set()
+    by_pid = {h["pick_id"]: h for h in hist}
+    known = set(by_pid)
     added = 0
+    current = {f"{v['id']}|{v['key']}": v for v in value_picks}
+    for pid, h in by_pid.items():
+        if h["status"] == "pendente" and parse_time(h["kickoff"]) > now and pid in current:
+            h["verdict"] = current[pid].get("verdict")
+            h["verdict_reason"] = current[pid].get("verdict_reason")
+            h["highlight"] = h.get("highlight") or pid in highlight_ids
     for v in value_picks:
         pid = f"{v['id']}|{v['key']}"
         if pid in known or parse_time(v["kickoff"]) <= now:
@@ -44,6 +55,7 @@ def record(hist: list[dict], value_picks: list[dict], matches_by_id: dict[str, d
             "market": v["market"], "side": v["side"], "line": v["line"], "label": v["label"],
             "p": v["p"], "fair": v["fair"], "min_odd": v["min_odd"], "best": v["best"], "ref": v["ref"],
             "edge": v["edge"], "flagged_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "verdict": v.get("verdict"), "verdict_reason": v.get("verdict_reason"), "highlight": pid in highlight_ids,
             "status": "pendente", "score": None, "result": None, "profit_min": None, "profit_best": None,
         })
         known.add(pid)
@@ -117,6 +129,12 @@ def summary(hist: list[dict]) -> dict:
                 "profit_best": round(sum(pb), 2), "roi_best": round(sum(pb) / max(len(pb), 1), 4),
                 "avg_odd": round(sum(r["min_odd"] for r in rows) / len(rows), 3)}
 
+    vetoed = [h for h in done if h.get("verdict") == "veto"]
+    by_verdict = {v: agg([h for h in done if (h.get("verdict") or "sem análise") == v])
+                  for v in ("confirma", "neutro", "veto", "sem análise")}
+    by_verdict = {k: v for k, v in by_verdict.items() if v["n"]}
+    highlights = agg([h for h in done if h.get("highlight")])
+    done = [h for h in done if h.get("verdict") != "veto"]  # o registo principal é o que o site recomenda
     by_comp = {c: agg([h for h in done if h["comp"] == c]) for c in sorted({h["comp"] for h in done})}
     by_market = {m: agg([h for h in done if h["market"] == m]) for m in sorted({h["market"] for h in done})}
     curve, acc = [], 0.0
@@ -124,4 +142,5 @@ def summary(hist: list[dict]) -> dict:
         acc += h["profit_min"]
         curve.append({"t": h["kickoff"][:10], "u": round(acc, 2)})
     return {"total": agg(done), "by_comp": by_comp, "by_market": by_market, "curve": curve,
+            "by_verdict": by_verdict, "highlights": highlights, "vetoed": agg(vetoed),
             "pending": sum(1 for h in hist if h["status"] == "pendente")}

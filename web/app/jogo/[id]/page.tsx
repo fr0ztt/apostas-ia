@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { AnalysisBlock, ContextCards } from "@/components/Analysis";
 import { Stake } from "@/components/Bankroll";
-import { compLabel, fmtDateTime, matches, odd, pct, signedPct } from "@/lib/data";
+import { VERDICT_BADGE, VERDICT_LABEL, compLabel, fmtDateTime, matches, odd, pct, signedPct } from "@/lib/data";
 import type { Entry } from "@/lib/data";
 
 export const dynamicParams = false;
@@ -44,6 +45,19 @@ export default async function Jogo({ params }: { params: Promise<{ id: string }>
       {!m.has_pinnacle && (
         <div className="notice">Ainda não há odd de referência da Pinnacle para este jogo: os valores abaixo vêm só do modelo e servem de indicação.</div>
       )}
+      {m.analysis && (
+        <section className="card">
+          <h2>Análise do jogo</h2>
+          <AnalysisBlock a={m.analysis} home={m.home} away={m.away} />
+        </section>
+      )}
+      {m.context && (m.context.home || m.context.away) && (
+        <section>
+          <h2>Estatísticas</h2>
+          <ContextCards ctx={m.context} home={m.home} away={m.away} />
+        </section>
+      )}
+      <h2>Mercados</h2>
       {m.odds_at && <p className="small muted">Odds recolhidas: {fmtDateTime(m.odds_at)}. Podem ter mudado desde então.</p>}
       {Array.from(groups.entries()).map(([g, es]) => (
         <section key={g}>
@@ -66,7 +80,13 @@ export default async function Jogo({ params }: { params: Promise<{ id: string }>
               <tbody>
                 {es.map((e) => (
                   <tr key={e.key} className={e.value ? "value" : ""}>
-                    <td>{e.label} {e.source === "modelo" && <span className="badge blue" title="Sem odd de referência: estimativa do modelo, não validada no backtest">modelo</span>}</td>
+                    <td>{e.label}{" "}
+                      {m.analysis?.apostas[e.key] && (
+                        <span className={`badge ${VERDICT_BADGE[m.analysis.apostas[e.key].veredito]}`} title={m.analysis.apostas[e.key].razao}>
+                          {VERDICT_LABEL[m.analysis.apostas[e.key].veredito]}
+                        </span>
+                      )}
+                      {e.source === "modelo" && <span className="badge blue" title="Sem odd de referência: estimativa do modelo, não validada no backtest">modelo</span>}</td>
                     <td className="num">{pct(e.p ?? e.p_model)}</td>
                     <td className="num muted">{pct(e.p_model)}</td>
                     <td className="num">{odd(e.fair)}</td>
