@@ -45,12 +45,14 @@ export default async function Jogo({ params }: { params: Promise<{ id: string }>
       {!m.has_pinnacle && (
         <div className="notice">Ainda não há odd de referência da Pinnacle para este jogo: os valores abaixo vêm só do modelo e servem de indicação.</div>
       )}
-      {m.analysis && (
-        <section className="card">
-          <h2>Análise do jogo</h2>
+      <section className="card">
+        <h2>Leitura do jogo</h2>
+        {m.analysis ? (
           <AnalysisBlock a={m.analysis} home={m.home} away={m.away} />
-        </section>
-      )}
+        ) : (
+          <p className="muted">A leitura deste jogo aparece até 48 h antes do início, com as notícias mais recentes (lesões, onzes, rotação).</p>
+        )}
+      </section>
       {m.context && (m.context.home || m.context.away) && (
         <section>
           <h2>Estatísticas</h2>

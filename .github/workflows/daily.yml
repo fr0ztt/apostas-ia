@@ -48,6 +48,8 @@ jobs:
           # analista IA grátis (opcionais; sem nenhuma, a análise é só estatística)
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GEMINI_MODEL_LEVE: ${{ vars.GEMINI_MODEL_LEVE }}
         run: |
           if [ "${{ inputs.backtest }}" = "true" ]; then
             python -m pipeline.run_daily --backtest

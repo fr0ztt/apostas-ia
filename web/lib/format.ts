@@ -32,7 +32,7 @@ export const odd = (x: number | null | undefined) => (x == null ? "—" : x.toFi
 export const VERDICT_LABEL: Record<string, string> = { confirma: "Confirmada", neutro: "Neutra", veto: "Vetada" };
 export const VERDICT_BADGE: Record<string, string> = { confirma: "green", neutro: "blue", veto: "red" };
 export function analystLabel(source: string | null | undefined): string {
-  if (!source || source === "automatico") return "análise automática (sem IA)";
+  if (!source || source === "automatico") return "leitura automática feita das estatísticas (sem IA)";
   const [prov, model] = source.split(":");
   return `${prov === "gemini" ? "Gemini" : prov === "groq" ? "Groq" : prov} (${model})`;
 }

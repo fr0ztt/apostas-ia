@@ -69,8 +69,14 @@ VALUE_ODDS_MIN = 1.40
 VALUE_ODDS_MAX = 3.20
 
 # ---------------------------------------------------------------- analista IA (grátis: Gemini / Groq)
-ANALYST_MAX_PER_RUN = 25          # jogos analisados por execução (cabe nos limites grátis)
-ANALYST_REFRESH_HOURS = 20        # refaz a análise de um jogo ao fim de 20 h (notícias novas)
+# Todos os jogos têm leitura até 48 h antes (lida na véspera e atualizada no dia do jogo). Jogos com aposta de
+# valor usam o modelo mais forte (1 jogo por pedido); os outros vão em grupos para o modelo leve, que tem mais
+# pedidos grátis por dia. Quando a IA não chega, a leitura é escrita a partir das estatísticas.
+ANALYST_WINDOW_HOURS = 48         # leitura dos jogos que começam nas próximas 48 h
+ANALYST_REFRESH_HOURS = 20        # refaz a leitura de um jogo ao fim de 20 h (notícias novas)
+ANALYST_MAX_BETS = 12             # jogos com aposta analisados pelo modelo forte por execução
+ANALYST_MAX_READS = 150           # jogos sem aposta lidos pelo modelo leve por execução
+ANALYST_BATCH = 5                 # jogos por pedido no modelo leve
 HIGHLIGHTS_MIN, HIGHLIGHTS_MAX = 3, 5   # destaques do dia
 KELLY_FRACTION = 0.25
 KELLY_CAP = 0.03                  # máximo 3% da banca por aposta

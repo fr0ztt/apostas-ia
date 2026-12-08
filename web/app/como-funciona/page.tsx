@@ -42,12 +42,12 @@ export default function ComoFunciona() {
         o rendimento era +1.2% ± 2.1% (pode ser sorte); só com odds entre 1.40 e 3.20 passa para cerca de +5.6% ± 1.8%.
       </p>
 
-      <h2>4. A lógica por trás de cada aposta: o analista</h2>
+      <h2>4. A leitura de cada jogo: o analista</h2>
       <p>
-        Para cada jogo com aposta de valor, um analista de IA lê as estatísticas (classificação, forma, golos, remates, cantos,
+        <b>Todos os jogos</b> têm uma leitura feita até 48 h antes do início (lida na véspera e atualizada no dia do jogo). Um analista de IA lê as estatísticas (classificação, forma, golos, remates, cantos,
         desempenho em casa e fora, confrontos diretos, descanso) e as notícias dos últimos dias (lesões, castigos, treinador,
         rotação, motivação). Depois escreve, como faria uma pessoa, o momento e o estilo de cada equipa, a abordagem provável a
-        este jogo e os fatores decisivos, e dá um veredito sobre cada aposta: <span className="badge green">Confirmada</span>{" "}
+        este jogo e os fatores decisivos. Nos jogos com aposta de valor dá também um veredito sobre cada aposta: <span className="badge green">Confirmada</span>{" "}
         <span className="badge blue">Neutra</span> ou <span className="badge red">Vetada</span>.
       </p>
       <ul>
@@ -55,7 +55,9 @@ export default function ComoFunciona() {
         <li>O mercado reage às notícias muito depressa, por isso não está provado que o veto melhore o rendimento. As vetadas ficam no
           histórico à parte para medirmos isso com dados reais.</li>
         <li>Usa modelos de IA gratuitos ({meta.analyst && meta.analyst !== "automatico" ? meta.analyst.replace(":", " · ") : "Gemini ou Groq"}).
-          Quando não estão disponíveis, aparece uma análise automática só com estatísticas, sem veredito.</li>
+          Os jogos com aposta usam o modelo mais forte; os outros usam um modelo mais leve, que tem mais pedidos grátis por dia.
+          Quando o limite grátis acaba, a leitura é escrita automaticamente a partir das estatísticas (sem notícias e sem veredito)
+          e fica marcada como "sem IA".</li>
         <li>A IA pode enganar-se ou ter informação desatualizada sobre um clube. As fontes das notícias estão sempre na página do jogo.</li>
       </ul>
 

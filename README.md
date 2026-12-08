@@ -5,8 +5,9 @@ Bundesliga 1 e 2, Serie A e B, Liga dos Campeões, Liga Europa e Liga Conferênc
 
 **Como funciona:** as odds da Pinnacle, sem margem, dão a probabilidade justa de cada resultado. Para cada aposta o site mostra a
 **odd mínima** (odd justa + 2–3%). Se a tua casa pagar essa odd ou mais, a aposta tem valor. Só entram odds entre 1.40 e 3.20.
-Um **analista de IA grátis** (Gemini ou Groq) lê as estatísticas e as notícias de cada jogo, explica a lógica de cada aposta
-(momento, estilo e abordagem de cada equipa) e pode vetá-la; as 3–5 melhores aparecem como destaques do dia.
+Um **analista de IA grátis** (Gemini ou Groq) faz a leitura de **todos os jogos** até 48 h antes do início (estatísticas e
+notícias: momento, estilo e abordagem de cada equipa). Nos jogos com aposta explica a lógica e pode vetá-la; as 3–5 melhores
+aparecem como destaques do dia.
 Um modelo estatístico próprio (Dixon-Coles + Elo + LightGBM + ClubElo nas taças) dá golos e cantos esperados e os mercados sem
 odd de referência.
 Os detalhes e o backtest estão na página **Como funciona** do site.
@@ -30,7 +31,10 @@ web/                 site Next.js (export estático) servido pela Vercel
    - **Gemini:** entra em https://aistudio.google.com/apikey com uma conta Google, clica *Create API key* e guarda-a no GitHub
      como segredo `GEMINI_API_KEY`. Não precisa de cartão.
    - **Groq (opcional, alternativa se o Gemini falhar):** https://console.groq.com/keys, *Create API Key*, segredo `GROQ_API_KEY`.
-   - Sem nenhuma das duas, o site funciona com uma análise automática só com estatísticas (sem notícias nem veredito).
+   - Jogos com aposta usam o modelo forte (Gemini Flash, ~20 pedidos grátis/dia); os outros vão em grupos de 5 para o Flash-Lite
+     (~500 pedidos/dia). Os limites grátis mudam: vê os teus em AI Studio → *Rate limits*. Para escolher outro modelo, cria as
+     *variables* (não segredos) `GEMINI_MODEL` / `GEMINI_MODEL_LEVE` em Settings → Secrets and variables → Actions.
+   - Sem chave ou com o limite esgotado, a leitura é escrita a partir das estatísticas (sem notícias nem veredito).
    - Nos planos grátis, o Google pode usar os pedidos para melhorar os produtos dele. Aqui só seguem estatísticas e títulos de notícias públicas.
 3. **Vercel:** *Add New → Project →* importa este repositório.
    - **Root Directory:** `web`
