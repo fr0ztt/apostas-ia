@@ -701,7 +701,10 @@
 "score": null,
 "result": null,
 "profit_min": null,
-"profit_best": null
+"profit_best": null,
+"verdict": "neutro",
+"verdict_reason": "Apesar do valor marginal da odd e da exigência do sintético para o Ajax, a grande forma goleadora dos neerlandeses aconselha prudência na aposta contra a sua vitória.",
+"highlight": true
 },
 {
 "pick_id": "23d7ab98be2847a627ca6657665ce228|dc|1X",
@@ -733,6 +736,9 @@
 "score": null,
 "result": null,
 "profit_min": null,
-"profit_best": null
+"profit_best": null,
+"verdict": "confirma",
+"verdict_reason": "A Atalanta concede muitos golos (2,2 por jogo nos últimos 10), tem o guarda-redes e o patrão da defesa lesionados e viaja para a Letónia em pleno inverno, conferindo valor à dupla hipótese dos anfitriões.",
+"highlight": true
 }
 ]

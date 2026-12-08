@@ -1,0 +1,239 @@
+{
+"23d7ab98be2847a627ca6657665ce228": {
+"fingerprint": "3270e799046b",
+"created": "2026-12-08T19:18:46Z",
+"kickoff": "2026-12-10T17:45:00Z",
+"analysis": {
+"resumo": "Deslocação teoricamente acessível mas traiçoeira para a Atalanta na Letónia, em pleno dezembro. A equipa italiana chega com baixas importantes no setor defensivo e ofensivo e apresenta grande permeabilidade defensiva recente, o que abre espaço para o Riga FC discutir o resultado.",
+"casa": {
+"momento": "Não há dados estatísticos detalhados da liga letã, mas o fator casa no Skonto Stadions e a motivação europeia são trunfos claros.",
+"estilo": "Deverá atuar num bloco médio-baixo, explorando as transições rápidas e lances de bola parada perante uma defesa contrária permissiva.",
+"abordagem": "Procurará resistir ao domínio inicial dos italianos e aproveitar as fragilidades defensivas da Atalanta para pontuar."
+},
+"fora": {
+"momento": "Soma quatro jogos sem perder na Serie A, mas vive com instabilidade defensiva crónica: sofreu 2,2 golos por jogo e só conseguiu 1 jogo sem sofrer nos últimos 10.",
+"estilo": "Equipa de Maurizio Sarri com posse e volume ofensivo (2,0 golos marcados/jogo), mas desequilibrada nas transições defensivas.",
+"abordagem": "Irá assumir a iniciativa e a posse de bola, gerindo o ritmo devido às baixas e ao desgaste das viagens."
+},
+"chaves": [
+"Ausências de peso na Atalanta: guarda-redes Carnesecchi, central Hien e avançado Raspadori fora.",
+"Atalanta com apenas 1 jogo sem sofrer golos nos últimos 10 encontros oficiais.",
+"Condições climatéricas invernais em Riga e viagem longa a meio da semana."
+],
+"noticias": [
+{
+"equipa": "fora",
+"texto": "Carnesecchi, Hien e Raspadori são ausências confirmadas na deslocação a Riga."
+},
+{
+"equipa": "fora",
+"texto": "Sarri destacou crescimento após empate 2-2 com a Lazio e vira atenções para a Conference League."
+},
+{
+"equipa": "casa",
+"texto": "Medidas de trânsito apertadas no Skonto Stadions para receber a visita da Atalanta."
+}
+],
+"apostas": {
+"dc|1X": {
+"veredito": "confirma",
+"razao": "A Atalanta concede muitos golos (2,2 por jogo nos últimos 10), tem o guarda-redes e o patrão da defesa lesionados e viaja para a Letónia em pleno inverno, conferindo valor à dupla hipótese dos anfitriões."
+}
+},
+"confianca": 3,
+"source": "gemini:gemini-flash-latest",
+"links": [
+{
+"title": "Riga FC - Atalanta BC prediction & picks 10.12.2026",
+"source": "www.transfermarkt.us",
+"date": "2026-12-08",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMVlGYnVOTURhellXcUpxTnEtZWE0QWExcFdDaWdkV2NiU3B0THVRRWhfdlJGa044d2ROb2w4cHE3aFZScXdtNTJVQjhqMHVTRWxkQ3g3N3AwR19pa1hhN2Ztc0NzWFN6bnpjMXpiX19BWW5DcTVxM1A5QkdITVQ1REpIMG95YUo1WEJKRjNpVzA0YXd3V0FhWXUwYw?oc=5"
+},
+{
+"title": "Riga FC - Atalanta BC prediction & tips 10.12.2026",
+"source": "Transfermarkt",
+"date": "2026-12-07",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMU1TWml2SEpBUVQ4MlI1V3QtY0lLWG52ZWEtYlA5cmJzV2lTdU5ZcExsY3NRY2ZYVWt1R0xwaUlSVkFPaEIyTVRVLUdUM0x0MUJVUGVjT0psUTdwR0JLVW93TFJpaHlzX05aLUVFXzlHS1A2cE10NE9fUkhWNFFZbnozdGZIOGdVZkJ2d2ZRR29fRDFQTFJVYg?oc=5"
+},
+{
+"title": "Atalanta visit Riga FC in Conference League with Carnesecchi, Hien, Raspadori out",
+"source": "懂球帝",
+"date": "2026-12-08",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBudHI4ZGVDSUNUdXowVENTbVFNekxMc1dwcHFtUUVZNmZoblp6bDkzN3JXak9QNEtTZG53bUZEQVJLRElEaTJaWDFTM3ZWMWs?oc=5"
+},
+{
+"title": "Preview: Riga FC vs Atalanta BC - prediction, team news, lineups",
+"source": "Sports Mole",
+"date": "2026-12-08",
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLWNnaEpvbjNyVlh5d1IwWm9CM0lqYzNtUHdjSkdVTWlBOUJWUnJRNk8yRWlpSmNkSG1jbUxyTzIzYTBWWm1BbXhGbkZFR3JnaGlJY09DcUJUcE1sNVRPRUNfTkR0Qko2VG1uenc5Ukl4UmtSTDRxek1RQjB5dUp3b1lERUpRQ0JUeHJic0RYLTRlaFV2c2dGa1pIVV9RR29BclRsS0dWNWxQYkxBWFNlZUZxUl9FRjBPSm5QZGNWVFNXNUFCdGpIeDRRQUpUbEJJekFwVHdR?oc=5"
+},
+{
+"title": "Heart of Midlothian FC - Borac Banja Luka prediction & picks 10.12.2026",
+"source": "www.transfermarkt.us",
+"date": "2026-12-08",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc1N1dWt1YXA0aWl1QXdsMDB5T3E3VENONEkxdE1jS1VkdXhHMC0wQ0w2bDlSYjFGY19lWDNtTWhhdWtJWmhBYkRMYVpZbTJDR0dYaTRCN3IzQ05naDRheG5fbkhNN1NCSE5lQWhyUEhlZkY1M3p3cDBKN0FCVTRXVWFVYXNXeF9MQlNHelBwSkJxNEVkZnJZdlpMaldadw?oc=5"
+},
+{
+"title": "Heart of Midlothian FC - Borac Banja Luka prediction & tips 10.12.2026",
+"source": "Transfermarkt",
+"date": "2026-12-07",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT0h1cHpPRGN0U3NfSlg5NExnR0FfbmdObWJCbUtOZm1ITU02Z2tKYlJ2VGRaRnVqakR6ZzdVZWhFOXJRbFRzVU1sdnZDOXNOTnZMaU9Na2FkSllwQ3JrLWFZRFFZckRIZFNwaHJCcTg5S1ZFXzQwRF9Wck1oZW5VZmNRUzJkbUVEcW9QV25WUG9pbTNacjMxaG5hWQ?oc=5"
+},
+{
+"title": "Hajduk Split - FC Nordsjælland prediction & picks 10.12.2026",
+"source": "www.transfermarkt.us",
+"date": "2026-12-08",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdFp3Ujhma0lDWVFtalEyVUhWcElLMTNfNHFMWFN6RzYzSElHZUNOeFBhM0lwS3cwdkdsN09DUXh1UEtpT1J4VnZqYUJkUlAyOUxvYmIybUJQb19ZQW9oTXNGRF9ENlJYM1JUcUl4MGN2LUZRWm5pamhWOXo2QnZzSVpTUFRLZ0pEQnJpM1pjNDhuMmozTHlKOG4yR2hEUVZHakE?oc=5"
+},
+{
+"title": "Riga FC - Atalanta BC betting tip & best odds | 10.12.2026",
+"source": "Futbol24",
+"date": "2026-12-07",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdGZkNE9wYlVlRk51RF9JWFdCU0xrS0ROeWlQdDd0STNULWlNQjV2b0sxWU9YcncwOUkydDBrQVY4cmFpM3o0cTZkbnN2QVBBOTdwdUdWcHE4bURYNmRlR1dVc01KRE4yTGFMZTBRb0x6X01ERWQwUkJCTWxBTlVXWWhIRDJnOTZUMjVMOHAzRlc0OUE?oc=5"
+},
+{
+"title": "Riga vs Atalanta prediction, preview & betting tips – 10/12/2026",
+"source": "Football Whispers",
+"date": "2026-12-08",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBWZi1vZG9SQm1reGpPMEplbmlvcm5TcXlaRHMzbWE5Vk45S0pUZVgtN19PQnNUdkJWZ3BZVTdVR3JwU0xXVUZjSXMweEdLaWx3LTFpN1VaRGZ6dW5BWmNzWWtBdEpFZ1RoTEpscWdLQW5vTEpYMTBxWUdKcVVWdw?oc=5"
+},
+{
+"title": "Riga tighten traffic around Skonto Stadions for Atalanta Conference League tie",
+"source": "懂球帝",
+"date": "2026-12-08",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaSW1TaHJ0cUdWZ05FMU5IWHBxUEJvWVVWeGIyTGVSeW1QU1NCcEJQTFBhT2JhcklsUFd3d1pQMmRYVGdMUER3eEg3ZDNwdE0?oc=5"
+},
+{
+"title": "PREVIEW | Riga FC vs Atalanta: team news, lineups, predictions (Europa Conference League 10/12)",
+"source": "Yahoo Sports",
+"date": "2026-12-08",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeGlsRWNwT3dONHJfeWdJdUxfenk4TWRINGN4WFhtbFdKUnpJY2xnWVVpUFVXRnMwLTRaTTdOTU16VzN2NnRIMm9wQ0R4SWMwcDBMWHNqQWdaMjdLY0dJdkIyVTlOY2kzcUZQbkNsbkxHZ0FkRExjekx6eWVkRkpnOWdOcXNLUC1pLTVZ?oc=5"
+},
+{
+"title": "Riga FC II vs Skanstes Lineups - 1. Liga 2025/26",
+"source": "BeSoccer Livescore",
+"date": "2026-12-06",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZM1gwTU5SaS16TVNUdDlHQ2xMWElFMVBLOWwyMlFSb2Q5MFhCUVR0S05RRDRJOWlIUEc4eTdzUFAwR2JPb2ZWQTFlRV9HNmlYeEd4akp5eDdCVHhpdHRvdTZNOXpiTjNLNjkzejZzQU9nRVd1Q01uaA?oc=5"
+}
+],
+"created": "2026-12-08T19:18:46Z"
+}
+},
+"a2614561a38a29c8859dcae8f942833f": {
+"fingerprint": "3270e799046b",
+"created": "2026-12-08T19:18:46Z",
+"kickoff": "2026-12-10T20:00:00Z",
+"analysis": {
+"resumo": "O Sint-Truiden recebe o Ajax na Liga Conferência num confronto onde o fator casa e o relvado sintético do Stayen costumam nivelar forças. O Ajax apresenta um ataque produtivo liderado por Tolu Arokodare, mas as deslocações europeias acarretam rotação e riscos. A aposta na dupla possibilidade 1X apoia-se no valor ligeiro da odd perante o mercado equilibrado.",
+"casa": {
+"momento": "Vem de uma eliminação na Taça da Bélgica após derrota por 2-1 frente ao Charleroi.",
+"estilo": "Equipa habituada a tirar partido do piso sintético do Stayen, apostando em transições rápidas e bloco compacto.",
+"abordagem": "Deverá ceder a iniciativa ao Ajax, procurando explorar o contra-ataque e o desgaste do adversário para pontuar."
+},
+"fora": {
+"momento": "Vive uma fase ofensiva positiva, com Tolu Arokodare em destaque com 15 golos em 20 partidas.",
+"estilo": "Posse de bola, pressão alta e futebol ofensivo vertical com grande envolvimento dos homens da frente.",
+"abordagem": "Irá procurar assumir o controlo territorial e impor a sua superioridade técnica desde cedo."
+},
+"chaves": [
+"Fator casa e relvado sintético do Stayen",
+"Momento finalizador de Tolu Arokodare no Ajax",
+"Capacidade defensiva do Sint-Truiden após o desaire na Taça",
+"Gestão de esforço do Ajax em calendário europeu exigente"
+],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "Sint-Truiden foi eliminado nos oitavos-de-final da Taça da Bélgica ao perder 2-1 com o Charleroi."
+},
+{
+"equipa": "fora",
+"texto": "Tolu Arokodare regista 15 golos em 20 partidas pelo Ajax após período discreto no Wolves."
+}
+],
+"apostas": {
+"dc|1X": {
+"veredito": "neutro",
+"razao": "Apesar do valor marginal da odd e da exigência do sintético para o Ajax, a grande forma goleadora dos neerlandeses aconselha prudência na aposta contra a sua vitória."
+}
+},
+"confianca": 2,
+"source": "gemini:gemini-flash-latest",
+"links": [
+{
+"title": "Sint-Truiden vs Ajax predictions and betting tips: Goals on the cards as Ajax head to Stayen",
+"source": "Squawka",
+"date": "2026-12-08",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLU95c0JzN0puZnRsQ3lVbG9TNzNobFJJSjhrc1BaeW9CUnJBMC1ta1JyWGxKS1dwTUg5TTAtekd6bHNtMUlSVGxzRGt0LUV1Q21NV1dmS2gtSHExWHc2UF8yRzl0RkVCcjFqbUxKWDgxcEdka3hqbHVBazJxTGxpZE41SzJ3eWd0SFlNWTZPdW1Ib21GWmhQWHFveW0?oc=5"
+},
+{
+"title": "Sint-Truidense VV - Ajax Amsterdam prediction & picks 10.12.2026",
+"source": "www.transfermarkt.us",
+"date": "2026-12-08",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMTBmUE0zTVBUV2NfOUNKWUViNF9ZOWRoY2k2Rnl4eFFpczJuOFZZMHZNVEVjblIyU2RlejY3QmY1eEZBckc4dko0MWEwVVQ4UVlHTXY0cEptYnI0bjBYaTBRZEhsd0ljQVpfZTJndjU1Sk1VcEdna2s4bkFlZ1FNaEJxczNTbk5ROW5vS01zSk1CSngyYWlyVFRPU3Z5aEljdnpGeXJB?oc=5"
+},
+{
+"title": "Sint-Truidense VV - Ajax Amsterdam prediction & tips 10.12.2026",
+"source": "Transfermarkt",
+"date": "2026-12-07",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQakNtdExFRnpORXFXMGRucW5hY0x4clB1UGZZQXZ1YmZRM0o5N0FuUTdmSktoeWszT2QwSndhSXNXTmtnTUF4bFlqdjByOFhFX1hXWTJxZjBNMkZBWnFPMFh4TzFOQWo3N2oxRXg0VWVLNVllNmJmcE5xTC1GeFhZLTRWdk1vOElXUFFlVW9aRThienlOZkZ0R3V0aC13MGFjZ3dB?oc=5"
+},
+{
+"title": "Tolu Arokodare: 15 Ajax goals in 20 games after Wolves struggles",
+"source": "懂球帝",
+"date": "2026-12-05",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMM2h6NGhSb1JaYURjaEY5OVhJUm5nVWNJQVZkUlo5b0w3aVUxa0Jja2RjeU83Z1hvMDFWcjlPUXlaMFNuRHNfdnRVOW5ZVjA?oc=5"
+},
+{
+"title": "Sint-Truiden vs Ajax Preview & Prediction | 2026-27 UEFA Conference League | League Phase",
+"source": "The Stats Zone",
+"date": "2026-12-08",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcE9jeHpNbkx5WmF0WTF1QW0zb3JfRENCMzVYeXFKOEpYSU56R2NNQ25sVXlrQndVUEJQVXZIR1VkUkxXLTZZaXJnYUhrQUVCRFg3UW9jMXg5MVV2Z0ZDbHNKRDRoLW5Md0gwNzVNQlAwcUdEOThQS20zeU1mbGpkNmJOek5vT2NlQUpRdnhXeF90WlQ0cVpuLWdwVVV6R1RRazdVQ2FSM1VQQmh4cU0xMlFSd1pTNkdhbHFr?oc=5"
+},
+{
+"title": "Sint-Truiden vs Ajax - Watch Online for Free",
+"source": "APWin",
+"date": "2026-12-07",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lYlBTdkt2QkxCNU9PUE5sTkt0VDZLV0FQQmRJU0tIVlJyMFV5Mk5vUW5UNjNXWXZiMmplWWxhVjlQUkRDM0xueHNVNTJtVVVqVDFtaFZsaUY4ZGdRZDFvMDJrQlNlakN2dkhXdlRGbw?oc=5"
+},
+{
+"title": "Tolu Arokodare reveals biggest improvement since joining Ajax",
+"source": "Afrik-Foot",
+"date": "2026-12-05",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wN1dTS3lic2laeUtzQXhVVm5NRTRmNTBDZ3A0WHFWY2h4UlVJTG9WOXBDOVQ4TGJLeXIyZFBYQTNDcGZ2dWVPRXl3UDFWLV9uNXByMmdpdDBNaUVZU2FQN2xDTmRydldEZ2NHRFpXZ0JFQzE1eWNRUWhNT3g?oc=5"
+},
+{
+"title": "Sint-Truidense VV - Ajax Amsterdam betting tip & best odds | 10.12.2026",
+"source": "Futbol24",
+"date": "2026-12-07",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR0RSRnJtTnVLS3NTanR5MXYza1ZtS0NkNXk5SnNyX2JEOVd6TUpsZF9KVENpX1FJSlkwQ0toX0h5LXozM3dVanBEa0ZKVVNmc1BRV2p4aDBWMFVxSHVvWGN3Nkh5SnBVS1pzRUxlclRYOVk4MjJ3ZXMzZEpjUWkzT3BLNWJQa1FaUjZGQzZmZDNTa3hVZDVrbi1DOE5yblFOcENONQ?oc=5"
+},
+{
+"title": "Watch Hajduk Split vs Sint-Truiden",
+"source": "TOD",
+"date": "2026-12-08",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQS1TMmJYWDRUUFNJZkhmYldUUVpJMDhWMC1JR3dWRmFWcmlkakJGbFhldllYd0p3elR3R3A5RW5mNWRDV0VJV0JWQ2YtaFhLcTVQc0dvYzgzb0FCbGtCcHNrVHA2WnFKOGdVXzZwVUJhN2VwUVBiX0Z5b25oVlVWSUo3V1ZnMjU1V1B3VjA5M3J5S2wxNmExeEI5Nkp3MEJCaU5CZnUtVW1QT0luVEVR?oc=5"
+},
+{
+"title": "Konadu: Ajax should ease past STVV in Conference League",
+"source": "懂球帝",
+"date": "2026-12-07",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0zN0hld0MyRzhKS0dBZDBCaGVFZG1Ccy14am5lQUtRSGx2cUFqeFlDQ2NkYkxWNXhHVlNfQW0zR1RsZkxCVWdSQ1Q0Z1J6QzA?oc=5"
+},
+{
+"title": "Sint-Truiden 26-27 Special Kit Released",
+"source": "Footy Headlines",
+"date": "2026-12-08",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYk04M283b2tWdktIaTBfb3hxOGk3MGJ0TGVKVjA1c2lvUlVPQ2puZTBoY1VHZWZxX2x1bEJtMG9vWDRieWNrNzNaWWVXSHJjNlo2VFYyeWp3cV95OWJlMW1DUEM2Sm11SzVHMTQ5eTVIbkZYeTZvSkxONGkxaVVIc2lzYm1wb3hwUndWdklFQQ?oc=5"
+},
+{
+"title": "Charleroi beat STVV 2-1 to reach Croky Cup quarter-finals",
+"source": "懂球帝",
+"date": "2026-12-05",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xV3BVanNpTFZ0a2pVaVJ1SHVzODk4RGVVU1hiZ0MtVTFBSDlqRTVTd20wX3FkVUFtSnlxRGNWME9kOUo3Sy1RejFvQThFN0U?oc=5"
+}
+],
+"created": "2026-12-08T19:18:46Z"
+}
+}
+}
