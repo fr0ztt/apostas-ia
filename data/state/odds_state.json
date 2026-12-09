@@ -1,13 +1,20 @@
 {
  "last_fetch": {
-  "soccer_efl_champ": "2026-12-08T15:54:41Z",
+  "soccer_efl_champ": "2026-12-09T22:36:42Z",
+  "soccer_france_ligue_one": "2026-12-09T22:36:42Z",
+  "soccer_france_ligue_two": "2026-12-09T22:36:42Z",
+  "soccer_germany_bundesliga": "2026-12-09T22:36:42Z",
+  "soccer_germany_bundesliga2": "2026-12-09T22:36:42Z",
+  "soccer_italy_serie_a": "2026-12-09T22:36:42Z",
   "soccer_italy_serie_b": "2026-12-08T15:54:41Z",
-  "soccer_spain_segunda_division": "2026-12-08T15:54:41Z",
+  "soccer_portugal_primeira_liga": "2026-12-09T22:36:42Z",
+  "soccer_spain_la_liga": "2026-12-09T22:36:42Z",
+  "soccer_spain_segunda_division": "2026-12-09T22:36:42Z",
   "soccer_uefa_champs_league": "2026-12-08T15:54:41Z",
-  "soccer_uefa_europa_conference_league": "2026-12-08T15:54:41Z",
-  "soccer_uefa_europa_league": "2026-12-08T18:39:40Z"
+  "soccer_uefa_europa_conference_league": "2026-12-09T22:36:42Z",
+  "soccer_uefa_europa_league": "2026-12-09T22:36:42Z"
  },
- "remaining": 497,
- "updated": "2026-12-08T19:19:02Z",
- "used": 3
+ "remaining": 464,
+ "updated": "2026-12-09T22:37:06Z",
+ "used": 36
 }
