@@ -558,5 +558,40 @@
 "result": null,
 "profit_min": null,
 "profit_best": null
+},
+{
+"pick_id": "8355d2b362515c39c6512b7ae68a9ee1|dc|X2",
+"event_id": "8355d2b362515c39c6512b7ae68a9ee1",
+"comp": "FRA1",
+"kickoff": "2026-12-12T16:15:00Z",
+"home": "Paris Saint Germain",
+"away": "Paris FC",
+"fd_home": "Paris SG",
+"fd_away": "Paris FC",
+"market": "dc",
+"side": "X2",
+"line": null,
+"label": "Paris FC ou empate (X2)",
+"p": 0.341,
+"fair": 2.932,
+"min_odd": 3.02,
+"best": {
+"book": "Unibet",
+"odd": 3.08
+},
+"ref": {
+"book": "Betclic (FR)",
+"odd": 2.778
+},
+"edge": 0.0504,
+"flagged_at": "2026-12-12T00:39:50Z",
+"verdict": "neutro",
+"verdict_reason": "A odd de 3.08 paga ligeiramente acima do limiar justo e o Paris FC já derrotou o PSG este ano, mas a recente ineficácia forasteira (zero golos nos últimos dois encontros) perante um rival com cinco vitórias consecutivas aconselha prudência.",
+"highlight": true,
+"status": "pendente",
+"score": null,
+"result": null,
+"profit_min": null,
+"profit_best": null
 }
 ]
