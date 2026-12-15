@@ -168,11 +168,11 @@
 "verdict": "neutro",
 "verdict_reason": "Apesar do valor matemático e da força do West Bromwich fora, o Stoke só perdeu 1 jogo caseiro em 8 jornadas e o empate foi o desfecho em 3 dos últimos 5 duelos entre ambos.",
 "highlight": false,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "perdida",
+"score": "1-0",
+"result": -1.0,
+"profit_min": -1.0,
+"profit_best": -1.0
 },
 {
 "pick_id": "d8cb57580af2597eaa8fff65dce6c22f|dc|X2",
@@ -203,11 +203,11 @@
 "verdict": "confirma",
 "verdict_reason": "O Augsburg vem com três triunfos categóricos no campeonato e defronta um Dortmund com apenas três dias de descanso após o exigente jogo da Champions League, justificando o valor da odd.",
 "highlight": false,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "perdida",
+"score": "4-2",
+"result": -1.0,
+"profit_min": -1.0,
+"profit_best": -1.0
 },
 {
 "pick_id": "b33fa812848bb6e14c4524862fbeb6c0|1x2|1",
@@ -238,11 +238,11 @@
 "verdict": "confirma",
 "verdict_reason": "O Bolton vem embalado por três vitórias consecutivas com excelente produção atacante e a odd de 2.85 compensa o risco face a um Wrexham que tem menor caudal ofensivo fora de portas (0.5 golos por jogo).",
 "highlight": false,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "ganha",
+"score": "1-0",
+"result": 1.0,
+"profit_min": 1.802,
+"profit_best": 1.85
 },
 {
 "pick_id": "937d5d2a271843f9e36240ad5adde19d|dc|1X",
@@ -273,11 +273,11 @@
 "verdict": "confirma",
 "verdict_reason": "Probabilidade justa 0,4985 > probabilidade implícita 0,476 (odd 2,099); a falta de Oso e Mitchell diminui a força de Strasbourg, tornando Angers ou empate de valor.",
 "highlight": true,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "ganha",
+"score": "1-0",
+"result": 1.0,
+"profit_min": 1.072,
+"profit_best": 1.099
 },
 {
 "pick_id": "2e5ea90c709ce99730ba75eede871274|1x2|2",
@@ -378,11 +378,11 @@
 "verdict": "confirma",
 "verdict_reason": "O Bologna é das melhores equipas a jogar fora na Serie A (5 vitórias) e chega descansado, enquanto o Como teve uma desgastante viagem a Sevilha 72 horas antes.",
 "highlight": false,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "perdida",
+"score": "2-1",
+"result": -1.0,
+"profit_min": -1.0,
+"profit_best": -1.0
 },
 {
 "pick_id": "163a6afd12f192b494588d0d0fee75d8|dc|X2",
@@ -413,11 +413,11 @@
 "verdict": "confirma",
 "verdict_reason": "O West Bromwich pontuou em 7 das 8 deslocações para o campeonato e mantém uma invencibilidade de 5 partidas frente ao Stoke, tornando a dupla possibilidade muito consistente.",
 "highlight": false,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "perdida",
+"score": "1-0",
+"result": -1.0,
+"profit_min": -1.0,
+"profit_best": -1.0
 },
 {
 "pick_id": "4a78f8f8558fc3875cacace824040b2d|dc|1X",
@@ -448,11 +448,11 @@
 "verdict": "neutro",
 "verdict_reason": "A vantagem de preço em relação à odd mínima é praticamente nula (2.882 vs 2.881) e o Preston cede um volume de jogo incomportável a um Middlesbrough em grande fase.",
 "highlight": false,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "perdida",
+"score": "1-3",
+"result": -1.0,
+"profit_min": -1.0,
+"profit_best": -1.0
 },
 {
 "pick_id": "47bfe91f9fbf172b58a05ba2416f2f32|1x2|2",
@@ -483,11 +483,11 @@
 "verdict": "confirma",
 "verdict_reason": "O Sevilla atravessa o seu melhor momento ofensivo da época e defronta um Elche em crise diretiva/técnica que perdeu 6 dos 8 jogos em casa. A odd de 2.05 cobre com margem a probabilidade justa calculada.",
 "highlight": false,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "perdida",
+"score": "0-0",
+"result": -1.0,
+"profit_min": -1.0,
+"profit_best": -1.0
 },
 {
 "pick_id": "5f1e91629baa58dae637cf7083427401|dc|1X",
@@ -518,11 +518,11 @@
 "verdict": "confirma",
 "verdict_reason": "Odds 2.399 > fair odds ~2.30; Bayern tem ausências importantes e Hoffenheim chegou a vencer 4‑1 na Europa, o que pode aumentar a probabilidade de empate ou surpresa.",
 "highlight": true,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "ganha",
+"score": "3-1",
+"result": 1.0,
+"profit_min": 1.37,
+"profit_best": 1.399
 },
 {
 "pick_id": "60f451039cddfb79a57c480b1f9b4d06|dc|X2",
@@ -553,11 +553,11 @@
 "verdict": "neutro",
 "verdict_reason": "Embora a recente subida de forma do Derby e a supremacia nos confrontos diretos apoiem a hipótese de pontuar, o registo forasteiro de zero vitórias e o menor tempo de descanso (2 dias) recomendam cautela.",
 "highlight": true,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "ganha",
+"score": "0-1",
+"result": 1.0,
+"profit_min": 0.772,
+"profit_best": 0.775
 },
 {
 "pick_id": "8355d2b362515c39c6512b7ae68a9ee1|dc|X2",
@@ -588,11 +588,11 @@
 "verdict": "neutro",
 "verdict_reason": "A odd de 3.08 paga ligeiramente acima do limiar justo e o Paris FC já derrotou o PSG este ano, mas a recente ineficácia forasteira (zero golos nos últimos dois encontros) perante um rival com cinco vitórias consecutivas aconselha prudência.",
 "highlight": true,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "perdida",
+"score": "2-0",
+"result": -1.0,
+"profit_min": -1.0,
+"profit_best": -1.0
 },
 {
 "pick_id": "db105e76eb13ff904ca46ec5c40a3edf|dc|X2",
@@ -621,7 +621,7 @@
 "edge": 0.0886,
 "flagged_at": "2026-12-12T23:14:45Z",
 "verdict": "confirma",
-"verdict_reason": "Apesar do favoritismo caseiro, o Portsmouth evitou a derrota em 6 das 8 saídas (2V, 4E, 2D) e tem sido uma autêntica 'besta negra' para o Middlesbrough nos últimos anos.",
+"verdict_reason": "A odd (3.152) está abaixo da probabilidade justa (0.345) e não há ausências ou rotatividade que reduzam a capacidade de Portsmouth de empatar ou vencer; a motivação extra do jogador‑chave e o histórico recente nos confrontos diretos reforçam a viabilidade da aposta.",
 "highlight": true,
 "status": "pendente",
 "score": null,
@@ -656,7 +656,7 @@
 "edge": 0.0683,
 "flagged_at": "2026-12-12T23:14:45Z",
 "verdict": "confirma",
-"verdict_reason": "O Bolton vem de 4 vitórias consecutivas e tem um desempenho notável fora de casa (5V-1E-2D), enquanto o Watford vive crise defensiva e de resultados.",
+"verdict_reason": "O Bolton venceu os últimos quatro jogos e tem um registo excecional como visitante (5 vitórias em 8 jogos), enfrentando um Watford afundado no 22.º posto e sem vencer há cinco jornadas. A odd de 2.85 oferece valor claro face ao momento de ambas as equipas.",
 "highlight": true,
 "status": "pendente",
 "score": null,
@@ -691,7 +691,7 @@
 "edge": 0.0481,
 "flagged_at": "2026-12-12T23:14:45Z",
 "verdict": "confirma",
-"verdict_reason": "O Mainz apresenta um registo muito pobre em casa (apenas uma vitória em oito jogos) e sofreu 4 golos diante do Freiburg, enquanto o Colónia vem altamente motivado pela goleada ao Leipzig e não perde contra o Mainz há cinco partidas.",
+"verdict_reason": "O Mainz venceu apenas 1 dos 8 jogos caseiros disputados no campeonato e sofre golos com facilidade excessiva. O Colónia vem de uma excelente exibição frente ao Leipzig e sustenta um registo favorável no confronto direto, tornando o valor da dupla hipótese visitante bastante atrativo.",
 "highlight": true,
 "status": "pendente",
 "score": null,
@@ -726,7 +726,7 @@
 "edge": 0.0459,
 "flagged_at": "2026-12-12T23:14:45Z",
 "verdict": "neutro",
-"verdict_reason": "Apesar de a odd apresentar ligeiro valor matemático, o Charlton somou apenas 1 ponto em 24 possíveis fora de casa (0V-1E-7D), tornando arriscado apoiar qualquer desfecho forasteiro sem motivos adicionais de peso.",
+"verdict_reason": "Apesar de a odd superar a probabilidade justa do modelo, o registo forasteiro do Charlton é paupérrimo (7 derrotas em 8 jogos) e o Millwall está em crescendo de forma, retirando convicção na aposta.",
 "highlight": true,
 "status": "pendente",
 "score": null,
@@ -761,7 +761,7 @@
 "edge": 0.0447,
 "flagged_at": "2026-12-12T23:14:45Z",
 "verdict": "neutro",
-"verdict_reason": "Apesar do preço pagar ligeiramente acima da probabilidade justa calculada, o registo forasteiro frágil do Frankfurt (1 vitória em 8) e o pleno recente do Leverkusen no confronto direto desaconselham um apoio afirmativo.",
+"verdict_reason": "Apesar do valor teórico da odd e da sequência invicta do Frankfurt, o Leverkusen venceu os últimos cinco duelos diretos e o Eintracht concede em média 2.5 golos fora de casa.",
 "highlight": true,
 "status": "pendente",
 "score": null,
@@ -796,7 +796,7 @@
 "edge": 0.034,
 "flagged_at": "2026-12-12T23:14:45Z",
 "verdict": "confirma",
-"verdict_reason": "O Stoke tem 5 vitórias em 8 saídas e defronta um Burnley sem qualquer triunfo caseiro e fragilizado pela recente goleada sofrida.",
+"verdict_reason": "O Stoke venceu mais de 60% das suas partidas como visitante e defronta um Burnley sem triunfos em casa e com 40 golos sofridos na prova, tornando a odd de 3.05 muito atrativa.",
 "highlight": false,
 "status": "pendente",
 "score": null,
@@ -831,7 +831,7 @@
 "edge": 0.0337,
 "flagged_at": "2026-12-12T23:14:45Z",
 "verdict": "confirma",
-"verdict_reason": "O Elversberg venceu 6 dos 8 jogos em casa marcando mais de 3 golos em média, defrontando um Hamburgo frágil fora de portas (5 derrotas e 2.38 golos sofridos/jogo) e abalado pela recente derrota contra o Schalke.",
+"verdict_reason": "O Elversberg venceu 6 de 8 jogos em casa e marcou 9 golos nas últimas 2 jornadas, enquanto o Hamburgo perdeu 5 de 8 partidas fora e sofreu 19 golos nessas deslocações.",
 "highlight": false,
 "status": "pendente",
 "score": null,
@@ -866,7 +866,7 @@
 "edge": 0.0455,
 "flagged_at": "2026-12-13T22:58:36Z",
 "verdict": "neutro",
-"verdict_reason": "A odd tem uma margem de valor teórica mínima, mas o Tenerife venceu apenas 2 dos 8 jogos em casa (5 empates) e o Oviedo chega motivado após quebrar a série negra com novo treinador.",
+"verdict_reason": "Embora a odd de 2.28 supere a odd mínima justa perante a fragilidade defensiva do Oviedo, o Tenerife venceu apenas 2 de 8 jogos em casa (5 empates) e chega com maior desgaste físico após a partida da Taça a meio da semana.",
 "highlight": true,
 "status": "pendente",
 "score": null,
@@ -898,7 +898,7 @@
 "edge": 0.027,
 "flagged_at": "2026-12-13T22:58:36Z",
 "verdict": "confirma",
-"verdict_reason": "O ataque do Barcelona tem números estratosféricos (62 golos em 16 jornadas) e defronta uma Sociedad que sofre mais de 2 golos por jogo fora, tornando a projeção de 5 ou mais golos muito provável.",
+"verdict_reason": "O modelo projeta praticamente 5 golos esperados (3.98 para o Barcelona e 1.0 para a Real Sociedad), alinhado com a média caseira dos catalães e a facilidade dos bascos em conceder e criar oportunidades.",
 "highlight": false,
 "status": "pendente",
 "score": null,
