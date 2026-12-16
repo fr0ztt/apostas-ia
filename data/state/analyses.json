@@ -829,117 +829,6 @@
 "created": "2026-12-16T03:00:36Z"
 }
 },
-"782e788027c3b83404872cc28710d661": {
-"fingerprint": "",
-"created": "2026-12-13T22:58:36Z",
-"kickoff": "2026-12-14T17:30:00Z",
-"analysis": {
-"resumo": "Antevê-se um jogo aberto e com golos, dadas as debilidades defensivas recentes de ambas as equipas. A Atalanta assume o favoritismo em casa após exibições europeias fortes, enquanto o Genoa tenta surpreender.",
-"casa": {
-"momento": "A equipa vem de resultados algo irregulares mas exibições prolíficas em termos ofensivos.",
-"estilo": "Bloco ofensivo forte, criando muitos remates mas concedendo também bastantes oportunidades ao adversário.",
-"abordagem": "Vai entrar a pressionar alto para dominar o jogo e aproveitar o fator casa."
-},
-"fora": {
-"momento": "Encontra-se a meio da tabela, alternando empates caseiros com dificuldades fora de portas.",
-"estilo": "Equipa compacta que procura transições rápidas, sofrendo golos com alguma facilidade na condição de visitante.",
-"abordagem": "Deve adotar uma postura cautelosa, fechando espaços e apostando no contra-ataque."
-},
-"chaves": [
-"Capacidade defensiva da Atalanta para estancar golos sofridos",
-"Eficácia ofensiva e remates à baliza",
-"Gestão de lesões e opções no banco"
-],
-"noticias": [
-{
-"equipa": "casa",
-"texto": "Kessié reintegrado no grupo e Raspadori em vias de recuperar"
-},
-{
-"equipa": "fora",
-"texto": "Colombo tem época terminada devido a lesão grave"
-}
-],
-"apostas": {},
-"confianca": 5,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "Pronostico Atalanta-Genoa quote 15ª giornata Serie A",
-"source": "La Gazzetta dello Sport",
-"date": "2026-12-13",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa3ZaMXJsTzJnUll2dzJLSVJkWFNiMENUeFNOeVhGMFozTFZVc09LYWhzSEFnNG9IY3Y4QVdvQUljWE1oQmRoUW9MY1c3U1hXWmR2czl5cFROMlRrYV9sT2JLcTh0MkpQZnBBY2ZMZGxfOUE4aWVqckU5M0dOMUEwVVBpRFFfcWgtWVJxS1BqcVlVTTlyN25BZUhLOHA4SmFuc3BFYThJSEFHcnFyY2EzN01Td3lUN2xC?oc=5"
-},
-{
-"title": "Atalanta-Genoa, cosa filtra sulle probabili formazioni: da Rowe a Zalewski, El Shaarawy e Touré: le ultime",
-"source": "SOS Fanta",
-"date": "2026-12-13",
-"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPam5LY19qMl9oSVF5M2hiU05QaXNHRngzc205WmlyZ0lTeUlPUV9GbVJqYWx3UGlLa0hFaE5ta1I3MDJXQUZ2SV9FUVlFWWdQdWd2WUVBZ0NOcmRlMkhWQi1zN3N0WGc0Y0xCQTJnd1dxa3RPeno2RTJuU3dQS2wyYUV4d3dFX2RiWGp3YU00elNyd2c5WTc4akR5TXA1eS1KaEVEckVHMlVkMXBhc0xJOXotSVkwNkc2VVZJSnBYbVZobm1aVFZ0SjBsTWMwZ9IB0wFBVV95cUxOb1luSWtwNWV2Qmx1SXhIdzlOVkZSQlNGcXNUM2JnUnhwRDFOaExXQU83NmxkbmdpaEJrSWpTRkVxTFRuYkxEcHB0bFpKSjBZUFhsdUoxd3dVcHNIOEtaQzhGWWR4bEVvemdPSHpWYk5HSXNyNzRhMW1ZdTN2enRWZkNKamRINGpsWmFHRzZXU21ncVotd2VoS0RmNUNHeW4weVVla2RmcjFYYUoxNE5EanQzbE5UMU14bEZzQ2I3MXBNNVUwb3NZdmZHNGNFQnd6TDRv?oc=5"
-},
-{
-"title": "Pronostico Atalanta - Genoa con quote del match di Serie A del 14-12-26",
-"source": "Superscommesse",
-"date": "2026-12-13",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSjVnQ2FTbE0yT0l0bFBIM0ZxejNLeXB2REh1eXhOVWV2b3pIWmdsYVpYdUhFVllpRDI1MmlSUWFSbm1OV0JSSEpXR2dndGVxakJjeE15WXVJcHlMYUNqdWFldnRxZ1FKVDJWN0QzdzJjeHpaeGRubU0ydFplSmpRSU1QaEE4aExTOVdQNnN6d1hXWGtVMklz?oc=5"
-},
-{
-"title": "Atalanta-Genoa in streaming: la Dea torna a Bergamo dopo i sei gol europei",
-"source": "DerbyDerbyDerby",
-"date": "2026-12-13",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR2lPVG1Xcnh5Z1VWTTJfaVNPUktTczZHc0ZvZWVUSEFxSHBickY2MXFyUzNhZ0lEajVzTl9XS1JXbk9FSi1qc1NYVnpBckk4QkctZTZ2dkxCNE0xQk1YbjlsOVFMQVNhYy1CbUFVNTBkSmRTRkI4dkwzZjY3NUVCeGhYLWs5MFFYallRQkoxV0ItUENxclJMMEdPZ2JiUHRi0gGmAUFVX3lxTE1jSXZCMVhDVENRMVV5ZEFPRGlQc0pEelBFRGxRMVRNUjdId2VRRi1lM244YjJMX3Y4YUpranZrYWZDMzl6TWU3WDhXcXhrX0M4M2NIWHY2MnRyRDhhV2VUa1VPam1iR1RtdzB1SFp5TUVLdnZrUFIzX2lsY3A2WlhqYU0tNE5ZaHRwa01RM3FSYUtVMVRvQXA2bDVMOVNjUndudnpvTlE?oc=5"
-},
-{
-"title": "Raspadori in dubbio per il Genoa: recupero complicato dopo il problema accusato prima del Lecce",
-"source": "Atalanta Oggi",
-"date": "2026-12-12",
-"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZHFiX1Y5SlhyYW5CX1BZb2kwX0lxMldkZUVyTlRKaThzdUd6N3dtdG9Lek1DTDZNR0VzZXZjdTViX1FGRTNjM1kybWF0LTZZZVBiS1U1STMtNE9WTnhucUdWYTcwbzNuTE5nUHhvR0hlUDNqYThpOUE3bGVZcVlmSXU5bTJJNTFtREkzREhGdkV2em92dWRmT19WRU1rOXhNbXZucmRWZlRTbWwxUmVQczVELU1IZE11UlpVMm1MR09XR3RnNk84ZTBmZ9IB0AFBVV95cUxPX1VJNG9rWXNmcThQOThHcjA3UWxfWW1yRjZGUnpKZUNmSFpqVlRyNE5tNExxcVFqak1iUmdUZm1VUTlLNGtXRS1kZE1HaE5TUndzRjZrNHRsNzEzYlhDdXI0Si1HQU0tbC1jMVVzT3ZUektMb0JCVEt0QVM0MmhOWEt6bDM2a1dhM1hrRTBqTEktRWtyN0dPLUo2c19hRWZIMnhoV1dDV2VfNjcwZVk4S0NiVnc4dm1iTWFzMExqM2FSTkxuSXVqSUNmUWgxN3o1?oc=5"
-},
-{
-"title": "Atalanta-Genoa, le probabili formazioni: da Rowe a Vitinha, Zalewski, Elmas, El Sha, Krstovic e riecco Kessie",
-"source": "SOS Fanta",
-"date": "2026-12-11",
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcy12VUpjcTFwN0NiN08wSWY3eUVjOTFkQ0ZyTFRBall1OXROb3lNVHlaWmFZUWJZUFV1Ym9VekZBMll2aHF4TlI5Q3RzM09vNkZxZzJrZWl5X0hHbVMxX3pwUnE5S1QtVTNoWklVQzhHUTU3WnR6WjlSN2Y1VWFnVksyRU1neXNiWU1OVU5mdFVKRzZOeHFGZFlZdElJOU00bVhveHVQWEM3VEZybFk4MzZfQ09sbnFVZXp1OXhTMNIBxAFBVV95cUxPRHp3ZU9sRWhwZHZoX3VleDB1NnFXVTBUbEc0ZG91eXNvdjRwWTR6N2I3endJMVY4ZVQ1UlJVQXFOcFBzQl82aWpxQlZtcGV3LUx4QU5HczlwSmlLVzREUHhHMzJJUUU1UG83N25IbE8xRGFtY0owa2RVMFdGX3B3RllISG14eVdRR3JfTDViSHByZmUtN2M0aUNmYmtUalYxaGN1Z3pwNWRZYXFFYUh5RENOeF85LWJsX2pHMzJYekpkOS1y?oc=5"
-},
-{
-"title": "Atalanta-Genoa rievoca l'impresa firmata Ilicic e Masiello",
-"source": "Atalanta Oggi",
-"date": "2026-12-12",
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMEw0Ym1fODFUWlg2NDBueVp3Qlo0bnBSM0RkMTZIY3g4dl8xdnRsZ01SaGs0cTI2cWE4WkJEOXJibUNZTUxGTXd5d0hCdGNPQk0waU5QMWN2T2pkS2VFVHFtZ0h6NHFzN1F2M2ozOUxFLTY2SWNiQm1HOFlIcGp0UTA5ZDBTRnBya1FiZmpwQTFUUVlLQTMtM0FR0gGfAUFVX3lxTE5CUkg0RW9mLXNZRTRrWjZaNFZ6LVV0T3FfOEswRVIzNzRYQ3ZHODVFSFJVMjNaeXZxUlREcjZTVERyR3c2WkVrX3RJVGp1VkMtUjB2c0tJdUhwOXRmOGU1SHYzT2kyVFVJaDRrMUxkVm5Lci1HYVJDYWNwNnRfcVJCaThfTHlELXNMRmJnWm96c1hib0FKQ0ZDdzBVQ3JWMA?oc=5"
-},
-{
-"title": "Atalanta a quota 19: lunedì la sfida contro il Genoa",
-"source": "Atalanta Oggi",
-"date": "2026-12-12",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVkgtajNKNzlEeHpfQ3N1ZDhyZW82TUhBNVRHWHhZbWlXbF9Oa3NfV3JYNkFGeUN1YzdpVWFidGFtc3NORFlid3pKT0ptSlE5Q2FidmpuaUViN09TR2RIbGVLb1NybFp6em1wVmp1REpiVXZ2VkZ6SVlOZ0lpS1ZVZUJoc3lQVGtOQXZRSE5fVWR1Z9IBlwFBVV95cUxNa2FYbnh0U3RGN0cxWldTeVhfQTVqWUI5YVN2NEs1Qnh0WEppa3kybUZMdmhSemVyRm50Tmstd1BHdHVMZVFWY1dXQmVlN3hzenJSdVlEYjBZYzhoUkx4X3lidzlSb0FJZjZhSjdxV25FcTBldUV5c0ZFa1Z5MmRPSmRmR1Q4Q3pVenZDRFRMcnQtWWRXaWQ0?oc=5"
-},
-{
-"title": "Biglietti Atalanta 2026/27: come acquistarli, prossime partite, prezzi della Serie A e informazioni sulla New Balance Arena",
-"source": "Goal.com",
-"date": "2026-12-13",
-"link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOb3VyTUlfMUlteXkxaTFUaTZEUFdlbmpNVzRRNGJTLVgyRTN1dEVONm4yei1aVE1NaE8xektwZW1mTHhBUklJVVIyRGZneFI5dF9OYi1STVZkdWVGWl9YTy1zUU9JTXRRZTZZc0t3ZFNFREhHZWdEWW56UkVfUk1WSHA0VEtScjdFS2U2QWhwLTVfdnFHWXV4Um8xbEFYcGRkTUhLTUFQZ1NWVDJwZWpCUEdnTUJuX05iR0ozQ3U5dEZZNjNsSEQwVEVUOG9ZQnlOcVlmN1FEMWlNeUpnMjF2ZlRwWkVwdGZtdXJ2R0hWMDRUeVpGZGV3Y3FZSEI1c1ZNN0FFa2toWXBXdXMxRlZuVTRlWTJEWjNpMVJz?oc=5"
-},
-{
-"title": "Atalanta-Napoli / Info tifoseria ospite",
-"source": "SSC Napoli",
-"date": "2026-12-11",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FRlUwbDVzY0tVOWVnenZiYW1FYVY2akU5Tkxvd29MLTdLTTEtbjJDYS05NjVVeFZOUE9kT2lGbUxmeUhMOUNIcHdfejdudUlYV1lnWVpxTFJqSE9ISkZVZFd6azhsYndJbmRuRlUzclQ?oc=5"
-},
-{
-"title": "Il post partita di Atalanta Under 23-Pianese, Zanchetta: “Dopo l’espulsione l’inerzia è cambiata. Ai ragazzi faccio lo stesso i complimenti”",
-"source": "CalcioToscano",
-"date": "2026-12-12",
-"link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPdzZsZ1R1TFhyQUNfTU0wSVlzblRBUVpxZHhMenpiYlNmbWxVdGRLS0FvT2ZwZzFMYkdwbnlXQ3RNbmoxWS1ycERWaG9YeF9wMzZ5STJkMmJ1NkJoSTN3VmwzckN0aWYwS3IxbmR1RHJwS0o3Q2dBeDZoSDVNQUN6ajJwQi0ybUtLQXNicGVjOWVDODU4TDh6Si14TnZad2s3YXNwU0tKVUlqV0k2bFRseDRMTHpVa0VOQkNQSEppd0UyMnhUX3R6a0NVb3dBcUowbC13Z3h2S0lQYndPZG5UZUM3VV83WDVTM3FpZlY5dUtDNllHNkM3WWhaTm0tbzluYk5tWDk2Z2dYbFRZQzdKUg?oc=5"
-},
-{
-"title": "Atalanta, Kessié in gruppo. Rientro sempre più vicino per Raspadori",
-"source": "La Gazzetta dello Sport",
-"date": "2026-12-12",
-"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTDRZMjJRQ0hibEZaMmh1TUlmc0tMNU9kMUkyYkxtemE4SWJKSnl0T1g5V2Z1dkZxVHh2YlJ2aktqLWIwWG1FNzlwYUYxODdRQmZKdW9HSDd5SFR2YjBySFJicEtmQi16WU8wNlozUWlmY0tfb0FIdTlqLXd6eHd5Um1VRk1jNllQOFpRRW1BVGRRel84ZldmYTlCWUFwWFpPN2tmVjJxeUxsSlo2SlZDREM4OTdSODNmYVpuRm5xcXZXclowSmfSAcsBQVVfeXFMTVhxUGxIelFBNUxPeWNRREh0Wjd1dVBHQzVNVW9BZEc1UkNrUUFucE5mWlRMc0xtb2tyWTEyamhJNTI4UTFyTnpyWDlEUDNQekZFVnR6Y3huVEFCQzNUWHc2NFFBLWcyRWp2SnFYQTFiRnRCaW9yZlFtdlBkaGpuWE9vVEJpRjZxdDVURThTSXRVdVdwellQYVR0VG1WbHlrLUdPOWQ0M2hUak52R1hfbEVLZ0hoM0lUTm44RGFoVzJhQWRnRl9DVXZOMUU?oc=5"
-}
-],
-"created": "2026-12-13T22:58:36Z"
-}
-},
 "eff2ab2479ee721c1adb512cfe297f9a": {
 "fingerprint": "",
 "created": "2026-12-13T22:58:36Z",
@@ -1628,30 +1517,118 @@
 },
 "c12d606772a0fb6a8391f1fb99b89f91": {
 "fingerprint": "e130178e8e6d",
-"created": "2026-12-16T03:00:36Z",
+"created": "2026-12-16T18:09:03Z",
 "kickoff": "2026-12-19T20:00:00Z",
 "analysis": {
-"resumo": "Barcelona parte como favorito segundo o mercado (86% de vitória, contra 5% do Real Sociedad e 9% de empate). O Barcelona vem de 5 vitórias seguidas. O modelo espera 4,0 – 1,0 golos — jogo com golos à vista.",
+"resumo": "Barcelona domina a La Liga e tem ataque avassalador (3.7 golos/10 jogos). A Real Sociedad tem dificuldades defensivas e só marca 1.9 golo/10 jogos. A soma esperada de golos (≈5) supera os 4.5, logo a aposta em Mais de 4.5 golos tem ligeira vantagem.",
 "casa": {
-"momento": "1.º da La Liga com 48 pontos em 17 jogos, no topo da tabela; 5V 0E 0D nos últimos 5 jogos (vem de 5 vitórias seguidas); em casa soma 7V 0E 1D.",
-"estilo": "Costuma ter mais iniciativa do que o adversário (19,9 remates feitos contra 7,2 sofridos por jogo); ataque produtivo (3,7 golos por jogo); jogos abertos: 100% dos últimos 10 com mais de 2,5 golos.",
-"abordagem": "Grande favorita (86% de vitória): deve assumir o jogo, ter mais bola e empurrar o adversário para trás."
+"momento": "16 vitórias, 0 empates, 1 derrota; 68/18 golos, 48 pts, líder.",
+"estilo": "Ataque posicional, alta posse e finalização; média de 19.9 remates, 8.1 ao baliza.",
+"abordagem": "Deve impor pressão alta, criar muitas oportunidades e marcar cedo para controlar o jogo."
 },
 "fora": {
-"momento": "6.º da La Liga com 25 pontos em 17 jogos, na metade de cima; 1V 0E 4D nos últimos 5 jogos; fora soma 3V 0E 5D.",
-"estilo": "Jogos equilibrados em remates (16,5 feitos, 13,6 sofridos por jogo); ataque produtivo (1,9 golos por jogo); defesa permeável (2,1 golos sofridos por jogo); jogos abertos: 80% dos últimos 10 com mais de 2,5 golos.",
-"abordagem": "Muito em desvantagem (5% de vitória): é provável que defenda baixo e aposte quase tudo no contra-ataque."
+"momento": "8 vitórias, 1 empate, 8 derrotas; 28/34 golos, 25 pts, 6.º lugar.",
+"estilo": "Contra‑ataque vulnerável, pouca eficácia ofensiva (16.5 remates, 5 ao baliza).",
+"abordagem": "Precisará de defesa compacta e tentar explorar contra‑ataques, mas será pressionado ao longo da partida."
 },
 "chaves": [
-"Confrontos diretos (últimos 5): 3 vitórias do Barcelona, 2 do Real Sociedad e 0 empates",
-"Ambas marcam em 80% e 70% dos últimos 10 jogos de cada equipa",
-"Equipas com muitos cantos (5,5 e 6,5 por jogo)"
+"Barcelona tem média de 3.7 golo/10 jogos",
+"Real Sociedad sofre 2.38 golo/partida fora",
+"Histórico direto favorece Barcelona"
 ],
-"noticias": [],
-"apostas": {},
-"confianca": 1,
-"source": "automatico",
-"created": "2026-12-16T03:00:36Z"
+"noticias": [
+{
+"equipa": "jogo",
+"texto": "[2026-12-16] Así se van a preparar (Real Sociedad)"
+},
+{
+"equipa": "jogo",
+"texto": "[2026-12-16] Alineaciones probables y previa fantasy del Barcelona – Real Sociedad (J17) (Jornada Perfecta)"
+}
+],
+"apostas": {
+"ou|4.5|over": {
+"veredito": "confirma",
+"razao": "Probabilidade justa 0.496 vs odd 2.07 (fair odds 2.02); modelo prevê 4.99 golos, histórico de alta marcação do Barça indica mais de 4.5 golos."
+}
+},
+"confianca": 4,
+"source": "groq:openai/gpt-oss-120b",
+"links": [
+{
+"title": "Así se van a preparar",
+"source": "Real Sociedad",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pVTRWcUlpWGttekM3WVVsY2dUamNpR0d1X0xCcVFoVWQ1cnNRZU43Zno0T2hVQzl4NWZIWVhXR0JSXzJ3U1JQWEZzcWtPWWc1eGhKM1lTc3AwRzVrbW4wYks2eU9JenNpamkzTVNQcm1UaVduNlZUcWxrSGJwb0U?oc=5"
+},
+{
+"title": "Alineaciones probables y previa fantasy del Barcelona – Real Sociedad (J17)",
+"source": "Jornada Perfecta",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcDVYalNqZE1RRnZ1amRwMHZ1STZPWC1xWUtDalhfcmNVWjFMZWVZVTM1ZlpncnF5Y2lEWV91N21qNHo0SzlzTjFrRElaVUlRQ3FUOWtoNHlmSURkSXVRelZRTS1fb2dOZlVDSGpja0VraU1hZ0Fzd1NFZnVIM2tybVZaR0NBMllUTVMxcw?oc=5"
+},
+{
+"title": "Apuestas Barcelona vs Real Sociedad: previa y cuotas de LaLiga",
+"source": "bwin",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS2lBVGlxR3RLRFphcFg4aDltQ1BhNkJVbXYxeC01dWJhWlBBcS02LXVtVVFSaHRrdGwzMHE3dkwtZnVxZDRiMXFTUHpaakJ3ZEFlY0QwdXpaWHJWa2RsMU1TS3hTM2ZqWUR0em41dTJBYUZWRmZTQ1RpVHI2V1pUZGxISWs?oc=5"
+},
+{
+"title": "Horario y dónde ver Barcelona vs. Real Sociedad, Jornada 17 de LaLiga",
+"source": "TUDN",
+"date": "2026-12-14",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV19rbGg3ZXlhdG1lMEh0amZLMTdsbFNJYnJpNEtvNzVDRUtnUGlYZ21qU3U5Z3lmZ3dqdWQwbGxBWlFGSWxSZW5uUF90enVtelU3VG9QTjBCU2VWbU1CY21CcDMtUDktbDF0Rk5uaE83Rnl6N1A4TkE0ZVVpT3J2MEtJNDdxZ2p5WUJkeDJ2V25KTk5kREZpdjVjWjRTR0FPQnBVUHN3TnBsSV9rcU93cFZfOXVONl9MMXc?oc=5"
+},
+{
+"title": "Sant Andreu - Valencia: Hora y dónde ver gratis en TV la Copa del Rey",
+"source": "RTVE.es",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSURYMHdHYldQNExISnVOV2RzMHkwRE9HTHFPVldET0g5TWJYR1JGU0xacmxoRmQ5T3JMaTBUNmJuUDctZ0tLN0kzUTItaEZvVGpwV1lmSjZjNndDVW94eXlFcUN0M2xsdkNPakEtVFJoN2ZTNVFmQUpyRXpSX0QwZE5jSHliTk9iVEhjS01FV0dJdXpBOGk2SjBQTzktQ09qMUc0RTVXck9tT1Z2X2ZJcEtPNWE?oc=5"
+},
+{
+"title": "FC Barcelona vs Real Sociedad: Fecha: Fecha, hora y dónde seguir la J18 de LaLiga",
+"source": "RPC TV",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxmYWszSDRMWE42UUp3UWExZjlJTXdwcVhFWktQZG5XZldCZTdXNDU0V3NWM1E5MHpFNjdSMEsyWUd0OGQtdlVlWmlMUjZ3S1pYT05heW9KN2VCdmpETW9YaFV5V2xPWmFPdU9wWTlTUXBSNGh3d20xaUJLZ2t2TjUxaHVIREl2U0g5ekx6bW1DSWdJckVsZHRyTFVoaFAxR1dqU0xTUWswZ9IBrwFBVV95cUxOSXhrZFNLMTZ4cjFOT0RLZDhMLURXc2haTjYtcUdZbnIxakF3R2R0OC0tRGRJcVFyeGVjYVdBUlVXb2phbkxrNzl0al9KWmFxcTBPaDFZeVhvdGRoNlRuVmExR3hUQ2dIcXlxc1VGY1lKVE1BTWwxRVRnMXZPN2EzcnRiV2hyM3hqMG1EekFxRk9CeVVGcTY3WWQxeE9QSmg4TWZLTU1xb2xNX2ZzMHZZ?oc=5"
+},
+{
+"title": "FC Barcelona vs Real Sociedad San Sebastian | Pronóstico y cuotas 19.12.2026",
+"source": "Transfermarkt",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVGQ4WGZORWdfZkYyazdnb3RrVU1TTkllSGRWdDdCMmtDbHRZV0liUDhGeFlRdTJxRmpTaU0tT3ZiWmxyZmt2a01SeUFtZWRBcmE2ZU8tdzl2bGRnWUZQalFxUjh2dTZGWEZwWlN4akdRYTNadnJ4OFJtSmpjNjBjdUNKUWpTcEFFMTdTa0xkQzFRenBMMzF6Z1Vlb1kyZXpMU0VOWEFFdVBGUlI5NlZxNVpEajdYNEtlWjVCd0ktMA?oc=5"
+},
+{
+"title": "Entradas Barcelona vs. Real Sociedad: Cómo comprar y precios para el partido por La Liga 2026",
+"source": "Sporting News",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbGhCS3lWLXZpem9vOF9vWDQ5UVJPMUhMQmVhSDBxVk9yM01qMEp0ako4RmdxWGFXejV3ODhWMlA5UFVvQzRRajV3SktSUXFHVEFETjlzSkFtalB2RmRFeWIwMTVDcTZhTEhwWEZhbF9rZnhxUzNVVHpIZUwxVWtLVXc5S0hGUC1SNWx3YlpPaURnUTlCS3RFa1VHeXFYeEh4MkNQbmxIZkRoRnREVnd5R3p1YmR1NWphTXZnb29ZS0hVS3M3T3liRWVDZkNqbkpDd1E?oc=5"
+},
+{
+"title": "Bayern - Barcelona: horario y dónde ver el partido de la Champions League Femenina hoy gratis por TV y en directo",
+"source": "SPORT",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOV3FCcXBhd3c2TFZaRVFRdGN5Wk9ieGZBVUFhTjdjSWpIZjN6elFPUGFncWk3SHFGNTZUTTNIeVo1LV9iRnVQR294aFFPU2w1ZUdEQWYwUUtFMmRreFpPV1dBbDRIamswNnlrakw0bkR4TzRWU09mM3Nzb1ZieWJmT1l3dnNtVmdHR1BDQjFZYXRndVBQTnFWZlZlZDBlQy11NG16LWs0cTZuVUJfMXVnWWdwZnA3RkVjRnBXNW41NEkwN081elY0WHpLemdQbkhBaWZN0gHTAUFVX3lxTE0wUVhPVTdUc1pCanRIbjJYSlM4b2xxWlJpSTB3ZWxfX24wVFZPVEhZZGUzMWs2V1RQb0RjZU5fZVJtRGRNdnE4MTFkdVR5MVdqbkZVZmJVQUhsM0NwX3BOQk5VMnpxOWVYVjdEd2lpSV9lSDNUclAtM1g4Mm1BMWs0aFZEZjBNSklJcXlaU0RMYlN6ckREdTQ3MUZCelkwemdtaWZ1bDRUcmR1VmZPQ2dtLTF6ZmJQQmVOUHdfX0pxc2doejQwdXJmSGdPQ3dfQmk1eGc?oc=5"
+},
+{
+"title": "Los subcampeones del mundo sub-17 en la Masia",
+"source": "FC Barcelona",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbmlndE9ZMkJKREJMel9vUTVOUmxtd2VsTEtpZ2RodFE1NFliR0s3SGdaVXZtQjN6V0dlalNOTXY3T0NtZWJPNnltWmg0Ul84ZnhOVWtYM040TFFCYno1OHBzRFdhT2taZXBFcW11eC1rVzVhRk9yMXhlWlBhME5BWmFKaHg2bng1Y2x6Q1VYUHVfS00?oc=5"
+},
+{
+"title": "El Barcelona presenta una queja formal ante la Federación por la hostilidad a su autobús en Zaragoza",
+"source": "EL PAÍS",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNV9BZWRfRlNNbkh3aWlhbHA4RmVrUlg5a0hpWHo3OWUxUnk1QnhoZTNublNpWmZhYUMtV0Jrc1Fpa052aDNldnVIOER2eG0td0dTeUloZUFuS2VaRU1qUEgzOV9UQ3NWV29JbGpWMVBRLWN3bHdadjJqdFB1UGRpbG9OQnQ1QzV3aWUybkFFZWVScTFUSUdYODdYZW5tMmM0SUw5dm9ia3hTVDl5QlhPOW5GbGpxQlgza1M1U0hocTg5WWlKOE9wVktLVmlsUTNOZnVKMGxIVndfeW5odjdPQUxkTEd0QdIB-gFBVV95cUxPVEh0V3RnTF9xVENldzBZSmtaalZMR2UzaVAycmxsVEJKMUV6UEtkeVVoNWtteTRlOGlYOHNycnd6dWJYUnZHclNpNmpjdHJvaWVkOVBOa3VBU09kY1VGbGJsLWJacS14S012T1BJbnBEYVV4TFhLbkU2WWh0UE1QYVp2U3NobFJ0NWhlb3dmdmRGbTdtU0pudXFWclBPY0o2R2twWjhSOTZGeVJIUUVkbGNwYzFHejc3S3l6QXFQcXA1THIxaHV1ZUk5YlUwLUNyMEVXYWhncldUUmVLVE5HTVNxem95djJsa2xlTWQySndwUmhDbmFQVmx3?oc=5"
+},
+{
+"title": "Bayern Múnich - Barcelona: horario, dónde ver hoy en TV y canal del partido de Champions League femenina",
+"source": "MARCA",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYVlPcEpyTXl6UENyMmdVVWVnWmt4MEVQX0dfakNpU2xrNnE4VzNqRU1abEZOUXRBX3VvS0JvbU13Q2k4NktDYzViR2p0cHlxZnd5TTd2d1dvN2JIa2lQeFVNNFRPLXAxaGRndEMybHdPLXZ3eURaZUJralJZREY0WHd1WTdnakQ3LWNyMXVxaGFpSUVuV3pLMFdEdlFqb3FIV0NDakZCVEhoMmFRamxkREdDTDhwOWU0UUYyT0VaTWwyTU1VMnRGTjBYa2ZpcXR6MXVfNHdfTTYxc1ZiOGRrVlhNZmtJM1AtbGVPX00zRG1BUdIB8gFBVV95cUxOWmE4UldrRy1YUmE0X3NVbzM2SXhRckUzdlRWb2YteUR4aWJnOTd2M0N0N2pqR2dfbVIzRHJzeEh5SlpENlRaTlE0NWNYNFIwRFNrLXV5TTdQN2VKMDZQdlZ6ci1ua1p6Z204c0dtMVd3TGtWSzU4YXpjdHVraG5SbV83WkF0N2Y1N1A4XzR1RkVOUUFnS1RVSDFENlpHMUpvSjBKYS1Od0pHeERZaGVsOWVob0Q4M2VzcWpueFROaTd1cDlQUjhFSl95bl8tYUg0Zml2aTM0UjdKRW5mZGtiV3A0dDFtVVhyZmZEQ25ETXdmUQ?oc=5"
+}
+],
+"created": "2026-12-16T18:09:03Z"
 }
 },
 "7bcc2e2904ac67074348683ae376805b": {
@@ -2018,34 +1995,40 @@
 },
 "1bd7aa1e3f60563a1a32de29f80587e9": {
 "fingerprint": "",
-"created": "2026-12-16T03:00:36Z",
+"created": "2026-12-16T18:09:03Z",
 "kickoff": "2026-12-17T20:00:00Z",
 "analysis": {
-"resumo": "Antevê-se um encontro com favoritismo claro para a formação dinamarquesa, que joga fora de portas mas dispõe de maior solidez competitiva. O Inter Club d'Escaldes deverá assumir uma postura cautelosa e de bloco baixo, procurando estancar o caudal ofensivo adversário.",
+"resumo": "AGF Aarhus entra como claro favorito, com probabilidades de vitória de 0.609; Inter Club d'Escaldes deverá jogar defensivamente e tentar aproveitar o apoio em casa.",
 "casa": {
-"momento": "Sem informação detalhada sobre o momento recente na liga local.",
-"estilo": "Estilo tradicional de equipa de Andorra, apostando num bloco compacto e transições esporádicas.",
-"abordagem": "Entrará defensiva, a tentar fechar os espaços interiores e explorar eventuais desacertos do adversário."
+"momento": "não há informação",
+"estilo": "não há informação",
+"abordagem": "não há informação"
 },
 "fora": {
-"momento": "A equipa chega com claras expectativas de superioridade face ao oponente teórico.",
-"estilo": "Futebol dinâmico e direto, típico do campeonato dinamarquês.",
-"abordagem": "Assumirá o controlo territorial desde o apito inicial, procurando impor ritmo alto e resolver cedo a eliminatória."
+"momento": "AGF vem de temporada regular na Dinamarca, equipa com boa qualidade ofensiva",
+"estilo": "jogo de posse e pressão alta",
+"abordagem": "deve impor ritmo desde o início e buscar golos cedo"
 },
 "chaves": [
-"Diferença de ritmo competitivo",
-"Capacidade do bloco baixo da casa",
-"Eficiência ofensiva do AGF Aarhus"
+"Probabilidades favorecem AGF",
+"Inter tem pouca experiência na competição",
+"AGF tem maior qualidade técnica",
+"Jogo pode ser de poucos golos",
+"Vantagem de campo para Inter"
 ],
 "noticias": [
 {
 "equipa": "jogo",
-"texto": "Partida a contar para a fase de liga da UEFA Conference League com favoritismo apontado ao conjunto visitante."
+"texto": "[2026-12-15] Inter Club d'Escaldes vs AGF Predictions, Picks & Odds – 17/12/2026 (ToffeeWeb)"
+},
+{
+"equipa": "fora",
+"texto": "[2026-12-15] Inter Club de Escaldes vs. AGF Aarhus - Live Score - December 17, 2026 (FOX Sports)"
 }
 ],
 "apostas": {},
 "confianca": 2,
-"source": "gemini:gemini-flash-lite-latest",
+"source": "groq:openai/gpt-oss-120b",
 "links": [
 {
 "title": "Inter Club d'Escaldes vs AGF Predictions, Picks & Odds – 17/12/2026",
@@ -2066,22 +2049,46 @@
 "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhZEJnUmJLMHlQNE8wd3daUGFYZVduQm1kWUd5UzRtZUNpU3JNdHNrMG5QZFhWbEhHQks3MlpETVQ2WlF0dC1FcHZxWlV6dDFwcDZKZXdBMDZxZDFkdmVLVmhhYUFuOXFic2lfMGFaVG9HaDRIbzVkTS1kMA?oc=5"
 },
 {
+"title": "Gift Links Says Reduced Minutes at AGF Aarhus Have Not Affected Him",
+"source": "懂球帝",
+"date": "2026-12-15",
+"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XMmpuOXhLMzFWeWtkWVpTOGRvRkxwZEV0aThNUmJ6MXFEU2RxbG1qZ3JWRkF0a1IxMVVOY0FUOUJnblpFMjh0MHB3U3ZZWVM3UlE?oc=5"
+},
+{
 "title": "SA Star ‘Not Affected’ By Lack Of Minutes",
 "source": "Soccer Laduma",
 "date": "2026-12-15",
 "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSi1nMEdwbkFtNDlEWkFTeEVqb3ZBNldDVWxTQjE4eFhNeGRsbGZkY1B2VFNxRlp1c1p6TUtTOUx3YVhuSTdFWlFnZjZ1Z2poZUJ1VW4zT0dpT0gzd09nbHZtNkE5ZnAyb2Jqd0FtWVc3WHVWc0JGN3Y5bTVJT2MzM3J3dEtGZHgwd1pXYlo5ZEVhc1dRU0FFRGdXdmxMbWU2YkxQZDI4S0NrQ2Nya3c?oc=5"
 },
 {
-"title": "UEFA Conference League: Trabzonspor secures victory, Monaco held to draw",
-"source": "Report.az",
-"date": "2026-12-11",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZXZycllHdlNOZUJfOE1wVjI0N2dsYlEzWC1hTnRsdUlNSmlDOG51VVNFUnZ1MlBvekhwcmRnR3RuaUZ6Q3VGdC1pTXR3TVB3V0g0NTdaVm5sTEotdnRSYUhkT2s3Nm5iSnVLWEhnN1lUZ2I0TVp2LVFKRnEtYjlJZzExem1pM0twdzB4WGN5UGYwbXFNSUREblEzRTlHN3doamc?oc=5"
-},
-{
 "title": "▶️ Watch Inter Club d'Escaldes vs AGF Aarhus Live Stream | Predictions & Tips - 17 Dec",
 "source": "FootballPredictions.NET",
 "date": "2026-12-13",
 "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdnZSanhlcTVHYnhmVHRYcTJyNjkxUjZZeExzSzUwN3JqdmRHcGc5bTZ0VXZRZ0xZTGotSEhXLW1FYjd5WTFjMDd0Qng4RE91M29iRW1pU0pOajFCTDhWa2tGWlRuMWRYS1pOZ3d1YUtiajlBVEY2SlFNamtuNjJKbWp1ZFMybDBlMzBnWDl2Uy1qakRF?oc=5"
+},
+{
+"title": "Ajax vs Getafe Prediction, Betting Tips, Lineups & Odds | 17 Dec 2026",
+"source": "Sportsgambler",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVFZHSldWYnZPNGh0VXRRY0RPUkE4enoxRUJDR3dlejlaQzBadDZWUWlxUUx3U0JOSGpVNkZldVRiaFBzS3RWSE1pMHV3bFV3QkY0cGR5c0pZaHFSYWJEdEFGQ2RiSkdrTzJKQ29ubXJObndRQWF3eTQ3eS1jZ3dRR2RrRDNzT0licHM1eHNHOEZXT2NBdjN6Mzd2d3JmVDJoWnVrcg?oc=5"
+},
+{
+"title": "Football Lineups",
+"source": "Sportsgambler",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oQ2NvaFVWa0dCVE5ZZ0ZSUUI1aVhLMzZtZFJxMnFYaUxQTXhiUk1pamxWVTNpUFRYN01XV0JmQzAyVDBOdFFfXzBGOUFQRUN6MjlPSmJjc3VMWlk?oc=5"
+},
+{
+"title": "Inter Club d'Escaldes vs AGF: UEFA Conference League stats & head-to-head",
+"source": "BBC",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKYmRPT2w0cFNlc05oZ3hBZWZCR0EtZmZJX2tkS0hrdXh4RllMa3FPbzFlY2JLeHljOE9HQ3hYWWh5R3NBN1VuTVFDeVlfX19tV0NqeEJacXJjZHJ5V2RWMTgtWQ?oc=5"
+},
+{
+"title": "Inter Club d’Escaldes v AGF: preview, betting tips and best odds",
+"source": "ToffeeWeb",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdUJLWjEtYlRrMlRyMnd4TS1FSDJrS3p5ZUhXYl9ZX2pkdlhzdUtQNHo5dWtQczRnZzNrUzBvckJWSmhZSERVX3E0RVgxb01VaFE3RVV0YjBDRFJtWF9RLUw2b3FFUk9WaHRuMlhzVUgyYmhoWW9oRG0tZEhySjcwTzkzVUd4WUQ1N2dXSmxPM3ZvbWNSMGxzbkZ5Qk43TFk?oc=5"
 },
 {
 "title": "Watch Inter Club d'Escaldes vs AGF",
@@ -2094,81 +2101,59 @@
 "source": "懂球帝",
 "date": "2026-12-15",
 "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BZUFvNWN4NzVNTmczTFNuWnBLd3B0Sk9BNVlJdnpPSUc1YkNpQ1g0S0lTMlBMSlZncmxVMl9kUnVGYkJ5MHgzRGJuQXhfZDQ?oc=5"
-},
-{
-"title": "Inter Club d'Escaldes - Aarhus GF prediction & tips 17.12.2026",
-"source": "Transfermarkt",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcm8xY1loeEZzM25JY0RoWTZuV2MtRnBfRUNlZ1I3OHI2RXdielpycmtTdjEyVXpvRjd1RHpFeVgwbUJwRE9sV1VSaDhERkdrVm1BQ0FPYXpWNmtSaEE5cXBFTnViWGY2cW80OTE1UDJicGhNdU5LcTlaaUVXT3VDV1FQdzVSWFZJb3NPQUtWOEtYSUg5RjlnTU1lQTQ4M2ZmbzkwOU5yd040M1E?oc=5"
-},
-{
-"title": "Watch Inter Club d'Escaldes vs København",
-"source": "TOD",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT3h2ZFF6di1UVnBSWmFMZXJwaURTM3JVbnhmLTlXdnppYUxSb0ZlUzlEMEliZG9yRXJ0SzRaWUtmbTh4ZlgxN3k2NTQ2Uy1nVWJ1dVMzRDZkdzBsN19SRDZoamRtYTdjbDNQZm9NQ0dUdWV0MXlzS3piOU05QVQzeFphanQ2bmdablc0bnZMZW9aUHJEYlZGVWx3REd5N0JHRF8xR2xoTVNYeGlhTHZwbUx3bEtHY0k?oc=5"
-},
-{
-"title": "Qarabag - Zira 2-0",
-"source": "Flashscore.com",
-"date": "2026-12-13",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUE9DRzlXQ0QxVXB1STF6RXhmdS1lZTFZVXhVWmx3U1JDck8zbUJaTnNsVndaUFJncTNkWVpDUEhZU3pLVWN0RHAxNjdLcGtQQW4yY1ZITWFZUWVxQUVyRUpmN1lTcTlxR1M0M0lfZTVjZV9oLU0tT1BoSWlSbm04a3ZuYkEwQjYxRnc?oc=5"
-},
-{
-"title": "Prediction Inter Club d'Escaldes vs AGF: analysis, odds and betting tips",
-"source": "BetMines",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNWlOcFl0ZDBVWXQ1RlVlUy1IOFFuTnUtd196cExRMTZ0a2w2SDFfYWVZeW84dkdYY1BJOGF1cDM1QV9JLWl5S1NFT0FQLTlYaHF2R1VZeTdzcjhOb3hSdE9GWDlpOWtCYXBIbGVwNlB4OW9PTVF5THlmeVRHbktDekpXWkJyNEhRVlRZcXFVb29sdlZLNmVMQ2JhLUdCUUh6b3J6c29TWEV4cDhwTkg3VGlXVVN2TGg5MGppZ29XdEpwdEd2YjRUSThUVXZKY2NHTTJN?oc=5"
 }
 ],
-"created": "2026-12-16T03:00:36Z"
+"created": "2026-12-16T18:09:03Z"
 }
 },
 "6dc9acb91f2df51f94f63a8ddc2a6b3f": {
 "fingerprint": "",
-"created": "2026-12-16T03:00:36Z",
+"created": "2026-12-16T18:09:03Z",
 "kickoff": "2026-12-17T20:00:00Z",
 "analysis": {
-"resumo": "A Atalanta recebe o Mjällby AIF moralizada pelo recente triunfo interno sobre o Genoa. A equipa italiana assume o favoritismo natural, frente a um adversário sueco com menor rodagem a este nível competitivo.",
+"resumo": "Atalanta, em boa fase em casa (4-0 contra Genoa) e com média de 2.3 g/m, deve dominar Mjällby, que entra sem dados; espera‑se um jogo com vários golos.",
 "casa": {
-"momento": "Vindo de uma vitória clara por 3-0 frente ao Genoa, a equipa procura consolidar a recuperação na Serie A.",
-"estilo": "Equipa muito ofensiva, com alta intensidade, remates frequentes de meia distância e forte pressão sobre o portador.",
-"abordagem": "Vai entrar a pressionar alto e a tentar desmontar o bloco sueco com circulação rápida de bola."
+"momento": "Últimos 5 jogos: V, E, V, E, V, com 4 vitórias recentes",
+"estilo": "Ataque rápido, boa finalização (2.3 g/m) e pressão alta",
+"abordagem": "Buscar golos cedo, usar alas e centroavantes, controlar a posse"
 },
 "fora": {
-"momento": "Sem dados recentes de resultados ou momento na liga de origem.",
-"estilo": "Bloco habitualmente disciplinado, apostando na solidez coletiva e contra-ataques.",
-"abordagem": "Postura extremamente cautelosa, focada em defender a sua área com muitas unidades."
+"momento": "não há informação",
+"estilo": "não há informação",
+"abordagem": "não há informação"
 },
 "chaves": [
-"Poderio ofensivo da Atalanta",
-"Resistência defensiva do Mjällby",
-"Capacidade de criação de oportunidades da equipa italiana"
+"Atalanta 4 vitórias nos últimos 5",
+"Média de golos em casa 2.3",
+"Defesa vulnerável (0.2 sem sofrer)",
+"Odds 0.792 vitória Atalanta",
+"Descanso de 3 dias"
 ],
 "noticias": [
 {
 "equipa": "casa",
-"texto": "Atalanta venceu o Genoa por 3-0 com golos de Krstovic e Scamacca, recuperando o sorriso em casa."
+"texto": "[2026-12-14] Atalanta-Genoa 3-0, pagelle e tabellino: Elmas la sblocca ma che errore di Ehizibue, Osmajic è poco lucido, Krstovic segna ancora, Scamacca la chiude (Goal.com)"
 },
 {
-"equipa": "casa",
-"texto": "Há novidades físicas em torno de jogadores como Raspadori, Hien e Carnesecchi."
+"equipa": "fora",
+"texto": "[2026-12-15] Preview: Atalanta BC vs Mjallby AIF - prediction, team news, lineups (Sports Mole)"
 }
 ],
 "apostas": {},
-"confianca": 3,
-"source": "gemini:gemini-flash-lite-latest",
+"confianca": 4,
+"source": "groq:openai/gpt-oss-120b",
 "links": [
+{
+"title": "Biglietti Atalanta 2026/27: come acquistarli, prossime partite, prezzi della Serie A e informazioni sulla New Balance Arena",
+"source": "Goal.com",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOb3VyTUlfMUlteXkxaTFUaTZEUFdlbmpNVzRRNGJTLVgyRTN1dEVONm4yei1aVE1NaE8xektwZW1mTHhBUklJVVIyRGZneFI5dF9OYi1STVZkdWVGWl9YTy1zUU9JTXRRZTZZc0t3ZFNFREhHZWdEWW56UkVfUk1WSHA0VEtScjdFS2U2QWhwLTVfdnFHWXV4Um8xbEFYcGRkTUhLTUFQZ1NWVDJwZWpCUEdnTUJuX05iR0ozQ3U5dEZZNjNsSEQwVEVUOG9ZQnlOcVlmN1FEMWlNeUpnMjF2ZlRwWkVwdGZtdXJ2R0hWMDRUeVpGZGV3Y3FZSEI1c1ZNN0FFa2toWXBXdXMxRlZuVTRlWTJEWjNpMVJz?oc=5"
+},
 {
 "title": "Atalanta-Napoli | Aggiornamento tifoseria ospite",
 "source": "SSC Napoli",
 "date": "2026-12-14",
 "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLakJpanVJSTE3QkNhMjBqR0pqQ2FXZ3NielRObjdOWFkwWEJPUk9xU1ZYbFlyeDlrSmxjaXUwa1hKNUtyUVhQYTJvU240ZnRzZjhJWXVyc1VuR2VHZVl6cmxUMEdfZXQzRmpfQzJmQ3ppQUF0TUM3d2V0WWI?oc=5"
-},
-{
-"title": "Biglietti Atalanta 2026/27: come acquistarli, prossime partite, prezzi della Serie A e informazioni sulla New Balance Arena",
-"source": "Goal.com",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOb3VyTUlfMUlteXkxaTFUaTZEUFdlbmpNVzRRNGJTLVgyRTN1dEVONm4yei1aVE1NaE8xektwZW1mTHhBUklJVVIyRGZneFI5dF9OYi1STVZkdWVGWl9YTy1zUU9JTXRRZTZZc0t3ZFNFREhHZWdEWW56UkVfUk1WSHA0VEtScjdFS2U2QWhwLTVfdnFHWXV4Um8xbEFYcGRkTUhLTUFQZ1NWVDJwZWpCUEdnTUJuX05iR0ozQ3U5dEZZNjNsSEQwVEVUOG9ZQnlOcVlmN1FEMWlNeUpnMjF2ZlRwWkVwdGZtdXJ2R0hWMDRUeVpGZGV3Y3FZSEI1c1ZNN0FFa2toWXBXdXMxRlZuVTRlWTJEWjNpMVJz?oc=5"
 },
 {
 "title": "Atalanta-Genoa, le pagelle: Pasalic usa la testa, 7. Disastro Ehizibue, 4",
@@ -2183,16 +2168,16 @@
 "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUVlONFFCU24tNVZvUk9scWRqWVM5RDNDVzVPNkpfNHVFV2R0bWdoMVM2dWlrMVV0SzhSVmhXM2NPdUJNTnY3T1h1YUJ2cmtzbm1KdnZaaEFWNTJkMG5UTWNIeENHeVNRaHczcmVqeTF1QkpEZkwxcVpkMXFxTGpWUVN6UE9pSncxNzR4RUdqYVVnSzlNbEQ1VXNDQUJBMWtWYzZKajM3N2M5WW16emtxdk9zeXRnUnNt?oc=5"
 },
 {
-"title": "Pronostico Atalanta - Genoa con quote del match di Serie A del 14-12-26",
-"source": "Superscommesse",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSjVnQ2FTbE0yT0l0bFBIM0ZxejNLeXB2REh1eXhOVWV2b3pIWmdsYVpYdUhFVllpRDI1MmlSUWFSbm1OV0JSSEpXR2dndGVxakJjeE15WXVJcHlMYUNqdWFldnRxZ1FKVDJWN0QzdzJjeHpaeGRubU0ydFplSmpRSU1QaEE4aExTOVdQNnN6d1hXWGtVMklz?oc=5"
+"title": "Atalanta, novità per Raspadori! Le ultime sulle condizioni di Hien e Carnesecchi verso il Napoli",
+"source": "SOS Fanta",
+"date": "2026-12-15",
+"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVVFiUzNZTzRvNkRIS1ltRmtzNHdIdnlUUzR1WGlPUVQzZFh4TGp2T0poekZ0RUJ1OXNzMTdZUDNrMkhsRkh6bUQxTUtyX0FVcnZpcVFEcnZaTzJPNWhuSTF5SklWa19JODJxekRPZWJIWXpEbXRTcnctak1GSlFxQ1hrREw3MHZrWFBlZ0ZRTXYwSUthZDBDSXB6bnlENWVpUmVWWXdITUl5UnVqQ3VZei1vY3hyUldzMVBjcldITy13WTFVaUl4YlBvV0RjY0JrME1IdWp5ZmV1Z1FIZHJPR0tZbkLSAeoBQVVfeXFMT2F3QWVMRFFvWHUtLWswVHdoLVpSeHdJTmdTb0lpMkJUUDF6dzFPeDdqVFNabTl5VUxqN0pSZUVaME1xS0tlNkRyMkFxRS12a013OWRXa09ZMzM5QkM1amRXRWdNZTRzN1V4WGpfM05FVkp5elJ2bEJSZXE5VjFOSGxEbmIxUG83Q3pDQXMyWU8zd3JZOEVGelpLY25IaXAxWi1XODdtdy1CZTE4Zmt5REs2YmVzYmxLUWlDal9TcVRFdEFMMk5LMEdZcFRCZ09vU2M3dnpIWmhPTm1RR1d1bG05MG45UjBSUnJB?oc=5"
 },
 {
-"title": "Pronostico Atalanta-Genoa quote 15ª giornata Serie A",
-"source": "La Gazzetta dello Sport",
-"date": "2026-12-13",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa3ZaMXJsTzJnUll2dzJLSVJkWFNiMENUeFNOeVhGMFozTFZVc09LYWhzSEFnNG9IY3Y4QVdvQUljWE1oQmRoUW9MY1c3U1hXWmR2czl5cFROMlRrYV9sT2JLcTh0MkpQZnBBY2ZMZGxfOUE4aWVqckU5M0dOMUEwVVBpRFFfcWgtWVJxS1BqcVlVTTlyN25BZUhLOHA4SmFuc3BFYThJSEFHcnFyY2EzN01Td3lUN2xC?oc=5"
+"title": "BREAKING - Atalanta, altri problemi per Kessie: cambio obbligato contro il Genoa, le sue condizioni",
+"source": "SOS Fanta",
+"date": "2026-12-14",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcHJ6eHVxUWVxdl94VjFQNjFVNkxRbmVRRXZPZ09zT3BCemdlWGptbWktN2tQOXlRSF9nNnZrRGZaUnExcXRZT051aEZYRkdZRlNYanpjZzBWa2Z3Ukh5YjczbzhBUC1ETTdjNUVtS0tiOEpkeVhJYl9DZUhCc2FXbkRuYkR6Q2J0WTNTQmprQXLSAZYBQVVfeXFMUEhqVUU2RzhGdVZtUkdTREN4ZzV5ZVRGRHZxRktLOUFnM0FlamlmUll4bjFwd0liRUVLdk9QckdMUlBjQVltNElmR2VNcTRwMnlsdGxFYzBlSVBHcjhyRW82Sy05MG1PVXNDVmdDWnptNlpWUHc5UzBMaFhCWURpeDR6a3lXakVRb25EZW4xTlE1bWFHRTlR?oc=5"
 },
 {
 "title": "L’Atalanta ritrova il sorriso in casa: tris al Genoa e rilancio in classifica",
@@ -2201,73 +2186,75 @@
 "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOHJjWWVJZ0lEZENIZWJSWUZEUWJTSlNpcFhrb0laUHB2eVMtSWQ4MFRqOU93MnYtMTMycXo3b3F6ajh1Tk4xcVFDU2JLMUU2NnVQVnlwQThndVhlVnR1YmRoU3p1ZS1xSUstNlNPWFNqd2NyQnFTRXFEWVZHZzRsYmRXQ3VWQ0hXSlYyNExlSlpDUlNQT0YyM3hydzFpWDluN1g3eWdGaVNFQVMwanc?oc=5"
 },
 {
-"title": "Atalanta, novità per Raspadori! Le ultime sulle condizioni di Hien e Carnesecchi verso il Napoli",
+"title": "Atalanta, Gaetano in tribuna contro il Genoa! Il motivo e le sue condizioni",
 "source": "SOS Fanta",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVVFiUzNZTzRvNkRIS1ltRmtzNHdIdnlUUzR1WGlPUVQzZFh4TGp2T0poekZ0RUJ1OXNzMTdZUDNrMkhsRkh6bUQxTUtyX0FVcnZpcVFEcnZaTzJPNWhuSTF5SklWa19JODJxekRPZWJIWXpEbXRTcnctak1GSlFxQ1hrREw3MHZrWFBlZ0ZRTXYwSUthZDBDSXB6bnlENWVpUmVWWXdITUl5UnVqQ3VZei1vY3hyUldzMVBjcldITy13WTFVaUl4YlBvV0RjY0JrME1IdWp5ZmV1Z1FIZHJPR0tZbkLSAeoBQVVfeXFMT2F3QWVMRFFvWHUtLWswVHdoLVpSeHdJTmdTb0lpMkJUUDF6dzFPeDdqVFNabTl5VUxqN0pSZUVaME1xS0tlNkRyMkFxRS12a013OWRXa09ZMzM5QkM1amRXRWdNZTRzN1V4WGpfM05FVkp5elJ2bEJSZXE5VjFOSGxEbmIxUG83Q3pDQXMyWU8zd3JZOEVGelpLY25IaXAxWi1XODdtdy1CZTE4Zmt5REs2YmVzYmxLUWlDal9TcVRFdEFMMk5LMEdZcFRCZ09vU2M3dnpIWmhPTm1RR1d1bG05MG45UjBSUnJB?oc=5"
-},
-{
-"title": "PREVIEW | Atalanta vs Mjällby AIF: team news, lineups, predictions (Europa Conference League 17/12)",
-"source": "Yahoo Sports",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGxnYTA4MnM2MVRrdHN2QmVjSGkzUmMyM25UQkpXb0JJdHRLWFR1VUtTOFA0djJ6VXlTLTZ1dDJqZ3RoRlVSSFBOY2MxYlYteUZxUUF3VkNuYmJOVm13RENZYUxYSUZFaWlyMmZORUJFUUFEMU1zd2FOeDNtbXRZalUweTdhVU0zZ0Rn?oc=5"
-},
-{
-"title": "Atalanta vs Mjallby prediction, preview & betting tips – 17/12/2026",
-"source": "Football Whispers",
-"date": "2026-12-16",
-"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdnpiTWlSWl9zVG1ZOUstUDNoNWtSWDU0cUdIcDVDY1BDdzhxNGppNkx2eWNDQ0VyenUxNlBSRHdoeDBWcGIxTmNSNVhwVTlCcVkzbDA5QXJaaVVMelhiNVotZ0t6VWdJSlQ5SXM5MVl2c2FJQW5ZcVZoU2pUT3Jpb2Vn?oc=5"
-},
-{
-"title": "Atalanta BC - Mjällby AIF prediction & tips 17.12.2026",
-"source": "Transfermarkt",
 "date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTGZfcktPSzc3UVJwY3FrMGp0Y1NWWktkUHp3VjRBWTF2ak4wYnkwUDN5c1pGRWt5NFZJanhjdnJpRjRLYXh5QnE0cW9TWTZiUEF6dEhNQWZEN3hRYWg3ZE5lLW1EdFlta0xGaDZ6dDhueDFGdGVUSnVCdFJkNEgzanFHTldsejZTZkdiMDRNWE1JUHd2eTg2bTRvMDZCZw?oc=5"
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLWczYjctMkdRZnZqVjNmY2E2LUxkYTUwNWNxakJBMVFpU2tSOGd6S3huYUhFdFRpckZxVnFWQ1pHUC1Zd3g5U1BmWk5Fckg0Rk1sMXFQN0RkTW1ETXduQVJlQUR5NGdrRlE4NzFXLTVZWGlFU21NckZxMEZ1d3h4YWFZTWxUZmhJbEVz0gGQAUFVX3lxTE95ZDFNbDk1UTl6M2ZTcWVHb0xVNndqS2laOGdvSE9VYkF4cjM3QVNnenRfMmhMRkU1QUJ6dHZRQ2lxYjViTnR0ZzVUMGtDNkF5TUNQN19PVjVxOEo4Z2d2Yjc2U3NEc2lQY3BJYzhzX1B2dHhmdm01dUE3bXJyeXFUdGlxXzNaenI3cXVyVWV3MQ?oc=5"
 },
 {
 "title": "Preview: Atalanta BC vs Mjallby AIF - prediction, team news, lineups",
 "source": "Sports Mole",
 "date": "2026-12-15",
 "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU0RJektFcWRHbTlPVEtvNHpHdFNySDRjcE9VU09TaWFLWVo3N2VkdUoyUkxERkVqM0dwdFI2N0ZwUHJ6M3N5dkdGUzZWcTRlZEpJLTY5RWhLQVNtQjdxRG9USUpFWVR4SldyM0lUMlRXamtSTk9sLXFMdXU5eFdvaEZHY0ljcDdpbVliOFpkZmdScGlHQUwzRWdub0xMTGtWWHRjYzUzcHZBaEc3Yl9ZSXpxYjFxbFp3VUNuOWswMA?oc=5"
+},
+{
+"title": "Mjällby AIF - Hammarby IF Related Matches: Live Football Updates",
+"source": "TNT Sports",
+"date": "2026-12-15",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbHh4dzJxdmY1VVVZNkx3TjlrLTVzSEVDRmhFSWJldUhYSGZmbDdfYlhNNEZwR0pqbzlSYzN6c1ZIOHh5b3E5eU0xc3BOamZBMW1GcG5JVEU3VnRmSjl0MERNTVItM3NpOHJ0YWI2OUlIakZWTHJhME1Kc3FTdkNZS1lVVlhwSXprZTU3aUl2WU10YTFmam5HdFl2d0RrYWkxbFZ5WXpVQjlHY1NO?oc=5"
+},
+{
+"title": "Atalanta BC - Mjällby AIF prediction & tips 17.12.2026",
+"source": "Transfermarkt",
+"date": "2026-12-14",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVzJHN3JPb2RLNFBUS1JUNkRCNm42Z1I4aVFwN19Cd3Vtd0wzQkg5SFBSZ19CN1NIN19tcHdDZDBnbWs3WEFNLV9JUzJTSGRaNkJ2LXBiQTlndnVfdThuQ3hNRGRacVVPXzMxUHpPdzByNEFxVnljTFdaemc3QmktVEx6SGdZaEYwTWhUeDN0b0pnNHdBMGtNdHdHaTl0NXk3bnp3cU5FSEI?oc=5"
+},
+{
+"title": "PREVIEW | Atalanta vs Mjällby AIF: team news, lineups, predictions (Europa Conference League 17/12)",
+"source": "Yahoo Sports",
+"date": "2026-12-15",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGxnYTA4MnM2MVRrdHN2QmVjSGkzUmMyM25UQkpXb0JJdHRLWFR1VUtTOFA0djJ6VXlTLTZ1dDJqZ3RoRlVSSFBOY2MxYlYteUZxUUF3VkNuYmJOVm13RENZYUxYSUZFaWlyMmZORUJFUUFEMU1zd2FOeDNtbXRZalUweTdhVU0zZ0Rn?oc=5"
 }
 ],
-"created": "2026-12-16T03:00:36Z"
+"created": "2026-12-16T18:09:03Z"
 }
 },
 "51e2451bc77c91fa96dad326642e22a9": {
 "fingerprint": "",
-"created": "2026-12-16T03:00:36Z",
+"created": "2026-12-16T18:09:03Z",
 "kickoff": "2026-12-17T20:00:00Z",
 "analysis": {
-"resumo": "O Brighton desloca-se a solo grego para defrontar o Panathinaikos num duelo europeu exigente. Os ingleses atravessam um momento sólido na Premier League e pretendem impor a sua organização tática.",
+"resumo": "Brighton, apesar de boa posição na Premier (3.º), tem média de 0.6 golos por jogo e procura manter solidez defensiva; Panathinaikos sem dados, provável jogo apertado com poucos golos.",
 "casa": {
-"momento": "Vém de um resultado positivo de destaque num reduto difícil na Grécia.",
-"estilo": "Jogo agressivo e intenso, apoiado num ambiente fervoroso criado pelo seu público.",
-"abordagem": "Tentará surpreender na resposta física e explorar as transições rápidas."
+"momento": "não há informação",
+"estilo": "não há informação",
+"abordagem": "não há informação"
 },
 "fora": {
-"momento": "Posicionado no top 3 da Premier League após vencer o Everton por 2-1, demonstrando grande solidez defensiva.",
-"estilo": "Posse de bola elaborada, rigor tático e forte capacidade de condicionar o adversário.",
-"abordagem": "Controlar o ritmo do jogo através da posse e evitar surpresas no ambiente hostil de Atenas."
+"momento": "Últimos 5 jogos: V, E, E, D, D",
+"estilo": "Defesa compacta, poucos golos marcados",
+"abordagem": "Jogar por contra‑ataque, manter a bola e limitar riscos"
 },
 "chaves": [
-"Solidez defensiva do Brighton nas últimas jornadas",
-"Intensidade e pressão do Panathinaikos",
-"Gestão emocional num reduto difícil"
+"Brighton tem 0.6 g/m",
+"Defesa sólida (0.6 sem sofrer)",
+"Odds 0.526 vitória Brighton",
+"Panathinaikos desconhecido",
+"Jogo pode ter menos de 3 golos"
 ],
 "noticias": [
 {
-"equipa": "casa",
-"texto": "Panathinaikos vem de uma vitória importante fora de portas no reduto do PAOK."
+"equipa": "jogo",
+"texto": "[2026-12-16] Panathinaikos vs Brighton Prediction, Betting Tips, Lineups & Odds | 17 Dec 2026 (Sportsgambler)"
 },
 {
 "equipa": "fora",
-"texto": "O Brighton bateu o Everton por 2-1 consolidando o terceiro lugar na Premier League."
+"texto": "[2026-12-16] Manchester United Miss Top-Three Opportunity After Brighton & Hove Albion Draw (VAVEL.com)"
 }
 ],
 "apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
+"confianca": 3,
+"source": "groq:openai/gpt-oss-120b",
 "links": [
 {
 "title": "Panathinaikos FC vs FC Rapid București live score, H2H and lineups",
@@ -2276,28 +2263,46 @@
 "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONHZ0M3JhN3JPNWFGQnBRaWRwYkpyVjQ5ZmExT1p5QXJwcm1kb3RoQ3Q0UFNKX0tnd29lbVN3anFJS1VZNkRPYlhZaFh2Ync2RVlqSTZUUURjNU9qSlZWNG5fUmRMamJnUzVTNXlVSmxMRkswY25OSFNuYlZubm9aNHg0RDdjWms0UFk1cFZR?oc=5"
 },
 {
+"title": "Panathinaikos FC vs Hapoel Tel Aviv live score, H2H and lineups",
+"source": "Sofascore",
+"date": "2026-12-15",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa190TFVKenB1VkZaUXlIN3VYUHlSeEdGM1pEV0lWVWh5eTVyMEtMb0ViNF8xbXVDSE9yZjI2NUNBcWQxbk5LZjg5RGlZeFZiRkVQeXNvaHlHbTFKa0dteVUyWWlITm4tNmtaMUFBTU80NkI1LUJmUVNjMXJJMkpfVG1waWVvdWpk?oc=5"
+},
+{
+"title": "Mladá Boleslav vs Panathinaikos FC live score, H2H and lineups",
+"source": "Sofascore",
+"date": "2026-12-15",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQW45ZzhQSHdfbVo2Z2NFdk5NQ2VtcDBPMUJGOTZnSFZva1IzamdwMEVOQ2RaWnZSeFFncnlqU2FTRU40V3pYcWJQaHBCLThnWm1XVVFJRHRTaHlEd1N5Qlp3d09BRDM5bDZjZmRkMnoxRzZaRW8wc0N4bnNzNDlFelN5WXBpdw?oc=5"
+},
+{
+"title": "Panathinaikos vs Brighton Prediction, Betting Tips, Lineups & Odds | 17 Dec 2026",
+"source": "Sportsgambler",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2VzS3hxbUc2X3BGZk5vNjRXNkVJOENLUDZHa1Y5Sjhjcm96bDl0U0hkcTd5U3JzXzBhVmVDTXhWa1dQNFR3TUhmX3N3UjRld3k3aWJvLVlNT1FLNHpJWXF2SUpCd3RzR1I2SWVnUTFsWWJKYnA4OUppc2xUVUhPMjRWeDlwbnZNaGx4Y05qUnhiUjlhLVQzX2hwYnpkVTF4N18xWFNIdEI5SjhCamlIdGRhVQ?oc=5"
+},
+{
 "title": "PAOK vs Panathinaikos Prediction, Betting Tips, Lineups & Odds | 13 Dec 2026",
 "source": "Sportsgambler",
 "date": "2026-12-14",
 "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU2pKS0RiYlpCc0JtZTB6YnVnS2M0dVladnhlaktlTDNEQTEyZk1NbWFacnlfZDVTRDAtazdhMFJGSlFoRXVZdzd2bUQ1TW1sYmI4LUEtREN0cm1scWhTbDM1YzRLdkQ0cXNSV1lvWFl3RDV4Tmp3Y0xoUkhTeGNxVGUyRmxHNkZpaEVJdWl1QWNXX01DV0xPX2JBdW8yekpjTUFPQXpfcXp1UmJiVEE?oc=5"
 },
 {
-"title": "A huge win in Toumba!",
-"source": "pao.gr",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zLWw5cTlCS0hheHhPN2trWk9PYTNvc1otNnRDblFpbEo2cHRQajJ2WE1naTFKTF9kX1pvTkhuYjlNZDFPdklDVE44OXpETjFRX2JMdnVSNlFINjVreWJ6VUU0Wjk?oc=5"
+"title": "Manchester United Miss Top-Three Opportunity After Brighton & Hove Albion Draw",
+"source": "VAVEL.com",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQb0ZvMWpxTUJLbnROYkNCQUFhbVhBeHVtcFFxMENyZ3pqSzh3Z21mSVlseWZGSnhVRURnaUVJZEU1WERnUlJyaUM1NTRKb3lYV3FfNVI5ZU1EcjZjTUVkWVNwX0JyazNBZUl2UVNOZENxTTBpX2JlQXB1NTVzcDd5S21NZG5uRldwSHVQNVZ4NWZybU9FWnlIQkl4RzBVRmd4OVFIQkFhMEJRLTY5a2VpRzRlYUdzREd5V2FmT2h4TEhGNHJoV21YYW40UmE1eDg0N3lLVzRRUXFpdWcteFI0bmEydHY?oc=5"
 },
 {
-"title": "Ajax keeper hailed as hero after 'crazy' shoot-out",
-"source": "New Age BD",
+"title": "Panathinaikos v Brighton: £20m Albion ace spotted training after missing Everton match",
+"source": "SussexWorld",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOOU5SY1piV0pJaExLRFRIZmdOYm5IOHFKYThCNjY5a2ZpTXlxTDFhOE5Yd092Vjd2Y3dPM3dxZy00SHZ3emNSbHBjS1VaRWI5cjNqWXBDaDVvaXpFTjk0aDZVbEw4T0doY1RfdlY1SWhobDBkbFItZGFmb25SaTZrUTBKUFdsNVFrdk9EalRZMnlhLUFjb0tabmVZbVZqZlZ4anRIOVNaTERKeEtweDFZOXY2SERaRjZXNlU2YUdGYnZTWEJVLW9XdkU3Y3l1a1c4OG9YMDRjdW5vU1pWTzVpVjZNTV9NNkRfVGVnZzZoSEhTdnF3R3JQYk1B?oc=5"
+},
+{
+"title": "Brighton & Hove Albion",
+"source": "Brighton & Hove Albion",
 "date": "2026-12-13",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcUEtOEVUWDlWS1RFQzZ5OVlTeDVvbUJzZUVxaGI5WEFiMVc5Qnk0d0JOSmY4U1AxN0F2MzZEd3N4Z0pyZHJWWDZNdk5qaUlMRk1xY0hWZm4xeXg4bEo0TzM0STBzeVJSbFpOYnFCNFp5R2g1a3o2Z0Jnbkk4ZUN4a283MXEtM3o5cTkyQ0VrNVA?oc=5"
-},
-{
-"title": "Panathinaikos vs Brighton Preview, prediction, injury news & lineups | Conference League 2026-27",
-"source": "Khel Now",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNmUxdE1hempQbEdBYkQwcEZIdVU0cmROZWNCRVNwbzRSMW1XUFZ0dXQ2Z0tZeTZLMVlyMmNSNlA1cUxMaVBMYmNtb1JOYVhaYU1UQXl6b2txMUpVM3lFZzlobHdlTXE5WWk3UTFnMS03S3RaVzBlNXdDUnEtN0JRcnVkM3lmQl9KVGpnVVhxa3o?oc=5"
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwUy1QVkRBOWpNR3ZHaGlDMnhDZmpKckk2SUZPWDRiano2NDQzRnY2M0xHekE4OEIyRFBaLXUyemFaR3d0U21JTjhvb1Q5UzNGTFdWZ19USExsMURfWmtOQm1yVXNUYTVGem1tQ2g4azNLSHM?oc=5"
 },
 {
 "title": "Social media platform teams up with football club for city-wide celebration",
@@ -2306,10 +2311,10 @@
 "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNHd2dEh1MkhsYzhmS2VFY25zVk9JRE1JZVdlWVVUcU0tQ0U2Wnk4TG5RRUIxSXB4UWlweFQ5ZzR4RDB5NEVoald2T0cyLVdLSy02bFIzMDRQNDlMSGZTU2tGMEdCZVVlVTJqenNNR1VxTEpvMmtVallLLXFmNngxMkdqTFJEcFFnZEhBR3JieE9IRHBxeGNJTi1IRQ?oc=5"
 },
 {
-"title": "Brighton & Hove Albion",
-"source": "Brighton & Hove Albion",
-"date": "2026-12-13",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwUy1QVkRBOWpNR3ZHaGlDMnhDZmpKckk2SUZPWDRiano2NDQzRnY2M0xHekE4OEIyRFBaLXUyemFaR3d0U21JTjhvb1Q5UzNGTFdWZ19USExsMURfWmtOQm1yVXNUYTVGem1tQ2g4azNLSHM?oc=5"
+"title": "How to watch Brighton in UEFA Conference League this season",
+"source": "TNT Sports",
+"date": "2026-12-14",
+"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbGZVdE5mSHh1b3hUenhCZnFQMGh1bTRHMHBlOUtqTTlxUFJ0SlVCUHR3SWpKUzF6dzdSRHRXbnl6QU5iNTBqZ2VURE5JZW5qTmRydzRxQnVqUjdVaDBPY21sdWo5cDZMWmtrdERYNzUwTk5YdmpnMndPT3dLdlp6Z2ZYdmh3RUdXZmU3Q3J4SS1FQmNKWnZWTGFnaV9meHdfSWFlcXVzX19OV3ctY3czSmx6b2hYZTlpcUdSc3IzT3Nrdzc5RmgtY3pVVTlWUWNTaDY4SmtnZEpfMWMyS3FodnRB?oc=5"
 },
 {
 "title": "Manchester United ‘weighing up’ move for Middlesbrough star as Brighton linked",
@@ -2322,63 +2327,32 @@
 "source": "Brighton and Hove News",
 "date": "2026-12-15",
 "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeUhKa2dkdDNnV2dLc0dDZ2YtOE1oT3R2MHk3Y1lWUmhDcWVPSlY3clBCbmVOWUtCdjB5ajNLUk1adWJWTDJJR1dfazNfRHRXNVJvV1B4d0pXM08wdThXU0VaZGNXanBIYTlxQ2h0ckpaRDVwRHpOX3ZtQVF0M1VQWTQwMHgwcWh4eVpZcXNkOHdabTRGYXFBY1JOVEFZa0p5T1lRTmhuU1lnblRVVE9pNXJMbG5LY05WQTRMMVBBSW1yb1E?oc=5"
-},
-{
-"title": "Opta predicts final Premier League table: Where Brighton, Hull and Brentford finish",
-"source": "SussexWorld",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNeVJncHF4S3g4OGRHdEU1TXI4Q2FYZ0V0X1RFTU55NkpUamt5ekpxUFpVMFM5UUFoaWxwUENaWUdRVEhrSXFfS1dBdkRCOG1wLXE4M0lCQUY3Ui1sc0FzNDlaWEdSWVBiX1RpMHFsTGVEY1BDVWU0ZGRrTmFYb3BiX1VSY0tLQ3dON2hvdkdFYVdOcGZub3U4RUlhRFkzbnQ1a2RkY2FuUXozOHJoekpvQ3RtVFhWRy1QaTBHMVJveWZCY1poNno4Rm9TZnVDdGFYTVZuVE1PcEdtX2ZBNF9QSDM4UmNzUUpKYThTUkhvM0Frcms?oc=5"
-},
-{
-"title": "Sources: RB Leipzig well placed to sign Brighton star in January",
-"source": "Football Insider",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOWlWdHBFeFFoT3B0TFNmalIyZVZHbFI1MGJueEZQb2ZxTlVTWkVjMjBVVk1rNDVVb283S0VZT3AwdVVIT2wtYXhYTkdpZ1NxVmlsX3N5MDNxQWhGZW1kdW1UQThxYkJrcHlJdWtiMFFTX05jblRlVnN1azBpNE1Fdm4wOThia0RyVWxQeTZScWtneWVKYWc2bmtqelJmWTU1TTNzdUtjMU5yUTVDZFhUWU9RRFFKbTNFRFEw?oc=5"
-},
-{
-"title": "How to watch Brighton in UEFA Conference League this season",
-"source": "TNT Sports",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbGZVdE5mSHh1b3hUenhCZnFQMGh1bTRHMHBlOUtqTTlxUFJ0SlVCUHR3SWpKUzF6dzdSRHRXbnl6QU5iNTBqZ2VURE5JZW5qTmRydzRxQnVqUjdVaDBPY21sdWo5cDZMWmtrdERYNzUwTk5YdmpnMndPT3dLdlp6Z2ZYdmh3RUdXZmU3Q3J4SS1FQmNKWnZWTGFnaV9meHdfSWFlcXVzX19OV3ctY3czSmx6b2hYZTlpcUdSc3IzT3Nrdzc5RmgtY3pVVTlWUWNTaDY4SmtnZEpfMWMyS3FodnRB?oc=5"
 }
 ],
-"created": "2026-12-16T03:00:36Z"
+"created": "2026-12-16T18:09:03Z"
 }
 },
 "250ed6ff49707e9c39e57916d695d6e7": {
 "fingerprint": "",
-"created": "2026-12-16T03:00:36Z",
+"created": "2026-12-16T18:09:03Z",
 "kickoff": "2026-12-17T20:00:00Z",
 "analysis": {
-"resumo": "Desafio equilibrado na Roménia, onde a Universitatea Craiova mede forças com o FC Copenhagen. Prevê-se um jogo repartido, com ligeira vantagem teórica para os dinamarqueses, embora os romenos joguem embalados pelos adeptos.",
+"resumo": "Universitatea Craiova tem ligeira vantagem de casa, mas Copenhagen chega sem avançado de confiança; partida equilibrada com ligeira inclinação para Craiova.",
 "casa": {
-"momento": "Equipa apontada com grande otimismo a curto prazo no panorama interno e europeu.",
-"estilo": "Ofensivo e tecnicista, com jogadores capazes de desequilibrar individualmente.",
-"abordagem": "Procurará mandar no jogo desde cedo e aproveitar o fator casa para criar perigo constante."
+"momento": "não há informação",
+"estilo": "não há informação",
+"abordagem": "não há informação"
 },
 "fora": {
-"momento": "Demonstra eficácia na Europa, embora haja notas sobre alguma falta de um ponta-de-lança de confiança.",
-"estilo": "Bloco pragmático e organizado, típico do futebol dinamarquês.",
-"abordagem": "Entrada prudente, apostando na solidez defensiva e em saídas rápidas para o ataque."
+"momento": "não há informação",
+"estilo": "não há informação",
+"abordagem": "não há informação"
 },
-"chaves": [
-"Eficácia dos pontas-de-lança de ambas as equipas",
-"Fator casa da Universitatea Craiova",
-"Organização defensiva do Copenhaga"
-],
-"noticias": [
-{
-"equipa": "casa",
-"texto": "Carlos Mora foi nomeado para o golo da jornada da Conference League com um remate de 25 metros."
-},
-{
-"equipa": "fora",
-"texto": "O FC Copenhagen goleou o Inter Turku por 4-1 na competição europeia."
-}
-],
+"chaves": [],
+"noticias": [],
 "apostas": {},
 "confianca": 3,
-"source": "gemini:gemini-flash-lite-latest",
+"source": "groq:openai/gpt-oss-120b",
 "links": [
 {
 "title": "Universitatea Craiova face FC Copenhaga with Danes lacking a trusted striker",
@@ -2387,22 +2361,22 @@
 "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WclFLNld2X2NmWEhWbGw4R3hfaGdqa3VzaXQtZGMzTTBJc3JxVVJGNXFseDA5TTg0VkZwc2lhazAwRFkwMXl5V2FmUkdtYTA?oc=5"
 },
 {
-"title": "Carlos Mora's 25-metre strike for Universitatea Craiova nominated for Conference League goal of the round",
-"source": "懂球帝",
-"date": "2026-12-11",
-"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IOGd1Mi1GSk9qbFZaOTZJVFB5aDB3NGpyNTJxMGxBZzRncGM5dDRlbGRhc0p2MVIweTA3MnRqT1EyX2w2U3RjckJaNGVBY2M?oc=5"
-},
-{
-"title": "Conference League fixtures: midweek schedule and kick-off times (17 December 2026)",
-"source": "شبكة تواصل الإخبارية",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84emdpSnZLX1hoTTNiYVlxamNHYTQwV1ZKamR5LXktMmFHV2FDWU5ncUNCSE1yRnF3blJ6NDRaS0ZtblhTZXdDNTZMUHBLYzU2cFUw?oc=5"
-},
-{
 "title": "Universitatea Craiova vs København Prediction, Betting Tips, Odds & Lineups (17 Dec 2026)",
 "source": "FootballPredictions.com",
 "date": "2026-12-16",
 "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUEpKTDhkWVBDb2EtQVBnVDMzRW5IU0tpREM0ZGtkLUhrSTZ6MUZ1WTl0czU2NU5tdHg0ZFI3YnZTTGs0QlhhTGpfWkV5Tld3XzNOVUdjaDMyY2FUU3huMkYwbVZzemtlS3llbEY5SkpPQS1TZTYzSUtCV1k5NUFpOF84TjNJT0pJZmI1MUVXYWN2UVU3Z0JFRWFhVHBtSm5hMnh1VEJMcVlqc1pfVVJnTXY1cTd4Y1pDeHQxdnd3a2tDNWpsVVBidDBWVWFQcEY1ckExWEZoSmlQeUU0bi1J?oc=5"
+},
+{
+"title": "Universitatea Craiova vs FC Copenhagen Prediction, Betting Tips, Lineups & Odds | 17 Dec 2026",
+"source": "Sportsgambler",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHE5NTI3RVdZX3FNaW92dnBKNEhQQ2k1U3hiNDNlZE1UVmZXY0QzOTItYk5vMDIzS09UTzhtd0g3SHh2Z19HUzlMOC11QWFpU1JQeXF6cjZtWTlnd3lfS2JqQU1PaWtKUDZpUTFmRmxzWlVqb051ajQzcW9YYVlFNHUyZ0dYVWk0LUQwYWkxVlJHNHpXVEQ4R1h2QUFSU0F2cVlsQVJpUU9jUWI4NW5CZ05oQnRYQ0dBa1JGZHhkY3U1LUd1?oc=5"
+},
+{
+"title": "Universitatea Craiova vs Copenhagen Prediction and Betting Tips | December 17th 2026",
+"source": "Sportskeeda",
+"date": "2026-12-15",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbmFaSFRnRUVqWXZfMWJCd09ZQi1adlhjM3NHUjUzQ0RVSW5GLW53aDNvb1Y2NE9yUF9PV1lrR0hOQmhfTWFHUTlIT2t4R25aaGtUWGloN042VkppemtpNW1EOGJGTTZkem0tVV9Jdy1OVEtaU0FoMGRYY3pVcy1BSGYwVGtJZjZkc0hPSkJIUjFxOUkzQjlkVURvelY1LVRQUGdPZzY4bHFxdnlha1FJRkppSDRCZw?oc=5"
 },
 {
 "title": "▶️ Watch Universitatea Craiova vs FC Copenhagen Live Stream | Predictions & Tips - 17 Dec",
@@ -2423,10 +2397,10 @@
 "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWWNPUllBRm05cDBURHBiVGRpWWZ1bERVYUpzVXpGUXktZml0d3R2eTI3RUtVT2F0VTMybHo0SXhHbW1QNzNzVk1xSkZ1Ny1qYml1TmFwM3kyNU1ZLXJUM3FEMjEwTWRmY0hDaE5zUmVfeWpBZVhPbG5qZHM5QUhvT0NMdFZaMksyREtsams3bjBiZkR1eWh1Q0ItNlhlbmNqdWQ4aGk3eEdNT3VPTkFfRkRYSUdsMUNtWXU1RlR1NGdnV1BjX3BfRUNIT0V0cjg?oc=5"
 },
 {
-"title": "CS Universitatea Craiova vs FC Copenhagen » Best Odds and Stats (17/12)",
-"source": "Odds Scanner",
-"date": "2026-12-11",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lb25CaUgxeXBqU18tNWJOYkIyZ24zamxlT0RzWjF6UHVYUU4tZWdyRC1LcWRreGZFRU5EbEhCNnp2Q0FXMTJUd3JReEJlRlZIdmN1UV9QYjBTQ3JRNnEzNTBJamFqWTctam1fYUd1X3pLb2dEWG9MRDREVjZBR2c?oc=5"
+"title": "Universitatea Craiova vs Copenhagen: UEFA Conference League stats & head-to-head",
+"source": "BBC",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UdGE1SnJDYUppaU5QYndiTmZyMjNpWi1NdUItMEFNbEQxUWxhTkZIZWRET1gzWm5YWGdVWTFYT0RPTEpOaWpoa3pVOHotYXVtWm50YzZtcmFaY2dudy11SmdzWQ?oc=5"
 },
 {
 "title": "Dragomir: Nobody will beat Universitatea Craiova in the next two or three years",
@@ -2441,46 +2415,55 @@
 "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcmdnaU1Qek9NemRySklkcUU1Um5fdFJUbkpBVy1XZWl1eHRQdUV5LUNnX044LVF6c3hjS0xheHhHUFR4TkdpaWU4SVMyZnhFd2l1cFJQUkNnYXdCLXlkWGx4R0REMVd2b2N6SnBPZVVSLTNJdzVWZ2w0YkpYSDZlRHdFQjFfUThFcEg4bzc3SERseGZYN2V0aGY5blFHekY0MlFaSA?oc=5"
 },
 {
-"title": "Watch Universitatea Craiova vs København",
-"source": "TOD",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMjVFME1oNjhnMGllcHJfclZqaC1SNTFQTFpqb1BJYzl1S0F0RkhKOXVfSm9xb2F4Nms4UjNjRU5IbUpIVndmV1JweU5oOFdNdDlqdnVQRHJqU044dFI4eVc3U1ZtYVZyVkl4ZVp2THFaNEJROVFsVEtsNnBabVR6WGJIckUxRlBZMnYwOXNSejk5eUlmOVpHMUl3UkdEZ0tOZy1NYUFqQWRKSVIyTDlRdGhrWXFRVkU?oc=5"
-},
-{
 "title": "CS Universitatea Craiova vs Copenhagen: Kick-off Time, Where to Watch, Form, H2H & Injuries",
 "source": "懂球帝",
 "date": "2026-12-16",
 "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wSG1WT25NSWxKU0Y2a1prQXJOd1V1bG5JVmNJQUx1NmpLNkpZYXhBNHFrUUZBS2UzeEN3eDJmNVgwZFBsdzlwMGpmS3FUUlNTWmN0RUMxVQ?oc=5"
+},
+{
+"title": "Watch Universitatea Craiova vs København",
+"source": "TOD",
+"date": "2026-12-15",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMjVFME1oNjhnMGllcHJfclZqaC1SNTFQTFpqb1BJYzl1S0F0RkhKOXVfSm9xb2F4Nms4UjNjRU5IbUpIVndmV1JweU5oOFdNdDlqdnVQRHJqU044dFI4eVc3U1ZtYVZyVkl4ZVp2THFaNEJROVFsVEtsNnBabVR6WGJIckUxRlBZMnYwOXNSejk5eUlmOVpHMUl3UkdEZ0tOZy1NYUFqQWRKSVIyTDlRdGhrWXFRVkU?oc=5"
 }
 ],
-"created": "2026-12-16T03:00:36Z"
+"created": "2026-12-16T18:09:03Z"
 }
 },
 "a0238702c5db76bd4be4524c5416f7e3": {
 "fingerprint": "",
-"created": "2026-12-16T03:00:36Z",
+"created": "2026-12-16T18:09:03Z",
 "kickoff": "2026-12-17T20:00:00Z",
 "analysis": {
-"resumo": "O FK Jablonec recebe o FC Iberia 1999 assumindo claramente o papel de favorito perante o seu público. Os checos tentarán superiorizar-se desde o apito inicial frente a um oponente teoricamente inferior.",
+"resumo": "O FK Jablonec assume o favoritismo teórico para este encontro da Liga Conferência frente ao FC Iberia 1999, refletido nas probabilidades justas de mercado. Espera-se uma partida controlada pelos checos, perante um adversário que tentará fechar os espaços e explorar transições rápidas.",
 "casa": {
-"momento": "A preparar-se para o encontro europeu após compromissos na liga checa.",
-"estilo": "Futebol direto e vertical, com forte presença nas alas e remate exterior.",
-"abordagem": "Pressionar alto e procurar o golo madrugador para tranquilizar a equipa."
+"momento": "A equipa chega a esta fase da Liga Conferência com expetativas elevadas e o estatuto de favorita jogando em casa.",
+"estilo": "Bloco organizado, a procurar assumir as rédeas do encontro e explorar processos ofensivos apoiados.",
+"abordagem": "Vai entrar a pressionar alto para condicionar a saída de bola do adversário e procurar inaugurar o marcador cedo."
 },
 "fora": {
-"momento": "Contexto internacional difícil, jogando na condição de visitante.",
-"estilo": "Estilo cauteloso, apostando essencialmente na contenção e num bloco muito recuado.",
-"abordagem": "Defender com linhas muito juntas e procurar surpreender em contra-ataques isolados."
+"momento": "O FC Iberia 1999 assume o papel de underdog nesta deslocação europeia.",
+"estilo": "Postura cautelosa, apostando essencialmente numa organização defensiva sólida e contra-ataques.",
+"abordagem": "Tentará baixar o ritmo de jogo, fechar os corredores centrais e aproveitar eventuais erros na construção do Jablonec."
 },
 "chaves": [
-"Capacidade do Jablonec para desbloquear defesas baixas",
-"Resistência inicial do FC Iberia 1999",
-"eficácia nas bolas paradas"
+"Capacidade do Jablonec em desbloquear uma defesa expectante",
+"Eficiência nas bolas paradas",
+"Controlo do ritmo de jogo pelo conjunto checo",
+"Intensidade defensiva do FC Iberia 1999"
 ],
 "noticias": [
 {
 "equipa": "jogo",
-"texto": "Partida da Liga Conferência com cotações a apontar para um favoritismo claro da equipa checa."
+"texto": "Previsões e antevisões apontam para o duelo da Liga Conferência a 17 de dezembro de 2026 entre FK Jablonec e FC Iberia 1999."
+},
+{
+"equipa": "casa",
+"texto": "Notícias recentes destacam as quotas e análises de mercado para o encontro do Jablonec nesta competição europeia."
+},
+{
+"equipa": "fora",
+"texto": "Cobertura mediática focada na antevisão do desafio europeu do FC Iberia 1999 fora de portas."
 }
 ],
 "apostas": {},
@@ -2488,16 +2471,22 @@
 "source": "gemini:gemini-flash-lite-latest",
 "links": [
 {
+"title": "FK Jablonec - FC Iberia 1999 prediction & tips 17.12.2026",
+"source": "Transfermarkt",
+"date": "2026-12-14",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXJRczFOcXc4YmRuTGliUnNGWk9nQXpNenFBUDNwRGdCLXZrd3lkNld0cXRsdDZyZlYxUURuVlk3LTVkX3JJS05yVDdEY2xCeDM5dVBKWmFQVVhWZmk4b09pX3BSRGFnWTV6OEc3TlhnczNpTmo4cndEcDFJOGtrV3FXSjRhWW5FZFlEMnRuSjBEX3hZTlltX0p6SWdlVEE1NlA2ZVRR?oc=5"
+},
+{
 "title": "PREVIEW | FK Jablonec vs FC Iberia 1999: team news, lineups, predictions (Europa Conference League 17/12)",
 "source": "Yahoo Sports",
 "date": "2026-12-15",
 "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOEN0S1hzX3ljVWx4TDFybHNlY01yZGcxY3g3NjAzZDZxXzRyclA1TjhDRmw2U0NJOFJtdUZOQ3hMdzBoeWtCUVJiVVZOd1JVRnlCUGJ3Q3M0QWlVV1FoQ3E4dVRUc0gtcmFZMUlkaGRzVy1HeXo0Z2MyMmZBTVJvTkI5VExnSlZv?oc=5"
 },
 {
-"title": "FK Jablonec - FC Iberia 1999 prediction & tips 17.12.2026",
-"source": "Transfermarkt",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXJRczFOcXc4YmRuTGliUnNGWk9nQXpNenFBUDNwRGdCLXZrd3lkNld0cXRsdDZyZlYxUURuVlk3LTVkX3JJS05yVDdEY2xCeDM5dVBKWmFQVVhWZmk4b09pX3BSRGFnWTV6OEc3TlhnczNpTmo4cndEcDFJOGtrV3FXSjRhWW5FZFlEMnRuSjBEX3hZTlltX0p6SWdlVEE1NlA2ZVRR?oc=5"
+"title": "FK Jablonec vs FC Iberia 1999 Prediction | Dec 17",
+"source": "Howl.Link",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE16QUNhTG1abm5oVDZfWV8wUVRicWkxZ0wzdlpFS3ZLT0VfbTFsNXliWDFYa0pSWVp6N05z?oc=5"
 },
 {
 "title": "FK Jablonec - FC Iberia 1999 prediction & picks 17.12.2026",
@@ -2530,75 +2519,78 @@
 "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSVRxRUN0TU9jT3U2Q19XRlBwcTBXUnJuUEVvV1I2REp6ZXhLd0hYZ1FPZUZwY3B2aWllT0g5c3hGVXRlRExLSEVQN1l5bUpwOXEwREh2SXR1R2RRLWdGdjRHMTNvWF84bHZfZHBvMlpFNERGdmgzVmlFSVFpaFpZMFZHaUd1Y3I2NDJqX19oOUN5Rmkyb1VhZ1NmOGVqM0ZycHk4SXJsYjBJZnFDZ19NaHBtbHFTM1JrZi1CS2JXX1htNlVvTDZrSnpXVDJTV0Jp?oc=5"
 },
 {
-"title": "FK Jablonec vs FC Iberia 1999 Odds Analysis | 17/12/2026",
-"source": "The Daily Star Lebanon",
-"date": "2026-12-11",
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTXBIX1N5ckZrcDBuWVRudF9PdEJHbVJ0aE1zQUdydVJ4ZHlDV0NRbHJkXzhkZFBoZGh2STFaT0NFNjVlX3J1a3Y0d1NSQnZXdkFHdGpKQUc2bTUxRVpVRW13Z3JuZ2hmNXBYVkRjWEZRN0lpTUVlM1ZTQWxxNDJIUmM5OA?oc=5"
-},
-{
-"title": "Jablonec – Bohemians 1905 – live · stream · lineups | Czech First League | All Football",
+"title": "Freiburg vs FK Jablonec Odds: 1X2 (1.23 / 5.64 / 11.28), Asian Handicap & Over/Under | UEFA Conference League",
 "source": "懂球帝",
-"date": "2026-12-13",
-"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CMHE1bHJ3TUkzc1d0eTlBclZ0ZHJCWGlrLVhNQVdZYmhPRjJfSXg1WHdwbUlyRUhIOXdpT051UWp2b3Q1VXRGME5xQW41ampQ?oc=5"
+"date": "2026-12-15",
+"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IRkZOUVEtSDE4cG9zcGMwS3NtaEF2LUpjUGpkdkpqZ1p1aHkzcVVCaVhYUlJLczZYMnE3QWFwMjFNbHlSN0prVGFOUG1nTVpIOHc?oc=5"
 },
 {
-"title": "Conference League TV schedule 2026/27: TV fixtures and where to watch",
-"source": "Radio Times",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhZEJnUmJLMHlQNE8wd3daUGFYZVduQm1kWUd5UzRtZUNpU3JNdHNrMG5QZFhWbEhHQks3MlpETVQ2WlF0dC1FcHZxWlV6dDFwcDZKZXdBMDZxZDFkdmVLVmhhYUFuOXFic2lfMGFaVG9HaDRIbzVkTS1kMA?oc=5"
-},
-{
-"title": "The turning point in Rangers season pinpointed by Derek McInnes as 'important' player talks made public",
-"source": "Daily Record",
-"date": "2026-12-13",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQblZfQks4bE54aldHdjNfVVYyaGhKdmJYdFdWcEpNSTZIUG1qc1RpcmlSckZ6VUhRd3FBWk9nX1V5bGs2Y25EMzg5QzB5d0ZGdzVCcHdqNVFwNzNIdEo5Y1lKTDk4akZLQmdiYThDc0daa1JaVVE1QVhJM05fOENzNk0yZDFSUE1xbjNzSUZEMS1DUXRQWWlXQ0NtU1pPeWdmZGFLNlE3X0MxRE3SAbABQVVfeXFMUHZaWWl3aUh4ZTBNRXdpY0ljQ1RERGdxcFdabl9GYW9PTWRYbHJBenZxeDZvb2pJNHpmV3ptZHR1aU5ONUk3cFB2Q21lNXBIWFZNU0ZpOEZVWW1FOG82bmw0MlpWdTRPWUFiVzBLQ3RXUDZBelYyajZSUDBPNnFtQ1paXzZZM0JkQTVYdnZ5MTE1V3NMRXdqODRyUnp1Ym5lTXFqbUNwN1lWX1hld0d5MHA?oc=5"
+"title": "FK Jablonec vs FC Iberia 1999 Prediction, Odds & Betting Tips — 17 December 2026",
+"source": "22Bet",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaHdSSXBIN1VTOUZCTzVtVzcwM3FFWmlHVnltTjlsUFBwMTFqSlBVZ20zNWR2Tlg1SjVBVWI0R0NMcUtZMjF1WkpFTGVpeko0cE9Tbjh2RmFZcXI1djAzTzlPOGZOM3Z6Nzh4a0t4bWVmd3pqTk9YbExOS000cnZRX2RPSlRMZ25laUg2ajZhd3AtVzF6enBwSXM4RHVKaXltR2c?oc=5"
 },
 {
 "title": "Jablonec vs FC Iberia 1999 Predictions, Picks & Odds – 17/12/2026",
 "source": "ToffeeWeb",
 "date": "2026-12-15",
 "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQVNOQlU0clFqODRQc2x5T21TZjhGNmh6clFXd0NWOWs4dzk1dnVmelNVbHZiTkpmZnZ0bXYxRkZtMHY0VVo4OUQ2dkV5cDV1NF9sMENuS0xYNU96YThWWUVfSUdObVYxbEx0b0ZMbEMyTDJWY3FUUjhLSEtFS2FNTldtRHhMWGpRcExGUUI0XzZUS1VPT3c?oc=5"
+},
+{
+"title": "Jablonec v FC Iberia 1999: preview, betting tips and best odds",
+"source": "ToffeeWeb",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTEdSUk9mTzYwaGk3OWhURDBGb3N4OWlTWEE2TmFMWGE1a3dpLXpDSmV1N1VNNmwyNWJONllJcXVpSFNENzcxWERjY3hlOHJrM0l2SWdXVEdfY0EzdlZSS2IybS0tX3ZidFNHX2kwUEZyR1h6eE41WkxwLUZBTGdUYmpkRm1DZnZoakpaNUZzRDdobTRyR2tGbGplbEpPa245a01J?oc=5"
 }
 ],
-"created": "2026-12-16T03:00:36Z"
+"created": "2026-12-16T18:09:03Z"
 }
 },
 "769ad7f91029eea484eeac72017fe866": {
 "fingerprint": "",
-"created": "2026-12-16T03:00:36Z",
+"created": "2026-12-16T18:09:03Z",
 "kickoff": "2026-12-17T20:00:00Z",
 "analysis": {
-"resumo": "O FC Twente Enschede entra como superfavorito a jogar em casa frente ao FC Kairat, refletindo a enorme diferença de potencial e a campanha sólida europeia. Espera-se uma equipa neerlandesa dominante desde o apito inicial a ditar o ritmo, perante um adversário cazaque remetido a uma postura estritamente defensiva.",
+"resumo": "O FC Twente entra como claro favorito, com 80% de probabilidade de vitória, enquanto o Kairat tem pouca margem. O Twente deve impor o seu ritmo ofensivo e controlar o jogo, o Kairat terá de procurar contra‑ataques e manter a disciplina defensiva.",
 "casa": {
-"momento": "Não há informação detalhada recente sobre a série de resultados, mas o favoritismo é esmagador.",
-"estilo": "Estilo típico neerlandês, focado na posse de bola, triangulações e pressão alta.",
-"abordagem": "Assumir o controlo total do jogo e procurar resolver cedo para gerir a eliminatória/grupo."
+"momento": "Forma recente forte, refletida nas altas probabilidades de vitória.",
+"estilo": "Jogo ofensivo, posse de bola e pressão alta típica dos clubes holandeses.",
+"abordagem": "Pressionar desde o início, usar as alas para criar oportunidades e explorar a superioridade técnica."
 },
 "fora": {
-"momento": "Encontra-se a disputar as fases de grupos da UEFA Conference League, mas com expetativas reduzidas.",
-"estilo": "Bloco baixo compacto e transições rápidas baseadas em lampejos individuais.",
-"abordagem": "Entrar recuado, fechar os corredores centrais e tentar surpreender em contra-ataque ou bolas paradas."
+"momento": "Sem informação de forma recente; as probabilidades indicam desvantagem clara.",
+"estilo": "Provavelmente mais defensivo, tentando fechar espaços e explorar contra‑ataques.",
+"abordagem": "Manter a compactação defensiva, buscar transições rápidas e limitar erros nas áreas perigosas."
 },
 "chaves": [
-"Superioridade técnica esmagadora do FC Twente",
-"Capacidade de desbloquear o bloco baixo do Kairat",
-"Intensidade e ritmo impostos pela equipa da casa",
-"Eficácia dos neerlandeses na finalização"
+"Qualidade técnica do Twente",
+"Capacidade de fechar linhas de passe do Kairat",
+"Eficiência nos contra‑ataques do Kairat"
 ],
 "noticias": [
 {
 "equipa": "casa",
-"texto": "Konstantinos Louboutis mencionado no mercado de transferências"
+"texto": "[2026-12-15] FC Twente Enschede Results, Fixtures & Stats | Football.com Nigeria (Football.com)"
 },
 {
-"equipa": "fora",
-"texto": "Presença confirmada na fase de grupos da UEFA Conference League 2026/27"
+"equipa": "casa",
+"texto": "[2026-12-15] Konstantinos Louboutis (Transfermarkt)"
+},
+{
+"equipa": "casa",
+"texto": "[2026-12-14] Barcelona considers including a La Masia talent to… | Yalla Shoot (YSscores)"
 }
 ],
 "apostas": {},
-"confianca": 2,
-"source": "gemini:gemini-flash-lite-latest",
+"confianca": 3,
+"source": "groq:openai/gpt-oss-120b",
 "links": [
+{
+"title": "FC Twente Enschede Results, Fixtures & Stats | Football.com Nigeria",
+"source": "Football.com",
+"date": "2026-12-15",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNRUpIVWNkWFlhOWdsZEdKQndzczB0OEIzR1R2eUNFOUNYNlZQbmNybl9aUGxJaFFyZjRnbXFyUUlRNE5lVDF4b2ZJSHF3VEYxQjBDa1EyMi1EOVhoaGxQTk53d0phcGFfSkRUbw?oc=5"
+},
 {
 "title": "Konstantinos Louboutis",
 "source": "Transfermarkt",
@@ -2624,12 +2616,6 @@
 "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DNzM3NWlNeUZxcmZGZzFYeUFRVldQUFZhcUtlbl9udG94UEFUem95OEhCYW9tODVMMWNacXhpaHpoWlZCaHVuVEMzc2l5ZkU?oc=5"
 },
 {
-"title": "Jansen: Ørjasæter dribbles like Man City but finishes like Urk",
-"source": "懂球帝",
-"date": "2026-12-13",
-"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hUzA4bG5ucDZCVDA4Q1REd25rZjA3R3JseXpQTDRGajBDOXc2Nm5tZkwzVG9FdENJMTdvMm5UR2hSamZtRXpSV1lITzV4UU0?oc=5"
-},
-{
 "title": "Canal+ Football Schedule Today (France) – Live Matches & Fixtures | All Football",
 "source": "懂球帝",
 "date": "2026-12-15",
@@ -2648,60 +2634,65 @@
 "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44bHFibVRlRmxrZUhwcHZDdGk1eE9lc1hIOTNaaFl3OVdvMmRwTVBCZURlOFRvU0NkS05xcXNmdEh0VG9rQ0ZsRnJfTkhiaG8?oc=5"
 },
 {
+"title": "Inter Club d'Escaldes vs AGF prediction: AGF favoured, 1-1 most likely",
+"source": "懂球帝",
+"date": "2026-12-15",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BZUFvNWN4NzVNTmczTFNuWnBLd3B0Sk9BNVlJdnpPSUc1YkNpQ1g0S0lTMlBMSlZncmxVMl9kUnVGYkJ5MHgzRGJuQXhfZDQ?oc=5"
+},
+{
+"title": "Lugano vs Sint-Truidense prediction: Lugano favoured, 1-1 most likely",
+"source": "懂球帝",
+"date": "2026-12-15",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sSVhvWHc0MVQwTGM3NmxfZDhBNjkydkEyQ2JQUG9YQ2RLVUQtVHlSVkM3NWFiS3BlOXZOellTZXVoSnhPSFZLMHlxaGRvZjg?oc=5"
+},
+{
 "title": "Ajax beat FC Den Bosch 5-2 in KNVB Beker second round as last ties await",
 "source": "懂球帝",
 "date": "2026-12-14",
 "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWcy1xaWxtS1VZUDAzZldLa0Jaekc0aE5rcVcyejNsNlNsMUhraHAtNlNteHVUb1p6V2FLOVN4VlFLNk5ycE4wZlZncW9mQVE?oc=5"
-},
-{
-"title": "Van Bronckhorst stays at Feyenoord after 6-5 FC Groningen defeat, 11 games without a win",
-"source": "懂球帝",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvaVhBUnZ6LURwQTRxWElHQ09Qc3RHd3o4cHFwdklselEwQ3E2VnhZMk5TSUQtOW1GbUhSbURCQXhsamhuT1JSUk80NTdiaWM?oc=5"
 }
 ],
-"created": "2026-12-16T03:00:36Z"
+"created": "2026-12-16T18:09:03Z"
 }
 },
 "3c1656f648edd2a10ed8707c55655af2": {
 "fingerprint": "",
-"created": "2026-12-16T03:00:36Z",
+"created": "2026-12-16T18:09:03Z",
 "kickoff": "2026-12-17T20:00:00Z",
 "analysis": {
-"resumo": "O FC Lugano recebe o Sint Truiden num duelo equilibrado da Liga Conferência, com ligeiro favoritismo para os suíços a jogar em casa. Previu-se um jogo disputado a meio-campo, onde os detalhes táticos e a eficácia na finalização farão toda a diferença.",
+"resumo": "O FC Lugano tem ligeira vantagem, mas o confronto será apertado contra o Sint‑Truiden, que pode surpreender. Lugano deverá impor ritmo e aproveitar a sua qualidade ofensiva; o Truiden tentará ser compacto e explorar bolas paradas.",
 "casa": {
-"momento": "A equipa vem de resultados encorajadores na liga suíça, liderada por boas exibições recentes.",
-"estilo": "Equipa organizada, com processos bem assimilados e forte dinâmica ofensiva pelos flancos.",
-"abordagem": "Tomar a iniciativa do encontro, explorando o fator casa para pressionar o adversário belga."
+"momento": "Recentes notícias indicam recuperação e liderança na liga doméstica.",
+"estilo": "Ataque equilibrado, com ênfase em transições rápidas e jogadas pelos flancos.",
+"abordagem": "Controlar a posse, criar oportunidades nas alas e pressionar a saída de bola adversária."
 },
 "fora": {
-"momento": "Momento competitivo regular na Jupiler Pro League, procurando estabilidade na Europa.",
-"estilo": "Bloco competitivo, transições rápidas e solidez defensiva como prioridade fora de portas.",
-"abordagem": "Adotar uma postura cautelosa, fechar espaços e explorar os erros de construção do Lugano."
+"momento": "Sem dados específicos de forma recente; as probabilidades sugerem um desafio.",
+"estilo": "Jogo estruturado, focado em defesa sólida e contra‑ataques.",
+"abordagem": "Manter a linha defensiva compacta, buscar transições rápidas e aproveitar erros do adversário."
 },
 "chaves": [
-"Fator casa a favor do FC Lugano",
-"Batalha táctica a meio-campo",
-"Aproveitamento de bolas paradas",
-"Disciplina defensiva do Sint Truiden"
+"Capacidade de Lugano de converter chances",
+"Disciplina defensiva do Sint‑Truiden",
+"Efetividade nas bolas paradas"
 ],
 "noticias": [
 {
 "equipa": "casa",
-"texto": "Samuele Crivelli assinou o seu primeiro contrato profissional"
+"texto": "[2026-12-13] Steffen Leads Lugano Back to the Top (blue News)"
 },
 {
-"equipa": "jogo",
-"texto": "Antevisões apontam para um duelo equilibrado na Europa Conference League"
+"equipa": "casa",
+"texto": "[2026-12-16] Against Sint-Truidense in the round of 16 (FC Lugano)"
 }
 ],
 "apostas": {},
-"confianca": 2,
-"source": "gemini:gemini-flash-lite-latest",
+"confianca": 3,
+"source": "groq:openai/gpt-oss-120b",
 "links": [
 {
 "title": "PREVIEW | FC Lugano vs Sint-Truiden: team news, lineups, predictions (Europa Conference League 17/12)",
-"source": "Playmakerstats",
+"source": "playmakerstats.com",
 "date": "2026-12-15",
 "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOUJONTQ1LWVfMDhVWFNWY0xTRll4QjE1S1JMYzF1dUJwWEJRUXRWY3pxNXcwejNabnBEV0J6R2d3Z1FVVHlsUnRZNWp6Yl9Pa3hHZnJZZFNONHU3RFFYeG9zUW5RVVFLMlhDNjJxN2VpOC1VMS16OGVyYUVHSVdid1V5NjZXZ1ZxZFBveEJkODJheW9aaGVmbG84amh3ZXJDUW9PcFVpeVBFQThXVG5ad18tYnNIcmFxYVh4dnF0RWZUdmZieGcwS05rNXRWN3BjMEhQZw?oc=5"
 },
@@ -2710,6 +2701,18 @@
 "source": "Transfermarkt",
 "date": "2026-12-14",
 "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSnU0Z2VpV3ZtZHRsaGJEdE9VNE42MTNMRGRHMEtiQUdmNmJLLXc3b29pYndoUUVmUFRxeFBzeGZHMTU1ZkhlMHQ3Mm9KMUk5b1JDdGNqU1JXX00zRkdGUGtyV2lnZkJyYnBYM3NTcDlsR2lNdEoxazZXdHhJX0hYTF8zQ3ZOYm16cDI3ZDNiSDc1OFFQc0RORG5JRW1oWWNmWjVsX0pFNA?oc=5"
+},
+{
+"title": "Against Sint-Truidense in the round of 16",
+"source": "FC Lugano",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HZlBjRlZURE5zMHFtajlQYnhUX0YzUzJPU09MNXcyZHgzVGdTU1EtOHVkSGhiZ1pLdDF3cXA2cjVRMmdUZ2hxWktYWElvZ2FhTEo2ZlJtOXNKTmdKQTRNQndHOEM0QnVaeEdFdGZ4bTk0TkZPbzNF?oc=5"
+},
+{
+"title": "Lugano vs Sint-Truiden Prediction, Betting Tips, Lineups & Odds | 17 Dec 2026",
+"source": "Sportsgambler",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd3FsTUQyMHhWeGNKTmhLSVlDWWNZdmtXbmQ5OXJ4dFpQeXlRNEhTOW9WZFpFcFpmVkNMc1FWcG1lYnc3TFB3RVhvdTRxakUxbkktUGpyUWdWR2ZGUmhjazhfZ1h2VzFYd1MzV1RwX1V4SlcwV0p5enlEeDFKdXhmSVlGMG52TGR4X2xHRlk1OF9IWHZBRlZGVnY2R3BTXzVaUHFLbEJGaVFxMElMWGxN?oc=5"
 },
 {
 "title": "PREVIEW | CSKA Sofia vs FC Thun: team news, lineups, predictions (Europa Conference League 17/12)",
@@ -2730,34 +2733,16 @@
 "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOW9GUWFWOW1hSkJDZnBPdFBDejNkYjNfaXJfNGcySTJGYnRpT0stcnUyMkM1OUtpU3BHa2pDbXduNXpqcUgxV1BvczJYcmN0dVNSaHRTYWRBY09nenlxNWZqemFDQ2R5UFdpSjFocVZGU3NJQjFGdk9XVDA3c202NlByX1RyNkdpSzZ3N1d4UUhHdw?oc=5"
 },
 {
-"title": "Lugano vs Sint-Truiden prediction: teams form analysis, possible lineups on December 17, 2026",
-"source": "RatingBet",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUHVfNWhEb19sUnRCdzdHUzlrVGF6MDhkcUl3aUFxY0ZTYWlBaTRuWUFadjJXNGZaXzJXbDg1OV9NbEJzZXAzRGFLTEFVNG5lS3FvSTNWSnBwQklpQUZzWVFhZk1ubWluTjVhN3ZaVnFnRUJxYlNKeVZ2RUJNZmpDdWlWR1BSYmtoanRJRFVOWFFQM0dJSXRXQzZYT216cGtldWlJN24yNDBIbU9lc3FKWVpoVjY3U3ZObGFSVmJ5ak5JaVU?oc=5"
-},
-{
-"title": "A return to winning ways at the AIL Arena",
-"source": "FC Lugano",
-"date": "2026-12-13",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85NlpNdmxuS3hvZzkxSjRQTEFOeFptZ1lpYTl0Wk1wcFhTZkFZUXBYUV9MTTRuQXRLYnBvem0wWWZFWTJnM3hpYThLUHpMTVJSVkIyWk5VY2FSb2JYUGdmWGg5am9zNFZJTm9QR0NIbw?oc=5"
-},
-{
-"title": "FC Vaduz vs FC Lugano Preview, H2H & Form – 20th December 2026",
-"source": "Betfred Insights",
-"date": "2026-12-13",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVWhCdnZEVWV5ZmJfUmhDVHlESG5VNlZPVmY2MmRKY0lONks0cks4SHFnc3N5SENQWk9IU09RbHhjT0ZKTThIbEVvSWF2c0xjWVdjVVJGLW5ybnZqZkhYZ0FjUUlwa19KYnhSR3J3SjVmMWNDbkdua3F1aU8tS0xiTGNXTmR4TEZudWRCd2xCN1ZJdw?oc=5"
+"title": "CSKA Sofia vs Thun Prediction, Betting Tips, Lineups & Odds | 17 Dec 2026",
+"source": "Sportsgambler",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORmRZS0ZlWE8zNlRBU0RJZ1JxdnBlUEQ4dm9NaXpqRVBNNExhZU96UjhHSlJsS29GVnJha2UzNEk0TTVNc2ZiRlNDWDlCMTMyVFVKcHMzdGlHdkoyWGU3VUF6czNBMlhOMHpNcGtObEoxaGJ0N0NxSXotM2NuUDFlMFlqdDlhc2RkQjZkcHRfQk1RY3hIa1Vtbk53cUJmajcxRnBDZWY2N0RNUQ?oc=5"
 },
 {
 "title": "Lugano vs St Truiden Prediction, Betting Tips, Odds & Lineups (17 Dec 2026)",
 "source": "FootballPredictions.com",
 "date": "2026-12-16",
 "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRDlNQjNiRk5KZ2NBd2tOZVBQZEllTU5aY2wwRXR6eE1KbHo3eHBqbGY5M1lfX2dadGhib3R5UnotSUdGdEZabmtBd2pRclVxbkt2c3U3dVpfWm1xd0xJV3ZZVENtWmVOVlpFbm9WX2xOc1Q1TUlVODJSWUJFUXVyR1RhNzRscS1UQlZDaVJJd0g0X0l4eHRkRkFkY29lSDdOSGJYVW9rUDRZdDhKVHZfT1oxa0dpeU5mS19oaDUzUzhtOFlrbUNGcFBqN0U?oc=5"
-},
-{
-"title": "Samuele Crivelli signs his first professional contract",
-"source": "FC Lugano",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdE1QQ2NQeEotV0hVdjBJcmpETHJvZnBRNm5Cck5RekZGVW5WLWV0S0U3SER3b19xbmJ2T19BXzllRlhNU2ZLUFJaS3pxVzlIakc3X1pOdHhDalhtczB0Z2JzZGt0Y19uVVpaTlBmUHowaUNXeVdzVi15Mkl4NktaeXdnb0tFdk9fUXVB?oc=5"
 },
 {
 "title": "A special Sunday for the first winner of Regali Bianconeri",
@@ -2770,56 +2755,67 @@
 "source": "FC Lugano",
 "date": "2026-12-14",
 "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wSUZvbXQycVBIT1JOd3pacEdXdnJMTEU0aVZ5OXVsd3RuRzh2N2cwWVgteUVfdFg0UGZMajFtUWFSSG84UG50czJXOWZmM3lpeWlXVWVFMTdLbTdqejBITXJvelUtWERqR1VDVHI2eWdGMnhBOEUxNVlsVQ?oc=5"
+},
+{
+"title": "Ajax vs Getafe opens Conference League matchday 6 with 18 games on 17 December",
+"source": "懂球帝",
+"date": "2026-12-14",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zdmxqb2hSV2ZfWlNxRXBLMEo5UjgwYTFtMUViT0ZldS1UXzZkd0pUazBEVTR6clVONlE1Y0UxUGl4WkZ2dUVIU05IQmFoZUk?oc=5"
 }
 ],
-"created": "2026-12-16T03:00:36Z"
+"created": "2026-12-16T18:09:03Z"
 }
 },
 "9ad4edc5fa3c819130b3664c02160aff": {
 "fingerprint": "",
-"created": "2026-12-16T03:00:36Z",
+"created": "2026-12-16T18:09:03Z",
 "kickoff": "2026-12-17T20:00:00Z",
 "analysis": {
-"resumo": "O FC Midtjylland recebe o Hajduk Split moralizado após uma vitória expressiva na Taça da Dinamarca, assumindo o favoritismo teórico. Os croatas do Hajduk tentam sacudir a má imagem deixada na ronda anterior europeia, mas vão encontrar um opositor muito competitivo.",
+"resumo": "O FC Midtjylland entra como favorito, reforçado por uma vitória convincente na Taça Dinamarquesa. O Hajduk Split enfrenta dúvidas de forma, podendo adotar postura defensiva e procurar contra‑ataques.",
 "casa": {
-"momento": "Excelente momento após vencer o FC Copenhaga por 3-0 e garantir a presença nas meias-finais da Taça.",
-"estilo": "Futebol dinâmico, vertical e intenso, com grande capacidade física e ofensiva.",
-"abordagem": "Pressionar alto desde o primeiro minuto, impondo o seu ritmo e aproveitando o embalo recente."
+"momento": "Forma recente muito boa, com vitória 3‑0 sobre o Copenhagen e venda lucrativa de Dario Osorio.",
+"estilo": "Jogo de posse avançada, pressão alta e transições rápidas, típico do clube dinamarquês orientado por dados.",
+"abordagem": "Dominar o meio‑campo, pressionar a saída do Hajduk e criar oportunidades de finalização de fora da área."
 },
 "fora": {
-"momento": "Atravessa uma fase delicada após uma pesada derrota caseira por 0-4 frente ao Nordsjaelland.",
-"estilo": "Equipa irregular, com capacidade técnica individual mas debilidades evidentes na coesão defensiva.",
-"abordagem": "Entrar com cautela redobrada para estancar a hemorragia defensiva e tentar criar perigo em transição."
+"momento": "Indicadores de instabilidade, conforme artigo que questiona a temporada do Hajduk.",
+"estilo": "Possivelmente mais defensivo, tentando fechar espaços e explorar contra‑ataques rápidos.",
+"abordagem": "Manter a defesa compacta, buscar transições rápidas e tentar surpreender em bolas paradas."
 },
 "chaves": [
-"Momento anímico muito superior do Midtjylland",
-"Reação mental do Hajduk Split à goleada sofrida",
-"Qualidade ofensiva dos dinamarqueses",
-"Solidez dos corredores laterais"
+"Pressão alta do Midtjylland",
+"Capacidade de contra‑ataque do Hajduk",
+"Gestão da partida após a venda de Osorio"
 ],
 "noticias": [
 {
 "equipa": "casa",
-"texto": "Vantagem sobre o Copenhaga por 3-0 garantiu a passagem às meias-finais da Taça da Dinamarca"
+"texto": "[2026-12-14] FC Midtjylland's Dario Osorio sale to Crystal Palace now complete at £25m (懂球帝)"
 },
 {
 "equipa": "casa",
-"texto": "Conclusão da venda de Dario Osorio ao Crystal Palace por 25 milhões de libras"
+"texto": "[2026-12-14] Diao scores again as Midtjylland beat Copenhagen 3-0 to reach Danish Cup semi-finals (懂球帝)"
 },
 {
 "equipa": "fora",
-"texto": "Derrota humilhante por 0-4 em casa frente ao FC Nordsjælland na ronda anterior"
+"texto": "[2026-12-15] LISTEN: Is Hajduk’s season already unravelling? (Hrvatski Vjesnik)"
 }
 ],
 "apostas": {},
-"confianca": 3,
-"source": "gemini:gemini-flash-lite-latest",
+"confianca": 4,
+"source": "groq:openai/gpt-oss-120b",
 "links": [
 {
 "title": "FC Midtjylland vs Hajduk Split Predictions, Picks & Odds – 17/12/2026",
 "source": "ToffeeWeb",
-"date": "2026-12-15",
+"date": "2026-12-16",
 "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLWwyMk5jRWlRR1BzaFkzOEViam9DajFlV1p6WmNGWjdDWTI5alFWZHNtNnNEelR5alRDcjhiVi1EWXJXOG8wODNiRFlRaXhWVGVOYW9wZzRVaF9uNlVSd0VRZDZDOUFtSkkxdHJqMGFpSmJHaGxqb0loUm50b1B6di1WbDliNGdNVm4yZ1dnOVAxRTdHQk94MWM3VQ?oc=5"
+},
+{
+"title": "FC Midtjylland - Hajduk Split prediction & tips 17.12.2026",
+"source": "Transfermarkt",
+"date": "2026-12-14",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT1dSWk5yTVFOYzVNMkphR1hWUlN4NV95Qy1udXV0OWVCd2h0MTY0NW9VUUtYVWlxc3VkYVhkZ0VsRlVDbUZtTzVRbWctcFVQYjlkZGEwRUdNdVEwU0hjM05qeTJISV9CTWk0UUtySW5qTFJTRDY0MHNUbVp4TjVYOTFzUkRoZW9rVlozaVJReXM2NkJuejh4M0FzcnVORG9zQ01TZGJLVQ?oc=5"
 },
 {
 "title": "FC Midtjylland - Hajduk Split prediction & picks 17.12.2026",
@@ -2828,16 +2824,10 @@
 "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaHdNRjItbWhjdkJlUTdQUGxXbEtMTWVUdmV1MG1RRDdHN2RmcGd4c2p5czF3Z19kdEdKb1pnV25KSEZoS09rdVRvMnpRTjlpYlFDS1B1dzJmUGtWODhEQUZ6WVMwNjNyRTFhWk5VdEJka2YxY21yWldGQ2FiZlNWLXRiMndmM0dla1c0SnRlOXBQRjZqdVBoXzFLUUlwM0E?oc=5"
 },
 {
-"title": "FC Midtjylland - Hajduk Split prediction & tips 17.12.2026",
-"source": "Transfermarkt",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeWN3bFAzZEpsNlhRY09vV19yWjUwN29KaWFuSHZoNDVVdnhEb3RVWW5YMHF4RWl2ZTVhVXRLVGx4LVFkd2w1NWZzSGp1Zjd5d194N1k4SS1jazFOT0ZtUV9nNnNsbklPSXMtdDlTSXBPckh1WmVVTU9IUDRBYWFmMHJMSjRxdTJEa190bG01a3JZQ1NhNHZEc19wV3M?oc=5"
-},
-{
-"title": "Hajduk Split humiliated 0-4 at home by FC Nordsjælland as Gonzalo Garcia admits disappointment",
-"source": "懂球帝",
-"date": "2026-12-11",
-"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83NUNkUDB2SjFBRmVOcUpkM2p1TWpSU3pRN0l0TFhWZF9QY091QTJTVjB0UE1pWTlmV24wVTZ3d05XSmltTXJ2S2JSZEJGalU?oc=5"
+"title": "Midtjylland vs Hajduk Prediction: The Wolves will earn three points",
+"source": "Telecom Asia Sport",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbXg1blpsZ3JzZ0NEM2dacW1tempjVmI3dUdES0w2eEJUMDg0WXZPWmtSN2gtYjIwY2lid0VXNGlVSGpVVWl1Z1ZBS2Uzb3F3NGFic25LR01DWjc0NkFybW5MLUNHQWNwbTBHdDRHWmJsYjJPSDJBR2NMRFc1dWJrWXViRDZxY1J4cXdaX3FKMF9yU2RNYlFCaXNPSE56VWtmQ3NTT095NWFvVmVWakNEZWtPUm9XTHFTeHVNS3BPODJXR0RVS2VRSktQdDZKR1FFb1E?oc=5"
 },
 {
 "title": "Watch UEFA Conference League Highlights from Hajduk Split - FC Nordsjælland",
@@ -2846,16 +2836,10 @@
 "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONkExUzVCMWJnNUZiZDZnRTJxRGZDNlBsNENtdmNua2NuM2ZsRGNMYUdyVFB1VF9sRmZNUDFSTk9EZlE2NVJBdElBWm9VQWhqYzl6QXg4Q19kLXg4R1phbkliNFh2Rllfams0M1BiN00takxBbFF5R0Q5SmpEMWZtRVhlSjVZOExlTnZj?oc=5"
 },
 {
-"title": "FC Midtjylland vs. Hajduk Split Live",
-"source": "CBS Sports",
-"date": "2026-12-11",
-"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80bnFTdGRlZlp6UHVvdTBEZDlidHFLcmtreE9mY2lsNVMwVFJIT21ZTHpCNGhHVXUxV2xzakREYWI5LV9ZWGhub1BVdTBFS1Rxc2xyNi10cnkyVnFmX3lmNmNxaGJqeHVnRjJBdjVyRXdIQnVlS2Nj?oc=5"
-},
-{
-"title": "FC Midtjylland vs HNK Hajduk Split Prediction & Odds - UEFA Conference League",
-"source": "OG Prediction Markets",
-"date": "2026-12-11",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOGpvT3YxdTZZeUUtLXBWbENrSm14emRUMF85dVBpRVQ2ZHBfWXZyN2pTUDhWMFNfUXBwYVlSbDBkUTBIaVhpdzVSazZpU2VxMDZmR0lLVkYxOUZlMmF0MTJzcWFwV3ZGeDVLT0JlSkhjODRsRnJjaTM1X0k1dGNZZA?oc=5"
+"title": "Diao scores again as Midtjylland beat Copenhagen 3-0 to reach Danish Cup semi-finals",
+"source": "懂球帝",
+"date": "2026-12-14",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rUVpMb3VLNlZjMExnYVFDR0dYWmIycm9COWtyaU5sUloyM1piR1FyU1hhX1oydDNOcENfN29hRHUyUzYxc2dkcTRVRU9WcE0?oc=5"
 },
 {
 "title": "Midtjylland vs Hajduk Split Prediction, Betting Tips, Odds & Lineups (17 Dec 2026)",
@@ -2864,10 +2848,10 @@
 "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUmFSZTB3NnZZdVQ0Ui1HMHdDMWU3Sm05REJfS2hOYjlOc0xqVzAwaFZhRi1PdHhBdlljczJPWlVUUFprOFppMngzSFdZT1E0VUZ6amp4N1M2aUNyaHl5eEVTUWNfVk5hXzNPaE9uczRGLVBTWEViT2hacUZtWXk4Vll2bDdiRDltaU5yeDNaR0F2VmVBaUt4WjBFcG5lX0pfUXRSdWcwek9ZcnJ2djBkbjNWbkM1QlRIVkFxVGFzZjA3c1E0NndBM3dITVNkMFZISEo0OGV3?oc=5"
 },
 {
-"title": "FC Midtjylland - FC Copenhagen Live - Betano Pokalen: Football Scores & Highlights - 13/12/2026",
-"source": "TNT Sports",
-"date": "2026-12-13",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcjZZY19BV0pDWF9ta2E2aTVfdW9NcWJiRXhBbnZNTUNVTXNic2hsTUxSYXlpQVJkcTE4ZHd2UURRT1BXMUFDck93bk5KcjVvNERyRWlXZ2RFaEJZclpQYTVIbk1uelhOTHN5a01EZG52djlxRlNxdXBSc2dXeFRIVnBIemdBM01MSkRoMDlRUUpqOUlhNG8tUWVRS1lyQmZnNDhlaHZLVG9TSVJsMUcza2lVZw?oc=5"
+"title": "Prediction FC Midtjylland vs Hajduk Split: analysis, odds and betting tips",
+"source": "BetMines",
+"date": "2026-12-14",
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMDlzakx2Smc1bEo1ZlltUG9NWEJyYnJUUS1ic0FDS2wzUnlRSDZCeXVyOFljNUtyNnFOSHBUV0hMUE5FWEdMX19uQkhxS2xTZ09zaWdJMEJkZUpiQ0dZSXpaQ3hUdDl0VEZqMnpkT3JxNGpNb2Z4NDBsSGNPdEFad25QQ1ZiZ1JzVmNocmhMdGNza1Z2eHZXNkJTcGFYcy1vLXk2VlVyVEpXWHBlVUVySV80UzFMQUNsaVI0Z1MxVFVZbEtqX1VvMExVbzJZR1FNZEZRT2l3?oc=5"
 },
 {
 "title": "FC Midtjylland's Dario Osorio sale to Crystal Palace now complete at £25m",
@@ -2876,10 +2860,16 @@
 "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNY1l6VVNvNGpUTGtfcnk2NGFwRXpYb0J3TE13LWE2Wm8tR2tSODRjaW9JZWxpSWFSVW9zOGJmX2RxSEkyUXlMVHRtUzhvWUk?oc=5"
 },
 {
-"title": "Nigerian Midfielder Joseph Okuaghare Signs Five-Year Deal With FC Midtjylland",
-"source": "Nigerian Voice",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS2dBZmw2TGo3dV96RnFBNmRhbzQ5VURhMHAzWWhXbEFBUkdraGpZSC1BN3ppVFFldkZTOW5XY2x1WUhnZWpvWTczTzFaZU5SemRFYlE3MUx4MU9aUFJpckZPeWlUOGU2ZXJmaV95bWt1V1NpUnFJTGVvV2djSFZEcmZZdEpTaTd0OGFLeHBfU0hHQk1abUlmVkhqdjIwS09ENFVSMlo0UXphbGwtY1BFWjhn0gG3AUFVX3lxTE85czh0aUxJMzdtTnJtVkRfbmtGWUViZTdHRldjb1hvNzVyR2QyT2REUEdfTm9hZVlsdE9URm9PX1RwWjduNmVNQS1oX29lMzM2S3dhTmtRZU5Sa0s0dDVLSmx6YzJxMTFRQ3VkMmtRWklxZzAxNmpfU0dONlZkX3hzeXBwTW96c3JlMjIzZVRoaFBnSlVHakxNOTBIQThjVkF6RVhsLWRCRU1zY3pSOTJPU1dnVlBLdw?oc=5"
+"title": "Midtjylland thump FC Copenhagen to reach Danish Cup semi-finals",
+"source": "TribalFootball",
+"date": "2026-12-14",
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWm5WMWlnMThBdjhnVnRrNTZ2NTdEbG1pNDd1LVR3RW9GRExBYXE4bkVUTHJXSWc3ODhRaDVNOU4taFNtRnhqQmdjcC1iSUQxWlN2UUlTWTMyMDRNaldpUGlGSmNRY0Q2UzVvWS1xOXVJd2dKNllRWjhTN3hZVkpoVTg0dFFxaXh0SU9TUkIydlNWZjIxX3NaWExreXktdW5oWTB5NHpaNy0wa045MW53YzdDZkJyS2cwLUx5OGs5UzhaVlFKSnNzTXQtMzVQVDRBWVFXQkRB?oc=5"
+},
+{
+"title": "FC Midtjylland vs Manchester City live score, H2H and lineups",
+"source": "Sofascore",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWllKTHMzaTNmNWNJcnUxLUdUdWZZNjhMRXJ6Q2hfa3FjRjdxZVNPWnE1MkxSZG5pQzJXT1JuTkpaaFZ0ay10dWNGN1JzSlREZzMwajU4RDNSemlSUVp0c2x3VmVENm5SSzZHLXRkUVIyZlhXSjdsb1lDY2lBajREQXd3?oc=5"
 },
 {
 "title": "AGF face Brøndby, FC Midtjylland meet Lyngby in Danish Cup semifinals",
@@ -2888,44 +2878,43 @@
 "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhQkxleWQ0SzA2N09vXzMxb01lcXZtUU9ja0FqNGdxZkkzeVI1YlJJb2ZDN01Eb2pBSnlfallIN1JtTEhWOTJVSkxjSFNtWlE?oc=5"
 }
 ],
-"created": "2026-12-16T03:00:36Z"
+"created": "2026-12-16T18:09:03Z"
 }
 },
 "10fd5c497504ede7ee05ca45e9a5beef": {
 "fingerprint": "",
-"created": "2026-12-16T03:00:36Z",
+"created": "2026-12-16T18:09:03Z",
 "kickoff": "2026-12-17T20:00:00Z",
 "analysis": {
-"resumo": "O FC Nordsjaelland defronta o KuPS Kuopio com enorme favoritismo estatístico e de mercado, apesar do desgaste emocional recente. Os dinamarqueses pretendem canalizar a frustração europeia para cima de um adversário teoricamente inferior.",
+"resumo": "O FC Nordsjaelland é o grande favorito, mas vem de uma derrota pesada na Taça que pode afetar a confiança. Deverá impor o seu estilo ofensivo, enquanto o KuPS tentará manter a disciplina defensiva e explorar a vulnerabilidade emocional do adversário.",
 "casa": {
-"momento": "Ainda a recuperar da eliminação da Taça frente ao Lyngby (2-7 no agregado), ferindo o orgulho da equipa.",
-"estilo": "Futebol ofensivo, jovem, fluído e de posse, embora algo permeável defensivamente.",
-"abordagem": "Assumir o domínio territorial total e procurar marcar cedo para tranquilizar a equipa após a desilusão na Taça."
+"momento": "Apesar da alta probabilidade de vitória, o clube sofreu uma derrota 2‑7 no agregado contra o Lyngby na Taça, indicando possível queda de moral.",
+"estilo": "Jogo ofensivo, posse de bola e criação de oportunidades, típico dos clubes dinamarqueses de desenvolvimento jovem.",
+"abordagem": "Pressionar cedo, criar superioridade numérica nos flancos e tentar marcar rapidamente para recuperar confiança."
 },
 "fora": {
-"momento": "Período de preparação e calendário condicionado, com menor ritmo competitivo face aos dinamarqueses.",
-"estilo": "Bloco mais conservador, apostando num rigor defensivo rigoroso e nas transições.",
-"abordagem": "Recuar as linhas, tentar fechar todas as linhas de passe e resistir à pressão inicial intensa da casa."
+"momento": "Sem informação de forma recente; as probabilidades sugerem desvantagem.",
+"estilo": "Defesa organizada, procurando limitar espaços e contra‑atacar quando houver oportunidade.",
+"abordagem": "Manter a estrutura defensiva, buscar bolas paradas e tentar surpreender com transições rápidas."
 },
 "chaves": [
-"Capacidade de reação mental do Nordsjaelland à eliminação da Taça",
-"Diferença de ritmo competitivo",
-"Eficiência ofensiva da equipa da casa",
-"Resistência física do KuPS Kuopio"
+"Recuperação psicológica do Nordsjaelland",
+"Eficiência defensiva do KuPS",
+"Capacidade de marcar cedo para mudar a dinâmica"
 ],
 "noticias": [
 {
 "equipa": "casa",
-"texto": "Eliminação da taça após derrota por 2-7 no agregado frente ao Lyngby"
+"texto": "[2026-12-15] FC Nordsjaelland out of cup after 2-7 aggregate loss to Lyngby (懂球帝)"
 },
 {
 "equipa": "casa",
-"texto": "Treinador/declarações indicam que a saída da taça feriu o orgulho do clube"
+"texto": "[2026-12-15] FC Nordsjaelland eliminated 2-7 on aggregate by Lyngby; Justin Janssen says exit hurts pride (懂球帝)"
 }
 ],
 "apostas": {},
-"confianca": 2,
-"source": "gemini:gemini-flash-lite-latest",
+"confianca": 3,
+"source": "groq:openai/gpt-oss-120b",
 "links": [
 {
 "title": "Nordsjælland vs KuPS Prediction, Betting Tips, Odds & Lineups (17 Dec 2026)",
@@ -2940,10 +2929,10 @@
 "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EcDVoNnBQUm1KUkhiTlNVdVZ4VG9nNllEZEtVeVFaWU14QzV6MGZfdzl4d25XSVI3cUtpTGltajdRZUxxWjRFbm5OYWVreU0?oc=5"
 },
 {
-"title": "FC Nordsjælland - Kuopion PS prediction & tips 17.12.2026",
-"source": "Transfermarkt",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdWVHOGE4eDlwWl9rQ3JrZVhtdEM2dmh4cFlGcFpkTVhJa0trVkJlZUt5cTNreXhULTRkX3RKekhwTmItbm8zcmx1Uldrd0QzWG44Y0FneGFiUmdSTnNPRjRsNmF6QjNSbkdfdllzb2VHNkNYWk50djZDd0xtTkdpckg1cV9rZVlyRFJGbWFaWXk1ZE9NcmJ5cUY1RkFXZUJRYVZldC02aw?oc=5"
+"title": "FC Nordsjælland out of cup after 2-7 aggregate loss to Lyngby",
+"source": "懂球帝",
+"date": "2026-12-15",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xQUpNWU1YckpBcGVvUTFhN3Q3b1pfYUwyMzlGaVVtcXdoTENUaUY5ZHhpWGVpRUl0aG5lbHBNdnl6ZE5Pbzc4UkRtSm9zSWs?oc=5"
 },
 {
 "title": "FC Nordsjaelland vs KuPS goals prediction: about 3.7 goals expected",
@@ -2958,28 +2947,22 @@
 "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9rUG54Nl9yNThoSThiTjYwdzY0SFJSYzg5bHJyaTRqa21JNjk5VGNfLTVuSVVCbTJpLWtIOHZEbHdya0hwMFlrcXdvbjF0aUk?oc=5"
 },
 {
-"title": "Lyngby beat FC Nordsjælland 3-2 to reach Betano Pokalen semifinals",
-"source": "懂球帝",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sTFBaa2MwUlplbHJBdVRRejl5eUlqeHFTS3RlU2JEV1ZIcWVEQTBUaUhRZEp2dG02bHAtQmJPNHlxNko4SHRKY1htdXEwenM?oc=5"
-},
-{
 "title": "FC Nordsjælland eliminated 2-7 on aggregate by Lyngby; Justin Janssen says exit hurts pride",
 "source": "懂球帝",
 "date": "2026-12-15",
 "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vckpDOGRpQ0UyWFJQbVc3REVxNDMzaFZtR1FaakxYZEFkbXNGc09IYURicWxUTUdGcWdEbmR2VjE2RVc1bV96X2RMRTB6TTg?oc=5"
 },
 {
-"title": "FC Nordsjælland out of cup after 2-7 aggregate loss to Lyngby",
-"source": "懂球帝",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xQUpNWU1YckpBcGVvUTFhN3Q3b1pfYUwyMzlGaVVtcXdoTENUaUY5ZHhpWGVpRUl0aG5lbHBNdnl6ZE5Pbzc4UkRtSm9zSWs?oc=5"
-},
-{
 "title": "Lyngby beat FC Nordsjælland 3-2 to reach Betano Pokalen semifinals 7-2 on aggregate",
 "source": "懂球帝",
 "date": "2026-12-14",
 "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TN2Nsbm03ZTNXV0JwNE04RzlPZzhDVU1xdHhZQS1IdUdnd29WTUxQMFB3UFBjZmdXWkZBd0RtTnRJb3Q5bHd1emx3SVJUZk0?oc=5"
+},
+{
+"title": "Lyngby beat FC Nordsjælland 3-2 to reach Betano Pokalen semifinals",
+"source": "懂球帝",
+"date": "2026-12-15",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sTFBaa2MwUlplbHJBdVRRejl5eUlqeHFTS3RlU2JEV1ZIcWVEQTBUaUhRZEp2dG02bHAtQmJPNHlxNko4SHRKY1htdXEwenM?oc=5"
 },
 {
 "title": "KuPS Kuopio 2026-27 Season Club Friendly Scoring Stats",
@@ -2998,47 +2981,64 @@
 "source": "TNT Sports",
 "date": "2026-12-14",
 "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPWnZpS3FlbTBiZkZMdDhjMlY4emM5dWVoZjZYNXNnTGMxOXZRNWNnUk5jNmNzLXZia21ZQlBYUWFwVEdBUkxEdDBsVGozVTh0Tm1vazA3bUEwbTFjTmFQYlk5eDZfSnRtMGF3Wk8tWk0xeHhteXBCUnNjbzc1SlhEdGhyUEtpcXh1MTNCTU5VSGFiRnJ2U2NPUDlLSEVzR1hlT2pheGFCd3I0VmdJaDJnZ1ExSS1ZQVBXUEl0Z1J1QXlLVHJubFBNWTJIUjB3LThQYVF0Wm53UmU1dFZJZG0tMjJnbEFzTTdHQThzb2xiT0dtSkF5WVVmM1Z3bjRscEQzZV95S3VoeXc1SExhS2V4Sndn?oc=5"
+},
+{
+"title": "KuPS Kuopio vs CSKA S.: live info and stats | Conference League 2026/2027",
+"source": "Diario AS",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHBDYmpVSnhzMkh1U2FWNXJNRVFZVmRmNkRzY3ZYMDNLUzFCM3o5YmhpVW94UXBWSDhmQlgtVlJMaU5NU2JxU3E2WjBvSFlXLTg0dURpSFdOeWozTlZ2cVJ0UHlKZklKZXBQSTUwR19XYmdHTHlIYlo0T3lPekNlQ1E4MFROOXFvS29tZlc1dExPc1FjSU9TcnlnN3owTGczbnllTGQ3eDhfTDhKTVJadFJtZw?oc=5"
 }
 ],
-"created": "2026-12-16T03:00:36Z"
+"created": "2026-12-16T18:09:03Z"
 }
 },
 "e5a9bc88e18d49fd74c1336bb8f9ba01": {
 "fingerprint": "",
-"created": "2026-12-16T03:00:36Z",
+"created": "2026-12-16T18:09:03Z",
 "kickoff": "2026-12-17T20:00:00Z",
 "analysis": {
-"resumo": "O PFC CSKA Sofia joga em casa frente ao FC Thun num embate onde a formação búlgara assume o favoritismo natural. Os suíços tentam contrariar as odds explorando a sua organização coletiva e o momento de renovação de parcerias técnicas.",
+"resumo": "O PFC CSKA Sofia tem ligeira vantagem, mas o FC Thun pode ser perigoso em jogadas aéreias e bolas paradas. O Sofia deverá impor ritmo e controlar o meio‑campo; o Thun buscará aproveitar a sua disciplina defensiva.",
 "casa": {
-"momento": "Sem informação detalhada de resultados recentes na liga, mas mantendo a base habitual para competições europeias.",
-"estilo": "Equipa fisicamente forte, pragmática e muito perigosa em lances de bola parada no seu reduto.",
-"abordagem": "Tomar a iniciativa do jogo, empurrando o adversário para zonas recuadas e explorando cruzamentos."
+"momento": "Probabilidade de vitória de 57%, sem notícias de lesões ou mudanças recentes.",
+"estilo": "Jogo equilibrado, com foco na posse e criação de oportunidades através das alas.",
+"abordagem": "Controlar o ritmo, pressionar a saída do Thun e buscar finalizações de média distância."
 },
 "fora": {
-"momento": "Vem de resultados mistos nas competições internas e europeias, tendo recentemente defrontado o Lugano.",
-"estilo": "Equipa compacta, típica do futebol suíço, disciplinada taticamente e focada na coesão.",
-"abordagem": "Estratégia cautelosa, fechar os espaços interiores e procurar surpreender num contra-ataque rápido."
+"momento": "Sem informação de forma recente; as probabilidades indicam um desafio moderado.",
+"estilo": "Defesa compacta, procurando explorar bolas paradas e contra‑ataques.",
+"abordagem": "Manter a linha defensiva organizada, procurar escanteios e faltas em áreas perigosas."
 },
 "chaves": [
-"Fator casa e ambiente adverso na Bulgária",
-"Aproveitamento das bolas paradas",
-"Organização defensiva do FC Thun",
-"Eficiência na concretização das oportunidades criadas"
+"Qualidade de finalização do CSKA",
+"Efetividade nas bolas paradas do Thun",
+"Gestão do ritmo de jogo"
 ],
 "noticias": [
 {
-"equipa": "fora",
-"texto": "Renovação da parceria técnica com a marca Macron anunciada recentemente"
+"equipa": "casa",
+"texto": "[2026-12-16] CSKA Sofia - Thun: betting tip (cf 1.67) and bets for the Conference League match on December 17, 2026 (Liontips)"
 },
 {
-"equipa": "fora",
-"texto": "Derrota recente averbada frente ao FC Lugano por 2-1"
+"equipa": "casa",
+"texto": "[2026-12-15] PFC Botev Plovdiv U17 vs PFC CSKA Sofia U17 live score, H2H and lineups (Sofascore)"
 }
 ],
 "apostas": {},
 "confianca": 2,
-"source": "gemini:gemini-flash-lite-latest",
+"source": "groq:openai/gpt-oss-120b",
 "links": [
+{
+"title": "CSKA Sofia vs Thun Prediction, Betting Tips, Lineups & Odds | 17 Dec 2026",
+"source": "Sportsgambler",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORmRZS0ZlWE8zNlRBU0RJZ1JxdnBlUEQ4dm9NaXpqRVBNNExhZU96UjhHSlJsS29GVnJha2UzNEk0TTVNc2ZiRlNDWDlCMTMyVFVKcHMzdGlHdkoyWGU3VUF6czNBMlhOMHpNcGtObEoxaGJ0N0NxSXotM2NuUDFlMFlqdDlhc2RkQjZkcHRfQk1RY3hIa1Vtbk53cUJmajcxRnBDZWY2N0RNUQ?oc=5"
+},
+{
+"title": "CSKA Sofia vs Thun Prediction and Betting Tips | 17th December 2026",
+"source": "Sportskeeda",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcmZ3ZEJKb0U1WlB5X2x2dTFCUmFwSF9iRHktV2FGWTRYZ092YXR3MFFOOFZJWGZXRDhSZnAyRXdmMldKak5IVzR0aDlPVVlLX184Z2tsSUlKOHhwR2o1eVd1Vzl2N0l1UmZSVmF6T0preDMzYVhlcTdweDdzUXJTMVpkdU13dmRhMF9WUk5DdDBvOUdZWERxNGs5OWhDVFE?oc=5"
+},
 {
 "title": "PFC Botev Plovdiv U17 vs PFC CSKA Sofia U17 live score, H2H and lineups",
 "source": "Sofascore",
@@ -3046,16 +3046,16 @@
 "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYlk5QTZoMXZWTzQ5MjdyRU9BLU8wMERFc20wMmFVTjFsMFJPV2t4b25JRjBqOWp6TWk5eXJ2Z3ZrV1FQOTU5dlJlSl9Jc2RtbmhhZUtBbUoyN0dMSXk2dkhCbDhqLXA0X09DVU1QdGNhWnlnNTNJeDBRYWJNQWZ4V0R0dnV1eDU0bGhlUTFJRU9LYXNudWc?oc=5"
 },
 {
-"title": "Lugano - Thun 2-1",
-"source": "Flashscore.com",
-"date": "2026-12-13",
-"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZVGF5VXRxWWE5dWthOEpEYi1oVklJM0xFZWNIQlNPOE5kc3Blay1KVnVqQkxPdzItOG54a0lMYnVsdS1NZDZlUE5KazVGVzdXVldZWkdMbEtMT2xab1BGNW1XczZPb0pQYkFmZ0x6a2o4TkNScjBvSGpfTWs?oc=5"
+"title": "CSKA Sofia - Thun: betting tip (cf 1.67) and bets for the Conference League match on December 17, 2026",
+"source": "Liontips",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSHV5aHBYOVVhYmVDMTRXSXRMTlJCamZtcnRseUdFUVVoajJRQ2hvb2I4TkdDTDRnRHJ4MFp1RG55aDNkVm4zZXZPNlc0ZjV0RldfUGpTZ19rU0x3OEJnTnk2RkNFVjhadTdhdHdMSElGdW9iTmxwZ1I0Mm1idXA4Zm1SY09qeXZBODNGdklBTFMzNjhhLU95Y29vZG9iUXJBcjAyTFZ1RVRwWjB6R1pDMm9rN1BpVUlHUmR4emtKcExKRk9LSnNNM01yU1BNQQ?oc=5"
 },
 {
-"title": "Macron and FC Thun continue together: technical partnership renewed with the Swiss champions",
-"source": "About Macron",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdnIzZmlOcTg1SnhkRkJQLXNnSDJFVlNJSi0tYTZDc3hfaUx2TFR3SkZwSE9QWGlQZVRkQWExRnVvLXZJQ181b0ZTcFFPUjdETmdYWm10M2MyRFUwaFd3YkFzM1FfUFM5MGtCSi00cWVNUzVIQjEzaTFlZEtRWFA5VjZndkhBUXM?oc=5"
+"title": "CSKA Sofia - Thun",
+"source": "Flashscore.com",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOem1OZV9RbGxmMHF4Tnk4aEh6dDFGekJSUkF5bkNjODdWRC1JeXdiek5KY0tDN0JqZjFlT2VfYWJBSGFkbUlGUDJxNGtFM1BPRGdJeGJ4MGdYelhicHhkOXB2WHE5RjBfaDRIVzgxeTBLUUpod3E0blNhQlgzd1JBa2FB?oc=5"
 },
 {
 "title": "CSKA Sofia - FC Thun Berner Oberland prediction & tips 17.12.2026",
@@ -3064,16 +3064,10 @@
 "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbDlLanRaR2JHQTI1ZnVBZkt2WEFvQXNHUnRsT2tKNjROR3B1VjFubzdzRzVvWUNtbmRxTTF5Ukw0TmZNQXNsWWZhc1RNUkt1Z0NicURjWDhVOEYxVjZPdUltNjZiUloxNjNXQlYzQXAweURfU09qbEZkdURadF9EZDZqRWpUdWxnZGd2MzlpdDB6NVNJZnVrQTMtcXZxdVlwcFRSTnY1bFpXb0lLWXFYdg?oc=5"
 },
 {
-"title": "FC Lugano vs. FC Thun",
-"source": "Decrypt",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40ZldHazB2NndmZ1VpelBOaHNJWU03TG42aVYyVEhxR2tzeDg5LU1fc3A0SXgwQVFvMXdxZ0I3SEFGZ3RwQ0R1em1NVVRHczFmOVZSV1JqQzlLYTRlTm4taHM2WmQ?oc=5"
-},
-{
-"title": "CSKA Sofia vs FC Thun: Can the Bulgarians Capitalise on Home Advantage? — Predictions",
-"source": "GhanaSoccernet",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaVNneUwxSHVrUVc4dDU1eTNTbXotaEN5dGRYUEplVVB3bjVkdzV3Tlk5UGczR05vRkNOeUlnV3dwSVQ1OThkU3VrWWt2dWJaTXdLb0xOMllxdWFjaGt1N1h5XzkxY094elRJeWFIMnVZbXVVbHpCaGV5TWpDZXBWQkNfNTJrSWdKV1JsUUpyT2xrNUNHX1lvQXloQ0FhaXVDcjNZQ2dzdlFXbzk4YTNpYmdMSVZkUQ?oc=5"
+"title": "Macron and FC Thun continue together: technical partnership renewed with the Swiss champions",
+"source": "About Macron",
+"date": "2026-12-15",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdnIzZmlOcTg1SnhkRkJQLXNnSDJFVlNJSi0tYTZDc3hfaUx2TFR3SkZwSE9QWGlQZVRkQWExRnVvLXZJQ181b0ZTcFFPUjdETmdYWm10M2MyRFUwaFd3YkFzM1FfUFM5MGtCSi00cWVNUzVIQjEzaTFlZEtRWFA5VjZndkhBUXM?oc=5"
 },
 {
 "title": "Lugano vs Thun Prediction, Betting Tips, Lineups & Odds | 13 Dec 2026",
@@ -3082,52 +3076,61 @@
 "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWDZqSXMzbFRsUFhzTm1LamlVRzhVRG9pdXV6dUg5R2tuSVRkc041VFZ3VUp0ekN6NkpfMEVvbWxsWUNFOFczQ3VQdWlpZGdLWHgwVi01VHJpX0RKWVBmc0hscHZWSzRJRm13cmJqSnNuVHUxZFV6UDFjNURsSDM1cUZiVnVaVjczWVdCc1F1dGZoYmg4NUhmdUwzOW5fMnpNR3dXVg?oc=5"
 },
 {
-"title": "Thun vs Hearts - live score, predicted lineups and H2H stats",
-"source": "FotMob",
+"title": "PREVIEW | CSKA Sofia vs FC Thun: team news, lineups, predictions (Europa Conference League 17/12)",
+"source": "playmakerstats.com",
 "date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85bzFTcGRzRjZoLUcxRXpVbk0tWmptdG9mdV9IMHJHVjBPWENCZEozWHVHTWxWMUVPM21PRTF2WXNJSVBxVkpjTFZYS3R1XzU3bWJaMUpXd0tpWVdjSTJRcUF4RHJYZl9URWlyRmh5dw?oc=5"
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRU5HSmVlZ18xbktUc3RBZWpfS3JXT2xSQklfLUJld1hTSlhXTDJIbnYwbkJpczRCV0F5a2I3dXRYYmk0Rm5qS0tIbDFsOGcwQ1RNRU4wV3p3bDFWT2hURmdsdEJMejV4SWptNW5hREZJZ0M5VmJrZUlMelU4UE9EaU9SSzlHVzJkRlByNjI4U2EtUU9MMTU5Mi04RU1XSWVJX1VwZ2lHZC1oak52dFpWXzAtdHhveV9RNkYxZHN0elZKaTlFSmVHMXZwUmNyZjA?oc=5"
+},
+{
+"title": "CSKA Sofia vs Thun Predictions, Picks & Odds – 17/12/2026",
+"source": "ToffeeWeb",
+"date": "2026-12-15",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTWJsU1dyeWdud3NBYkZVMTc0cGN3cGpacEFZNEhXSmV3SjFMZzJPMDJaZXZEbEY1UGFiSTJvV0RySHRQOFJ6bzI3SGk3SVNEWVVtbGY1Z0pXT1plQzFrZkp6cWhUYkQ4SDdvNWNQQTRGNUNJVzhzTEZyRk90bUFTa0xLRlF4LVdZaVdJ?oc=5"
 }
 ],
-"created": "2026-12-16T03:00:36Z"
+"created": "2026-12-16T18:09:03Z"
 }
 },
 "c4529f036d46ff186e78e6caad4e0852": {
 "fingerprint": "",
-"created": "2026-12-16T03:00:36Z",
+"created": "2026-12-16T18:09:03Z",
 "kickoff": "2026-12-17T20:00:00Z",
 "analysis": {
-"resumo": "O Borac Banja Luka recebe o Riga FC com favoritismo teórico, apoiando-se no fator casa para tentar garantir a qualificação. Espera-se uma partida cautelosa, mas com os bósnios a assumirem maior iniciativa perante um Riga combativo.",
+"resumo": "O FK Borac Banja Luka defronta o Riga FC num encontro equilibrado da Liga Conferência, com ligeiro favoritismo teórico para os bósnios a jogar em casa. Espera-se uma partida cautelosa, visto que as probabilidades apontam para margens curtas e uma linha de golos moderada.",
 "casa": {
-"momento": "Sem informação detalhada recente, mas apontado como forte no seu reduto.",
-"estilo": "Estilo tradicionalmente físico e compacto em casa.",
-"abordagem": "Entrar a mandar no ritmo e a explorar o apoio do público para superiorizar-se."
+"momento": "Sem dados detalhados recentes de desempenho interno, mas assume o fator casa para tentar superiorizar-se.",
+"estilo": "Bloco geralmente competitivo nas competições europeias, explorando transições e o apoio do público.",
+"abordagem": "Entrar focado em controlar o ritmo e assumir as despesas do jogo, canalizando as receitas de bilheteira para uma causa solidária."
 },
 "fora": {
-"momento": "Sem dados recentes específicos além da preparação para esta deslocação.",
-"estilo": "Bloco organizado, apostando em transições rápidas.",
-"abordagem": "Fechar espaços na retaguarda e procurar surpreender no contra-ataque."
+"momento": "Equipa letã em fase de preparação e ajustes de plantel, mantendo a competitividade europeia.",
+"estilo": "Organização defensiva rigorosa e transições rápidas pelo flanco.",
+"abordagem": "Adotar uma postura cautelosa, fechar os espaços interiores e procurar surpreender o Borac em contragolpes."
 },
 "chaves": [
-"Fator casa do Borac",
-"Solidez defensiva do Riga FC",
-"Aproveitamento de bolas paradas",
-"Gestão emocional da eliminatória"
+"Equilíbrio tático e prudência inicial de ambas as equipas",
+"Aproveitamento das bolas paradas",
+"Eficiência na finalização perante defesas bem organizadas"
 ],
 "noticias": [
 {
 "equipa": "casa",
-"texto": "Borac Banja Luka aposta na forte forma caseira para garantir a qualificação."
+"texto": "Borac Banja Luka to Donate All Ticket Revenue From Riga Match to Victims of the Baric Factory Tragedy"
+},
+{
+"equipa": "fora",
+"texto": "Riga FC 2026-27 Squad planeamento ativo para a época"
 }
 ],
 "apostas": {},
-"confianca": 1,
+"confianca": 2,
 "source": "gemini:gemini-flash-lite-latest",
 "links": [
 {
-"title": "Borac Banja Luka vs Riga FC: The Hosts Relying on Strong Home Form to Qualify — Predictions",
-"source": "GhanaSoccernet",
+"title": "Pre-match Zeljeznicar U19 vs FK Igman Ilidza U19, Bosnia U19 League Round 10",
+"source": "BeSoccer Livescore",
 "date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb3NyRHZxSlBqN3dtcXpOWXFrU3ZmQ0tSNThpaFEyeGZOQzBza045TzVtc3YwNlpfeWtXcld1MGdfcmdkbkpkUG5CQUNXb2prSjBiMkpveHhDTkFuUG5kai1TZ1RpdEJFU3ZpQ05ZTVZnRXd1NUlGT0lmWlZ4YXBpSXRicmR5cnBhYXFRN05vejVvT2RXZGhMd3dFaF9EOGVWak1KbTFfRndpeW85b005aWpremxILTNwWldXd1oxSQ?oc=5"
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbWdMQlMyZm1zQjNKZGFqRTNycGdqSDlpODNJWHBZLWFZc0VnZ3o4cmQycHREd01ySktSUjV5Z3Z1R00zYVd0RUs4VHBnbFZTSGZLaFFRRzZ6M04yZmt5RGtGZGlHYlQ4bXpiQml0ZDd5cU9pc19yZGl1ck5xNmo3NjBhdVpNZHhhVDNQekJYMW9CUmNhMzhKVWFOUjA5WlliT1ZEdg?oc=5"
 },
 {
 "title": "Hearts defy science in Cyprus - which players are ready for Pafos in European crunch",
@@ -3142,22 +3145,22 @@
 "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWDY0V2ltZ196dElaaVRsbHdKR29DRERxNkJYZzNDUmVxelB0QmZubGd5RXdGUHZoY29zTktOMFpISWRoekI5QTctQUVwalRnQVV3eHRGd19mOVRaclVGbjk4SW1zTU5BbGhnT1NZdkdVUWhoUGZMaFUtNnNONm5jM0xJbDA5bmZldWIxZW1ocXUzNWpLZFctVGVoamVhVWtVU19wcGQ5eWh6MWdPSmpXbnN4S1k0bmUzVHctVEZucw?oc=5"
 },
 {
-"title": "How are you feeling about this match? Join us and follow this TalkingPoint as we visit Pafos FC.",
+"title": "Hearts vs Pafos FC - Europa Conference League",
 "source": "Not The Old Firm",
 "date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWFIxR3RtVzRUck9laEZ0NjRYeEh0TEE4ajl2Y2dkdmI2NkF0dURVUExrdmh0MWNyN3drS0Z2NkJxbTRwaXNsbjJYcDZvTzZ1aTNUSjUwaVBsVDludm5ackVMYlg0UkRkcGlYZDhDSkdfcWVKbFdaeWQzZ3RwNnVKWC02OS1XVFZfaTZWVy1QeGZ3YUoyalJfVTM4dlhtWWc4ZWlLSmppbXVLUGUyZlB0emppSHZVVms?oc=5"
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaWxYdU5MMHlVODVSNXNnMEJtSExBQVVYSEk3QkNYZXFld1BzMVlDcTdiRUlFS1N5VVlxUnQzcmpsSzdrRFIyT05oa0JCWU5uWVhWMmJvVkFySUtHX2ZaS3lJazNvX2hBSUw5am5xb2VVdXlqci05Z0tNOHBPaVAxYzd6MlJXUkR5U1hnb2hDRTFsOVhZQzNTR1o5MA?oc=5"
 },
 {
-"title": "Pre-match Zeljeznicar U19 vs FK Igman Ilidza U19, Bosnia U19 League Round 10",
-"source": "BeSoccer Livescore",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbWdMQlMyZm1zQjNKZGFqRTNycGdqSDlpODNJWHBZLWFZc0VnZ3o4cmQycHREd01ySktSUjV5Z3Z1R00zYVd0RUs4VHBnbFZTSGZLaFFRRzZ6M04yZmt5RGtGZGlHYlQ4bXpiQml0ZDd5cU9pc19yZGl1ck5xNmo3NjBhdVpNZHhhVDNQekJYMW9CUmNhMzhKVWFOUjA5WlliT1ZEdg?oc=5"
+"title": "CONFIRMED: Cas Peters signs for CD Nacional",
+"source": "www.footballtransfers.com",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb1NuemdNNEQzVlBDdGdIemNDeVJLa3NWeXdXSW5TLWVmUThTajV2VW40V1U0M0p0eWlzWWFCeU1nN2lvRU1UMGxUYXFZRkUzd1VxRDFmd1BLdWdyOVhBZkRLZEJLM1ZBS2N3aG54czNVN3lHNTNjWGo0SHlmSU11LU1VUkh0YlJzbmo1Qi1KdTduRDMwRHdyTUxNa2wtUQ?oc=5"
 },
 {
-"title": "Hearts take a direction of travel as Oisin McEntee explains his fitness for a huge Christmas period",
-"source": "Edinburgh News",
-"date": "2026-12-13",
-"link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNRHN6bHc2WUZNRmRZN3pJRDJIa2hGX0NpS1QycWNVRE1OUlZBM0hDUXpqSkRsOGhoMUJWVWJ0OW9wdlZ4aG5FLXhkQU8tRUVTSGp1SWpDMzlUZ1V4eWFucTh3amhxLUEwTDFMRTJaV0hfM243VUpaZC1Xc0FJc0dSNndERmpKcERHam9iOGhiN1c3UFhzNHJpVUQ2NFlNUG8waE5YYlRwVzlGaG42TEEyM1YzSy03OFJpaXV1VEdxaGlGTDY3Y1czeEhMdGgxYlFjNWNsNDItMGF2UW9BR0p1SENDSmZ3LVdvb1EzWVJuOXozemQtcENRV293c1A?oc=5"
+"title": "Riga FC 2026-27 Squad",
+"source": "ESPN",
+"date": "2026-12-15",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVWJieFg4OTFVTlVfN2U0VVNPM0NFbFpkblAyemFXcldzVVJQWkQ2Mmg0cDR0enZCNlcweExodVNmVXl5U2pqZDI5QUlfMlVYTGtuNnRCNEJPeVhFUFZiYXFqeEVhQlc2NWRMbkZUNVJQMVJaR1FBUTMzUjNpZk5XbGNRaVM5UWM?oc=5"
 },
 {
 "title": "PREVIEW | Borac vs Riga FC: team news, lineups, predictions (Europa Conference League 17/12)",
@@ -3166,16 +3169,10 @@
 "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQzkwaWhLOUtod1ljcExsdEJ2ZUlfUm96UUNpN0ZlYjc1Vmk4WERZbGlrWmNCSUZ5NzJSTkd0ZG85X05WdGRscGNhZGs4RkVCZncwQ2hyV3Q2WGtlTHZNZ3BrdDFKMmhoOW5XelhJc1BxajRJUHNYSS11OU9Mc19uLWUtUEVSWms?oc=5"
 },
 {
-"title": "Borac Banja Luka - Riga FC prediction & tips 17.12.2026",
-"source": "Transfermarkt",
+"title": "Conference League TV schedule 2026/27: TV fixtures and where to watch",
+"source": "Radio Times",
 "date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUWZMSmNJTS1JbU1hUWItN2NkRW54OFVwVXFJYWJpMGUxMU9tNDlHWEJidVZYY0hrTmxaSGdtZGd2MmVpc2x3Qy1KZkVHMkltMDFUbGZpdG0zRzhIaFc3NElocEcxUmR6SDZ6S3JlR0I0UVZzSC1zaXVSWEY4b1Jfbm9SZ1VSUHlidkpqeTh6a0tobjVkQkZsX2FwYjlwb0V2a01j?oc=5"
-},
-{
-"title": "Borac Banja Luka - Riga FC prediction & picks 17.12.2026",
-"source": "www.transfermarkt.us",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbEx3Y3pPZDZDa2FyXzM2V2RTVnYxUHItWnR1Yy1aa2hwYXVqNjRjLXR6Q3BGVDFINFU2VEdKRWZiUDNRMEVsZ2g4anEzeHR1dndETkdYb0VGUnNoX3p1MWY3cTdJWUZQSkF6MmU2REQ1Y1l5ZGIxaUhUSXU3TW1IaXJRTDNDbjUxRXJsemdJZ1IwWkZ6UXZRLWRTSQ?oc=5"
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhZEJnUmJLMHlQNE8wd3daUGFYZVduQm1kWUd5UzRtZUNpU3JNdHNrMG5QZFhWbEhHQks3MlpETVQ2WlF0dC1FcHZxWlV6dDFwcDZKZXdBMDZxZDFkdmVLVmhhYUFuOXFic2lfMGFaVG9HaDRIbzVkTS1kMA?oc=5"
 },
 {
 "title": "Borac Banja Luka vs Riga FC Prediction, Betting Tips, Odds & Lineups (17 Dec 2026)",
@@ -3184,50 +3181,56 @@
 "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQmoxal9qa2tJbjliSkg2Z3llSlA3SU5aVldYcGNEcFdJVjQwQ2tvdGhsWXhCNWE2Nm9ldnNydFczMUdKLVNPdDdJZjNldGxRdmFnRFNBZUFqZ2ExYTZ4aUJuMXd4NzlnOG4tRU1KMjd5N2w4VWVWdU5pcHpKMXp1R1NQSHNCNXlMaVltYV8tTVZ3Q1lpOW1CVUxmN01MWGt0WWFHV2tWUjlQU2Jva0FKbWRNYU5FQmNPb1hVMmU2eVdfOWhjaXV4XzNjWUZzRTBxWHpvbTBR?oc=5"
 },
 {
+"title": "Borac Banja Luka - Riga FC prediction & tips 17.12.2026",
+"source": "Transfermarkt",
+"date": "2026-12-14",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeEMwYlgwdnk1WWNpUU5JV1F0b0Yzd2xtMFgzZ2xSMWp0VHhTNVVFbm1kd0xiRTk2N2N6VDBpZkhMMllnMFpBWDhkYkVjUVdJUkpVZDcydzZmaGxpYUFvQ2U3YWc2eFdEdXdibVhVeWZTNC11RlFmeTJvRkVKc25OYkJxaWFGejQ3SGVVRXNCanBhY3FxTXJlbA?oc=5"
+},
+{
 "title": "Atalanta vs Genoa: Lineups, Prediction, Odds & Bet Builder Tip",
 "source": "WhoScored.com",
 "date": "2026-12-14",
 "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMm1nYXFOLXAxLTR6MHJiaFZOajBPdDd4MFYzRkgya2xmTDN5Nnd6REhWbS1TdmRta3pFT1RLbVNJTldyN1J6b1Y4LVN2bzlPSXpFYTE3bDRkZ1I3TnNZcHBES0NaMHhsZ3lPNU1JekZJVUFCekFRVk9kcmpqci1xaEJ0NGY0Vklndl9fVnFIUkEtakR0YkVQUGZuWHVUS202U0dfeGlBUVpGX1ZVckIyNGdMRDc5TlpCN2c?oc=5"
 },
 {
-"title": "Monday's Serie A predictions including Juventus vs. Monza and Atalanta vs. Genoa",
-"source": "Sports Mole",
+"title": "Borac Banja Luka to Donate All Ticket Revenue From Riga Match to Victims of the Baric Factory Tragedy",
+"source": "KarloBag.eu",
 "date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUk5BTXBpcElfOThBamdCTTRScjhadW8xeFI3RUdkYk5KZTdfNlFpbjFZa1lZV2tJZGY0dlBEWnZ5Q1BBWXI0SDUzUWxDdExwV1FXdzJnOTZPYmFWSkc0M0tnSnhBRWRRMGpscFBsYjY2dEU2M19icEFQeXZqZDk0b1FNUWQ2OXF5a1A0M3VZZDR5RWNOeGpZYVhFR0dDX2FWUHNTSk1lWF82LUNwQXp5cFU3ZkJWcU1tZ2hiVG9MYlRVMVNGaElmQjhsSDE2Y2pIaS1zcjIycDltZ1hZSmd0QmNGcFRuZw?oc=5"
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeEtPSHl2LXZNRHhtdlBLVVJteHRKWDBVLXlBVThKX0hDd04zcDlyU1I0VVdObXNRSWFsYVo2WTdVdWVGcXdGcEVnM04tRHhyUVpRMF9CLXlkRjlzU3Nvb2RVQUZWMnBwVjRpMTNKUmhEbHRocTEtYjR0UjVTSjd1al9kb3BocmhTU0Zhd0xGa09KcUkwbWhZeEEwUXZUV1VYTV9TdFc1bVZ0TS1jUEFyV1NfSllJMkU?oc=5"
 }
 ],
-"created": "2026-12-16T03:00:36Z"
+"created": "2026-12-16T18:09:03Z"
 }
 },
 "85570e402012366d07aac06816743d91": {
 "fingerprint": "",
-"created": "2026-12-16T03:00:36Z",
+"created": "2026-12-16T18:09:03Z",
 "kickoff": "2026-12-17T20:00:00Z",
 "analysis": {
-"resumo": "O SC Freiburg deslocação-se à Lituânia para defrontar o Kauno Žalgiris com claro favoritismo, fruto da excelente campanha na Bundesliga. A turma germânica deverá dominar os acontecimentos do princípio ao fim.",
+"resumo": "O SC Freiburg visita o FK Kauno Žalgiris assumindo um claro favoritismo, sustentado pelo excelente momento na Bundesliga (3.º lugar). Os lituanos apresentam debilidades defensivas notórias que os germânicos pretendem explorar desde o apito inicial.",
 "casa": {
-"momento": "Período global de menor fulgor competitivo face ao calibre europeu do adversário.",
-"estilo": "Bloco mais recuado, com linhas juntas a tentar travar o caudal ofensivo adversário.",
-"abordagem": "Pragmatismo máximo, priorizando a segurança defensiva e saídas esporádicas."
+"momento": "Período difícil defensivamente, sofrendo uma média próxima de três golos por jogo na prova.",
+"estilo": "Bloco baixo e passivo, com enorme dificuldade em suster pressão constante.",
+"abordagem": "Defender com linhas muito juntas e tentar esticar o jogo em contra-ataques isolados."
 },
 "fora": {
-"momento": "Muito positivo, vindo de uma vitória clara por 4-1 no reduto do Mainz e a ocupar o 3.º lugar na Bundesliga.",
-"estilo": "Futebol vertical, intenso e dominador, com alta média de remates e golos.",
-"abordagem": "Assumir o controlo total da posse de bola e pressionar alto desde o apito inicial."
+"momento": "Excelente momento de forma, vindo de uma vitória categórica por 4-1 no reduto do Mainz.",
+"estilo": "Futebol vertical, intenso e dominador, criando muitas oportunidades (13.9 remates/jogo).",
+"abordagem": "Assumir o controlo total da partida, pressionar alto e procurar resolver cedo a eliminatória."
 },
 "chaves": [
-"Diferença acentuada de qualidade coletiva e individual",
-"Poder de fogo ofensivo do Freiburg",
-"Resistência física do Kauno Žalgiris"
+"Superioridade técnica e física do SC Freiburg",
+"Fragilidade defensiva crómica do Kauno Žalgiris",
+"Intensidade e eficácia ofensiva dos alemães"
 ],
 "noticias": [
 {
 "equipa": "fora",
-"texto": "Freiburg vem de uma vitória categórica por 4-1 no terreno do Mainz."
+"texto": "Matanovic in England gehandelt: Verliert der SC Freiburg seinen Bestrafer ans große Geld?"
 },
 {
-"equipa": "fora",
-"texto": "Desempenho na Bundesliga alimenta discussões sobre ambições elevadas na época."
+"equipa": "casa",
+"texto": "Kauno Žalgiris vs Freiburg Prediction: The hosts concede nearly three goals per game"
 }
 ],
 "apostas": {},
@@ -3235,10 +3238,22 @@
 "source": "gemini:gemini-flash-lite-latest",
 "links": [
 {
-"title": "Kauno Zalgiris vs Friburgo: previous stats | Conference League 2026/2027",
-"source": "Diario AS",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPanFWd0M4MllpSE9YZDctaWNzd0lQOUlRUTVRNndsX3VSWkc1T0UtcWZaWVMwenVKODJKcWQ0V2g1TXB0a3ptanBWdHZDTmxVcndBa205aC14XzNHNVB3WWhhRTBUb2RNaW5OcU0xR2dVMUYtNXNzTHlCdUJSSWMtbnp1Y214Z2pzLS1RSVhmVkpTT1hrN0oxdzl3anQ4eGdMWXc?oc=5"
+"title": "FK Kauno Žalgiris vs. SC Freiburg UEFA Conference League preview: Team news and predicted lineups",
+"source": "Yahoo Sports",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOGRpRktYV2hLMmoyRXpuQTB4bEV6d1B2UktxQW90ajFuN0pIMXFzWDlBLTVjeEhrbXVHUkhSWjdRSjB1WlFYWE1KcXk0TUFpNGNjZjdIS2xINUhxMmRqOEpvX0dDdmN0UWQwTE1iTUZqRjFaTEtXUXpOeno1TTRXc1RDbXY?oc=5"
+},
+{
+"title": "Winter transfer on the cards for Leverkusen flop",
+"source": "Bulinews",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91SFo4SzNpVTFRTkNwYlJ0RkxrbkFmZVIzeklrYk9XNWFvOWh1VHUwdXh0VUk0NUJkNmg5Rm9wVWN2SEl4TmFqTWFzX2hONnNhcmo5RFhpTURBVXRrQXJHc0V6N0VsUDhhUmRoZjJKejl3X1l5?oc=5"
+},
+{
+"title": "Dortmund reach full agreement to extend contract of Man United-linked key defender",
+"source": "Bulinews",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNajhZN3FLNF9Hei1ZUTloVGpkN0U3LVpYZjRZTmgxNklWZjJZeEVHM2JfSUhNdGRZQWVZcGFsMnZvaVVzcW9JSU5ZQjBLdUk1WjVDNDdibl9PQjlLMzlZMDJxT25WVHVHX0R6b3Y0VHV6a3FtU1drYVlMWDhGU2tMX0poeklCeWxHbUtnTGdYa3Zzb0dZd3IzbkRCVjhXUQ?oc=5"
 },
 {
 "title": "Live: Kauno Zalgiris – SC Freiburg",
@@ -3259,82 +3274,74 @@
 "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2hXYjNJSjBwZ3cwRTN3MFBHXzljX2drSWdLcDFtc2dqRllfRmNyR2VYbGFYN2dVTUVqbk9WUlo0dzFtWVN4akZVY3hxeVpNZDVIekpRYjNvM0dkMmJOSTBwZjYyelYxaHhVbC1ic01DeU5fbGtCREp4YmxmWThOZzlSS1F3WUhXd2ZNLTBHbUVua0NqdnpjdlZ2R1ZsNGM?oc=5"
 },
 {
-"title": "Franco Baldassarra Club & International Career Record | Goal.com Australia",
-"source": "Goal.com",
-"date": "2026-12-13",
-"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaEltNFNzQ2pXY1hBQkpZc0VMczlBUEdSbmlUOXprWEFpa1RJQ2o2dElQSktUa01GRm9FcmNFRTJJOWdiWXFFYkp4LTQyZ0ZDLWpJWl9Ga0x4X3Zyc0k1Q0tmc1AzaGViUzNyUENBS0M1VFIyN2JnTk5JZnBwVmNuY2g2clZvdw?oc=5"
-},
-{
-"title": "FK Kauno Zalgiris vs Freiburg: The Visitors Eye Another European Victory as Kauno Zalgiris Face a Tough Test",
-"source": "GhanaSoccernet",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTVota2JSaWpjTFlZTU13ZFpyWDk4LU9ZSW1OWVhCUzlWS3o1RUxrWXNidVJuTWp2QjhSejVrY1lLbWdXSjFmNzN3QmY1cGtONlQtNFQtbVltUUNMNVpGVmVXODFqdVYtT3Q0YlFWMUZUTFR1T2hmYlREZVU0aUc4X0ZlVjQzczhvQlA4a1JTSkg0STVSMi1KSUxLYllidU1xVTZUYTVJZWNVTVhZa2tVUHpVYk1IRzdIM3hCbzFIN0tQRmVxS29zei1uanVkeGw1SFZpSGpvV0hqLU5XQzBBd2hyZ2hocHI1?oc=5"
-},
-{
-"title": "Žalgiris Kaunas vs Freiburg prediction: team news, lineups, expert analysis December 17, 2026",
-"source": "RatingBet",
+"title": "Kauno Žalgiris vs Freiburg Prediction: The hosts concede nearly three goals per game",
+"source": "Telecom Asia Sport",
 "date": "2026-12-16",
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY0ljWVZLZEdnamhVR2x5TFVmdXVIUFN4M0VrOHZWdUYxVHpFUFk1UlhQX3kzWVJSMElPMDRDNUNIUVRRZkp1M0psLVVwODM3NzZud1VYZ0tMWGc2T0dySER3bzBHUzR0aTZxTlVtZXFLdkpkSFNlLUtOenZldzRXaXR5R3BINnViYnV3dVI0MS1ONlZPNXhKUTRFa1ZCTFNIc0gzWi1MdkJaZk1HZ3NjUk1nNzVvQk91dXFMSGYwUkM?oc=5"
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVFB5RndCOTVmV2c5Y1QtTjRBVldoMDhYYkxBWFowcW1kaWZvYURneUtfR1RLeDJ5cUVtSHNRMV8wQnVJOUx3UmlwdlMwa2JZLWYyNWxITnVLUzgyaTllalltLV9lZGwzZ3BteTl4cmp2VUJlMnBVcnJMRmJQaXF6OThhRWNWR0tQRC1RZzQtRDV2MkZyRVJ4QnROWGxNOEw0M181ZVJ6NFRtMmNXcXJscDRfRHhDSS1IVGtqREtSRG9YWE9uWkFXSUtzN0ZRUnJDaVgwOG1FZkE?oc=5"
 },
 {
-"title": "Crvena Zvezda vs Trabzonspor: Battle for European Supremacy — Predictions",
-"source": "GhanaSoccernet",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS3lQbG4wLTU4bEZLRmlWcENZeXQ3ak5UV3h4dTMzNXFDLXFEYnJGMEx0ek1nWXNoWm5ROE94UEEtWHhsVl9BdERIM1B3RE43SUxOU1ZfbWRZTFlJMjhlMHJIdEZ2bkozQ1hVa3E2bmZnMFFldWI0UnJDZUp4N0V0LXVrSERFNUFPeUMzZDJjRDB5RFhHWlZkTVN2Q2stQVpHVHdzYWI1Zw?oc=5"
+"title": "FK Kauno Zalgiris vs Freiburg prediction and betting tips 17 December 2026",
+"source": "Dailysports",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeGMzWWhWRTc2UFNBNXBpek9HalA4T2lmS0JvalhBMDdxTTJfV3lOaFRHem9lY1oyb1l5eC16Zml4cU1RQkxqWmpscHZ6WnN6RzZ4NlVTbnlTNV9nMzNBZW5nUDQtYktFYWJxc25aZDFyd0VPczFDTVhPSTE1WDlHcTBrWXhCME96d0dXSU5jYmthbW5qMkN4X3pGbnJHbHhFSGFwcHBYVXM1SmlWWlZVV3VMY2xxVVZwbkhJTzNKY243Vk9IdjR1c0FnLXVadm9Nbzd4OE0tdnBOaHBLdzB0bTdWRy1TRFlnbzRURkJ3?oc=5"
 },
 {
-"title": "Kauno Žalgiris gegen SC Freiburg live: Conference League bei RTL und auf RTL+",
-"source": "RTL.de",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTkV0c3lZSUJ2WWNpSE5VTlpqVThHYWhadThIOVN3ZHh3dmtiVWZEeWEzT09kSkZON21xMlVwem0tV0FUd1YxVG1PbWVwd0NSd2J4SnJHMXMyck5CUjUwNVktVEZibWJCVHRqQWNVN0w1dm9md3ZxazAzWmlBRTlTRDdxYU80OXF5VzFEanBYM2RxWkU0c292ZE1aMVJWRktPLWxtQVBIRzVBeUl3cmpBYjZVNW1VVE4zdExYTkRNM1Y3cm4zejRqY2FabVlSZHBFX0hIU0hR?oc=5"
+"title": "Kauno Zalgiris - Freiburg: betting tip (cf 1.67) and bets for the Conference League match on December 17, 2026",
+"source": "Liontips",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOR2dFbFI0QmdhdUswZk1vaW9DdFR3RXB4RDBSOGtUY191ZkMtazY2ZE84U2ZzdzVMTU9tel9mRXluVHRZVDg3YVdxYkJRQjlqNWZCM2w0UUt0am5PWFZzaE91bUlSeFB0ZmhZVllyTXlsQjNEdEEtc1gxUnFySkhqaVpjRmhzWm9ReGJXTlE1MFNVbHA4M29zNzdTdVpnT2h0TmprZWdnNkRFb0hnWERDWHU4U1h6N3FjcDBDaEMxaVpJRk9VOE9hMGFqVVhLWDRydk1EbHpoZl8?oc=5"
 },
 {
-"title": "SC Freiburg reif für die Champions League? Golz: \"Warum eigentlich nicht\"",
-"source": "SWR",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORWVPaFNkWUJ2MEJPNDZMemdOdEJkbE0zR0ZIQk9PamM0V3pGVU9ibTkzWmRHRU1CbFNRb1dhR01IOEZoNUFTM1ZYWjVyc1F3b3Fob05SZ3lRc3BBMmdGTmptcUozaDhzcW9zeWJqNEJyTUpNaS0zLTdhVWl3U202YmoyNjRQb0V5U3F6STZmdElWVUhPdWRSRHhXekVLM3Js?oc=5"
+"title": "Crvena zvezda vs Trabzonspor Prediction, Betting Tips, Lineups & Odds | 17 Dec 2026",
+"source": "Sportsgambler",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ1BJVTR5MDdDdHJRaExRWlBZdWJnYi1NbE5abl9VWHVRbWt1TUZFdkUtWHVoaW5lTzZRTXVSc1pnYVB3QXBqUWwtOENnWmlFOHN2OEdpVjBnUWZLaDJIU1ZEUld3amRIUmh4V3FQZFpNQ2xOMS12cnFucXkwOGxMTlZuY1FsWFZQUlp5TzZEMC1ZZGtUNEd1NWVsdnlXa054WTktOGYzeWN0Z28yVDBBMEZxVVBhTVU?oc=5"
 },
 {
-"title": "Fußball heute im TV: So sehen Sie Freiburg, Leverkusen & Co.",
-"source": "Sport Bild",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTm9ZLWJOdnJKU09Gamk4VGFNRm51R2hCNTNkTkxzcnk0bHFLMndxZFc5b2g2a1VoamxVUU1KNmk0cFlMMnpvVHBtRFVRb1paSGswaUJrV0hYYkFaMUxYNzU1SE9wZjNtMTNLNURvV2VmcVYxeWhSZ0JQQ1BEZkpNWmtCZVA4Y2tCeVI1cjFSaF9uV0dqXzZSdUwxRzI5TTdJcXdTeFBqVm40bmlOTlpUT1d4RDVfaE0?oc=5"
+"title": "Matanovic in England gehandelt: Verliert der SC Freiburg seinen \"Bestrafer\" ans große Geld?",
+"source": "n-tv.de",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR1JaVEQ5RDBSOXhMaURfZUx6cXRQQTNrdFdwbElON3g0eDRvbFBQQUpFc1pKeGdRMm5nbGtKOGY3RDljYlQtckYzbDM1WDQtc0VlVFk2LWpnMnl0Yk9YNkxMRzVYT2RlbGltcHNVeUhweDRLVGdraGVDak1PSW42TXRYS0FoMXd5RFNZZGNrZWxvN0RFTlZFZm9HVVA2eHpqMEJDVlJVd0dxc3d3?oc=5"
 },
 {
-"title": "Kauno Zalgiris gegen SC Freiburg live im TV und Stream: Hier sehen Sie die Conference League",
-"source": "Frankfurter Rundschau",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMFpzeHhuMFphc0xmSm9YLTRSYlpwWVZ6aWdjTHNXbk1mN2VlYktfM3hsX1lNNXlYbk1EdzA2WHJDUWl6ODJJNm1ROWlpR19MWVVZcTFWZnRfRS15alZFbDBPVGpFOU1icXhjS3EzM2t3dmNMSHZCZ1c2SlFiQlF3YUxBRndnT2kxQUFPV0ZiTXl5S2paQUJUVFJwcVJmNGlZYUgtZnZ3bGxZUnEwV0xIUXRYUU9iMnNpX3RCemtRVzNVRGNhY1ZGczFleXFDcXpxRWpoYw?oc=5"
+"title": "Fußball – SC Freiburg: Wie Julian Schuster Team und Spieler besser macht",
+"source": "nd-aktuell.de",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ09kNzhMMGZCbTBOcjZOb1NScDRPZFJkU2ZMQ081ODRnYU15NGpHQnlrTjN3VFZSYVVqeC1hQlJVaVM5WjBLQUMycDl1ai1ISE5nYmFFOFQ2bHNYUmpIdllWeUQzaUxieG5SbU1TSER1SHQ0M28zRS1uVkhqa1pZSmE4U2c3ZEFIakkySERzTGdYc291M3NSWnYyWkpLUjd0UkxQTmVoaXl6a29EVlV3MkllUjR3TUpH?oc=5"
 }
 ],
-"created": "2026-12-16T03:00:36Z"
+"created": "2026-12-16T18:09:03Z"
 }
 },
 "1357e9782cf16f6d9cc532bd9ce260bf": {
 "fingerprint": "",
-"created": "2026-12-16T03:00:36Z",
+"created": "2026-12-16T18:09:03Z",
 "kickoff": "2026-12-17T20:00:00Z",
 "analysis": {
-"resumo": "O Gent defronta o SK Brann numa partida com tendências ofensivas onde os belgas partem ligeiramente à frente nas probabilidades. Espera-se um duelo repartido e disputado a um ritmo interessante.",
+"resumo": "O Gent recebe o SK Brann na condição de favorito, refletido nas quotas de mercado para esta jornada da Liga Conferência. Os belgas pretendem impor a sua maior experiência a nível europeu frente a um conjunto norueguês combativo.",
 "casa": {
-"momento": "Dinâmica competitiva inserida na Pro League belga.",
-"estilo": "Equipa habituada a mandar no jogo através da posse e construção organizada.",
-"abordagem": "Pressionar alto e procurar impor o seu futebol técnico perante os noruegueses."
+"momento": "Alternância de resultados recentes, mas com exibições consistentes no seu reduto.",
+"estilo": "Jogo ofensivo apoiado, explorando a largura dos extremos e a chegada de médios à área.",
+"abordagem": "Entrar dominador, tentar marcar cedo e condicionar a saída de bola adversária."
 },
 "fora": {
-"momento": "Ajustado ao calendário das competições nórdicas e europeias.",
-"estilo": "Transições rápidas, rigor táctico e intensidade física típica das equipas da Noruega.",
-"abordagem": "Fechar linhas interiores e explorar o flanco em contra-ataque."
+"momento": "A fechar o calendário competitivo, procurando transcender-se fora de portas.",
+"estilo": "Equipa pragmática, forte nos duelos físicos e transições diretas.",
+"abordagem": "Bloquear os corredores laterais e explorar erros do Gent para contra-atacar com perigo."
 },
 "chaves": [
-"Eficiência na finalização",
-"Controlo do meio-campo pelo Gent",
-"Capacidade de transição do SK Brann"
+"Capacidade do Gent em penetrar a defesa norueguesa",
+"Resistência física do SK Brann nos duelos aéreos",
+"Gestão do ritmo de jogo por parte da equipa da casa"
 ],
 "noticias": [
 {
-"equipa": "jogo",
-"texto": "Movimentos de mercado em torno de jogadores como Emil Kornvig agitam o panorama indirecto de clubes nórdicos."
+"equipa": "casa",
+"texto": "Mikelis Menniks: Gent's Latvian teenager following in the footsteps of Jonathan David"
+},
+{
+"equipa": "fora",
+"texto": "SK Brann 2026 Results e planeamento competitivo em curso"
 }
 ],
 "apostas": {},
@@ -3342,16 +3349,16 @@
 "source": "gemini:gemini-flash-lite-latest",
 "links": [
 {
-"title": "KAA Gent - SK Brann prediction & picks 17.12.2026",
-"source": "www.transfermarkt.us",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSTllYWlwYzdaWUdBaDRMemVNMHlvbmpkMmZWQ3JzMmRzS0pNV0Z1LVNKZFpleWVPYk1IYUN2SlQzVVdHSnpkYk5WaTdCQWIzYkNFU0JtbFhwczB6blF0ODIxSUtIQTBCYUc1NVZVZWtJREtmREpPZVhWTnVCUmV2NTIwWmpoaElob1R4cjkxdE5Cdw?oc=5"
-},
-{
 "title": "KAA Gent - SK Brann prediction & tips 17.12.2026",
 "source": "Transfermarkt",
 "date": "2026-12-14",
 "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcU4xR3BXMVVJUmFOZ0haUVRvVnNwWkNxY0pXdjAxV01JQ1ZVQk51QlBRYUNkSWxneFFuMmtGRVVMWDJRcTZ3Mml6anZNSjhMMjRuS2I5blNaR2hoSTE5TWsybWw1VVhJTGFrRS1EdXZMNXlEcnc4SmVFaW55X1RUdW10UnlDQ0NJbTRZZEVEVQ?oc=5"
+},
+{
+"title": "KAA Gent - SK Brann prediction & picks 17.12.2026",
+"source": "www.transfermarkt.us",
+"date": "2026-12-15",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSTllYWlwYzdaWUdBaDRMemVNMHlvbmpkMmZWQ3JzMmRzS0pNV0Z1LVNKZFpleWVPYk1IYUN2SlQzVVdHSnpkYk5WaTdCQWIzYkNFU0JtbFhwczB6blF0ODIxSUtIQTBCYUc1NVZVZWtJREtmREpPZVhWTnVCUmV2NTIwWmpoaElob1R4cjkxdE5Cdw?oc=5"
 },
 {
 "title": "Emil Kornvig leaves Widzew Łódź for Champions League side Bodo/Glimt",
@@ -3372,10 +3379,10 @@
 "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMDVkUkNwQ1BjN2R0OXZsLW5nbmpPaExUTjNsa1FsNFJpVzgxM2N2REs0cTdjS2VFTkZvcDFHSWw3Y1dMWm5IdllsZDRQTy1hUE15OWF6T2ZwNWIwMGhkcVlQNmJRWXYzdENqNHJkcy10czVaVEdMcDUwQWN1bjMzc0E3WWJEeWtEVTk3RHlNWjR1MXJLRktzaHVmM00?oc=5"
 },
 {
-"title": "CSKA Sofia - FC Thun Berner Oberland prediction & picks 17.12.2026",
-"source": "www.transfermarkt.us",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0dMWmZuT21hbXl4WHNBc29aelRfQk14U2NMZ3ZwVS1zQTg4UTRZRnpNdEQtWFlTS2RiYW90dEZVRXdHdHd1clVZOXQtQnBLcC1CVk1FY0NfZDh2R0JUWmNlOFJKZmZTbGFUdFZFZDE0M1NpeWtjamxWT191VS1COVpuRFpKVndoUndZakJ6X0RDak15M0FCblYzaVRyVGxCaC1EZjNTaVU?oc=5"
+"title": "KAA Gent - SK Brann betting tip & best odds | 17.12.2026",
+"source": "Futbol24",
+"date": "2026-12-14",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZHM4TkRubm1RQWpWc2RjZ3NiY1JjaXp1dFZZOE5xQ29QZ2VYTDZuendrOWdGSHhGZlBqeDkySnpnOWRvZnktdkhxdURmQmN4d2VVNHlkU2wxMmhKNUJNblc3ekxmT3lVMEpjRS1NTk1jU29zeWktZlI1Q3ZnWmNqc0VibjJmZGVwVEhEaEdlNWY?oc=5"
 },
 {
 "title": "▶️ Watch KAA Gent vs SK Brann Live Stream | Predictions & Tips - 17 Dec",
@@ -3384,22 +3391,22 @@
 "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WYjVrVXhkcWVIZUhuUFRGRXRiMV93Q1Z6Ny1mbzVqZFE2Szk3VkVTSXFZd2RnWHBOVlIzbDVxN0JsN2xYT3lMVnVIUTJaVnNYaVBFVFIzR0tYa2RBcXY5SG42d0tzVGRjWXpHZzlqTTA2SXNNbUY3TQ?oc=5"
 },
 {
-"title": "KAA Gent vs. Sint-Truidense (13 Dec, 2026) Live Score - ESPN (UK)",
-"source": "ESPN",
-"date": "2026-12-13",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84a2c3ckdSN1EzNHJRRDYwdlFyNXJjVFh2cTFsZENhMW1NQmFaRkZqeFlSYXpmZ0VKdWVNN05LcWttbXhmQkpLQ01iZkN2dDZHWmRQRm13VlZTTVdENllaZ2pWZVZYanM?oc=5"
+"title": "Pick from Conference League Phase: Accumulator Tips for December 17th, 2026",
+"source": "Telecom Asia Sport",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSHo1SkVEeS1EQk13cy00bTlvWGoweWlJYjgxdDJZZm9wVXVHRWFKNFoxeXV2SnhnenNudWF3Yy0yUVdKVklVSGM5dnp0Vzl2ZWZVM1ozSVpuNDZkdW5JWG9xTEpVZFBtQV9GZzhLdUwwWTVlSDJHaXdMdl9OaVNpMFBGSmMxTWhOSjE3bHJjY3RnU09RaEJnM25oMUpsZw?oc=5"
 },
 {
-"title": "Gent vs Sint-Truiden: Belgian Pro League stats & head-to-head",
+"title": "Gent vs Brann: UEFA Conference League stats & head-to-head",
 "source": "BBC",
-"date": "2026-12-13",
-"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04TVpucDdvdmpESEw2RjZTbUo2bkJiWE9pbXpGNnJIZ3hNM3pRcmZLc2YzSlROT2dEcG9WUXBCaTZOZVB2a2hTWFc3THdXSmh1TnhqY2NWR0JrU2EyV2FoYm5rWQ?oc=5"
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGZmtYclJkNjE2c2txZXNjdlpfUnd5UHNua1VZSllBcTJVOURRQkNLZ1k5d2NBU0FGV2tlMzRwRzBsV3p4clVtRkIzWHBSQ2VEM2NGVUYzQWVvVkxtN05CWnJBQQ?oc=5"
 },
 {
-"title": "Westerlo – Gent: live · stream · lineups, pre-match breakdown & stats",
-"source": "懂球帝",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fbVdzQmlVQmFkamRVeUhvQmNLS002NUpLVTJjODNWS0ltc3pnejFMQ01IZVpWYkhSa3ZmenI3ZjhJZkptY25JSGxhN0FoT0ZNQVdRczFR?oc=5"
+"title": "KAA Gent Table - Standings, Points, League Position",
+"source": "Forza Football",
+"date": "2026-12-14",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HaHN1ajJEQjdYMkJEaU95bUh0bF9FdE9TSGhHNkpaTmQyOWQ0WmpmWlBYTHJ1VEthVlp2M1NhM0JXS3VMX3Fja00tMnJNZENhSzROU2JDTzRiblI0LU11dQ?oc=5"
 },
 {
 "title": "Gent returns to Barnsley after excellent loan spell with the Pilgrims",
@@ -3408,44 +3415,44 @@
 "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWTJ0Q1lrTmlJZDk4WEFRWUN5RmhvZ2kxX1Robk95aG4ycU5udHdDOFR2OWhVcnBkdjJWd0hEN2theHJYbzgzNVF1blBsTVlUVlN3Y2FFWnlFdEQ3Q0tyRHIzcEk2a0lvT3pRb0EwNEtPT0V1aGFXdG92R1VOQWN3Rnh0dDJKTjlkakJuTm85b3VSeXVtS2VFRmlrZDVHTTVHUlNKV0lWZXYtalVEaXNzXzBEQTJ2NC1RcWc4aFBBT2NrTFRZ?oc=5"
 },
 {
-"title": "Mikelis Menniks: Gent's Latvian teenager following in the footsteps of Jonathan David",
-"source": "Transfermarkt",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdHBLMGFtaTRoT2RkY21XQ2JRU2l5OXpfdHN1eHp0akNib3NnSmt0MERvSkE2cGJ1VEJQc2RsMWJ3dUhCN2k0V3hvSXhSajNQS0psTURqZVhkTmNNZjlCZUdQMmtiR2NXalFaT2h4a0N3eW5XR0huUWtHSS1hc0Q2S1NHWUpreldlTFR0WTFPWEFoa3FoZi1ELUxPRk1UWDFjMTB1VWtoZl9BS2hKSnMyamJDSk9mQi1EdHl2T2FsYVh6TnlTRG9VTVlR?oc=5"
+"title": "Westerlo – Gent: live · stream · lineups, pre-match breakdown & stats",
+"source": "懂球帝",
+"date": "2026-12-15",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fbVdzQmlVQmFkamRVeUhvQmNLS002NUpLVTJjODNWS0ltc3pnejFMQ01IZVpWYkhSa3ZmenI3ZjhJZkptY25JSGxhN0FoT0ZNQVdRczFR?oc=5"
 }
 ],
-"created": "2026-12-16T03:00:36Z"
+"created": "2026-12-16T18:09:03Z"
 }
 },
 "41479351149319309a91b42fafd352b6": {
 "fingerprint": "",
-"created": "2026-12-16T03:00:36Z",
+"created": "2026-12-16T18:09:03Z",
 "kickoff": "2026-12-17T20:00:00Z",
 "analysis": {
-"resumo": "O Pafos FC mede forças com o Hearts num encontro de cariz europeu decisivo e equilibrado. Os cipriotas chegam moralizados por uma goleada interna, enquanto os escoceses vêm de um triunfo confortável.",
+"resumo": "O Pafos FC mede forças com os escoceses do Hearts num duelo europeu muito equilibrado, com ligeira vantagem teórica para os cipriotas em casa. Ambas as equipas entram motivadas por vitórias folgadas nos respetivos campeonatos domésticos.",
 "casa": {
-"momento": "Altamente motivado após uma vitória expressiva por 7-1 frente ao Karmiotissa.",
-"estilo": "Ofensivo, explorando bem os corredores laterais e a profundidade.",
-"abordagem": "Pegar nas rédeas do encontro e aproveitar o embalo da última exibição caseira."
+"momento": "Altamente moralizado após uma goleada expressiva por 7-1 no campeonato cipriota.",
+"estilo": "Equipa criativa no ataque organizado e muito perigosa a jogar perante os seus adeptos.",
+"abordagem": "Tomar a iniciativa e pressionar alto para explorar eventuais fragilidades defensivas dos visitantes."
 },
 "fora": {
-"momento": "Positivo, tendo derrotado o Motherwell por 3-0 na Escócia.",
-"estilo": "Direto, competitivo e forte nos duelos físicos e aéreas.",
-"abordagem": "Entrar concentrado para neutralizar o ímpeto inicial do adversário e explorar bolas paradas."
+"momento": "Boa resposta recente após vencer o Motherwell por 3-0 na Escócia.",
+"estilo": "Bloco compacto, transições rápidas e forte agressividade nos duelos.",
+"abordagem": "Riga rigor defensivo inicial, apostando em saídas rápidas para surpreender o Pafos."
 },
 "chaves": [
-"Momento goleador recente do Pafos",
-"Solidez defensiva do Hearts",
-"Gestão do desgaste físico e lesões anunciadas"
+"Fator casa e o momento de alta confiança ofensiva do Pafos",
+"Solidez defensiva e disciplina tática do Hearts",
+"Aproveitamento de erros na primeira fase de construção"
 ],
 "noticias": [
 {
 "equipa": "casa",
-"texto": "Pafos aplicou uma goleada de 7-1 ao Karmiotissa antes deste embate europeu."
+"texto": "Pafos hit Karmiotissa for seven before Hearts Conference League decider"
 },
 {
 "equipa": "fora",
-"texto": "Hearts bateu o Motherwell por 3-0 e o treinador deu atualizações sobre o estado físico de quatro jogadores."
+"texto": "Spittal signs contract extension with Hearts FC"
 }
 ],
 "apostas": {},
@@ -3453,10 +3460,28 @@
 "source": "gemini:gemini-flash-lite-latest",
 "links": [
 {
+"title": "Pafos FC vs Hearts: TV channel, live stream & kick-off time",
+"source": "Hearts Standard",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUExrRDE2ZVpfUmdMOE5BcVl3S1VNSFJ4WDNaMHk0eDRIblVxUm5ROWV3Yjhjck5IMmlzY3FQVnYydGNud3pnRDg5OHFQZTdWUVUxcTJuR0VacHl3T0xDeHdOZ3VmcXRIeS1oTG9mV2FZQ1VhcjA0b2p2M29OSGtkZzRKbmhIMXFnZjJHUU1QYkJhTEZzYjZIOFZmSml3MlU?oc=5"
+},
+{
 "title": "Supporter Information Pafos (A): Travel arrangements in Limassol",
 "source": "Hearts FC",
 "date": "2026-12-15",
 "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHlINEZVUHFrM0FzZjNkdS1jX2I4VEV6MWs2N1FRRDdEdnFndFNrVS1pR3Ata3F4NENRZjEwRi1rRjRIRkcyT0xWTTVlN1cxUjg2Nk04bFFKZkVoR3FNUzQtS0pmV1JVX3hFWF9Bckx2ZTVwbUNSUzZKSzNkNHFDV1ZCVWY4TWw2Rzd4RWZqa2dFRDk2TnJWTEdwUGU2b0pG?oc=5"
+},
+{
+"title": "Preview: Pafos FC vs Hearts - prediction, team news, lineups",
+"source": "Sports Mole",
+"date": "2026-12-15",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcF9tQlVOWWZBNFlTQ05wdVdRWGRvR094SVdRcDhCS0xULWpqbzh6U2QxUFYzMDQxbEhVRGYxUFJiMl84anJURGJTS2NKQjJPbU9wWVhPb043RTFoQi1lYk5WNllzZW1oaW1PXzh1aU1jZ3VPYnlybkFQT282SEF1NnRrWUNweHJtRjBrMXg5NjJhbUMyTFBvX1JwcEhYS1BoblZjQWtONEJLaUlGNmxjRGI0UmhScmlVTWZUUy15bGkzM0Z4Nnptb1FTYTIxdw?oc=5"
+},
+{
+"title": "Pafos FC v Hearts: preview, betting tips and best odds",
+"source": "ToffeeWeb",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcFRyT0V1eWtUTWlUMFRXVG5qWnFTTXNDOV9FR0x0VWkySTNSYzJTLTFYNkVjbVFFV1lxNHVhOGVoemhVNnhxWTJ2SHhtWnRZMDF3RlFBWmZvbVdmZ0dUQWVlNEIxWnp1UjB1STR3NnZ0bktPUzFxOHdEMFptMkNTS2d5Ri1sZ3pSSXBMQ3c4d0hsYzZFeDgzQQ?oc=5"
 },
 {
 "title": "Hearts vs Pafos FC - Europa Conference League",
@@ -3466,15 +3491,9 @@
 },
 {
 "title": "PREVIEW | Pafos FC vs Hearts: team news, lineups, predictions (Europa Conference League 17/12)",
-"source": "Yahoo Sports",
+"source": "playmakerstats.com",
 "date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSVNVMHlRSExPYW1CZldjSzJPbk15Z05BMjRfdERwb1VVam5hSXUxbG0wVXBBOFlEcmFvb2NXVTlucDl0NUYtZlJpb3FPUXAtS2E1amszZHlmVnpXVi00YmJnS1hzZkEtT3dZS0JvTDhSTVBNc0lmVXFYZGlLZXJSTk1iMi1aRnZGZXc?oc=5"
-},
-{
-"title": "Pafos FC vs Hearts Predictions, Picks & Odds – 17/12/2026",
-"source": "ToffeeWeb",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOGxKd3dpZE9KTHlXZ191NmpPMmJ4bFZWd3F3V2FHeGNGbzdxTmsxTnhSLW1LeEFxVGdwS1I0R19YXzRkNDl5R2tnVUR1TENNUXlkdTZrcHlsRXRUdFo5THhlRUItRXRYRXhqY2RaUmlsVjNWMGhCSjhQUFB6Ul8xZnJESTdtU0o5Qk5B?oc=5"
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX3prNUk1LTVYaDdGNWVvNWtNdXEtNEJlYU9kcl9OT2wxeS02NTE4MDZKUWhqSkxoTFhpd2NteGZzYXM3MVpyTVNJZDA5TUNZODc5NmFnZU9nSUdoWHpvVk5pRlBRakFBekUyMnFTbE9MR091Z21LRXFOWEF4VWE4NzIySFJCb29LNmJ6X0daSDlxY0pabWZJdWYxaWxvYTNKYlFzOHN5eldHamtCd25MenNwMXBtTVhHWDhhMjZwNXVhZWtJOWlwd1UtSQ?oc=5"
 },
 {
 "title": "Pafos FC vs Hearts prediction: models lean Pafos FC, 1-1 most likely",
@@ -3483,80 +3502,68 @@
 "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BeXc5UlJ1aVRxWUFGbWxRaUxpcTd1M09PTjRnSzBpQjRQZjFQZ1FsWlVNTXZ3d1BGVm50c0xqZGFKVndWcmxJazJpMUlzWDg?oc=5"
 },
 {
+"title": "Pafos prepare for Hearts with seven-goal victory",
+"source": "Yahoo Sports",
+"date": "2026-12-14",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTDdFQ3llYTltbmgwR1FnWjVoaUdQM3FCal9aTFVzeGpNWkJTTU80S01UTldJME1jUzl5djNWSVg1c2dkQ0w2ZXo5TUZzVzF6LVdCcGFKbHRVaDlrZ1dhNXQ4VTBKOHZKZWhLbzVkRGpfX3NjVG5FaFBpQ0JNdEhXcGszamliV24xSndwdVplOXc?oc=5"
+},
+{
+"title": "Pafos FC vs FC Midtjylland - live score, predicted lineups and H2H stats",
+"source": "FotMob",
+"date": "2026-12-15",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92NGQ0MGliZWhIS1dFbDVDckpVOGVUMW1hbE5rbThWMnBTeHJodlNSSWhYS0M5bWFudk1wc2tablVUZDRwN2dwM0tsVU1UbHFYLS1LQ1FQc0UyMXhOVnVIanlRcE5pU0JxV1ZZallHdWxESGtidWZtTw?oc=5"
+},
+{
+"title": "Pafos FC vs Hearts Predictions, Picks & Odds – 17/12/2026",
+"source": "ToffeeWeb",
+"date": "2026-12-15",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOGxKd3dpZE9KTHlXZ191NmpPMmJ4bFZWd3F3V2FHeGNGbzdxTmsxTnhSLW1LeEFxVGdwS1I0R19YXzRkNDl5R2tnVUR1TENNUXlkdTZrcHlsRXRUdFo5THhlRUItRXRYRXhqY2RaUmlsVjNWMGhCSjhQUFB6Ul8xZnJESTdtU0o5Qk5B?oc=5"
+},
+{
 "title": "Pafos FC vs Hearts Asian Handicap & Odds Prediction: Pafos FC -0.25",
 "source": "懂球帝",
 "date": "2026-12-15",
 "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jMzFpTjJMMXJ6SFZEdG9VZzJoU1lJOFNGTG5hUTJDOXlnTkRxeXNPcU53ay1NUTM5LXdMUEUwaFNOZXRJVjhKQlhmc1JTcnM?oc=5"
 },
 {
-"title": "Pafos FC v Hearts Odds",
-"source": "FanDuel Sportsbook",
-"date": "2026-12-11",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN2lFUUZVck8xY1RzcHVVYmlBOV9pR0dPd05SM1l1cjRLU2l3LUctYV94cnRwNzJraGNtb1dqeEp4QmhBamlaUFY0Qmh1TEx5YzlGdGc3R1BDcXo1NVNmX3pmWWRxeVFlbjkwOTQ3dlRReVZIMF81LU56NjFDdGJqSS1menE0Zm5iRlJlQkJmemQ?oc=5"
-},
-{
-"title": "Hearts beat Motherwell 3-0 as Vrancken gives Pafos injury update on four players",
-"source": "懂球帝",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KSnNpcDdEOGxMZi1GLU5aeUxFM1VQYktvOGtuUS00eUo0V2ZNcEVlWnB2RExYeWhsZFR4RGlVM2hGaE0xdjJnMmhtNVU0SDg?oc=5"
-},
-{
 "title": "Pafos FC vs Karmiotissa Polemidion 7-1: Line-ups, Stats & Report | Cypriot 1. Division",
 "source": "懂球帝",
 "date": "2026-12-14",
 "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kR0VlREpWczVHenkyVDdJbFdrYTdjb3hDbFhOb2FJMmRUb1duVXByLXkzSXM4MDZFSXRZZEQxc0lCTTBaaW1zRWtWamprVmctZDk4?oc=5"
-},
-{
-"title": "Pafos hit Karmiotissa for seven before Hearts Conference League decider",
-"source": "懂球帝",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaOGtGak1xVkFoZWZqRFBzS2hDR1gyWi1lczdHRkJjc2xmLTRneUdYNlVmQ1RlZEtCZXFRR3hZUTJQRkFqSnhPZzRfVG42R0k?oc=5"
-},
-{
-"title": "Pafos FC vs Karmiotissa Polemidion Prediction Market Odds – Yes/No Contract Fair Value & Strategy | All Football",
-"source": "懂球帝",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8ySzRiaW9GRUZVdXFsNld4RUY4X0EzWU9OVEhPZVFXeEJLQmMtRjdZbzdyVEhwUnJXNmRoOVA4ZDVJclozRmRPZ0Q0OS1DdGNteW5OUzJtbUJnLUYta0VQcjJQQkhIQVF4ZkRYUg?oc=5"
-},
-{
-"title": "Preview: Pafos FC vs Hearts - prediction, team news, lineups",
-"source": "Sports Mole",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcF9tQlVOWWZBNFlTQ05wdVdRWGRvR094SVdRcDhCS0xULWpqbzh6U2QxUFYzMDQxbEhVRGYxUFJiMl84anJURGJTS2NKQjJPbU9wWVhPb043RTFoQi1lYk5WNllzZW1oaW1PXzh1aU1jZ3VPYnlybkFQT282SEF1NnRrWUNweHJtRjBrMXg5NjJhbUMyTFBvX1JwcEhYS1BoblZjQWtONEJLaUlGNmxjRGI0UmhScmlVTWZUUy15bGkzM0Z4Nnptb1FTYTIxdw?oc=5"
 }
 ],
-"created": "2026-12-16T03:00:36Z"
+"created": "2026-12-16T18:09:03Z"
 }
 },
 "1540d70c35405743fea662bf56aecd3b": {
 "fingerprint": "",
-"created": "2026-12-16T03:00:36Z",
+"created": "2026-12-16T18:09:03Z",
 "kickoff": "2026-12-17T20:00:00Z",
 "analysis": {
-"resumo": "O SC Braga recebe o KF Egnatia procurando fazer valer a sua superioridade teórica no Estádio Municipal de Braga. Os minhotos vêm de um jogo intenso contra o Benfica e querem superiorizar-se na Liga Conferência.",
+"resumo": "O SC Braga defronta o KF Egnatia num encontro em que assume um favoritismo esmagador. Apesar das baixas na equipa minhota, a diferença de qualidade e o fator casa colocam a pressão do triunfo inteiramente do lado arsenalista.",
 "casa": {
-"momento": "Apesar da derrota recente frente ao Benfica (2-3), a equipa tem demonstrado capacidade competitiva interna.",
-"estilo": "Intenso, dominador em termos de cantos e remates, com vocação ofensiva vincada.",
-"abordagem": "Assumir descaradamente as despesas do jogo e procurar resolver cedo para evitar sobressaltos."
+"momento": "A recuperar o fôlego após um jogo intenso e equilibrado frente ao Benfica (2-3), mantendo boas médias ofensivas em casa.",
+"estilo": "Equipa dominadora territorialmente, criativa no último terço e com forte produção de cantos (6.2 por jogo).",
+"abordagem": "Assumir total domínio da posse, circulação rápida e fechar a eliminatória sem surpresas."
 },
 "fora": {
-"momento": "Período focado em competições internas na Albânia e preparação para esta visita de grau de dificuldade máximo.",
-"estilo": "Bloco compacto e prudente, apostando tudo na organização defensiva.",
-"abordagem": "Aguardar o erro do adversário e tentar fechar todos os caminhos para a sua baliza."
+"momento": "Contexto competitivo inferior, mas com total liberdade anímica para tentar o apuramento histórico.",
+"estilo": "Defesa muito recuada, apostando num bloco baixo ultra-compacto.",
+"abordagem": "Maximizar a concentração defensiva, atrasar o golo adversário e tentar ferir em contra-ataques isolados."
 },
 "chaves": [
-"Diferença qualitativa e de ritmo competitivo",
-"Capacidade do Braga em concretizar o seu volume ofensivo",
-"Foco físico após curtos dias de descanso"
+"Capacidade de desbloquear cedo uma defesa super-defensiva",
+"Gestão de esforço e das cinco baixas confirmadas no plantel do Braga",
+"Aproveitamento das bolas paradas e remates de meia distância"
 ],
 "noticias": [
 {
 "equipa": "casa",
-"texto": "SC Braga vem de uma derrota tangencial (3-2) no reduto do Benfica."
+"texto": "Sp. Braga com cinco baixas para a receção ao KF Egnatia"
 },
 {
 "equipa": "casa",
-"texto": "Árbitro esloveno nomeado para apitar o encontro decisivo do Braga na Liga Conferência."
+"texto": "Franclim Carvalho: É importante ganhar e deixar uma boa imagem"
 }
 ],
 "apostas": {},
@@ -3564,10 +3571,28 @@
 "source": "gemini:gemini-flash-lite-latest",
 "links": [
 {
-"title": "Bilhetes | SC Braga vs KF Egnatia",
+"title": "Conferência de imprensa - SC Braga vs KF Egnatia",
 "source": "SC Braga",
-"date": "2026-12-13",
-"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82a21CS2s5bjJpeDlyUU9sQTJnLThPOUNFTDFLVm5YVy0xbF83a1lpYVJxaFozendsQ3h4QlRnUW1HLVduMlZXZVU3Y0daTXhndktWM25MZWRuNU9YbUt3cEhUMklRTGlVcGpQbVB3?oc=5"
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS1kwdkZVT3M3Nk0xWUdOdkVZbFBRdnFXY0V6NHFadkhacmhoR09WM2gxWUNOZF9nYUtOeDlrbGRFYV9mN0FtMmlJRVBMMlhjckpGZk5xdzJ0cXFEOTNUSE9qeXNMZHhWa2wyTkpLX3BicWl3UmRSZWNxdU9pRWZpMXVzUQ?oc=5"
+},
+{
+"title": "Franclim Carvalho: \"É importante ganhar e deixar uma boa imagem\"",
+"source": "SC Braga",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZkx3czVjQlRMOWx3aWxOb0dGT0RiM1FnNEpQQkpRYnVuZXcxdWNLMWFpZFM4THE0X2dCQlBXYnFJMmNPNFI3bDhnMGhnRDJ6V2haQ0FvQjFKOTZUQ0hFd3dOSDVENVZnQU1tajVMMWVJZ3BYQXRHOUlobWt2MmN2bHlmdTFnX2FDeWV0OF9qamhXb0NGOUtBU1FEZElpdGMtWFFVdnRveElCTVhhakptS09tM3hBUUcwQnN2eWNZSnpMVG1ROGxtVy1uZHQwd1NGYW5v?oc=5"
+},
+{
+"title": "Gorby e o Egnatia: \"Vamos com mentalidade ganhadora\"",
+"source": "Sport TV",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZkdQOFg1YmNWal9FN3dIUUNxUGM1TEZXTmZPU1g4N1BHekpoS3c5TkxmZGdZWlp3QWtiYTd2bklkLWhFeHVMRkkzVXZYRW9NYzY5ZVg0dVlIV0VRa2JkeWtUTHJNZ0p0X2FkSFhxU19Malo4ZnNWMUUzUk82MTF1ZEpEOXA5NHVHOHhjNDN6M0IxZw?oc=5"
+},
+{
+"title": "Sp. Braga com cinco baixas para a receção ao KF Egnatia",
+"source": "SAPO",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRm4wZFRNVW5LMHRYZXJtcndkcGhrVURFeFdTZURURjg2YTUxcWluSnd1eVJzQzdHYTdzMGtBS3p3V2FSS2Zha0pIaXFSdHNSbXZxQkd2ejA0UG44aHRIenZDenJiMVVFMF80dDlvWURiWXF2Nk1nX1lxQXFtNU9ES1IyVjQwZjZrSmlOWlBVNkliQ3NNNnJOZUt0cG5aVFBwV211VA?oc=5"
 },
 {
 "title": "Onde Ver o SC Braga vs KF Egnatia: TV e Streaming",
@@ -3576,40 +3601,28 @@
 "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaW4wR2hWS1BzT0ktRXJtWjBDeHFZTU1zNDRjSzc1NW5XZnFoZEkwZ1dEaFRBaWxGSTlEajJXUEFOZTJhazF0TDZ6NlJTamJkSzVQZVd3M29xbHNTV1ZTTkFaZEltRF9CWGdUbTgwNGhYY3lmVUVOeG4yaFRueHJjY0RrbEJzWFBfX3UtcWp3UFlDYWJvWWc?oc=5"
 },
 {
-"title": "Egnatia empata antes de visitar o SC Braga, que está atrás na Europa",
-"source": "Flashscore.pt",
+"title": "Bilhetes | SC Braga vs KF Egnatia",
+"source": "SC Braga",
 "date": "2026-12-13",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRkNHVmhnRDNHTXNBMy1NdHRNbjBmRHlGNTkzWGwxclA0T1VQQ0FlVWM4eFR4clh1T1hvekdidTgxdXlWWmowLWYwYlNieUp5cjd5Tjc2d2FWZTVBOXdwWC1VNkMwTXVsUTljU1NHR0UwWlJRcjhPNnFISFJnczBBa091N3Y0cE9zUTdENkRkVFU4aDU3VjJXQkJJYjdfY29sN2J1bE8zTlVGcFpiNWNJSjhocEVaZw?oc=5"
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82a21CS2s5bjJpeDlyUU9sQTJnLThPOUNFTDFLVm5YVy0xbF83a1lpYVJxaFozendsQ3h4QlRnUW1HLVduMlZXZVU3Y0daTXhndktWM25MZWRuNU9YbUt3cEhUMklRTGlVcGpQbVB3?oc=5"
 },
 {
-"title": "Onde Ver Køge F x SL Benfica F na TV e online",
-"source": "Record",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN0ZsWENpRnRZbmE3UFNoU1hmNUJjbkNPS2gwbkVmanJ6ZXBOdDc0TGdHVzFXc1lEUE1vRHF2TUFBd1N2RUZ4ZHY2TkpPd1RyU0poTk1LMG54OG1KN0ZBT0lvM2NGMjJpbUhweHNLVVQ4NnBOZmJYQWNmTzJlM3hKSFREeVdKRXY3Y3hOZjB5UDB3cVo4UGc?oc=5"
-},
-{
-"title": "SC Braga x Egnatia Rrogozhine Palpite Inteligência Artificial",
-"source": "Livetipsportal.com",
+"title": "Gorby 'foge' ao Haiti e a França: «O meu foco é o jogo»",
+"source": "SAPO",
 "date": "2026-12-16",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVUE3Rk1yTmhJdmxnRHFDRV9IRWt1VjJySkZLSmRDS2hXMktDalRvQlRGWXpiOTF3NWRaemlnRnRWRTR0TlY3ZTR3OXNNVTA0RlhVYUdmMEVXeGZESmU3c3RDWDNMU3VZUm1XVjBVWng3ajN4UXVnT2J0M0x0bGpOUzNPQzlQR3VhSTk2X1liSTdNdDhuUmliUEVSY1otdw?oc=5"
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGNjMHlTemNRb0c3SWlsWnlYeE1kNWNRVGctVFFjVnBrc09RVmZBV2l6QVliOEx0M1AydG82azVFSG5OU0xzN21hRm0zMURFd2JmMnhkUW1MQ1JyVUFaYktWZGQyVW5YTFFUNjRIMnh4ZHplM0J4NEZGdk5nUlJCVzB2U3FTaFYzd250cGV4QlBzZWloZ0c4UDhVVEpweTg?oc=5"
 },
 {
-"title": "Marítimo vs Lusitânia de Lourosa: Onde Assistir em Direto?",
-"source": "Record",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUFZUMnBQR2taS1lnNTRmYlZ1VWtkZGpGYUp4NkQ5MEVTc3ZZQjFEZFAyZVI4SGtPb1ViYmhQZmV1RXloTVNqNHlrWHBFNl9QS1Fvc1BoMTA2djlVZERwZXJGVGt5OVlZN3lvQmFTTjVPbmpiaVBiWnZJTU5wbnhnOFhteHctQkpvYnA3V28yZFlmMWtDT0RQeXNmeDJzQ1RDT1F6MWRsUQ?oc=5"
+"title": "Braga x KF Egnatia: a que horas e onde ver",
+"source": "diadejogo.pt",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWTZsMXp4MFZTcUZBaHdBNXZXXzBhYndNV0tQakdBY1cya1VqTG5WcUpLWmNVSEJYMFM5cG5obG9rZnlibnBrTHRhTmZTQnY3WjR6dHVTNHF4QVFzUFNaNTdoU0JNZDNabHJIaE1SNFdiekh5VTBLVVE2NnRfN1VLcmstd19jNHpJ?oc=5"
 },
 {
-"title": "Onde ver o União de Leiria vs FC Porto em direto na TV e online",
-"source": "Record",
+"title": "SC Braga inaugura a sua primeira academia na África do Sul",
+"source": "SC Braga",
 "date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLW1mcUJHaDlZb0xCeWtlcFFtVndfRkpFVTdkQmFsaEJHcjJjUDZkQVlKWW5lU0tZS2NTZTVRdXNRd0ZXSnUzMFBUb2VhaGhiZUJyN283OU5iaURBZmJ1eEc2YlRCbmJ4THlmWnBhZmp2eVBmTEpYSDE2TU90bVRxalRCZ2J6eHluY0hsMzcxMG1mVDd6LWMtVkZXQ1c?oc=5"
-},
-{
-"title": "Onde ver o Sporting CP vs Atlético CP em direto na TV e online",
-"source": "Record",
-"date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYVVpakdIQVVDVHNpb1hRRFlmcUxPd3VnLVZidlpiY0FDRzZsVHNKV09MWlVyNFFDUFkwNGVQVEpYVnNKQm5TaFVBYWkzaFFmUzFlNE5ldTR1V1oyNzBNLW1ZcnU4WGFsOVcxZXozZHpDUHlUR1VvbnFyTnhJNHhuMDEwNldzcm00MjBPY3VsVUk0UEdLY0RHQmJjYw?oc=5"
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcHItZFFKVXItcnRydUVfRVRMS3hvNk0zejVZTDRmd0FtNm9IWTUzbThxZEE0QWVCeGxzcENqd2owVE1oV2dfN1pSS1otQlFNUExmZnIxNkpsWmgtMGJaOUc4OS03dG0zRG9GQmFWYlZSaDZlQ3VOaXp1cE9PUmVEWGZkZk5lSk9kYUE?oc=5"
 },
 {
 "title": "Tão perto dos ídolos",
@@ -3618,140 +3631,245 @@
 "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbm9TdUdJTl90dVhqZ0JabEJTb2MzaXRDaFZVOHlXV3FhVGxlZEtudkttZ3JZZ0FYc2NmcEs2dGFRTDMzelFVb19TSFA5Qk9zWEZPU0o2a0dYRnlNOXZOMGtXY3lfa0pTTkRlM3h4RE8wSGRPUmhaZi1YdjN3cFI4bkV0bllQODFLejJVcEdFTy1lNmFGak1Xcms1eE9QQ0VYSTNtNUhOUFNiUDdXU3VoNmFON25WUE5qX3JXdDh4Q2hHZ3lPaDNJd0ZfZGF3bkd0aTd2cXhoTkp3c3FURFdRVDRRbE8zaWQtXzNrckZvMTRhampfWkY1SzJn?oc=5"
 },
 {
-"title": "#DurasDeRoer | As Gverreiras no SC Braga Fight Center 🥊",
-"source": "SC Braga",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNckEtU29CdWlqazRvMWVHbGktUmU1Vi0tOG12MWZMUFZqMXl4MGZJWlBTazI1ai1NcW5iLUxxVjlKaTNMX2xRNmVHYkRQdEZBZjh2c1NaUFhQNFdYYmFZTnVxcGlDQTBZWE9zelhIbzRIUEx0aHhOZndEQlZTUHZEZDhvYWVQMjU2MExv?oc=5"
-},
-{
 "title": "Benfica x SC Braga: onzes oficiais",
 "source": "DAZN",
 "date": "2026-12-14",
 "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNN1FkdWVPVk03YzdIQ2ZxOVpSOFljUXFiLWlyUTZWRFJib0g5YlZ5LUtjTGMzT3dFOTEwblBMdFNYV2t4WVJ0ekk4cHp3RGdLS1R2RWNCOEV6aXRPS3NOTnZVUFp4LVE4MUpCVDZJQ0loWG5WQ0xuVlExQlpyeWw5QTh4OWJ3S0VGZkVxclRqeWp6cnNWQ0hsQjBSWW16dkgxanZwMHNHdEIyNzVFWlAyeGR1VnZWMVprM1NOa2xzUkVTdWVpcmJEbXlzSHJRUVJJV1ZWYXdLa3NoYm5mQ3ZOLUY0OXJ2NmVjN1p2WGc0a1RkVEk?oc=5"
 },
 {
-"title": "Benfica-SC Braga, 3-2: Diablito mostrou ao Braga o inferno e Prestianni fechou-o lá dentro (notas)",
-"source": "A Bola",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQX0JYcUdhbGNHamxxcTJOMHhnTnowTWV6YVItUGVOQ1cyQUdzOTBDQll5TnZoWWRtQWFoazF0U2JqMnBQR2VHcDlldWxOT3VPSnFtc25vUVZvenBTUjhKNG01YlhKUXFjWmFNMTdaUXFKZG9WS2hHTjd3Y2pnb2RuaTRjX0N3R0Y5Wm5LRUVsRGlObHVBQlFmSWVUY1p1bnFRN0wxZmt5UHVOSElDbGh6MjBIVTYzRjlCVU1oY0xJM3ZDTUVjcHU3SUxyaEJCS2JkSHpEbHllSS1TWkJF?oc=5"
+"title": "Estatísticas equipa SC Braga 2026-2027",
+"source": "Liga Portugal",
+"date": "2026-12-14",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWDhQMWtVQS0wcEtLWHRSZ0ZHYkJIMzRaOVBLdmZ3MkZLR01mbW1POVo3XzVhX3JETzVPall6LUctZmd2X1pxRDRSY2RfeHBMMTBhM3pfbmhQWEZkNTZySjk0MUpiUTlfelhQNkUybC1Ic3hFclVaeUthTUFySzRodlJXX2JVWXc?oc=5"
 }
 ],
-"created": "2026-12-16T03:00:36Z"
+"created": "2026-12-16T18:09:03Z"
 }
 },
 "5d6ee5c808bd63367280e97a4d7c4c5a": {
-"fingerprint": "",
-"created": "2026-12-16T03:00:36Z",
+"fingerprint": "da39a3ee5e6b",
+"created": "2026-12-16T18:09:03Z",
 "kickoff": "2026-12-17T20:00:00Z",
 "analysis": {
-"resumo": "O Red Star Belgrade recebe o Trabzonspor para a Liga Conferência num duelo equilibrado pelas quotas, ligeiramente inclinado para os sérvios. O Trabzonspor chega com moral abalada após a derrota caseira com o Fenerbahçe que afetou as suas contas na liga turca. Espera-se uma partida intensa, com os visitados a tentarem tirar partido do fator casa e das baixas sensíveis do adversário.",
+"resumo": "Jogo equilibrado segundo o mercado: 40% para o Red Star Belgrade, 34% para o Trabzonspor e 26% de empate.",
 "casa": {
-"momento": "Equipa habituada a mandar nos jogos internos, focada agora em fazer valer o fator casa nas competições europeias.",
-"estilo": "Estilo agressivo e direto, procurando impor ritmo elevado perante o seu público.",
-"abordagem": "Deve entrar a pressionar alto para condicionar a construção turca e explorar as debilidades defensivas recentes do adversário."
+"momento": "Sem dados desta equipa no nosso histórico (liga fora da nossa base).",
+"estilo": "",
+"abordagem": "Jogo equilibrado (40% contra 34%): deve entrar com cautela, sem se expor, e procurar o erro do adversário."
 },
 "fora": {
-"momento": "Recém-derrotado pelo Fenerbahçe num desaire que custou terreno na luta pelo título turco.",
-"estilo": "Bloco competitivo que aposta em transições rápidas, embora condicionado por ausências de peso.",
-"abordagem": "Vai tentar gerir o meio-campo com cautela inicial e explorar o contra-ataque, mesmo sem a principal referência ofensiva."
+"momento": "Sem dados desta equipa no nosso histórico (liga fora da nossa base).",
+"estilo": "",
+"abordagem": "Jogo equilibrado (34% contra 40%): deve entrar com cautela, sem se expor, e procurar o erro do adversário."
+},
+"chaves": [],
+"noticias": [],
+"apostas": {},
+"confianca": 1,
+"source": "automatico",
+"created": "2026-12-16T18:09:03Z"
+}
+},
+"609b2e14389497dc5d19d823b8afba64": {
+"fingerprint": "4999150a0efd",
+"created": "2026-12-16T18:09:03Z",
+"kickoff": "2026-12-19T19:45:00Z",
+"analysis": {
+"resumo": "A Roma tenta travar a recente quebra de rendimento após duas derrotas consecutivas, recebendo uma Juventus também em crise após cair em casa frente ao Monza. O histórico recente entre ambos é dominado pelo equilíbrio e empates, o que sustenta o valor da dupla possibilidade para os visitantes face às ausências no lado romano.",
+"casa": {
+"momento": "Vem de duas derrotas consecutivas fora de portas (1-2 com a Lazio e 0-1 em Bolonha), embora mantenha um registo quase perfeito no Olímpico (sete vitórias e um empate na Serie A).",
+"estilo": "Pratica um futebol ofensivo e de grande volume de remates (18,7 por jogo), mas a agressividade posicional deixa por vezes espaço nas costas da defesa.",
+"abordagem": "Procurará reagir de imediato à derrota no dérbi assumindo as rédeas do encontro em casa, embora desfalcada do seu treinador e limitada nas faixas laterais."
+},
+"fora": {
+"momento": "Irregular e sob forte pressão no 7.º lugar, tendo averbado uma derrota embaraçosa em casa frente ao Monza (1-2) na última jornada e somado apenas duas vitórias fora em oito partidas.",
+"estilo": "Privilegia um jogo mais posicional e calculista, com baixa concessão de cartões (0,9 por jogo), mas demonstrando fragilidades defensivas em transição fora de Turim.",
+"abordagem": "Entrará num bloco médio e compacto a tentar explorar os flancos desprotegidos da Roma, procurando estancar a contestação interna."
 },
 "chaves": [
-"A ausência confirmada ou dúvida de Mohamed Salah no ataque do Trabzonspor.",
-"O impacto anímico da derrota recente do Trabzonspor frente ao Fenerbahçe.",
-"A solidez do Red Star a jogar no seu reduto europeu."
+"Suspensão de Gian Piero Gasperini no banco da Roma por dois jogos",
+"Emergência defensiva nas alas da Roma devido à lesão de Molina",
+"Regresso de Kolo Muani ao ataque da Juventus",
+"Histórico de equilíbrio extremo no confronto direto com quatro empates nos últimos cinco duelos"
 ],
 "noticias": [
 {
-"equipa": "fora",
-"texto": "Mohamed Salah é dúvida e apontado como ausência provável para a deslocação a Belgrado."
+"equipa": "casa",
+"texto": "Gian Piero Gasperini foi suspenso por dois jogos após o dérbi e falha o embate contra a Juventus."
+},
+{
+"equipa": "casa",
+"texto": "Nahuel Molina lesionou-se, gerando um cenário de emergência nas faixas laterais da Roma."
 },
 {
 "equipa": "fora",
-"texto": "O Fenerbahce derrotou o Trabzonspor e causou mossa nas aspirações de título na Super Lig."
-},
-{
-"equipa": "fora",
-"texto": "O defesa Chibuike Nwaiwu está na órbita de vários clubes da Premier League inglesa."
+"texto": "Kolo Muani está recuperado e disponível para o encontro no Olímpico."
 }
 ],
-"apostas": {},
+"apostas": {
+"dc|X2": {
+"veredito": "confirma",
+"razao": "A Roma chega abalada por duas derrotas seguidas, sem o treinador no banco e com graves desfalques nas alas, aliando-se a um histórico onde quatro dos últimos cinco duelos diretos terminaram empatados."
+}
+},
 "confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
+"source": "gemini:gemini-flash-latest",
 "links": [
 {
-"title": "Mohamed Salah a doubt for Trabzonspor's Conference League trip to Red Star Belgrade",
-"source": "懂球帝",
+"title": "Le parole di Scala e Teixeira Falcetta dopo Juventus-Roma 0-1",
+"source": "AS Roma",
 "date": "2026-12-12",
-"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmRnBXY3JpVTlnUGp3RGRZYlJSU2N3SDZQV0NxT1B1c0o1Ml9iSjF1WEwxTk9nMW8wNkpOMjY5UGhacVJMa3MteTJmVXlNVFE?oc=5"
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdG82c21WMHU1TmxoVE9Ha256WDVGZzROT3I0amw4LXVPSVlNejVSTkNXQjM1YThpajYtMzF2YnBiWmY4TEJzaE5tWWJQbHZDcFZNWnVKbl94bkx2SFRoTWRENnhUeGN4Vl9zSFluak5tOHRmaWlDR3Nqb0FZdnFPV3g0Z2RpalBSZGlvRTB4VHNDY1d4WUtPVXFDV3lIUWc1MWZz?oc=5"
 },
 {
-"title": "Roter Stern Belgrad - Trabzonspor prediction & tips 17.12.2026",
-"source": "Transfermarkt",
+"title": "Colombo arbitra Roma-Juventus, il big match di sabato 19 dicembre",
+"source": "Tu Futbolero",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZW40RHZSZS10ZzZKVG80ZnFmZFNKVkl4Vi11RW1YM3N6cXJKcDd2cXBrc0ZlbkprVzJCaEczWXotVVhEdDBhLUgzQmZMSlg4Mnh2VDlMZGstNzAzMW9rRWlpS1RfZkZBakV2X2JDNlItclY4dndRbXdZM0ZzMkhDRTRpVlFiY0xFSWRSMDdPSDI4bFljRlNWOGRhRTFMUU5WYndr?oc=5"
+},
+{
+"title": "Roma, due giornate di squalifica a Gasperini dopo il derby: salterà Juventus e Frosinone",
+"source": "Il Messaggero",
+"date": "2026-12-15",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRTJQSjR4QUU5SW1sZ2pSUkJvRHN4U0pZTlRXTkdoazg5UVJaakpFaXFFTjQxTlNvQy1oRDhsNnhSd1BDd1BEdGVrX3dmcnByWE9DOXJVSEJZM0lZcXM1cDFXYno1alZMLVYyYmpOR0RMS2NwZ2FPNDBrdm82TXYxV1I0OWtVSGVLQWV1eGQwWWtNdzBWNlBETWNZQ3dNYW9NME1sMUduUUtOc2haWkJHMmpmeGVPb200TWfSAbQBQVVfeXFMTlZpZXIyWG9LeS1VQ0xlV1BNdXFnTW5YYXVob2N5S0R0V3hPdUUxWG16UlJXVWxYZEkwTXpjdnlkOHRKY19UNVlPdU5MRG03eUtIdWFJbEZ2YXpPVVludXhVYnZDVnk1Q2xiNXk2LXdBN2JoN2t3R2steWhqUUFLdHo1NWhqTVMwdkNWbVVsUjdhOV9hVTdVX21fRXVfN21Td19DdExXbnlBaWZ4bF9PeVRVMmFS?oc=5"
+},
+{
+"title": "Come acquistare i biglietti della Roma 2026/27: prossime partite, prezzi in Serie A, informazioni sullo Stadio Olimpico e altro",
+"source": "Goal.com",
+"date": "2026-12-13",
+"link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOblJqMjZoc04yX3Y3N1lTVWxNUkZFN0JZZkVGdkR1NlpPVmF1bGNrWkJYRTBwVE8zS2sxbUxUU19KZUxpbXRUUlJwOF9CcHp5WXlMRzJqamdDZzktMVpnX2FEczhVRkhyUU9MYlF3VndyQTlkd3hpYlo1c0pBRUZNQ2cxSFVoYmhzeVNjZFVpemV5RVo2Q1hySEJkZVViWEUyd3VvWkxkZ0E2Ujl2VURnVGEzTndMTU5MQnlQUkZPU3Vab25zSDR1TEtlSG1KeEVRY2p0MW90azlib2tISEcyUUJrLW5NdGpSUy1CTmFidC1yb0hJNDVWbS1DS0lhcmhMQm9tNkZodHJtZjJkRTlYRE1qa1A3OUxaNFBmclVHOTE?oc=5"
+},
+{
+"title": "Juventus, Kolo Muani torna: sabato all'Olimpico contro la Roma",
+"source": "Tu Futbolero",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVkt0NjhDN21KaDNIaXBaS0VQM0JLZ3VuRS1SQVlub1pES3U4TVBjTXdNWUI2bV9yX0FaVkhoYmg4ZGprVkxQSnIzV3dvWTBJa0ZHQm9UMWJmRk9jVkVqdFlaRVQ0SXdiQmgxQlZHRHM3Mmp6RVNNTndBUVZiWmUyQzkyWkhMVnZWd0pvZmcwd3k3eE5lZkszUDhPZ2FXMlVPeDhEQ2VxbFhKUQ?oc=5"
+},
+{
+"title": "Roma-Juventus, Koopmeiners:”Non sto pensando alla Roma adesso perché…” - InfoRoma24",
+"source": "Howl.Link",
+"date": "2026-12-15",
+"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5DQkFrS0xtYzBkeWpkTkNGb19yMzVIRmNVcTI4Z0taSzB2LVlXdXYyZGkyWjQ0U24ydlo4?oc=5"
+},
+{
+"title": "Devyne Rensch è vicino al rientro per Roma-Juventus",
+"source": "Tu Futbolero",
 "date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcnRQaWZZN2xpTW5PY0V5WUw4Mk9CZ2Mzb0FuYUZjOHJNeVRxYnU4TFIySFdKbzlNOVI1U1VYREluSG8zNmxPSjV2bzgzNXhoWktpWGM2ZUtpSThGZV9Id0haM1lzRWxINHBYRnE0eDYyZmFmRFh1dm95akx5aVNZcFAxdmxxNWVzZk1Nc1RBa2hueHJKTEppUFJxSmpsdDA?oc=5"
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVi1lZkdWX2s5MGdMeHhfYmk3VUs2dmFWZGRGUkdQZS1QX1VVbEhVcmNqTzZGbktEckFRMTFTOTZfVFc1c3RoZG9qamQ1QlJ6Tl9ESzBNLVRkM29sZ1Y1ZThPTkV6bDVZei14X0RzX0xrSktCdUc2ME8waVNKc0hCNHNPSEdaVnFSZ1h3SHhmNERiTFpCZk5Ib2M5VFNhQQ?oc=5"
 },
 {
-"title": "Roter Stern Belgrad - Trabzonspor prediction & picks 17.12.2026",
-"source": "www.transfermarkt.us",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU0ZRb2N4blBKWTJTaTc2dVZiRFR3cDdCQTcyQjIxa0lqRXFWQkVHTXZkcnRkSGMwaUNraThXRVVBcjV3RVJUT2pPYjBhYXkzbkI5amI3b2U5Q2l4SUFLVC1ZeC1tcFE0cmVEN3UzQ0ttdHFwbEtMRkxIU21pN1JlcHBHSUIxWWRhUFZmbHo5Q0kzbVpDYnhlRE1aVllNajBQNVE?oc=5"
-},
-{
-"title": "Mohamed Salah to Miss Trabzonspor Clash Against Red Star",
-"source": "KarloBag.eu",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMlF3NVFWWHJvYlJHTWttemQ3UFVmcGNyVXpyVHE0OU5ZUHdJYi1XX1hBMzJCNDBRVnZhU2xOZmQzY0lLUzF2Mnd3bU9ZZ3RvZ2Z6QjR1ZDladXN5YW4tTGxjQVpBNkRJc2JGUFVFZEhBcE5DTUNXRkIxMFVLNWR0UnFpV0Z5UW5TRGk2NHRnYWFobzVpQ0EwUFR2N3BTbGc4emNLQnljSFJ0RXRJQVFCM1VSUkY4MW8?oc=5"
-},
-{
-"title": "Red Star Belgrade vs Trabzonspor Prediction, Betting Tips, Odds & Lineups (17 Dec 2026)",
-"source": "FootballPredictions.com",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMS1OUVdDTFFIZ1lmeElPMGRESU9CVGVaUjVJWnFjTVBfTTNIYThXV2k2QVk0akZENWV2RE5NbVNQcjR1dzhCbTUyQ2dyaktRSVFPUlBXMGZYTklDVDBmRTdnY0lvRTVOM3huNGpMM2NjMFNGWkRWbDhoMWt6Zy1FZmtjNldDWkxoUnh1ajRXdFU0ajdNZHE1R0xleUpEbkxBU2F1YXNuTHVVQnJ3ZHktSzVMdnNXbjVlRkdLbC1CX19tZUttNmplV0hwbWh1RjZXVURHTDlWWDNySzZP?oc=5"
-},
-{
-"title": "Mohamed Salah faces tests in England ahead of Red Star clash",
-"source": "KarloBag.eu",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR1NKSmFKdDRUUzR4a0ttU0djLTdmOTM0bE9vY09ndWdZSng0RFRPRVRZNEhKQllEUkpxQ0tyc1draWVxaGlJbXZoN2o3dEM1blZSRlNEakhMLVA5LWV5dXhHZGo2U01zYVduUzJnY0VkNldnOTdRekwyOFhmcjJqd05EVFZ4MlFuUWFPRVNVUll2NER5bUdabzBRdS0wUXI4OHM2SVJ3MHNKZEFzZ3lnN1ByX2hkVWIt?oc=5"
-},
-{
-"title": "Preview: Red Star Belgrade vs Trabzonspor - prediction, team news, lineups",
-"source": "Sports Mole",
-"date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNU5MSGdkVzQ5TWJVRi1lTThsbno2LWIwbUNoT0Z1bFhJdDRCWlljWWhJUVVlREdPYnlSTl9ZY2lxcU9Zc1ZIN1FsMG9sN3RSTHhxZm5wWmRvZmdJZVF3Q1p6T1RQM1hhNnNPVkZ5b0tJYkZpekFZa0ZLeHVwQjhwQmljYzYxVWVtS2w1YnFHTWg5OFZ0ODV5clNfdVhYNF83RTRhQ3BVdkRiX20zTFR6emszekRzVGtLaElycjVYXzZxMl9oakVnNF94ZzNlaWVMMTg4QUduWUhoVDFSV1JrYlJSYjFKY05k?oc=5"
-},
-{
-"title": "Chelsea lead Premier League interest in Borac Banja Luka striker Matej Deket",
-"source": "懂球帝",
+"title": "Verso Roma-Juventus, Mckennie:”La prossima partita è troppo pesante, è importante finire l’anno con tre punti”",
+"source": "Howl.Link",
 "date": "2026-12-14",
-"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIWWdTYUlJZDRTYUFJUjB0cmpqQTJRYnhBNFQ0eUZnUEJmRjE3U1hYcUpXV0FCN3VJYjFtd292b192SVpkaXM4enY4bTRxTms?oc=5"
+"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9kLTRISGNzbnBBZFhNa3ZIRmVfUEFMYjNRbnNCdllHQVk5N3ZYU2lvRzhiV0piZDB0VEdR?oc=5"
 },
 {
-"title": "No rivalry in grief: Red Star, Partizan and Serbian football legends mourn victims of factory explosion",
-"source": "Nogomania",
-"date": "2026-12-13",
-"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOUxSdk1pcEhPR0tVRmFNTVBRSGJIai03VmJlU0lSeFF5ZlNTY0ZKdlFLQVNsck1MczVOejVBSGw5Z3pFQWF1NkE0ZTdlUWtaS0hxQnlvaURBUlJjdE9CZkN0OFhUOWlyTXNYX3k3ZmNGOWVZZ3R5cGI4RzFObTNqdEtkcEJGb0FCMk4wYzVvVEFFTGgtbXVrdi0yc1FiYTlUeElDdUFqMndzbVgydXctdFA0b0Z5cUpmMUtrYTNVUERWa2R2czhWbGhVMA?oc=5"
+"title": "Roma-Real Madrid: le info per chi sarà al Tre Fontane",
+"source": "AS Roma",
+"date": "2026-12-16",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcXlwSzVsdmVBSFBDQnUwSW5iQnVaZXpBZVQxajJZZ1NMR3JWcjdhUXdUN2ozb0JfNnhzSndUTC1SYTlhNFhQbkU1enVmdmp3ZUJhb2h0dzVnRE41M01uYkxMblBRSDNsY0F4aVFXcC1GZmxIa3B6MTRtdlNTV0Nxakk4UUZCbEU1QlM1ckcyd3IxX2dlemtz?oc=5"
 },
 {
-"title": "Exclusive Interview · Nick Giannotti",
-"source": "Larne Football Club",
-"date": "2026-12-13",
-"link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ES1Y5QklGNGdYdG9INFVuejJfbVU5TFZYM2VjdjIzYjBIMUhOSEJlZU1ZQkRmMlJaM0VITkxYczNtSXd0d1F4V0FR?oc=5"
-},
-{
-"title": "Milan Gajić offers financial aid to families in Barič",
-"source": "KarloBag.eu",
-"date": "2026-12-13",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPajJiZ3pmd3VqZlVyU0hFNHZXREc2QjRiWnFjWlJVaVVsUlkwYjUyWDlSNlAwdkNqOHNYM3JKbDUxMEpYWDFOR0lFTkRYYVlCZG4tSmVsYmppYWJWTHB6QTN1N2kyR2JPWnpFNGFFdVhyb0ZtX0t6RmFBUHZSSmNDd2hUSThDbmJHOE01MXFXR0FrWk91VmNHLWZfMUVQZUlpT3hHU0hjVE1KS0dzWndzeFhSN0pmOXQx?oc=5"
-},
-{
-"title": "Trabzonspor - Çorum FK Related Matches: Live Football Updates",
-"source": "TNT Sports",
+"title": "As Roma, si ferma anche Molina. Sulla fasce è emergenza totale",
+"source": "RomaToday",
 "date": "2026-12-15",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPckhSYUdfVkhEY2o4N2pHSENHQ0FUd05wSnBYRkRvaDI4cHRZay1jWnpZblpRellpdzJlR3ZaYlBxcmNUZ0VxME1FQVpaS3l5WG4wNFFRczc5cTB5bUZ5R3Z6OFVHWE5vRnVkbGd5X1pGQnZ4UlBkTkc5OF9yb3pHNGtyOFFWc2hvWEZEZExJZHBpeWwwQzdLWXVzNHpreHFOWjc3cDdQMHFWT2s0V00yOGljWXVMcGto?oc=5"
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOUtVeDNwZThSWmtmbW1QRmZDazZoeWl3UkNiVFJROVpXa1NyZG9rQmpIa0ozck9xRG1ya1hoRWEzQ1VVcTdLVk9JTnF5eU44eDZHTGR4M3NBQzc5SFdLb2U5ZEZYcVN2eTlCbDVNX0x5UnBmWExDb2YyNUMwWGp4M04yNmFUZw?oc=5"
+},
+{
+"title": "Pagelle Lazio-Roma: Rovella è l’uomo derby, Ndicka da prof a scolaretto. Tutti i voti della grande sfida",
+"source": "Corriere dello Sport",
+"date": "2026-12-13",
+"link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPR05EVHQ5LWJIQ1N6UEREb3R6V1ZCTHBCbjUzOGQzTDV6SXlVWlRTa1J3N25KTm5uWkxyQmxxQmE1clBkV3NraVktTW1kQTRkQjNhZ2xRTVZ6Ul9uclNlSTJLN0FaazBKYUlnb2Y4NVNrYTBPelRnZzRfZGhqZktZbkFGaHdtd2FQbnp1NTZEYlB3eEsyZUYtLWJZMFVKd29RbTRnMkx1ZnVfOWpZYlpDUjFqVDdfR1p0WXM3Y2pKc0pwd0daNzBmb2RIb0Rqa09Dcm9Bc0RSRWgzcUZXX3oyY1NjQlZ5ZWV3bVZ0b2JPbkl1NmlTTGJiUDlOeWdTNjJzRS1R0gGGAkFVX3lxTFBOalFNUlc0OWlMaXhwMkJrd1BLa0Yyd3pEbF9XVW9CX0JhVHpxbnZkYTFPSFVHWlFzOVd1MVJhLU9iOUs3Z1ZLY1hKYnRlY2sxek1Tb3BiaElkazZHU0dIWVotQVIwTVV2QXFBVlNTUWlvcGFncWl0RDlhQzAxY2dhT1J3Ql9TeFFwQzhjNnp3STFHTzRIR0hhOFFaMXFzYjUzSktacmNjcDRkbUdoRENOM0l3NWVoYVl5dVNyRlhWdlc0X0I0cjJwOEk4V2loQ3JERURYbXM2blhKTWNISXdLMWlLWmdNWElEa2xrdXVpaDRaYldablVrc2tmM3pJUEp1cVpxc3c?oc=5"
+},
+{
+"title": "VIDEO - Galliani: \"Io rossonero, ma romane e milanesi tra le prime 4 spot per il calcio italiano\"",
+"source": "IlRomanista.eu",
+"date": "2026-12-14",
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaFowbzRZemtOSTgxT1RGRzJmbUFZRGkwM28yc2J2bVRlVGNEcUFyQUhRX3lKU2NVcVN0S3VaU0NnYWgya1doZVp5NThkZGNHWm9XdHFGaU5aMHpIWlNVeEVnbHlib1FHUW9MNkc4MTdCeE5KZEFibjUxY2lJWms2QVY5SEdYdEVjTHA4YWdmeWM1MVVlWkhWWHZQbG4zSlBmTFFUTlVjNkhqRlpPY2RrX3UyYlJBZ21VLWJlZ2hyaWYwR3JxOW9MdDcta3NhdGdyMEc0Sg?oc=5"
 }
 ],
-"created": "2026-12-16T03:00:36Z"
+"created": "2026-12-16T18:09:03Z"
+}
+},
+"dabea24cefadb8aaa223153c97fa0eb7": {
+"fingerprint": "da39a3ee5e6b",
+"created": "2026-12-16T18:09:03Z",
+"kickoff": "2026-12-18T17:30:00Z",
+"analysis": {
+"resumo": "1. FC Nürnberg parte como favorito segundo o mercado (54% de vitória, contra 23% do VfL Osnabrück e 24% de empate). O 1. FC Nürnberg não ganha há 4 jogos. O VfL Osnabrück não ganhou nenhum dos últimos 5 jogos. O modelo espera 1,8 – 0,9 golos.",
+"casa": {
+"momento": "5.º da 2. Bundesliga com 25 pontos em 15 jogos, na metade de cima; 1V 1E 3D nos últimos 5 jogos (não ganha há 4 jogos); em casa soma 4V 1E 3D.",
+"estilo": "Jogos equilibrados em remates (18,2 feitos, 15,7 sofridos por jogo).",
+"abordagem": "Favorita (54% contra 23%): deve tomar a iniciativa, mas sem margem para facilitar."
+},
+"fora": {
+"momento": "16.º da 2. Bundesliga com 13 pontos em 15 jogos, na zona de descida; 0V 2E 3D nos últimos 5 jogos (não ganhou nenhum dos últimos 5 jogos); fora soma 1V 2E 5D.",
+"estilo": "Jogos equilibrados em remates (13,9 feitos, 16,7 sofridos por jogo); dificuldades a marcar (0,7 golos por jogo); jogos fechados: só 30% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Parte em desvantagem (23% contra 54%): deve ser compacta, defender em bloco e procurar as transições e as bolas paradas."
+},
+"chaves": [
+"1. FC Nürnberg com mais 2 dias de descanso",
+"Confrontos diretos (últimos 5): 3 vitórias do 1. FC Nürnberg, 0 do VfL Osnabrück e 2 empates"
+],
+"noticias": [],
+"apostas": {},
+"confianca": 1,
+"source": "automatico",
+"created": "2026-12-16T18:09:03Z"
+}
+},
+"55a14bce29704111c3648050324caa1f": {
+"fingerprint": "da39a3ee5e6b",
+"created": "2026-12-16T18:09:03Z",
+"kickoff": "2026-12-18T17:30:00Z",
+"analysis": {
+"resumo": "Holstein Kiel parte como favorito segundo o mercado, mesmo fora (50% de vitória, contra 26% do FC Energie Cottbus e 24% de empate). O Holstein Kiel vem de 3 vitórias seguidas. O modelo espera 1,4 – 1,6 golos — jogo com golos à vista.",
+"casa": {
+"momento": "15.º da 2. Bundesliga com 14 pontos em 15 jogos, na metade de baixo; 1V 1E 3D nos últimos 5 jogos; em casa soma 2V 2E 3D.",
+"estilo": "Concede mais do que cria (12,6 remates feitos e 17,0 sofridos por jogo), sinal de equipa que passa muito tempo a defender; dificuldades a marcar (0,8 golos por jogo); defesa permeável (1,8 golos sofridos por jogo); jogos abertos: 60% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Parte em desvantagem (26% contra 50%): deve ser compacta, defender em bloco e procurar as transições e as bolas paradas."
+},
+"fora": {
+"momento": "13.º da 2. Bundesliga com 17 pontos em 15 jogos, na metade de baixo; 3V 0E 2D nos últimos 5 jogos (vem de 3 vitórias seguidas); fora soma 1V 1E 6D.",
+"estilo": "Costuma ter mais iniciativa do que o adversário (15,8 remates feitos contra 11,1 sofridos por jogo); defesa sólida (0,8 golos sofridos por jogo).",
+"abordagem": "Favorita (50% contra 26%): deve tomar a iniciativa, mas sem margem para facilitar."
+},
+"chaves": [
+"Holstein Kiel não sofreu golos em 50% dos últimos 10 jogos"
+],
+"noticias": [],
+"apostas": {},
+"confianca": 1,
+"source": "automatico",
+"created": "2026-12-16T18:09:03Z"
+}
+},
+"a59c135ff20f24b122d68dc19653f8b5": {
+"fingerprint": "da39a3ee5e6b",
+"created": "2026-12-16T18:09:03Z",
+"kickoff": "2026-12-18T17:30:00Z",
+"analysis": {
+"resumo": "Lazio parte como favorito segundo o mercado, mesmo fora (44% de vitória, contra 32% do Frosinone e 24% de empate). O Lazio não perdeu nenhum dos últimos 5 jogos. O modelo espera 1,3 – 1,7 golos — jogo com golos à vista.",
+"casa": {
+"momento": "6.º da Serie A com 27 pontos em 15 jogos, na metade de cima; 2V 1E 2D nos últimos 5 jogos; em casa soma 6V 1E 1D.",
+"estilo": "Costuma ter mais iniciativa do que o adversário (21,2 remates feitos contra 17,1 sofridos por jogo); ataque produtivo (2,6 golos por jogo); defesa permeável (2,2 golos sofridos por jogo); jogos abertos: 80% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Parte em desvantagem (32% contra 44%): deve ser compacta, defender em bloco e procurar as transições e as bolas paradas."
+},
+"fora": {
+"momento": "1.º da Serie A com 39 pontos em 15 jogos, no topo da tabela; 3V 2E 0D nos últimos 5 jogos (não perdeu nenhum dos últimos 5 jogos); fora soma 6V 1E 1D.",
+"estilo": "Jogos equilibrados em remates (14,0 feitos, 12,0 sofridos por jogo); ataque produtivo (2,6 golos por jogo); jogos abertos: 90% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Favorita (44% contra 32%): deve tomar a iniciativa, mas sem margem para facilitar."
+},
+"chaves": [
+"Confrontos diretos (últimos 4): 0 vitórias do Frosinone, 4 do Lazio e 0 empates",
+"Ambas marcam em 60% e 80% dos últimos 10 jogos de cada equipa",
+"Equipas com muitos cantos (7,8 e 5,8 por jogo)"
+],
+"noticias": [],
+"apostas": {},
+"confianca": 1,
+"source": "automatico",
+"created": "2026-12-16T18:09:03Z"
 }
 }
 }
