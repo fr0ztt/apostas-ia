@@ -1173,5 +1173,40 @@
 "result": null,
 "profit_min": null,
 "profit_best": null
+},
+{
+"pick_id": "3696f180e157affafd42bcf81e2e1f5f|dc|X2",
+"event_id": "3696f180e157affafd42bcf81e2e1f5f",
+"comp": "ITA1",
+"kickoff": "2026-12-20T14:00:00Z",
+"home": "Venezia",
+"away": "Monza",
+"fd_home": "Venezia",
+"fd_away": "Monza",
+"market": "dc",
+"side": "X2",
+"line": null,
+"label": "Monza ou empate (X2)",
+"p": 0.6141,
+"fair": 1.628,
+"min_odd": 1.677,
+"best": {
+"book": "Unibet",
+"odd": 1.68
+},
+"ref": {
+"book": "Betclic (FR)",
+"odd": 1.508
+},
+"edge": 0.0316,
+"flagged_at": "2026-12-20T13:35:00Z",
+"verdict": "confirma",
+"verdict_reason": "O Monza chega galvanizado por vitórias recentes de peso e tem muito mais argumentos ofensivos do que um Venezia com enormes dificuldades para marcar golos.",
+"highlight": true,
+"status": "pendente",
+"score": null,
+"result": null,
+"profit_min": null,
+"profit_best": null
 }
 ]
