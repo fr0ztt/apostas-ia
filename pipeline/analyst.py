@@ -1,6 +1,6 @@
-"""Analista IA: faz a leitura de TODOS os jogos das próximas 48 h, como faria uma pessoa (momento, estilo,
-abordagem provável de cada equipa, notícias). Nos jogos com aposta de valor explica a lógica da aposta e pode
-VETÁ-LA quando há uma razão concreta contra (ex.: ausências importantes, rotação, motivação); não cria apostas.
+"""Analista IA: faz a leitura de TODOS os jogos das próximas 48 h a pensar nos GOLOS, como faria uma pessoa
+(momento, estilo, abordagem provável de cada equipa, notícias). Nos jogos com alerta explica a lógica e pode
+VETÁ-LO quando há uma razão concreta contra (ex.: ausências importantes, rotação, motivação); não cria apostas.
 
 Fornecedores grátis, por ordem: Gemini (Google AI Studio, GEMINI_API_KEY) e Groq (GROQ_API_KEY), ambos pela
 API compatível com OpenAI. Dois níveis de modelo:
@@ -48,7 +48,8 @@ _INTRO = """És um analista de futebol experiente que escreve em português de P
 Fazes a leitura de cada jogo como um olheiro e um apostador profissional: momento e classificação de cada equipa,
 estilo de jogo (deduzido das estatísticas e do que sabes do clube e do treinador), abordagem provável de cada
 equipa a ESTE jogo (o que precisa, como vai entrar e jogar), e as notícias recentes (lesões, castigos, rotação,
-treinador, motivação, calendário).
+treinador, motivação, calendário). O foco são os GOLOS: como cada equipa cria e concede, se o jogo deve ser
+aberto ou fechado, e o que pode mudar isso. Não sugiras apostas no vencedor.
 
 Regras:
 - Usa apenas os factos dados (estatísticas e títulos de notícias) e conhecimento geral sólido sobre os clubes.
@@ -71,13 +72,13 @@ _SHAPE = """"resumo": "%s",
 _CONF = '\n"confianca" (1 a 5) mede quanta informação útil havia para analisar, não a probabilidade de um resultado.'
 
 SYSTEM_BETS = (_INTRO + _VETO + "\nResponde APENAS com um objeto JSON válido, com esta forma:\n{"
-               + _SHAPE % "2 a 4 frases sobre o jogo e a lógica das apostas"
+               + _SHAPE % "2 a 4 frases sobre os golos esperados no jogo e a lógica da aposta"
                + ',\n "apostas": [{"key": "a key exata da aposta", "veredito": "confirma|neutro|veto", "razao": "1-2 frases"}]}'
                + _CONF)
 SYSTEM_READS = (_INTRO + "\nVais receber vários jogos. Faz a leitura completa de CADA um, sem misturar jogos."
                 + "\nResponde APENAS com um objeto JSON válido, com esta forma:\n"
                 + '{"jogos": [{"id": "o id exato do jogo",\n '
-                + _SHAPE % "2 a 4 frases: como se antevê o jogo e como cada equipa deve entrar"
+                + _SHAPE % "2 a 4 frases: que jogo se espera em golos (aberto ou fechado) e porquê"
                 + "}]}" + _CONF)
 
 
@@ -193,25 +194,14 @@ def _team_txt(c: dict | None) -> dict | None:
     return {k: c[k] for k in ("team", "league", "table", "form", "last10", "venue", "rest_days") if k in c}
 
 
-def _probs_1x2(m: dict) -> tuple[float, float, float, str] | None:
-    """(casa, empate, fora, origem): mercado (Pinnacle sem margem) se houver, senão o nosso modelo."""
-    for src, fld in (("pinnacle", "p"), ("modelo", "p_model")):
-        d = {e.get("side"): e.get(fld) for e in m["entries"]
-             if e["market"] == "1x2" and e["source"] == src and e.get(fld) is not None}
-        if all(k in d for k in ("1", "X", "2")):
-            return d["1"], d["X"], d["2"], src
-    return None
+def _probs_1x2(m: dict) -> tuple[float, float, float] | None:
+    """(casa, empate, fora) segundo o Poisson: só serve para descrever quem parte como favorito."""
+    r = m["goals"].get("res")
+    return tuple(r) if r else None
 
 
 def _market_summary(m: dict) -> dict:
-    out = {e["label"]: round(e["p"], 3) for e in m["entries"]
-           if e["source"] == "pinnacle" and e["market"] in ("1x2", "ou", "ah") and e.get("p") is not None}
-    if not out:
-        pr = _probs_1x2(m)
-        if pr:
-            out = {f"Vitória {m['home']} (modelo)": round(pr[0], 3), "Empate (modelo)": round(pr[1], 3),
-                   f"Vitória {m['away']} (modelo)": round(pr[2], 3)}
-    return out
+    return {e["label"]: round(e["p"], 3) for e in m["entries"] if e["side"] in ("over", "sim")}
 
 
 def _match_data(m: dict, ctx: dict, news: dict) -> dict:
@@ -219,9 +209,9 @@ def _match_data(m: dict, ctx: dict, news: dict) -> dict:
     return {
         "id": m["id"], "jogo": f"{m['home']} vs {m['away']}", "competicao": comp.name, "inicio_utc": m["kickoff"],
         "casa": _team_txt(ctx.get("home")), "fora": _team_txt(ctx.get("away")),
-        "confrontos_diretos": ctx.get("h2h"), "elo_casa_fora": ctx.get("elo"),
-        "modelo_golos_esperados": m["model"].get("xg"), "modelo_cantos_esperados": m["model"].get("corners"),
-        "probabilidades_justas": _market_summary(m),
+        "confrontos_diretos": ctx.get("h2h"),
+        "golos_esperados_casa_fora": m["goals"].get("xg"), "total_de_golos_esperado": m["goals"].get("total"),
+        "probabilidades": _market_summary(m),
         "noticias": {k: [f"[{n['date']}] {n['title']} ({n['source']})" for n in v] for k, v in news.items()},
     }
 
@@ -456,9 +446,9 @@ def _chaves(m: dict, ctx: dict) -> list[str]:
         bh, ba = lh.get("ambas_marcam"), la.get("ambas_marcam")
         if bh is not None and ba is not None and (bh + ba) / 2 >= 0.6:
             out.append(f"Ambas marcam em {_pct(bh)} e {_pct(ba)} dos últimos 10 jogos de cada equipa")
-        ch, ca = lh.get("cantos"), la.get("cantos")
-        if ch is not None and ca is not None and ch + ca >= 12:
-            out.append(f"Equipas com muitos cantos ({_num(ch)} e {_num(ca)} por jogo)")
+        oh, oa = lh.get("over25"), la.get("over25")
+        if oh is not None and oa is not None and (oh + oa >= 1.2 or oh + oa <= 0.7):
+            out.append(f"Mais de 2,5 golos em {_pct(oh)} e {_pct(oa)} dos últimos 10 jogos de cada equipa")
         sh, sa = lh.get("sem_sofrer"), la.get("sem_sofrer")
         if sh is not None and sh >= 0.5:
             out.append(f"{m['home']} não sofreu golos em {_pct(sh)} dos últimos 10 jogos")
@@ -470,29 +460,20 @@ def _chaves(m: dict, ctx: dict) -> list[str]:
 def automatic(m: dict, ctx: dict, picks: list[dict]) -> dict:
     """Leitura escrita a partir das estatísticas, sem IA (sem notícias e sem veredito sobre as apostas)."""
     h, a = ctx.get("home"), ctx.get("away")
+    g = m["goals"]
     pr = _probs_1x2(m)
-    xg = m["model"].get("xg")
+    p = {e["key"]: e["p"] for e in m["entries"]}
     resumo = []
-    if pr:
-        ph, pd, pa, src = pr
-        who = "segundo o mercado" if src == "pinnacle" else "segundo o nosso modelo"
-        if ph - pa >= 0.08:
-            resumo.append(f"{m['home']} parte como favorito {who} ({_pct(ph)} de vitória, contra {_pct(pa)} "
-                          f"do {m['away']} e {_pct(pd)} de empate).")
-        elif pa - ph >= 0.08:
-            resumo.append(f"{m['away']} parte como favorito {who}, mesmo fora ({_pct(pa)} de vitória, contra "
-                          f"{_pct(ph)} do {m['home']} e {_pct(pd)} de empate).")
-        else:
-            resumo.append(f"Jogo equilibrado {who}: {_pct(ph)} para o {m['home']}, {_pct(pa)} para o "
-                          f"{m['away']} e {_pct(pd)} de empate.")
+    if g.get("total") is not None:
+        kind = "um jogo com golos" if g["total"] >= 3.0 else "um jogo de poucos golos" if g["total"] <= 2.35 else "um jogo com número médio de golos"
+        split = f" ({_num(g['xg'][0])} do {m['home']} e {_num(g['xg'][1])} do {m['away']})" if g.get("xg") else ""
+        resumo.append(f"Espera-se {kind}: {_num(g['total'])} golos em média{split}.")
+        s = f"Mais de 2,5 golos tem {_pct(p['ou|2.5|over'])} de probabilidade"
+        resumo.append(s + (f" e ambas marcam {_pct(p['btts|sim'])}." if "btts|sim" in p else "."))
     for c, name in ((h, m["home"]), (a, m["away"])):
         st = _streak(c) if c else ""
         if st:
             resumo.append(f"O {name} {st}.")
-    if xg:
-        tot = xg[0] + xg[1]
-        kind = " — jogo com golos à vista" if tot >= 3.0 else " — jogo de poucos golos" if tot <= 2.2 else ""
-        resumo.append(f"O modelo espera {_num(xg[0])} – {_num(xg[1])} golos{kind}.")
     if not resumo:
         resumo.append(f"{m['home']} – {m['away']}: sem dados suficientes para uma leitura estatística.")
 
@@ -512,7 +493,10 @@ def automatic(m: dict, ctx: dict, picks: list[dict]) -> dict:
 
 # ------------------------------------------------------------------ orquestração
 def _fingerprint(picks: list[dict]) -> str:
-    return hashlib.sha1("|".join(sorted(p["key"] for p in picks)).encode()).hexdigest()[:12]
+    """Muda quando as apostas do jogo mudam; "golos1" invalida as leituras feitas antes do foco em golos."""
+    if not picks:
+        return "golos1"
+    return "golos1-" + hashlib.sha1("|".join(sorted(p["key"] for p in picks)).encode()).hexdigest()[:12]
 
 
 def _country(ctx_side: dict | None) -> str | None:
@@ -520,13 +504,13 @@ def _country(ctx_side: dict | None) -> str | None:
     return next((c.country for c in config.DOMESTIC if c.name == league), None)
 
 
-def analyse(matches: list[dict], picks: dict, contexts: dict, now: datetime) -> dict:
-    """Junta `analysis` a todos os jogos das próximas 48 h e aos jogos com aposta de valor, `verdict` a cada
-    aposta e `context` a todos os jogos. Jogos mais distantes ficam com `analysis` = None (leitura na véspera)."""
+def analyse(matches: list[dict], alerts: list[dict], contexts: dict, now: datetime) -> dict:
+    """Junta `analysis` a todos os jogos das próximas 48 h e aos jogos com alerta, `verdict` a cada
+    alerta e `context` a todos os jogos. Jogos mais distantes ficam com `analysis` = None (leitura na véspera)."""
     cache = json.loads(CACHE_FILE.read_text(encoding="utf-8")) if CACHE_FILE.exists() else {}
     llm, news = LLM(), News()
     by_match: dict[str, list[dict]] = {}
-    for p in picks["value"]:
+    for p in alerts:
         by_match.setdefault(p["id"], []).append(p)
     stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
     window = now + timedelta(hours=config.ANALYST_WINDOW_HOURS)
@@ -602,7 +586,7 @@ def analyse(matches: list[dict], picks: dict, contexts: dict, now: datetime) -> 
                     an.update(source=res[1], links=[n for v in nw.values() for n in v][:12])
                     stats["ia_leituras"] += 1
                     stats["provider"] = stats["provider"] or res[1]
-                    store(m, an, "")
+                    store(m, an, _fingerprint([]))
             pending = [x for x in pending if x[0]["id"] not in got]
             if not pending:
                 break
@@ -627,21 +611,3 @@ def analyse(matches: list[dict], picks: dict, contexts: dict, now: datetime) -> 
     CACHE_FILE.write_text(json.dumps(cache, ensure_ascii=False, indent=0), encoding="utf-8")
     stats["calls"], stats["news_failures"] = llm.calls, news.failures
     return stats
-
-
-def highlights(value: list[dict], now: datetime) -> list[dict]:
-    """Destaques: as 3–5 melhores apostas não vetadas (uma por jogo), primeiro nas próximas 36 h."""
-    ok = sorted((p for p in value if p.get("verdict") != "veto"), key=lambda x: -(x["edge"] or 0))
-    out: list[dict] = []
-    for horizon in (36, 24 * 7):
-        seen = {p["id"] for p in out}
-        for p in ok:
-            if len(out) >= config.HIGHLIGHTS_MAX:
-                break
-            if p["id"] in seen or parse_time(p["kickoff"]) > now + timedelta(hours=horizon):
-                continue
-            out.append(p)
-            seen.add(p["id"])
-        if len(out) >= config.HIGHLIGHTS_MIN:
-            break
-    return out

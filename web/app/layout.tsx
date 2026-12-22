@@ -5,16 +5,13 @@ import { BankrollInput } from "@/components/Bankroll";
 import { fmtDateTime, meta } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Apostas IA — apostas de valor no futebol",
-  description: "Odds mínimas para apostar com valor nas principais ligas europeias, atualizadas todos os dias.",
+  title: "Apostas IA — golos no futebol",
+  description: "Probabilidades de golos e odds mínimas nas principais ligas europeias, atualizadas todos os dias.",
   robots: { index: false, follow: false },
 };
 
 const NAV = [
   ["/", "Hoje"],
-  ["/valor/", "Valor"],
-  ["/provaveis/", "Prováveis"],
-  ["/combinadas/", "Combinadas"],
   ["/jogos/", "Jogos"],
   ["/historico/", "Histórico"],
   ["/como-funciona/", "Como funciona"],

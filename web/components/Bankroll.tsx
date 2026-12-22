@@ -50,12 +50,12 @@ export function BankrollInput() {
 export function Stake({ fraction }: { fraction: number | null | undefined }) {
   const bank = useBank();
   if (!fraction || fraction <= 0) return <span className="muted">—</span>;
-  const pct = `${(fraction * 100).toFixed(1)}%`;
+  const pct = `${(fraction * 100).toFixed(1).replace(".", ",")}%`;
   if (!bank) return <span>{pct}</span>;
   const eur = Math.max(0.5, Math.round(bank * fraction * 2) / 2);
   return (
     <span>
-      {eur.toFixed(eur % 1 ? 2 : 0)} € <span className="muted small">({pct})</span>
+      {eur.toFixed(eur % 1 ? 2 : 0).replace(".", ",")} € <span className="muted small">({pct})</span>
     </span>
   );
 }

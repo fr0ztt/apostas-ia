@@ -1,11 +1,10 @@
-"""Ratings de ataque/defesa por equipa (regressão de Poisson ponderada no tempo, estilo Dixon-Coles).
+"""Ratings de ataque/defesa por equipa (regressão de Poisson ponderada no tempo).
 
 log(λ_casa) = μ_liga + vc_liga + ataque_casa - defesa_fora
 log(λ_fora) = μ_liga            + ataque_fora - defesa_casa
 
 As duas divisões do mesmo país são ajustadas em conjunto (as equipas promovidas/despromovidas
 ligam as escalas), por isso uma equipa da 2.ª divisão fica comparável com a 1.ª.
-O mesmo modelo serve para golos (tempo inteiro) e cantos.
 """
 from __future__ import annotations
 
@@ -13,7 +12,7 @@ from dataclasses import dataclass, field
 
 import numpy as np
 import pandas as pd
-from scipy.optimize import minimize, minimize_scalar
+from scipy.optimize import minimize
 
 from .. import config
 
@@ -24,8 +23,6 @@ class Ratings:
     defence: dict[str, float]
     mu: dict[str, float]              # intercepto por liga
     home: dict[str, float]            # vantagem casa por liga (log)
-    rho: float = 0.0                  # correlação Dixon-Coles (só golos)
-    dispersion: dict[str, float] = field(default_factory=dict)  # variância/média (cantos)
     n_games: dict[str, float] = field(default_factory=dict)     # nº efetivo de jogos por equipa
 
     def lambdas(self, comp: str, home: str, away: str) -> tuple[float, float]:
@@ -49,8 +46,7 @@ def fit_ratings(
     as_of: pd.Timestamp,
     home_goals: str = "fthg",
     away_goals: str = "ftag",
-    ridge: float = 2.0,
-    estimate_rho: bool = True,
+    ridge: float = config.RATINGS_RIDGE,
     init: Ratings | None = None,
 ) -> Ratings:
     """Ajusta ratings com os jogos anteriores a `as_of` (dentro da janela configurada)."""
@@ -98,40 +94,8 @@ def fit_ratings(
     res = minimize(f, x0, jac=True, method="L-BFGS-B", options={"maxiter": 500})
     att, de, mu, hm = unpack(res.x)
 
-    r = Ratings(
+    return Ratings(
         attack=dict(zip(teams, att)), defence=dict(zip(teams, de)),
         mu=dict(zip(comps, mu)), home=dict(zip(comps, hm)),
         n_games=dict(zip(teams, np.bincount(hi, w, nt) + np.bincount(ai, w, nt))),
     )
-    lh = np.exp(mu[ci] + hm[ci] + att[hi] - de[ai])
-    la = np.exp(mu[ci] + att[ai] - de[hi])
-    if estimate_rho:
-        r.rho = _fit_rho(yh, ya, lh, la, w)
-    # dispersão (variância/média) por liga — usada nos cantos (binomial negativa)
-    for k, c in enumerate(comps):
-        sel = ci == k
-        resid = np.concatenate([(yh[sel] - lh[sel]) ** 2 / lh[sel], (ya[sel] - la[sel]) ** 2 / la[sel]])
-        ww = np.concatenate([w[sel], w[sel]])
-        r.dispersion[c] = float(max(1.0, np.average(resid, weights=ww)))
-    return r
-
-
-def _dc_tau(x, y, lh, la, rho):
-    t = np.ones_like(lh)
-    t = np.where((x == 0) & (y == 0), 1 - lh * la * rho, t)
-    t = np.where((x == 0) & (y == 1), 1 + lh * rho, t)
-    t = np.where((x == 1) & (y == 0), 1 + la * rho, t)
-    t = np.where((x == 1) & (y == 1), 1 - rho, t)
-    return t
-
-
-def _fit_rho(x, y, lh, la, w) -> float:
-    low = (x <= 1) & (y <= 1)
-
-    def nll(rho):
-        t = _dc_tau(x[low], y[low], lh[low], la[low], rho)
-        if np.any(t <= 0):
-            return 1e12
-        return -np.sum(w[low] * np.log(t))
-
-    return float(minimize_scalar(nll, bounds=(-0.25, 0.25), method="bounded").x)

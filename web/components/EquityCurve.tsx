@@ -14,7 +14,7 @@ export default function EquityCurve({ points, height = 220 }: { points: { t: str
   const ticks: number[] = [];
   points.forEach((p, i) => { if (i === 0 || year(p.t) !== year(points[i - 1].t)) ticks.push(i); });
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} width="100%" role="img" aria-label={`Lucro acumulado: ${last.u.toFixed(1)} unidades`}>
+    <svg viewBox={`0 0 ${W} ${H}`} width="100%" className="curve" role="img" aria-label={`Lucro acumulado: ${last.u.toFixed(1)} unidades`}>
       <line x1={P} x2={W - P} y1={y(0)} y2={y(0)} stroke="#475569" strokeDasharray="4 4" />
       {ticks.map((i) => (
         <g key={i}>
@@ -25,7 +25,7 @@ export default function EquityCurve({ points, height = 220 }: { points: { t: str
       <text x={4} y={y(hi) + 4} fill="#94a3b8" fontSize="12">{hi.toFixed(0)}</text>
       <text x={4} y={y(lo) + 4} fill="#94a3b8" fontSize="12">{lo.toFixed(0)}</text>
       <path d={d} fill="none" stroke={color} strokeWidth="2" />
-      <text x={W - P} y={y(last.u) - 8} fill={color} fontSize="13" textAnchor="end">{last.u >= 0 ? "+" : ""}{last.u.toFixed(1)} u</text>
+      <text x={W - P} y={y(last.u) > H / 2 ? H - P + 18 : y(last.u) - 10} fill="#e2e8f0" fontSize="13" textAnchor="end">{last.u >= 0 ? "+" : "−"}{Math.abs(last.u).toFixed(1).replace(".", ",")} u</text>
     </svg>
   );
 }

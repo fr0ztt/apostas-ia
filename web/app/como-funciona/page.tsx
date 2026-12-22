@@ -1,157 +1,111 @@
 import EquityCurve from "@/components/EquityCurve";
-import { MARKET_NAMES, backtest, meta, odd, pct, signedPct } from "@/lib/data";
+import { backtest, meta, odd, pct, signedPct } from "@/lib/data";
+import type { StratAgg } from "@/lib/data";
 
 export const metadata = { title: "Como funciona — Apostas IA" };
 
-export default function ComoFunciona() {
-  const v = backtest.value;
-  const strategies = Object.entries(v.strategies);
-  const seasons = Object.keys(v.combined.by_season ?? {}).sort();
-  const acc = Object.entries(backtest.accuracy).sort(([a], [b]) => a.localeCompare(b));
+const season = (s: string | number) => `${s}/${String((+s + 1) % 100).padStart(2, "0")}`;
+
+function Row({ name, book, s }: { name: string; book: string; s: StratAgg }) {
   return (
-    <>
+    <tr>
+      <td>{name}</td><td>{book}</td>
+      <td className="num">{s.n}</td><td className="num">{odd(s.avg_odd)}</td>
+      <td className={`num ${(s.roi ?? 0) >= 0 ? "pos" : "neg"}`}>{signedPct(s.roi)}</td>
+      <td className="num muted">± {pct(s.se == null ? null : 1.96 * s.se)}</td>
+    </tr>
+  );
+}
+
+export default function ComoFunciona() {
+  const bt = backtest;
+  const best = bt.value["Melhor odd"], b365 = bt.value["Bet365"];
+  const seasons = Object.entries(best.by_season ?? {}).sort(([a], [b]) => a.localeCompare(b));
+  const e = meta.edges;
+  return (
+    <div className="prose">
       <h1>Como funciona</h1>
+      <p>O site só trata de golos: total de golos e ambas marcam. Há três passos.</p>
+      <ol>
+        <li><b>Poisson.</b> Com os jogos dos últimos 3 anos, calculamos quantos golos cada equipa deve marcar e a probabilidade de cada resultado.</li>
+        <li><b>Preço de referência.</b> Ajustamos o total de golos ao preço da Pinnacle, a casa com as odds mais certeiras, depois de lhe tirar a margem. No teste, isto acertou mais do que o Poisson sozinho em todos os mercados.</li>
+        <li><b>Odd mínima.</b> É a odd justa mais uma margem de segurança: {pct(e.line, 0)} na linha que a Pinnacle publica, {pct(e.near, 0)} nas linhas vizinhas e {pct(e.far, 0)} nas restantes e em ambas marcam.</li>
+      </ol>
 
-      <h2>1. A ideia em poucas palavras</h2>
+      <h2>Quando há alerta</h2>
       <p>
-        Prever futebol melhor do que o mercado é muito difícil. Testámos um modelo estatístico próprio (ataque/defesa de cada equipa,
-        Elo e um modelo de aprendizagem automática) em mais de 40 mil jogos, e ele é bom, mas não bate as odds de fecho das casas mais
-        precisas. Apostar só com base nele perdia cerca de 4% por aposta.
+        Há alerta quando uma das casas que acompanhamos paga a odd mínima ou mais no total de golos, com odd entre {odd(meta.odds_range[0])} e {odd(meta.odds_range[1])}.
+        Contam só a linha da Pinnacle e as que ficam até meio golo dela. É raro: há muitos dias sem nenhum.
       </p>
       <p>
-        O que funciona é outra coisa: a <b>Pinnacle</b> é a casa com as odds mais precisas (aceita apostadores profissionais e tem margens
-        baixas). Tiramos a margem às odds dela e obtemos a <b>probabilidade justa</b> de cada resultado. Quando outra casa paga mais do
-        que essa odd justa (mais uma margem de segurança), a aposta tem valor esperado positivo. É isso que este site procura.
-      </p>
-
-      <h2>2. A odd mínima</h2>
-      <p>
-        Para cada aposta mostramos a <b>odd mínima</b> = odd justa × (1 + margem). A margem é {pct(meta.min_edge["1x2"], 0)} no resultado
-        e dupla hipótese, e {pct(meta.min_edge.ou, 0)} nos golos e no handicap asiático. Abre a tua casa: se pagar a odd mínima ou mais,
-        aposta; se pagar menos, não. Não apostamos nunca na Pinnacle: ela serve só de referência de preço.
-      </p>
-      <p>
-        A stake sugerida é ¼ do critério de Kelly à odd mínima, com um máximo de {pct(meta.kelly_cap, 0)} da banca por aposta. Define a tua
-        banca no topo da página; fica guardada só no teu navegador.
+        A Betano, a Betclic, a Bwin e a 888sport não têm odds de golos na nossa fonte. Por isso mostramos a odd mínima de todos os jogos: abres a tua casa e comparas.
       </p>
 
-      <h2>3. Só odds &quot;normais&quot;</h2>
+      <h2>As probabilidades acertam?</h2>
       <p>
-        Só sugerimos apostas com odds entre {(meta.odds_range ?? [1.4, 3.2])[0].toFixed(2)} e {(meta.odds_range ?? [1.4, 3.2])[1].toFixed(2)}.
-        As apostas de valor com odds altas (azarões, empates) acertam pouco e trazem muita variância: no teste histórico, com todas as odds
-        o rendimento era +1.2% ± 2.1% (pode ser sorte); só com odds entre 1.40 e 3.20 passa para cerca de +5.6% ± 1.8%.
+        Sim. Esta tabela junta {bt.calibration["Mais de 2,5"].n} jogos desde {season(bt.seasons[0])}, sempre com previsões feitas antes do jogo. Se dizemos 75%, deve acontecer cerca de 75% das vezes.
       </p>
+      <div className="grid mid">
+        {Object.entries(bt.calibration).map(([name, c]) => (
+          <div key={name} className="card">
+            <h3 style={{ marginTop: 0 }}>{name}</h3>
+            <table>
+              <thead><tr><th className="num">Dissemos</th><th className="num">Aconteceu</th><th className="num">Jogos</th></tr></thead>
+              <tbody>{c.bins.map((b) => <tr key={b.p}><td className="num">{pct(b.p, 0)}</td><td className="num">{pct(b.real, 0)}</td><td className="num muted">{b.n}</td></tr>)}</tbody>
+            </table>
+          </div>
+        ))}
+      </div>
 
-      <h2>4. A leitura de cada jogo: o analista</h2>
+      <h2>Dá lucro?</h2>
       <p>
-        <b>Todos os jogos</b> têm uma leitura feita até 48 h antes do início (lida na véspera e atualizada no dia do jogo). Um analista de IA lê as estatísticas (classificação, forma, golos, remates, cantos,
-        desempenho em casa e fora, confrontos diretos, descanso) e as notícias dos últimos dias (lesões, castigos, treinador,
-        rotação, motivação). Depois escreve, como faria uma pessoa, o momento e o estilo de cada equipa, a abordagem provável a
-        este jogo e os fatores decisivos. Nos jogos com aposta de valor dá também um veredito sobre cada aposta: <span className="badge green">Confirmada</span>{" "}
-        <span className="badge blue">Neutra</span> ou <span className="badge red">Vetada</span>.
-      </p>
-      <ul>
-        <li>O analista <b>não cria apostas</b>: só explica as que têm valor pelo preço e pode vetá-las quando há uma razão concreta.</li>
-        <li>O mercado reage às notícias muito depressa, por isso não está provado que o veto melhore o rendimento. As vetadas ficam no
-          histórico à parte para medirmos isso com dados reais.</li>
-        <li>Usa modelos de IA gratuitos ({meta.analyst && meta.analyst !== "automatico" ? meta.analyst.replace(":", " · ") : "Gemini ou Groq"}).
-          Os jogos com aposta usam o modelo mais forte; os outros usam um modelo mais leve, que tem mais pedidos grátis por dia.
-          Quando o limite grátis acaba, a leitura é escrita automaticamente a partir das estatísticas (sem notícias e sem veredito)
-          e fica marcada como "sem IA".</li>
-        <li>A IA pode enganar-se ou ter informação desatualizada sobre um clube. As fontes das notícias estão sempre na página do jogo.</li>
-      </ul>
-
-      <h2>5. Teste histórico (2018–2026)</h2>
-      <p className="muted">
-        Simulação com odds reais de sexta-feira antes de cada jogo (dados football-data.co.uk), 1 unidade por aposta, nas 11 ligas.
-        &quot;Melhor odd&quot; é a melhor odd entre todas as casas listadas; &quot;Bet365&quot; representa uma casa comum.
-        O CLV mede quanto a odd apostada bateu a odd de fecho da Pinnacle: é o melhor indicador de vantagem real a longo prazo.
+        <b>Não está provado que dê nas tuas casas.</b> O teste usa mais/menos 2,5 golos, a única linha com odds históricas, em 11 ligas desde {season(bt.seasons[0])}. A margem de erro é de 95%.
       </p>
       <div className="table-wrap">
         <table>
-          <thead>
-            <tr><th>Mercado</th><th>Casa</th><th className="num">Margem</th><th className="num">Apostas</th><th className="num">Odd média</th>
-              <th className="num">Rendimento</th><th className="num" title="Erro padrão: o rendimento real está, com ~95% de confiança, a ±2 erros padrão">± erro</th><th className="num">CLV</th></tr>
-          </thead>
+          <thead><tr><th>Método</th><th>Odds usadas</th><th className="num">Apostas</th><th className="num">Odd média</th><th className="num">Rendimento</th><th className="num">Margem de erro</th></tr></thead>
           <tbody>
-            {strategies.map(([k, s]) => (
-              <tr key={k}>
-                <td>{MARKET_NAMES[s.market] ?? s.market}</td>
-                <td>{s.book}</td>
-                <td className="num">{pct(s.edge, 0)}</td>
-                <td className="num">{s.n}</td>
-                <td className="num">{odd(s.avg_odd)}</td>
-                <td className={`num ${(s.roi ?? 0) >= 0 ? "pos" : "neg"}`}>{signedPct(s.roi)}</td>
-                <td className="num muted">{pct(s.se)}</td>
-                <td className={`num ${(s.clv ?? 0) >= 0 ? "pos" : "neg"}`}>{signedPct(s.clv)}</td>
-              </tr>
-            ))}
-            <tr>
-              <td><b>Tudo junto</b></td><td></td><td></td>
-              <td className="num"><b>{v.combined.n}</b></td>
-              <td className="num">{odd(v.combined.avg_odd)}</td>
-              <td className={`num ${(v.combined.roi ?? 0) >= 0 ? "pos" : "neg"}`}><b>{signedPct(v.combined.roi)}</b></td>
-              <td className="num muted">{pct(v.combined.se)}</td>
-              <td className="num pos">{signedPct(v.combined.clv)}</td>
-            </tr>
+            <Row name="Só Poisson" book="Bet365" s={bt.poisson_bets["Bet365"]} />
+            <Row name="Só Poisson" book="Melhor odd do mercado" s={bt.poisson_bets["Melhor odd"]} />
+            <Row name="Regra dos alertas" book="Bet365" s={b365} />
+            <Row name="Regra dos alertas" book="Melhor odd do mercado" s={best} />
           </tbody>
         </table>
       </div>
-      <div className="card"><h3>Lucro acumulado no teste (unidades)</h3><EquityCurve points={v.curve} /></div>
+      <ul>
+        <li><b>Apostar só com o Poisson perde dinheiro.</b> Quando ele discorda das casas, normalmente são elas que têm razão. Por isso não há odd mínima sem preço da Pinnacle.</li>
+        <li><b>A regra dos alertas só foi positiva com a melhor odd entre dezenas de casas</b>, muitas delas fora de Portugal. Numa casa só, como a Bet365, houve {b365.n} apostas em todo o teste, o que não chega para concluir nada.</li>
+        <li><b>Noutras 9 ligas, o ganho foi mais pequeno:</b> +2,1%, com margem de erro de ± 4,9%. Pode ser só sorte.</li>
+        <li>As linhas convertidas a partir do preço da Pinnacle não têm odds históricas para testar o lucro. Só confirmámos que o preço convertido bate certo com o das casas.</li>
+        <li>As casas costumam limitar as contas de quem ganha com regularidade.</li>
+      </ul>
+      <div className="card"><h3 style={{ marginTop: 0 }}>Regra dos alertas à melhor odd: lucro acumulado (unidades)</h3><EquityCurve points={bt.curve} /></div>
       {seasons.length > 0 && (
-        <div className="table-wrap">
+        <div className="table-wrap" style={{ marginTop: 12 }}>
           <table>
-            <thead><tr><th>Época</th>{seasons.map((s) => <th key={s} className="num">{s}/{(+s + 1) % 100}</th>)}</tr></thead>
-            <tbody><tr><td>Rendimento</td>{seasons.map((s) => {
-              const r = v.combined.by_season![s];
-              return <td key={s} className={`num ${r >= 0 ? "pos" : "neg"}`}>{signedPct(r)}</td>;
-            })}</tr></tbody>
+            <thead><tr><th>Época</th>{seasons.map(([s]) => <th key={s} className="num">{season(s)}</th>)}</tr></thead>
+            <tbody>
+              <tr><td>Rendimento</td>{seasons.map(([s, x]) => <td key={s} className={`num ${x.roi >= 0 ? "pos" : "neg"}`}>{signedPct(x.roi)}</td>)}</tr>
+              <tr><td>Apostas</td>{seasons.map(([s, x]) => <td key={s} className="num muted">{x.n}</td>)}</tr>
+            </tbody>
           </table>
         </div>
       )}
 
-      <h2>6. O que isto quer (e não quer) dizer</h2>
-      <ul>
-        <li>As apostas tiveram <b>CLV positivo em todos os mercados</b>: bateram a odd de fecho da Pinnacle. É o sinal mais fiável de vantagem real.</li>
-        <li>Com o intervalo de odds, os três mercados foram positivos à melhor odd e o total fica cerca de 3 erros-padrão acima de zero.
-          Mesmo assim <b>não há garantia de lucro</b>: há épocas negativas e o futuro pode ser diferente do passado.</li>
-        <li>A &quot;melhor odd&quot; histórica inclui casas que não existem em Portugal. Na prática vais ter menos apostas, porque só contam as
-          que a tua casa paga acima da odd mínima.</li>
-        <li>As casas recreativas limitam as contas que ganham com regularidade. Se isso acontecer, é sinal de que estás a apostar bem.</li>
-        <li>Mercados marcados como <span className="badge blue">modelo</span> (ambas marcam, intervalo, cantos, outras linhas de golos) não têm odd
-          da Pinnacle: são estimativas do nosso modelo, <b>não validadas</b> no teste. Usa-as só como informação.</li>
-        <li>As odds mudam ao longo do dia. Confirma sempre a odd no momento de apostar.</li>
-      </ul>
-
-      <h2>7. O modelo estatístico (a &quot;força&quot; de cada equipa)</h2>
+      <h2>A leitura de cada jogo</h2>
       <p>
-        Cada equipa tem uma força de ataque e de defesa, estimada com os resultados dos últimos 3 anos (os jogos recentes pesam mais), ajustada
-        à liga e ao fator casa, e um rating Elo. Nas taças europeias combinamos estes valores com o ClubElo. Um modelo de aprendizagem
-        automática junta isto com remates, cantos, forma e descanso. O modelo dá os golos e cantos esperados e as probabilidades dos mercados
-        sem odd de referência.
+        Até 48 h antes do início, um analista de IA gratuito lê as estatísticas e as notícias das duas equipas e explica que jogo espera em golos.
+        Nos jogos com alerta pode confirmar, ficar neutro ou vetar, mas nunca cria apostas. Não está provado que o veto ajude, por isso os vetados ficam registados à parte.
+        Quando o limite grátis acaba, a leitura é escrita só com as estatísticas e fica marcada como tal. A IA pode enganar-se: confirma nas fontes.
       </p>
-      {acc.length > 0 && (
-        <>
-          <p className="muted">Precisão no resultado 1X2 (log-loss, menor é melhor): o modelo fica perto do mercado mas não o bate, por isso não o usamos para escolher apostas onde há odd da Pinnacle.</p>
-          <div className="table-wrap">
-            <table>
-              <thead><tr><th>Ano</th><th className="num">Jogos</th><th className="num">Modelo</th><th className="num">Mercado</th></tr></thead>
-              <tbody>
-                {acc.map(([y, a]) => (
-                  <tr key={y}><td>{y}</td><td className="num">{a.n}</td><td className="num">{a.model.toFixed(4)}</td><td className="num">{a.market.toFixed(4)}</td></tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </>
-      )}
 
-      <h2>8. Dados</h2>
-      <p className="small muted">
-        Resultados e estatísticas: football-data.co.uk. Odds: The Odds API (região europeia; a Betano e a Bwin não estão disponíveis, Betclic
-        e 888sport aparecem nas versões internacionais). Taças europeias: openfootball e ClubElo. Notícias: Google News e Bing News (RSS).
-        Análise: modelos de IA gratuitos (Gemini, Groq). Atualizado automaticamente todos os dias.
+      <h2>Stake e dados</h2>
+      <p>
+        A stake sugerida é um quarto do critério de Kelly, no máximo {pct(meta.kelly_cap, 0)} da banca. A banca que escreves no topo fica só no teu navegador.
       </p>
-    </>
+      <p className="small muted">
+        Resultados: football-data.co.uk. Odds de golos: The Odds API. Taças europeias: openfootball e ClubElo. Notícias: Google News e Bing News. Análise: Gemini e Groq.
+      </p>
+    </div>
   );
 }

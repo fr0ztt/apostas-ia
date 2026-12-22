@@ -54,19 +54,22 @@ DOMESTIC = [c for c in COMPETITIONS if c.tier > 0]
 CUPS = [c for c in COMPETITIONS if c.tier == 0]
 
 # ---------------------------------------------------------------- modelo
-DECAY_HALF_LIFE_DAYS = 300        # peso de um jogo cai para metade a cada ~10 meses
+# Poisson de golos: valores escolhidos em 2018–22 e confirmados em 2023–26 (ver backtest.py)
+DECAY_HALF_LIFE_DAYS = 600        # peso de um jogo cai para metade a cada ~20 meses
+RATINGS_RIDGE = 25.0              # puxa equipas com poucos jogos para a média da liga
 RATINGS_WINDOW_DAYS = 3 * 365     # janela de jogos usada para ajustar ataque/defesa
 MAX_GOALS = 10                    # matriz de resultados 0..10
 
 # ---------------------------------------------------------------- apostas
-# "Valor" = odd da casa portuguesa acima do preço justo da Pinnacle (sem margem).
-# A Pinnacle é usada só como referência de preço. Vantagens mínimas validadas no backtest:
-MIN_EDGE = {"1x2": 0.03, "dc": 0.03, "ou": 0.02, "ah": 0.02}
-SAFE_MIN_PROB = 0.70              # "mais prováveis"
-# Intervalo de odds das apostas de valor. Odds altas (azarões, empates) só acrescentavam ruído: no backtest
-# 2018–26, todas as odds = +1.2% ± 2.1%; só 1.40–3.20 = +5.6% ± 1.8%.
+# Só golos. Odd mínima = preço justo da Pinnacle (sem margem) × (1 + margem de segurança).
+# Alerta = uma casa paga a odd mínima ou mais, com odd entre 1.40 e 3.20.
+EDGE_LINE = 0.02                  # linha com preço direto da Pinnacle (regra testada no backtest)
+EDGE_NEAR = 0.03                  # linha a 0.5 golos ou menos da linha da Pinnacle, convertida pelo Poisson
+EDGE_FAR = 0.05                   # linhas mais longe e "ambas marcam": só odd mínima, sem alerta
+NEAR_LINE = 0.5
 VALUE_ODDS_MIN = 1.40
 VALUE_ODDS_MAX = 3.20
+GOAL_LINES = (1.5, 2.5, 3.5)      # linhas mostradas em todos os jogos
 
 # ---------------------------------------------------------------- analista IA (grátis: Gemini / Groq)
 # Todos os jogos têm leitura até 48 h antes (lida na véspera e atualizada no dia do jogo). Jogos com aposta de
@@ -77,20 +80,18 @@ ANALYST_REFRESH_HOURS = 20        # refaz a leitura de um jogo ao fim de 20 h (n
 ANALYST_MAX_BETS = 12             # jogos com aposta analisados pelo modelo forte por execução
 ANALYST_MAX_READS = 150           # jogos sem aposta lidos pelo modelo leve por execução
 ANALYST_BATCH = 5                 # jogos por pedido no modelo leve
-HIGHLIGHTS_MIN, HIGHLIGHTS_MAX = 3, 5   # destaques do dia
 KELLY_FRACTION = 0.25
 KELLY_CAP = 0.03                  # máximo 3% da banca por aposta
 SHARP_BOOK = "pinnacle"
-# casas do utilizador (Portugal) e as versões internacionais disponíveis no The Odds API
+# casas do utilizador (Portugal): nenhuma tem odds de golos no The Odds API, por isso confirma-se à mão
 USER_BOOKS = ["Betano", "Betclic", "Bwin", "888sport"]
-PROXY_BOOKS = {"betclic_fr": "Betclic (FR)", "sport888": "888sport"}
 # bolsas de apostas: nunca usadas (não existem em Portugal)
 EXCLUDED_BOOKMAKERS = {"betfair_ex_eu", "betfair_ex_uk", "betfair_ex_au", "matchbook", "smarkets", "betfair_sb_uk"}
 
 # ---------------------------------------------------------------- The Odds API (plano gratuito: 500 créditos/mês)
 ODDS_REGIONS = "eu"
-ODDS_MARKETS = "h2h,spreads,totals"
-ODDS_MONTHLY_BUDGET = 480         # margem de segurança de 20 créditos
+ODDS_MARKETS = "totals"           # só golos: 1 crédito por competição
+ODDS_RESERVE_PER_DAY = 15         # créditos guardados para cada dia que falta até ao fim do mês
 ODDS_WINDOW_HOURS = 48            # só pede odds para competições com jogos nas próximas 48 h
-ODDS_MIN_REFRESH_HOURS = 20       # não volta a pedir a mesma competição antes de 20 h
+ODDS_MIN_REFRESH_HOURS = 5        # não volta a pedir a mesma competição antes de 5 h (há 2 execuções por dia)
 EVENTS_DAYS_AHEAD = 7             # jogos mostrados no site

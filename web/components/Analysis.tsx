@@ -1,6 +1,6 @@
 // Análise do jogo (IA ou automática) e contexto estatístico das duas equipas. Componentes de servidor.
 import type { Analysis, MatchContext, TeamContext } from "@/lib/data";
-import { analystLabel, fmtDateTime } from "@/lib/format";
+import { analystLabel, fmtDateTime, num, pct } from "@/lib/format";
 
 function Side({ name, s }: { name: string; s: Analysis["casa"] }) {
   if (!s || (!s.momento && !s.estilo && !s.abordagem)) return null;
@@ -57,7 +57,8 @@ export function AnalysisBlock({ a, home, away, full = true }: { a: Analysis; hom
   );
 }
 
-const n = (x: number | null | undefined, d = 1) => (x == null ? "—" : x.toFixed(d));
+const n = (x: number | null | undefined, d = 1) => num(x, d);
+const p0 = (x: number | null | undefined) => pct(x, 0);
 
 function TeamCard({ c, name }: { c: TeamContext | null; name: string }) {
   if (!c) return <div className="card"><h3>{name}</h3><p className="muted small">Sem dados da liga desta equipa no nosso histórico.</p></div>;
@@ -78,9 +79,9 @@ function TeamCard({ c, name }: { c: TeamContext | null; name: string }) {
           <tr><td>Golos marcados / sofridos</td><td className="num">{n(l.gm)} / {n(l.gs)}</td></tr>
           <tr><td>Remates (à baliza)</td><td className="num">{n(l.remates)} ({n(l.remates_baliza)})</td></tr>
           <tr><td>Remates sofridos (à baliza)</td><td className="num">{n(l.remates_contra)} ({n(l.remates_baliza_contra)})</td></tr>
-          <tr><td>Cantos a favor / contra</td><td className="num">{n(l.cantos)} / {n(l.cantos_contra)}</td></tr>
-          <tr><td>Jogos com +2.5 golos</td><td className="num">{l.over25 == null ? "—" : `${Math.round(l.over25 * 100)}%`}</td></tr>
-          <tr><td>Ambas marcam</td><td className="num">{l.ambas_marcam == null ? "—" : `${Math.round(l.ambas_marcam * 100)}%`}</td></tr>
+          <tr><td>Jogos com mais de 1,5 / 2,5 / 3,5</td><td className="num">{p0(l.over15)} / {p0(l.over25)} / {p0(l.over35)}</td></tr>
+          <tr><td>Ambas marcam</td><td className="num">{p0(l.ambas_marcam)}</td></tr>
+          <tr><td>Sem sofrer / sem marcar</td><td className="num">{p0(l.sem_sofrer)} / {p0(l.sem_marcar)}</td></tr>
           <tr><td>{c.venue.label === "em casa" ? "Em casa" : "Fora"} (últimos {c.venue.j})</td><td className="num">{c.venue.v}V {c.venue.e}E {c.venue.d}D · {n(c.venue.gm)}-{n(c.venue.gs)}</td></tr>
           <tr><td>Dias de descanso</td><td className="num">{c.rest_days}</td></tr>
         </tbody>

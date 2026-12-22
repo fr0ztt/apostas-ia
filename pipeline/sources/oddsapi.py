@@ -1,4 +1,4 @@
-"""The Odds API: calendário (grátis) e odds (h2h, handicap, totais) com controlo de créditos.
+"""The Odds API: calendário (grátis) e odds de golos (mais/menos) com controlo de créditos.
 
 A chave vem da variável ODDS_API_KEY e é enviada no cabeçalho x-api-key.
 """
@@ -61,10 +61,10 @@ class OddsAPI:
         return r.json()
 
     def credits_reserve(self, now: datetime) -> int:
-        """Créditos a guardar para os restantes dias do mês (~10/dia)."""
+        """Créditos a guardar para os restantes dias do mês ."""
         nxt = (now.replace(day=1) + timedelta(days=32)).replace(day=1)
         days_left = max((nxt.date() - now.date()).days - 1, 0)
-        return 10 * days_left
+        return config.ODDS_RESERVE_PER_DAY * days_left
 
     # ------------------------------------------------------------ endpoints
     def events(self, sport_key: str) -> list[dict]:
@@ -146,33 +146,20 @@ def load_snapshots() -> dict[str, dict]:
 
 
 # ------------------------------------------------------------------ leitura das odds de um evento
-def parse_bookmakers(event: dict) -> dict[str, dict]:
-    """{casa: {'h2h': {'1','X','2'}, 'spreads': {linha_casa: (odd_casa, odd_fora)}, 'totals': {linha: (over, under)}}}"""
-    home, away = event["home_team"], event["away_team"]
-    out: dict[str, dict] = {}
+def parse_totals(event: dict) -> dict[str, dict[float, tuple[float, float]]]:
+    """{casa: {linha: (odd mais, odd menos)}} — só o mercado de golos."""
+    out: dict[str, dict[float, tuple[float, float]]] = {}
     for b in event.get("bookmakers", []):
         if b["key"] in config.EXCLUDED_BOOKMAKERS:
             continue
-        book: dict = {"last_update": b.get("last_update")}
         for m in b.get("markets", []):
-            oc = m.get("outcomes", [])
-            if m["key"] == "h2h":
-                prices = {}
-                for o in oc:
-                    sel = "1" if o["name"] == home else "2" if o["name"] == away else "X" if o["name"].lower() == "draw" else None
-                    if sel:
-                        prices[sel] = float(o["price"])
-                if len(prices) == 3:
-                    book["h2h"] = prices
-            elif m["key"] == "spreads":
-                h = next((o for o in oc if o["name"] == home), None)
-                a = next((o for o in oc if o["name"] == away), None)
-                if h and a and "point" in h:
-                    book.setdefault("spreads", {})[float(h["point"])] = (float(h["price"]), float(a["price"]))
-            elif m["key"] == "totals":
-                ov = next((o for o in oc if o["name"].lower() == "over"), None)
-                un = next((o for o in oc if o["name"].lower() == "under"), None)
-                if ov and un and "point" in ov:
-                    book.setdefault("totals", {})[float(ov["point"])] = (float(ov["price"]), float(un["price"]))
-        out[b["key"]] = book
+            if m["key"] != "totals":
+                continue
+            sides: dict[float, dict[str, float]] = {}
+            for o in m.get("outcomes", []):
+                if "point" in o and o.get("price", 0) > 1:
+                    sides.setdefault(float(o["point"]), {})[o["name"].lower()] = float(o["price"])
+            lines = {ln: (s["over"], s["under"]) for ln, s in sides.items() if "over" in s and "under" in s}
+            if lines:
+                out[b["key"]] = lines
     return out

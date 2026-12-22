@@ -37,7 +37,7 @@ p { margin: 0.4rem 0; }
 
 /* elementos */
 .card { background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; }
-.grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+.grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr)); }
 .stat .k { color: var(--muted); font-size: 0.82rem; }
 .stat .v { font-size: 1.35rem; font-weight: 700; margin-top: 2px; }
 .muted { color: var(--muted); }
@@ -97,4 +97,27 @@ label.chk { display: flex; align-items: center; gap: 6px; color: var(--muted); f
   .nav { order: 3; flex: 1 0 100%; flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
   .nav a { padding: 5px 8px; font-size: 0.88rem; }
   th, td { padding: 7px 8px; }
+}
+
+/* golos */
+.cell-p { font-weight: 600; }
+.cell-min { display: block; font-size: 0.8rem; color: var(--green); font-weight: 700; }
+.dist { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; align-items: end; height: 170px; margin-top: 10px; }
+.dist > div { display: flex; flex-direction: column; justify-content: flex-end; height: 100%; text-align: center; font-size: 0.82rem; font-variant-numeric: tabular-nums; }
+.dist .bar { background: var(--blue); border-radius: 4px 4px 0 0; margin: 4px auto 6px; width: 100%; max-width: 46px; min-height: 2px; }
+.stack { display: grid; gap: 12px; }
+.prose p, .prose li { max-width: 72ch; }
+.grid.mid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); }
+.grid.wide { grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); }
+.grid > *, .two-col > * { min-width: 0; }
+.card { overflow-x: auto; }
+.goal-table td.teams { min-width: 0; }
+@media (max-width: 640px) {
+  .curve text { font-size: 24px; }
+  .goal-table thead { display: none; }
+  .goal-table tr { display: grid; grid-template-columns: 0.7fr repeat(4, 1fr) 1.1fr; padding: 8px 6px; border-bottom: 1px solid var(--border); }
+  .goal-table tr:last-child { border-bottom: 0; }
+  .goal-table td { border: 0; padding: 4px 3px; text-align: center; white-space: nowrap; }
+  .goal-table td.teams { grid-column: 1 / -1; text-align: left; white-space: normal; }
+  .goal-table td[data-label]::before { content: attr(data-label); display: block; white-space: normal; min-height: 2.4em; line-height: 1.2; font-size: 0.7rem; color: var(--muted); }
 }

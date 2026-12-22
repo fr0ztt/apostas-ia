@@ -1,74 +1,76 @@
 import Link from "next/link";
 import { AnalysisBlock } from "@/components/Analysis";
 import { Stake } from "@/components/Bankroll";
-import PickTable from "@/components/PickTable";
-import { VERDICT_BADGE, VERDICT_LABEL, compLabel, fmtDateTime, history, matches, meta, odd, pct, picks, signedPct } from "@/lib/data";
+import GoalTable from "@/components/GoalTable";
+import type { GoalRow } from "@/components/GoalTable";
+import { VERDICT_BADGE, VERDICT_LABEL, alerts, compLabel, fmtDateTime, history, matches, meta, odd, pct, signedPct } from "@/lib/data";
+import type { Alert } from "@/lib/data";
+
+const COLS: [string, string][] = [
+  ["ou|1.5|over", "Mais 1,5"], ["ou|2.5|over", "Mais 2,5"], ["ou|2.5|under", "Menos 2,5"],
+  ["ou|3.5|under", "Menos 3,5"], ["btts|sim", "Ambas marcam"],
+];
+
+function AlertCard({ a }: { a: Alert }) {
+  const m = matches.find((x) => x.id === a.id);
+  const vetoed = a.verdict === "veto";
+  return (
+    <div className={`card ${vetoed ? "" : "highlight"}`}>
+      <div className="row space">
+        <div className="small muted">{fmtDateTime(a.kickoff)} · {compLabel(a.comp)}</div>
+        {a.verdict && <span className={`badge ${VERDICT_BADGE[a.verdict]}`}>{VERDICT_LABEL[a.verdict]} pelo analista</span>}
+      </div>
+      <h3><Link href={`/jogo/${a.id}/`}>{a.home} – {a.away}</Link></h3>
+      <div className="bet">{a.label}</div>
+      <div className="row small" style={{ gap: 18 }}>
+        <span>Odd mínima <span className="min-odd">{odd(a.min_odd)}</span></span>
+        <span>Probabilidade {pct(a.p, 0)}</span>
+        {a.best && <span>{a.best.book} paga {odd(a.best.odd)} <span className="pos">({signedPct(a.edge)} face ao preço justo)</span></span>}
+        {!vetoed && <span>Stake <Stake fraction={a.kelly_min} /></span>}
+      </div>
+      {a.verdict_reason && <p className="small"><b>Veredito:</b> {a.verdict_reason}</p>}
+      {!vetoed && m?.analysis && <AnalysisBlock a={m.analysis} home={m.home} away={m.away} full={false} />}
+    </div>
+  );
+}
 
 export default function Home() {
+  const ok = alerts.filter((a) => a.verdict !== "veto");
+  const vetoed = alerts.filter((a) => a.verdict === "veto");
   const t = history.summary.total;
-  const highlights = picks.highlights ?? [];
-  const byId = Object.fromEntries(matches.map((m) => [m.id, m]));
-  const range = meta.odds_range ?? [1.4, 3.2];
-  const others = picks.value.filter((p) => p.verdict !== "veto" && !highlights.some((h) => h.id === p.id && h.key === p.key));
+  const rows: GoalRow[] = matches.filter((m) => m.goals.source === "pinnacle").map((m) => ({
+    id: m.id, comp: m.comp, kickoff: m.kickoff, home: m.home, away: m.away, total: m.goals.total ?? null,
+    cells: COLS.map(([k]) => {
+      const e = m.entries.find((x) => x.key === k);
+      return e ? { p: e.p, min: e.min_odd } : null;
+    }),
+  }));
   return (
     <>
-      <h1>Destaques do dia</h1>
-      <div className="notice info">
-        <b>Como usar:</b> cada aposta tem uma <b>odd mínima</b>. Abre a tua casa ({meta.user_books.join(", ")}): se ela pagar
-        <b> essa odd ou mais</b>, aposta; se pagar menos, não. Só mostramos apostas com odds entre {odd(range[0])} e {odd(range[1])}.
-        Cada aposta tem a análise do jogo por trás: estatísticas, notícias e a abordagem provável de cada equipa.
-      </div>
-
-      {highlights.length === 0 ? (
-        <div className="card muted">
-          Hoje não há apostas com valor dentro do intervalo de odds. Não apostar também é uma decisão: o modelo só sugere quando o preço compensa.
+      <h1>Alertas de golos</h1>
+      {ok.length === 0 ? (
+        <div className="card">
+          <b>Sem alertas neste momento.</b> Nenhuma casa que acompanhamos paga a odd mínima. É normal haver dias sem nenhum.
         </div>
       ) : (
-        highlights.map((p) => {
-          const m = byId[p.id];
-          return (
-            <div key={p.id + p.key} className="card highlight">
-              <div className="row space">
-                <div className="small muted">{fmtDateTime(p.kickoff)} · {compLabel(p.comp)}</div>
-                {p.verdict && <span className={`badge ${VERDICT_BADGE[p.verdict]}`}>{VERDICT_LABEL[p.verdict]} pelo analista</span>}
-              </div>
-              <h3><Link href={`/jogo/${p.id}/`}>{p.home} – {p.away}</Link></h3>
-              <div className="bet">{p.label}</div>
-              <div className="row small" style={{ gap: 18, flexWrap: "wrap" }}>
-                <span>Odd mínima <span className="min-odd">{odd(p.min_odd)}</span></span>
-                <span>Probabilidade {pct(p.p)}</span>
-                {p.best && <span>Melhor odd {odd(p.best.odd)} ({p.best.book})</span>}
-                {p.ref && <span>{p.ref.book.replace(" (FR)", "")}: {odd(p.ref.odd)}</span>}
-                <span className="pos">Vantagem {signedPct(p.edge)}</span>
-                <span>Stake <Stake fraction={p.kelly_min} /></span>
-              </div>
-              {p.verdict_reason && <p className="small"><b>Veredito:</b> {p.verdict_reason}</p>}
-              {m?.analysis && <AnalysisBlock a={m.analysis} home={m.home} away={m.away} full={false} />}
-              <Link href={`/jogo/${p.id}/`} className="small">Análise completa e estatísticas →</Link>
-            </div>
-          );
-        })
+        <div className="stack">{ok.map((a) => <AlertCard key={a.id + a.key} a={a} />)}</div>
       )}
-
-      <div className="grid">
-        <div className="card stat"><div className="k">Jogos analisados</div><div className="v">{matches.length}</div><div className="small muted">próximos 7 dias</div></div>
-        <div className="card stat"><div className="k">Apostas de valor</div><div className="v">{picks.value.filter((p) => p.verdict !== "veto").length}</div><div className="small muted">odds {odd(range[0])}–{odd(range[1])}</div></div>
-        <div className="card stat"><div className="k">Mais prováveis</div><div className="v">{picks.safe.length}</div><div className="small muted">probabilidade ≥ 70%</div></div>
-        <div className="card stat">
-          <div className="k">Rendimento real</div>
-          <div className={`v ${t.roi_min != null ? (t.roi_min >= 0 ? "pos" : "neg") : ""}`}>{t.n ? signedPct(t.roi_min) : "—"}</div>
-          <div className="small muted">{t.n ? `${t.n} apostas resolvidas` : `${history.summary.pending} à espera de resultado`}</div>
-        </div>
-      </div>
-
-      {others.length > 0 && (
-        <>
-          <div className="row space"><h2>Outras apostas de valor</h2><Link href="/valor/">Ver todas →</Link></div>
-          <PickTable picks={others} mode="value" limit={10} />
-        </>
+      {vetoed.length > 0 && (
+        <details style={{ marginTop: 12 }}>
+          <summary className="muted">Vetados pelo analista ({vetoed.length})</summary>
+          <div className="stack" style={{ marginTop: 10 }}>{vetoed.map((a) => <AlertCard key={a.id + a.key} a={a} />)}</div>
+        </details>
       )}
-      <div className="row space"><h2>Mais prováveis</h2><Link href="/provaveis/">Ver todas →</Link></div>
-      <PickTable picks={picks.safe} mode="safe" limit={5} />
+      <p className="small muted" style={{ marginTop: 12 }}>
+        Alertas desde o início: {t.n} resolvidos{t.n ? `, rendimento ${signedPct(t.roi_min)}` : ""}. <Link href="/historico/">Ver histórico</Link>
+      </p>
+
+      <h2>Odds mínimas dos próximos jogos</h2>
+      <p className="muted">
+        A percentagem é a probabilidade. O número verde é a <b>odd mínima</b>: compara-o com a odd da tua casa ({meta.user_books.join(", ")}).
+        Só vale a pena se ela pagar isso ou mais, e mesmo assim não há garantia de lucro.
+      </p>
+      {rows.length ? <GoalTable rows={rows} cols={COLS.map(([, l]) => l)} /> : <div className="card muted">Ainda não há odds para os próximos jogos.</div>}
     </>
   );
 }

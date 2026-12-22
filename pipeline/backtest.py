@@ -1,99 +1,94 @@
-"""Backtest mostrado no site.
+"""Teste histórico mostrado no site (só golos, previsões feitas sem olhar para o futuro).
 
-1. Precisão do modelo (log loss 1X2) vs mercado, por época (previsões fora da amostra).
-2. Estratégia de valor usada no site: odd da casa >= preço justo da Pinnacle (sem margem) × (1+vantagem),
-   com odds de sexta-feira (pré-jogo) do football-data. Casas: Bet365 (casa recreativa típica) e a
-   melhor odd do mercado. CLV = rendimento esperado face ao fecho da Pinnacle.
+1. `calibration`: quando o Poisson diz X%, acontece X%? Sozinho e ajustado ao preço da Pinnacle.
+2. `poisson_bets`: apostar onde o Poisson vê vantagem (resultado: perde dinheiro).
+3. `value`: a regra dos alertas, no mais/menos 2.5 (única linha com odds históricas). Odds pré-jogo do
+   football-data; Bet365 = uma casa comum, "Melhor odd" = a melhor de todo o mercado.
 """
 from __future__ import annotations
 
 import numpy as np
 import pandas as pd
+from scipy.stats import poisson
 
 from . import config
-from .models import markets as mk
+
+FIRST_SEASON = 2019   # antes disto não há odds de golos da Pinnacle
 
 
-def _devig(d: pd.DataFrame, cols: list[str]) -> np.ndarray:
-    inv = 1 / d[cols].to_numpy(float)
-    return inv / inv.sum(1, keepdims=True)
+def _over(line: float, total) -> np.ndarray:
+    return 1 - poisson.cdf(int(line), total)
 
 
-def _strategy(d: pd.DataFrame, sharp, close, soft, outcomes, edge) -> pd.DataFrame:
-    P, C = _devig(d, sharp), _devig(d, close)
-    O = d[soft].to_numpy(float)
-    ev = P * O - 1
-    ok = (ev >= edge) & (O >= config.VALUE_ODDS_MIN) & (O <= config.VALUE_ODDS_MAX)
-    evm = np.where(ok, ev, -9)
-    j = evm.argmax(1)
-    bet = evm.max(1) > -9
-    idx = np.arange(len(d))
-    odd = O[idx, j]
-    res = outcomes[idx, j]
-    prof = np.where(res > 0, res * (odd - 1), res)
-    clv = odd * C[idx, j] - 1
-    return pd.DataFrame({"date": d["date"].to_numpy(), "season": d["season"].to_numpy(), "comp": d["comp"].to_numpy(),
-                         "odd": odd, "profit": prof, "clv": clv})[bet]
+def _bins(p: np.ndarray, y: np.ndarray) -> list[dict]:
+    out = []
+    for lo in np.arange(0, 1, 0.1):
+        s = (p >= lo) & (p < lo + 0.1)
+        if s.sum() >= 200:
+            out.append({"p": round(float(p[s].mean()), 4), "real": round(float(y[s].mean()), 4), "n": int(s.sum())})
+    return out
+
+
+def _logloss(p, y) -> float:
+    return round(float(-np.mean(np.log(np.where(y, p, 1 - p).clip(1e-6)))), 4)
+
+
+def calibration(d: pd.DataFrame) -> dict:
+    """d: previsões + resultados, com odds de golos da Pinnacle."""
+    hg, ag = d["fthg"].to_numpy(), d["ftag"].to_numpy()
+    lh, la = d["lam_h"].to_numpy(), d["lam_a"].to_numpy()
+    q = (1 / d["ps_o25"]) / (1 / d["ps_o25"] + 1 / d["ps_u25"])
+    grid = np.linspace(0.3, 8, 7701)
+    k = np.interp(q, _over(2.5, grid), grid) / (lh + la)
+    markets = {f"Mais de {str(ln).replace('.', ',')}": (hg + ag > ln, lambda a, b, ln=ln: _over(ln, a + b)) for ln in config.GOAL_LINES}
+    markets["Ambas marcam"] = ((hg > 0) & (ag > 0), lambda a, b: (1 - np.exp(-a)) * (1 - np.exp(-b)))
+    out = {}
+    for name, (y, f) in markets.items():
+        pure, adj = f(lh, la), f(lh * k, la * k)
+        out[name] = {"n": int(len(y)), "real": round(float(y.mean()), 4), "pred": round(float(adj.mean()), 4),
+                     "ll_model": _logloss(pure, y), "ll_adjusted": _logloss(adj, y), "bins": _bins(adj, y)}
+    return out
+
+
+def _bet(d: pd.DataFrame, P: np.ndarray, book: str, edge: float, band: bool) -> pd.DataFrame:
+    O = d[[f"{book}_o25", f"{book}_u25"]].to_numpy(float)
+    C = 1 / d[["pscl_o25", "pscl_u25"]].to_numpy(float)
+    C = C / C.sum(1, keepdims=True)
+    ev = np.where(np.isfinite(O), P * O - 1, -9)
+    if band:
+        ev = np.where((O >= config.VALUE_ODDS_MIN) & (O <= config.VALUE_ODDS_MAX), ev, -9)
+    j = ev.argmax(1)
+    i = np.arange(len(d))
+    over = (d["fthg"] + d["ftag"]).to_numpy() > 2.5
+    odd = O[i, j]
+    t = pd.DataFrame({"date": d["date"].to_numpy(), "season": d["season"].to_numpy(), "odd": odd,
+                      "profit": np.where(over == (j == 0), odd - 1, -1.0), "clv": odd * C[i, j] - 1})
+    return t[ev.max(1) >= edge]
 
 
 def _agg(t: pd.DataFrame) -> dict:
-    if t.empty:
-        return {"n": 0}
+    if len(t) < 2:
+        return {"n": int(len(t))}
     return {"n": int(len(t)), "roi": round(float(t["profit"].mean()), 4),
             "se": round(float(t["profit"].std() / np.sqrt(len(t))), 4),
             "clv": round(float(np.nanmean(t["clv"])), 4), "avg_odd": round(float(t["odd"].mean()), 2),
-            "by_season": {str(k): round(float(v), 4) for k, v in t.groupby("season")["profit"].mean().items()}}
+            "by_season": {str(k): {"n": int(len(v)), "roi": round(float(v.mean()), 4)} for k, v in t.groupby("season")["profit"]}}
 
 
-def value_strategy(df: pd.DataFrame) -> dict:
-    d = df[df["season"] >= 2018].dropna(subset=["fthg", "ftag"]).reset_index(drop=True)
-    hg, ag = d["fthg"].to_numpy(int), d["ftag"].to_numpy(int)
-    y = np.select([hg > ag, hg == ag], [0, 1], 2)
-    out_1x2 = np.where(np.arange(3)[None, :] == y[:, None], 1.0, -1.0)
-    over = (hg + ag) > 2.5
-    out_ou = np.c_[np.where(over, 1.0, -1.0), np.where(over, -1.0, 1.0)]
-    line = d["ah_line"].to_numpy(float)
-    out_ah = np.full((len(d), 2), np.nan)
-    for i in np.where(~np.isnan(line))[0]:
-        out_ah[i, 0] = mk.settle("ah", "home", line[i], hg[i], ag[i])
-        out_ah[i, 1] = mk.settle("ah", "away", -line[i], hg[i], ag[i])
-
-    res, curves = {}, []
-    specs = [
-        ("1x2", "Bet365", ["ps_h", "ps_d", "ps_a"], ["pscl_h", "pscl_d", "pscl_a"], ["b365_h", "b365_d", "b365_a"], out_1x2),
-        ("1x2", "Melhor odd", ["ps_h", "ps_d", "ps_a"], ["pscl_h", "pscl_d", "pscl_a"], ["max_h", "max_d", "max_a"], out_1x2),
-        ("ou", "Bet365", ["ps_o25", "ps_u25"], ["pscl_o25", "pscl_u25"], ["b365_o25", "b365_u25"], out_ou),
-        ("ou", "Melhor odd", ["ps_o25", "ps_u25"], ["pscl_o25", "pscl_u25"], ["max_o25", "max_u25"], out_ou),
-        ("ah", "Bet365", ["ps_ahh", "ps_aha"], ["pscl_ahh", "pscl_aha"], ["b365_ahh", "b365_aha"], out_ah),
-        ("ah", "Melhor odd", ["ps_ahh", "ps_aha"], ["pscl_ahh", "pscl_aha"], ["max_ahh", "max_aha"], out_ah),
-    ]
-    for market, book, sharp, close, soft, outcomes in specs:
-        ok = d[sharp + close + soft].notna().all(axis=1).to_numpy()
-        t = _strategy(d[ok].reset_index(drop=True), sharp, close, soft, outcomes[ok], config.MIN_EDGE[market])
-        res[f"{market}|{book}"] = {"market": market, "book": book, "edge": config.MIN_EDGE[market], **_agg(t)}
-        if book == "Melhor odd":
-            curves.append(t.assign(market=market))
-    allb = pd.concat(curves).sort_values("date")
-    allb["cum"] = allb["profit"].cumsum()
-    step = max(len(allb) // 300, 1)
-    curve = [{"t": r.date.strftime("%Y-%m-%d"), "u": round(float(r.cum), 1)} for r in allb.iloc[::step].itertuples()]
-    return {"strategies": res, "combined": _agg(allb), "curve": curve}
-
-
-def model_accuracy(wf_with_probs: pd.DataFrame, df: pd.DataFrame) -> dict:
-    """wf_with_probs: match_id, season, q1,qX,q2 (modelo final). Compara com odds médias e Pinnacle."""
-    d = wf_with_probs.merge(df[["match_id", "fthg", "ftag", "avg_h", "avg_d", "avg_a", "pscl_h", "pscl_d", "pscl_a"]], on="match_id")
-    y = np.select([d.fthg > d.ftag, d.fthg == d.ftag], [0, 1], 2)
-    out = {}
-    for s, g in d.groupby("season"):
-        idx = g.index.to_numpy()
-        ok = g[["avg_h", "avg_d", "avg_a"]].notna().all(axis=1).to_numpy()
-        if ok.sum() < 200:
-            continue
-        yy = y[idx][ok]
-        Q = g[["q1", "qX", "q2"]].to_numpy()[ok]
-        A = _devig(g[ok], ["avg_h", "avg_d", "avg_a"])
-        out[str(s)] = {"n": int(ok.sum()),
-                       "model": round(float(-np.mean(np.log(Q[np.arange(len(yy)), yy]))), 4),
-                       "market": round(float(-np.mean(np.log(A[np.arange(len(yy)), yy]))), 4)}
-    return out
+def run(wf: pd.DataFrame, df: pd.DataFrame) -> dict:
+    cols = ["match_id", "fthg", "ftag", "ps_o25", "ps_u25", "pscl_o25", "pscl_u25", "b365_o25", "b365_u25", "max_o25", "max_u25"]
+    d = wf.merge(df[cols], on="match_id").dropna(subset=["fthg", "ftag"])
+    d = d[d["season"] >= FIRST_SEASON]
+    pin = d.dropna(subset=["ps_o25", "ps_u25"]).reset_index(drop=True)
+    inv = 1 / pin[["ps_o25", "ps_u25"]].to_numpy(float)
+    fair = inv / inv.sum(1, keepdims=True)
+    po = _over(2.5, d["lam_h"] + d["lam_a"])
+    value = {name: _bet(pin, fair, b, config.EDGE_LINE, True) for name, b in (("Bet365", "b365"), ("Melhor odd", "max"))}
+    best = value["Melhor odd"].sort_values("date")
+    cum = best["profit"].cumsum()
+    step = max(len(best) // 300, 1)
+    return {"seasons": [int(d["season"].min()), int(d["season"].max())], "matches": int(len(d)),
+            "calibration": calibration(pin),
+            "poisson_bets": {name: _agg(_bet(d, np.c_[po, 1 - po], b, 0.05, False)) for name, b in (("Bet365", "b365"), ("Melhor odd", "max"))},
+            "value": {name: _agg(t) for name, t in value.items()},
+            "curve": [{"t": t.strftime("%Y-%m-%d"), "u": round(float(u), 1)} for t, u in list(zip(best["date"], cum))[::step]]}

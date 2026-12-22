@@ -2,7 +2,9 @@ name: Atualização diária
 
 on:
   schedule:
-    - cron: "23 7 * * *"     # todos os dias às 07:23 UTC
+    # O GitHub atrasa muitas execuções agendadas várias horas; duas por dia mantêm as odds mais frescas.
+    - cron: "17 5 * * *"
+    - cron: "43 12 * * *"
   workflow_dispatch:
     inputs:
       backtest:

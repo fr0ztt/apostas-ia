@@ -623,11 +623,11 @@
 "verdict": "confirma",
 "verdict_reason": "O Portsmouth pontuou em seis de oito saídas na liga sofrendo apenas 0,5 golos por jogo fora e venceu os três últimos embates diretos com o Middlesbrough, oferecendo excelente valor a 3.15.",
 "highlight": true,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "perdida",
+"score": "1-0",
+"result": -1.0,
+"profit_min": -1.0,
+"profit_best": -1.0
 },
 {
 "pick_id": "35a3e963cb6e430287abe6e6e2f8cb37|1x2|2",
@@ -658,11 +658,11 @@
 "verdict": "confirma",
 "verdict_reason": "Bolton tem melhor forma, registo fora e ligeira vantagem de Elo; a odd 2.85 está abaixo da probabilidade justa (0,351)",
 "highlight": true,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "perdida",
+"score": "3-2",
+"result": -1.0,
+"profit_min": -1.0,
+"profit_best": -1.0
 },
 {
 "pick_id": "592b678b0f51776333175cc4990ca4fd|dc|X2",
@@ -693,11 +693,11 @@
 "verdict": "confirma",
 "verdict_reason": "Probabilidade justa 47,5 % > probabilidade implícita 45,3 % e condições de jogo favorecem empate ou vitória do Köln",
 "highlight": true,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "ganha",
+"score": "2-2",
+"result": 1.0,
+"profit_min": 1.171,
+"profit_best": 1.209
 },
 {
 "pick_id": "bab6fbb8177710d49f5fc7187ebc1dea|dc|X2",
@@ -728,11 +728,11 @@
 "verdict": "confirma",
 "verdict_reason": "A probabilidade implícita nas odds (45,3 %) está abaixo da probabilidade justa (47,4 %) e o Charlton tem pouca capacidade de marcar fora, aumentando a chance de empate.",
 "highlight": true,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "ganha",
+"score": "1-1",
+"result": 1.0,
+"profit_min": 1.173,
+"profit_best": 1.207
 },
 {
 "pick_id": "93366399c3dcfe51628430ae56bb543d|dc|X2",
@@ -763,11 +763,11 @@
 "verdict": "neutro",
 "verdict_reason": "Apesar de o Frankfurt somar vários empates fora (4 em 8 jogos) e a odd cobrir a divisão de pontos, o Leverkusen venceu os últimos 5 confrontos diretos e atravessa uma sequência de 5 triunfos consecutivos.",
 "highlight": true,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "perdida",
+"score": "4-1",
+"result": -1.0,
+"profit_min": -1.0,
+"profit_best": -1.0
 },
 {
 "pick_id": "716a71781cfd2a2fe8c573ce066ec64a|1x2|2",
@@ -798,11 +798,11 @@
 "verdict": "confirma",
 "verdict_reason": "Stoke tem melhor forma, registo fora e probabilidade justa de 33,9% contra uma odd de 3,05, o que indica valor sem sinais de ausências relevantes.",
 "highlight": false,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "perdida",
+"score": "3-3",
+"result": -1.0,
+"profit_min": -1.0,
+"profit_best": -1.0
 },
 {
 "pick_id": "49b6a52e56428849ae93399bf72cae75|1x2|1",
@@ -833,11 +833,11 @@
 "verdict": "confirma",
 "verdict_reason": "O Elversberg venceu seis de oito partidas caseiras com mais de 3 golos marcados por jogo, ao passo que o Hamburgo perdeu cinco de oito saídas e chega com baixas na defesa e crise de eficácia.",
 "highlight": false,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "perdida",
+"score": "1-1",
+"result": -1.0,
+"profit_min": -1.0,
+"profit_best": -1.0
 },
 {
 "pick_id": "7bcc2e2904ac67074348683ae376805b|1x2|1",
@@ -868,11 +868,11 @@
 "verdict": "confirma",
 "verdict_reason": "A probabilidade justa (0.4585) x odd 2.28 gera EV >1; Tenerife tem ligeira vantagem nas estatísticas de casa e nas probabilidades do modelo.",
 "highlight": true,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "perdida",
+"score": "0-0",
+"result": -1.0,
+"profit_min": -1.0,
+"profit_best": -1.0
 },
 {
 "pick_id": "c12d606772a0fb6a8391f1fb99b89f91|ou|4.5|over",
@@ -900,11 +900,11 @@
 "verdict": "confirma",
 "verdict_reason": "Probabilidade justa 0.496 vs odd 2.07 (fair odds 2.02); modelo prevê 4.99 golos, histórico de alta marcação do Barça indica mais de 4.5 golos.",
 "highlight": false,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "perdida",
+"score": "3-0",
+"result": -1.0,
+"profit_min": -1.0,
+"profit_best": -1.0
 },
 {
 "pick_id": "227b2860f45200bd1ffd98bf92f1b785|dc|X2",
@@ -1002,11 +1002,11 @@
 "verdict": "confirma",
 "verdict_reason": "A probabilidade justa de X2 é 50.8 % enquanto a odd de 2.039 implica 49 %; a aposta está ligeiramente subvalorizada e não há fatores que a invalidem",
 "highlight": true,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "ganha",
+"score": "0-3",
+"result": 1.0,
+"profit_min": 1.08,
+"profit_best": 1.081
 },
 {
 "pick_id": "02ace7616ffddd2ba9e6334067f28600|dc|X2",
@@ -1037,11 +1037,11 @@
 "verdict": "neutro",
 "verdict_reason": "Southampton tem forte vantagem em casa e maior probabilidade de vitória (57,3%); o X2 tem apenas 42,7% de chance, apesar de odds atrativas, sem fatores concretos que aumentem a probabilidade de empate ou vitória do Blackburn.",
 "highlight": true,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "perdida",
+"score": "3-2",
+"result": -1.0,
+"profit_min": -1.0,
+"profit_best": -1.0
 },
 {
 "pick_id": "44106665948f3a384bbf2a244d2eef7a|1x2|1",
@@ -1072,11 +1072,11 @@
 "verdict": "confirma",
 "verdict_reason": "A odd 2,43 está acima da probabilidade justa (0,424) e o modelo de golos espera que o Wrexham marque mais que a QPR, reforçando a expectativa de vitória em casa.",
 "highlight": true,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "ganha",
+"score": "2-1",
+"result": 1.0,
+"profit_min": 1.426,
+"profit_best": 1.43
 },
 {
 "pick_id": "9b7216840bd754a6b32ad6d557bca8ea|ou|2.5|under",
@@ -1104,11 +1104,11 @@
 "verdict": "confirma",
 "verdict_reason": "A fraca produção ofensiva de ambas as equipas (2.5 remates à baliza do Darmstadt e 0.8 golos por jogo do Fürth nos últimos 10 encontros), associada à boa consistência defensiva do Darmstadt no seu estádio, valida o valor no mercado de golos baixos a odd superior a 2.10.",
 "highlight": true,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "ganha",
+"score": "2-0",
+"result": 1.0,
+"profit_min": 1.117,
+"profit_best": 1.12
 },
 {
 "pick_id": "b857ec611e5bcede079ed808e01ddc22|ou|2.5|under",
@@ -1136,11 +1136,11 @@
 "verdict": "confirma",
 "verdict_reason": "Trata-se de uma final antecipada na fuga à despromoção entre duas equipas pouco produtivas no ataque, com o Parma a registar apenas 0.62 golos marcados fora por jogo e uma expectativa global inferior a 2.5 golos.",
 "highlight": true,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "perdida",
+"score": "4-1",
+"result": -1.0,
+"profit_min": -1.0,
+"profit_best": -1.0
 },
 {
 "pick_id": "3696f180e157affafd42bcf81e2e1f5f|ou|2.5|under",
@@ -1168,11 +1168,11 @@
 "verdict": "confirma",
 "verdict_reason": "Ambas as equipas têm baixas médias de golos e taxas de over 2,5, o que torna a probabilidade de menos de 2,5 golos superior à implícita na odd de 2,04",
 "highlight": true,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "perdida",
+"score": "1-2",
+"result": -1.0,
+"profit_min": -1.0,
+"profit_best": -1.0
 },
 {
 "pick_id": "3696f180e157affafd42bcf81e2e1f5f|dc|X2",
@@ -1203,10 +1203,10 @@
 "verdict": "confirma",
 "verdict_reason": "O Monza chega galvanizado por vitórias recentes de peso e tem muito mais argumentos ofensivos do que um Venezia com enormes dificuldades para marcar golos.",
 "highlight": true,
-"status": "pendente",
-"score": null,
-"result": null,
-"profit_min": null,
-"profit_best": null
+"status": "ganha",
+"score": "1-2",
+"result": 1.0,
+"profit_min": 0.677,
+"profit_best": 0.68
 }
 ]

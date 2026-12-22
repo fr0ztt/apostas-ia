@@ -8,8 +8,7 @@ const competitions = (metaJson as unknown as { competitions: Competition[] }).co
 export const compByKey: Record<string, Competition> = Object.fromEntries(competitions.map((c) => [c.key, c]));
 
 export const MARKET_NAMES: Record<string, string> = {
-  "1x2": "Resultado (1X2)", dc: "Dupla hipótese", ou: "Golos (mais/menos)", ah: "Handicap asiático",
-  btts: "Ambas marcam", ht1x2: "Intervalo", htou: "Golos 1.ª parte", corners_ou: "Cantos",
+  ou: "Total de golos", btts: "Ambas marcam", "1x2": "Resultado (1X2)", dc: "Dupla hipótese", ah: "Handicap asiático",
 };
 
 // ------------------------------------------------------------------ formatação (hora de Lisboa)
@@ -26,9 +25,11 @@ export function dayKey(iso: string): string {
 export function fmtTime(iso: string): string {
   return new Intl.DateTimeFormat("pt-PT", { timeZone: TZ, hour: "2-digit", minute: "2-digit" }).format(new Date(iso));
 }
-export const pct = (x: number | null | undefined, d = 1) => (x == null ? "—" : `${(x * 100).toFixed(d)}%`);
-export const signedPct = (x: number | null | undefined, d = 1) => (x == null ? "—" : `${x > 0 ? "+" : ""}${(x * 100).toFixed(d)}%`);
-export const odd = (x: number | null | undefined) => (x == null ? "—" : x.toFixed(2));
+/** Números com vírgula decimal, como em Portugal. */
+export const num = (x: number | null | undefined, d = 2) => (x == null ? "—" : x.toFixed(d).replace(".", ","));
+export const pct = (x: number | null | undefined, d = 1) => (x == null ? "—" : `${num(x * 100, d)}%`);
+export const signedPct = (x: number | null | undefined, d = 1) => (x == null ? "—" : `${x > 0 ? "+" : x < 0 ? "−" : ""}${num(Math.abs(x) * 100, d)}%`);
+export const odd = (x: number | null | undefined) => num(x, 2);
 export const VERDICT_LABEL: Record<string, string> = { confirma: "Confirmada", neutro: "Neutra", veto: "Vetada" };
 export const VERDICT_BADGE: Record<string, string> = { confirma: "green", neutro: "blue", veto: "red" };
 export function analystLabel(source: string | null | undefined): string {
