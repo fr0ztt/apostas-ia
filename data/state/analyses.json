@@ -1,115 +1,4 @@
 {
-"c12d606772a0fb6a8391f1fb99b89f91": {
-"fingerprint": "",
-"created": "2026-12-19T13:24:48Z",
-"kickoff": "2026-12-19T20:00:00Z",
-"analysis": {
-"resumo": "O líder Barcelona defronta a Real Sociedad no Spotify Camp Nou com um favoritismo esmagador, sustentado por um registo caseiro demolidor. A Real Sociedad tenta fechar o ano com dignidade perante uma das equipas mais letais da Europa.",
-"casa": {
-"momento": "Excelente forma, vindo de uma goleada por 6-0 e com uma sequência quase perfeita de vitórias na La Liga.",
-"estilo": "Futebol hiper-ofensivo, com médias altíssimas de golos e remates à baliza.",
-"abordagem": "Vai assumir o controlo total da posse de bola e carregar desde o apito inicial para resolver o jogo cedo."
-},
-"fora": {
-"momento": "Instabilidade nos resultados recentes fora de casa, com várias derrotas averbadas nas últimas jornadas.",
-"estilo": "Equipa que cria perigo e ganha cantos, mas com uma defesa vulnerável que sofre golos com facilidade.",
-"abordagem": "Tentará fechar linhas e resistir à pressão sufocante do adversário, apostando em transições esporádicas."
-},
-"chaves": [
-"O impressionante poderio ofensivo do Barcelona em casa",
-"A fragilidade defensiva recente da Real Sociedad",
-"A diferença de golos esperados e de ELO entre as duas equipas"
-],
-"noticias": [
-{
-"equipa": "casa",
-"texto": "Antonio Pérez, jogador do Barça, foi distinguido como o primeiro espanhol melhor jogador do mundo de futsal"
-},
-{
-"equipa": "fora",
-"texto": "Luca Sangalli, ex-jogador da Real Sociedad, obteve nota máxima na sua tese doutoral"
-}
-],
-"apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "El probable once del Barça ante la Real Sociedad",
-"source": "Mundo Deportivo",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUtLLTB5MG9mSHktaVlJS0lOZjlkQWZSYjVrdV9pTjJld0RQbUJIcE1qbE5IT0ZSWHd4T0M4aTNzZ2ZoaXB6Y0h3YWtOQkpNZlVUaDZ2RFlNV3AydWNNeFlYMVVWb1FhV1FpZ0h5MDRDZ2diVHRCRkRuVXhBSHl5MEVMYmVtel9pR1BpaXFXeFFkUHFQZ2pHMWQzT0pGV0Y2cm84MjFld0Z0SWlEbWfSAbsBQVVfeXFMTkI1R1VRZ2x5UVZOeGtPZTZXQjY2ZGNtSElUWURhcU51d3U0NHRNemNHMWVzcFUyQ1Z1UTRIdmwwNmVGeURmVFNaY0pHTzNuLUtiQi1wcmpadmFPT1RiTE5SUmhhSlJEOUpEUjFRRnQtN3d1dTU4TDFYNDhuT2dPX1I0MkpKYWVrQmV2NTFLRVNSX2pGYkNtR2dQT2FkRHl3TFJTaXlUbXlwS05sdlU3aU9VeEQteEJsZWktVQ?oc=5"
-},
-{
-"title": "¿A qué hora es el Barcelona - Real Sociedad? Horario, TV, dónde y cómo ver LaLiga EA Sports",
-"source": "Diario AS",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSWdySjNOWFBPN2dqRjBheDgzVHF6YXBZeElWYUxCR1N5NGVIUTBtX2pBOXU5QUhleXA1WF9sZWZYeEt5cXZmTTl3NzBwWGhJc1hLWXhYSVBGVmQ5T2pPOGw5aTNub2VzMzh2N1d1VDZmSmtlWDBsZkpldDNNb3RIT3YwODg4R2RxWC1VTXNmS2JzWi1hbmFERGVkRWxKZDFDMG9xcDQ1a3dQR0RvcGQwa0ZudTgzMTQzdlFyZi0wUjlrOEFs0gHYAUFVX3lxTFAwTEhBZk15N3dOSklnZ29kVEdnZVJsX0hpQWNVZG9ZaXpzRmJVN2pvaUlzU2NfVFI4Qk9GcXZrZ2ZBbEljRjNkaHNUeHVnNE9PNVM1a2xCR0RnLXQ1TUd4YkRKQlhjaWxQMEdxQ3BpSFk4b2E3QkQtZUVxa1AyMGNQWmpXLURqdnNnM1FTNFJrNlVoRVh2bDdhN3BGN0oyU25Cc2hkNVhEb05JWDJlZTlMYmY1bFNJVWJMLVliZmQ4RzhyTDdpaTE3M21jcGRLZHFUYjlZMWxETQ?oc=5"
-},
-{
-"title": "Barcelona - Real Sociedad: horario, dónde ver hoy en TV y canal del partido de LaLiga EA Sports",
-"source": "MARCA",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZGJoU0RDcGZkWHFDZFJfeS1pZDRDWUVuZC1kU1JvQlZ6TEpVNG1RQW44THg1X29LTS1tbnhlY1poZ2NvZGFMZURKN0FQeWFXVFlCWmJQM1hwbk1rcVpCMmktY1l2UVBRYVlUUndQQTVacVNkR0xsTFJybXZKUF9EUExkSTFkR05HbHVybndWREJOLVlmUno1T1ZJVnBIR0U5NDhiMm00VjIzeHRfdjJvdXA4ZkVtb3ViYzE3QWtRNXhKclhvRlAyN0tQQjlkZUFET1puYUkxV2RLLXFJSFdXWG80VEpGY1NZ0gHoAUFVX3lxTFBtUnZJYzFyblN6NEtXdEdKTWs0a0J4NmhlZTJvd05LWlFzYVJsdWdRa2J4T2RwUFcwNUFtSXh2MmtJMHp5M3JCNkhKVnFDNWdUb3ZnWmNXNGdIejgzU3ItZHdOR2dYbjBzc3lkUU53ZmxTMnZ5aEhheWVCbXdxX3UyM1FPQlhaX1hTa2p6SHBkUi1PZzhqR3FGbW1YMnFacVJRNkp1bXctTmJMWDNBN2xtbFpFeGFnc1VOdV9LalNaYWhJbVhWNDRpNTh3aU5McXFUa1FIbHFtb3U0dTM3STNIQThiNUtrNjE?oc=5"
-},
-{
-"title": "FC Barcelona – Real Sociedad: horario y dónde ver hoy por TV el partido de fútbol de LaLiga EA Sports",
-"source": "La Vanguardia",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVc4X2x3N0lOODl2OV9LM3JIN0xfTGJJU2VRUmZZektkNzBTbTBoN0tsdkU4U3k4NWxTbmVIeU9RTE9zUy1mS1NwelpDT1l0TmFWY3ZVVl9oSkpFYm1ZT01XYVFnTFRqaEFSUDBObm5ZSFo5eExfVzRGM2lkeU5RWDJvcEo5M01PeTllc2V2U1ZjZGNDdVItWDRvdFpBYlEyUVYxRTkxZkxVT1RUTURFUnVwWUPSAboBQVVfeXFMUC1FT05UWFA5YXRDakgxRVg4a09iN25iYUNxallVVVhRMkE1ZEtZUFlTRTF4bC0xRk1oYmFkUXk1RWlLYUZjUUdMc2w0TkIyUldCSGJOcVY2YV9PNGRKRWZSZHM0TVFsN1dGUENiOHVRcXhEZjJVajlfMGFtV3JFMHRtcGhjZHNteFNIcWE3enRuVnFXSHRHODNlNDluXzZfOEJjVnFPSjRXbVJSMDVGb19Id0ZQSEpJR3l3?oc=5"
-},
-{
-"title": "Cuándo es el Barcelona – Real Sociedad: horario y dónde ver por TV en directo gratis y en vivo online el pa...",
-"source": "OkDiario",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON2NqMDljRWpoQmVMYjdIbW5JZmNMT3lGV2Z2OWFwOGpLSXhoS0xDUWJtbUo2bkg5d2pxTzdzTkxYc1ZLaGU2Uml1SGhxbWJBckloTzdLakRJaFFIeTVfSFBQMml0YlpTN0VWdnJjU01IVUllSTJWbkU3ODk4MDdEUnFlS2xGQ3Y2eks1ZzlGYm9SSE41ZmdwWHh1VHhfcnVvNjc5Y0lIQWkxVng1RWUyZDBIQWV2MWhOam5nWjc0dU5Cek9NWDFrVkppTjVIcktnaEHSAdcBQVVfeXFMTjJRWXFJS1ZuWnJOZExlTEZuMWZkSjdDSVlHRDM1TjFHZ2ZNNXlRdVRMdWQyWnRHNDIyS1kyNndNNGlxSWxqTWlialVpRFRfVmZLOExxWHdfOS16MnBVTzZaM0RWVkNRWlpvSkNETlFlUm8wYWI0OXBrbnY2Y3FFQzZDY3g2djdvcF9PUzk2M2d0Z1JFbWtKbWM1NEYyMmVLaEo3bXdlbnRBLS1uZXBoUk9vWTRyV1FwUWVOemE2bEVSX0RXX1RyZnVUc29UQnJGczR3U3FDcTQ?oc=5"
-},
-{
-"title": "Gran reto para cerrar el año",
-"source": "Real Sociedad",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdFZldGRnTGpES1pOdW5PemMzc3NDUVI1Y1lGN2c5a09Vc0hJNU94NXF1ZTJSV21LV0RQVldBdGJPekFiU0FwWU5wWjZmVGs1bG1TWDd5MlY5MWlZX3F1Y01hZEh0Rk4ycEFlLWxFMVRvQlVtQ3ZIZHdrQUZxZXdHbmtRNA?oc=5"
-},
-{
-"title": "Real Sociedad: Último duelo del año",
-"source": "FC Barcelona",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbXlxLXFiRmVNQVZRY1otZlMtYUxTVEQyQmtaQ1ViVExWVFhqQkc4NjFHRmlDaVVPQWJQQ2xIOEZaZUdCaVRGUnNmN2Y4NDl0Z3B0bUhtOHprRHl5TmJ6aXNjWUFZQkJRM015bjRSbWQ5dTVGMXpacmdMTEZUR3RnSDdDQmwwUVk3SHFjbnR1OHMyLWlMQ3hBc1hGWjg3R0FFU1BtdHJGaFRnN09Dc0VDWW9oWDVvQQ?oc=5"
-},
-{
-"title": "FC Barcelona vs Real Sociedad en vivo: canales, streaming y horarios de LaLiga 2026/27 para México, Latinoamérica y USA",
-"source": "DAZN",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTjYxTFFVQ1dtazFwUE5IUGE4TEt6UTdDaFI0NTg2VWVfa01YTDlUNFBCRUliUW81WXNHQnJrcENFa3ItVU5DdHZDZFJpYU9xSWw5LWNEWXpyNTh4dmlRZUQzdEFKV3h4X1RjZUVVMnNraG44Uk9NR0ExY2VnSy1MOU0xbm5GYjJ5cGtvT08xVnM4TW9Yc2hBRzdmLXhodzV6SDJzT3BPS05vSjRQel9NT2FwWUhuMTFZZDBvLUZWUTBjWVZCUTZVWVRfOWx4LVdSd01ZZ2dB?oc=5"
-},
-{
-"title": "Horario, canal y dónde ver por TV el Barcelona - Real Sociedad de LaLiga EA Sports: Primera división de fútbol para el Barça en el Spotify Camp Nou",
-"source": "Mundo Deportivo",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaGRWS1AzdFFwNnlLLWFZMVk0VVpuVnpqMzRLZWRvelV5SzJub3dFeEVaZXZuZVNDamd5SDYtb2M3YUl3VUpLZkxZUm9Eazd2cDYwZEVjRXFTNDZVX1l3d0pPX3NfTGdLd2RuUzdMdFlKZTFrNFRxemtfMFNseWlLUmt1NkRDSUdwSjVyZGF6QzF4NkxXUTFGNXlOUjZUenUtWEtDWkdNMnJyU051MlIwTU10RzJHLWN0Qnl4b1dVSUFxeFBoYWfSAdMBQVVfeXFMT0U4ZXg0eEhseHJGWWE0NXlkdlN5ZENMYzhKVzZfQjFFXzB6eU0tZGtYWWItYUhhdkFyTHVmWUliU0tMN21aaEI3Q0ZseTJlNTdHU2RIU0Foclp6MHZJcXRKZ25ZZXpmQ3VLZHZuWHlKQWVJVUk1dXZURlc4WEpFeDNzRHJhWU8zNUxteGpfSzBoTDVlUmhPN3pUWDFUdHR4NXRPOExYb1UycUg3SlVVNE1oYUZJSzZuTFRrTzhVbTVzaUpPZ2RXYkpaSmRkWGlUb3poWQ?oc=5"
-},
-{
-"title": "¿Quién es Francisco José Hernández Maeso? Árbitro del Barcelona vs Real Sociedad de la jornada 17 de LALIGA",
-"source": "DAZN",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWE1jY25uZm50bVN3aUIwSDhkVWhRVUNfN1R1TlNMenBjMzlwNHJ4OWp4cWNrc250QjlHZXpFYVpKbFRhZng4NDA4R00yYmhVTjZTUkhmVU9Pb1htQ05qMk5JbkxqV0pLV2FSb0ZxV3FRUGFUT1VHeUxqSndCYjVKOWl5RnVNeFNMalVTMFFWclZEdlM3VTRYelU4Y2pScDAzSGFmdFFmY0JITVZqdzA1ZzZ4S083dkJVSkZXb1BnR2FsTWEzM29hbkNjVGRZX3hqY2taVWt0bmdCMlVNcGVqOGpxWE5weThNS0NDelZudw?oc=5"
-},
-{
-"title": "Antonio Pérez, del Barça, primer español mejor jugador del mundo de fútbol sala",
-"source": "VAVEL.com",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSmxEU09veERURjlVT1RiLWtsakFvckExMkt3V3pTTDFtc0E3cUhoX2dkemNydlBrbXBhU1ZFVENHM2ZsUktmRURBZ2hNWEloQmljYUh4dVNKU2lHWDQzMWFmMGJ6dUtNOUp6QUduVmRvZ2dxNTVSM0YtaHlkd1ZwbWxCdy1WMlhsS3pwZnBHbFh0Q0NTUmp5WWs2MVp3Y0NtakxWQ2ZsclRRcTRJampUMmZVcy13d1VCV1k0UWxfMmlJZjJy?oc=5"
-},
-{
-"title": "Un triunfo de mucho mérito",
-"source": "Real Sociedad",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSmIxNU82U2JWS01kaE5rOXV2R2E2UkNXelZFSmk2WThIYUlVZ09PaS1TRldGLTd0X1paY1pDcWVkY0RCWncxd3NQNThkaEVhMmtqYzFsT3doc0o5cnRhTG83NXZQMTV6M2xiX3Z5d1AwcGI0em13OE4xM0lEQlRHcg?oc=5"
-}
-],
-"created": "2026-12-19T13:24:48Z"
-}
-},
 "7bcc2e2904ac67074348683ae376805b": {
 "fingerprint": "",
 "created": "2026-12-20T13:35:00Z",
@@ -223,679 +112,6 @@
 }
 ],
 "created": "2026-12-20T13:35:00Z"
-}
-},
-"609b2e14389497dc5d19d823b8afba64": {
-"fingerprint": "",
-"created": "2026-12-19T13:24:48Z",
-"kickoff": "2026-12-19T19:45:00Z",
-"analysis": {
-"resumo": "A AS Roma recebe a Juventus num duelo clássico da Serie A, procurando reagir a duas derrotas consecutivas. A Juventus visita o Olímpico com problemas de plantel e a necessitar de estabilizar a sua campanha.",
-"casa": {
-"momento": "A atravessar uma fase menos positiva após dois desaires seguidos, mas extremamente forte a jogar em casa onde ainda não perdeu.",
-"estilo": "Equipa ofensiva, com alta média de remates e forte presença nos cantos, criando muito volume de jogo no seu reduto.",
-"abordagem": "Vai entrar pressionante e com a ambição de aproveitar o fator casa para voltar aos triunfos."
-},
-"fora": {
-"momento": "Irregularidade fora de portas, tendo somado apenas duas vitórias em oito deslocações na Serie A.",
-"estilo": "Bloco mais cauteloso quando joga fora, apostando na solidez defensiva e em transições rápidas.",
-"abordagem": "Procurará fechar os espaços interiores e explorar os contra-ataques, colmatando assim as baixas de peso."
-},
-"chaves": [
-"A ausência de Yildiz na Juventus",
-"O registo imaculado da Roma em casa",
-"A reação da Roma a duas derrotas seguidas",
-"A eficácia defensiva da Juventus fora de portas"
-],
-"noticias": [
-{
-"equipa": "fora",
-"texto": "Yildiz está fora da lista de convocados da Juventus para o jogo"
-},
-{
-"equipa": "casa",
-"texto": "A Roma conta com o regresso de Rensch e a presença de Hermoso nos convocados"
-}
-],
-"apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "Roma-Juventus: le info per lo Stadio Olimpico",
-"source": "AS Roma",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcW1qQ3lMR05tejhZeGYxbUJ5SFVIUlRhZUx5WnNZSXYxMEZUM3E5X1FwN3M1TGN2ZFdINUZ5SWcxRDZqZE5CVUtVaVVINFlqZWMtNXRrUEdfeHRrcFh0VlE4T3dsZTVONWJuTGxlT2xDcHhwMHMwS0xTclo4YTdhRjdsQTJpeWJQWTJqbQ?oc=5"
-},
-{
-"title": "Roma-Juventus: assente Yildiz, il turco fuori dalla lista dei convocati",
-"source": "Sky Sport",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVHlLLVhQYzJ4a2xVbUlDWGJUaVdwMlhaWkI1MldnYU5HNDdoaUw1SVo1OWV2LV9oendpNi14LUhfYlk4VGg2Sy1idHpvOF8tMTNjQTNMYTBFYWZhRkxjXzhRdVVGZjZCdUg2bktpdENyd1JEdmtCbmZCNHB4U3UzV1lLXzB0dnhlQUx5d3l0RQ?oc=5"
-},
-{
-"title": "16. Giornata: AS Roma - Juventus FC - Tana dei Lupi - Forum | Page 1",
-"source": "Transfermarkt",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMjNnMHZORGw2cHcyWHVZb1NaUmZWbWpaeEU1cThlZlotbENKcHZRN1kxeDZ2OWtlQWVoaERlMVM1YktBSElPWFF3aGU1YWZSa1pkMWRYWUVTY1pHSjhkLTl4VGxGV0UxRU8zVnY4ckhFbzhUN2NYX3ZjbHNqN2ZobW5GVWVCTHdXWW9qX05ZdlpSUWk0TGxj?oc=5"
-},
-{
-"title": "Roma-Juventus: dove vederla (Dazn, Sky), orario, probabili formazioni e classifica Serie A. Yildiz non convocato",
-"source": "Il Messaggero",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdElRZWY0cm83blRoWjFXejNlQmRHVVhOYURaQzJzZFRyMWhQdHE3bGRObmpxX2EzcjdWYV9wRnhYTDB6QjhFXzBBZUJxaDBja1BDMzJnSFM0a0pJZ1VkV1d0OXBKYkY1SFVQRzlMbGhINjVWWmFibU5vemkwR0VwQ0VNSFlwbEtjNXk1V2t4dFJDQ0NlSmZHMVNpYnZ2cHNSdEp0M9IBqgFBVV95cUxQZjY3RHJ0UHNYazZweVIwbmMzYnpBQXcxbE1QZGNPejhpYUpJcFFaMVBGSmtXWkEwLWZBdFN3ckZ3V0UxN0UxYVQxc3BUa29UbHhKTjBTcC1xblRRN29vUjcweUFTMktIQWROYTlVTGR5Uk0yQVlxaHdodk1kMmQweWJITWI2NXJoSmlERnZnR0V2cENEZ294ZFc2cDdPMnRqWUloM09XWU5LUQ?oc=5"
-},
-{
-"title": "Roma-Juventus, i convocati di Gasp: torna Rensch, Hermoso c'è - InfoRoma24",
-"source": "Howl.link",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBkMWFJZXRiVFNNZFJITmp5UVZ4U2kzWUhhY3lBbEotN3FQLXVjTXVqak5saExObTNXMFhv?oc=5"
-},
-{
-"title": "Roma-Juventus, info per i tifosi: apertura cancelli, biglietti e parcheggi",
-"source": "IlRomanista.eu",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWUNrakZuN2hweXJ2aVZ5UzBrcWhEZ09LY1RmcHhqZlJ5UHRaNFA4M2VkclJXUjNYRnVUVU9IdDdleUpSNlN3NEM4Ml9xeTdpMkQzR29JVXZKeTBiT21pS3RiSHZLOWRuNGgyVUNzVy1SeXc0MWJxa3k4UHNuVDBtV1R3dXl2bVZnNkN3OEhMNjB3MDhvZEZlVF9IRUlnX0NEZ1VnSjNDbDdqcVVHRU12eExrMHdHSW5BSXc?oc=5"
-},
-{
-"title": "Roma-Juventus, le info per i tifosi presenti all’Olimpico: cancelli aperti dalle 18:30",
-"source": "Siamo la Roma",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ1R1SlNhVmpvVHpsdTZVU1lqYzREek5abkloekEzMGxQV3RDN1lHS21PTl9mem0wbTR4LTVycjIwT3JtS1ViamRPWmw0bEVCQm5EWkxqTnZRWWVjUURXQjVNZUU2NnV4MXR2b213dHVqbUhvSE9RYXcwUF9GSThFN2trRXc1eThSYnVhc3g0ZnZWNEJ2VG1aazJDUk9zTUNrOFpkTFpsR01WZFF1elQ3ZF83anlOUVZTck5YNkJ3?oc=5"
-},
-{
-"title": "16. Giornata: AS Roma - Juventus FC - Tana dei Lupi - Fórum | Página 1",
-"source": "Transfermarkt",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFgzaVhGLXpIWkFCaFRDRUdadUMyWmwzREREWkRhbEZQXzYyVGs3TjZiUmxja3hPUURNb3IzQWVlTnduUS1QLXV1TGxjR2J5N1JOYzZnWWVWOHRTcTZqNGJqX3RWcFRkQmlBTEQzOFE3dVpad0hmUU5TVjZDTi1CdWl3b01tUUJDYXJCa0txV2xYXzlNamc?oc=5"
-},
-{
-"title": "AS Roma - sito ufficiale",
-"source": "AS Roma",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFA0aVlXQ3JYdkVNejdtejZEREVQa0NlR21SMHhydEUtVko0ck8xUHN2WEV5THBxS2FTanQ3dThB?oc=5"
-},
-{
-"title": "Scheda Roma - Allievi Nazionali U16 Serie A / B - Girone C Italia",
-"source": "Tuttocampo",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX01mLVdYd3RteWpxNGhXSUpPMnQ2ZkxGcXZieGJRX3pxM1Z3bHRNYmxmT25SWVRRdUhGY3ZOQzZNckdRY04yMEpFd0JnVG5tYzNla2hIU1l3ZnlOMmxpb0EyNGYxay1zdTRuNWdJbVg1RkNKWDZzX3hNUjUxRGR4VVBaNW5wR3dFVDRvX1J2WURMVURlLTh3b0JYVQ?oc=5"
-},
-{
-"title": "Roma - Juventus",
-"source": "Diretta",
-"date": "2026-12-17",
-"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5nRk54UFA4Ul8tQzVNQjlTQ0RfNUJxcnI3cDE5Y25aTUdVUHFqeFhDcnh1cFFYaEY1a3NtNGFnMU5PWUVNXzhWT2FqWmkzbkhTSTJ2VnN6bDhBaTFUM3IwSzNUb1dKNGFZVTd3b25VTWhLMlM5YW9rSHJnSVlxUQ?oc=5"
-},
-{
-"title": "Roma-Real Madrid: le info per chi sarà al Tre Fontane",
-"source": "AS Roma",
-"date": "2026-12-16",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcXlwSzVsdmVBSFBDQnUwSW5iQnVaZXpBZVQxajJZZ1NMR3JWcjdhUXdUN2ozb0JfNnhzSndUTC1SYTlhNFhQbkU1enVmdmp3ZUJhb2h0dzVnRE41M01uYkxMblBRSDNsY0F4aVFXcC1GZmxIa3B6MTRtdlNTV0Nxakk4UUZCbEU1QlM1ckcyd3IxX2dlemtz?oc=5"
-}
-],
-"created": "2026-12-19T13:24:48Z"
-}
-},
-"9b7216840bd754a6b32ad6d557bca8ea": {
-"fingerprint": "7c99676cc42e",
-"created": "2026-12-19T13:24:48Z",
-"kickoff": "2026-12-20T12:30:00Z",
-"analysis": {
-"resumo": "Duelo da parte baixa da 2. Bundesliga no último jogo antes da paragem de inverno, com o Darmstadt mais sólido em casa a defrontar um Greuther Fürth em crise profunda e na zona de descida. Ambas as equipas chegam com carências ofensivas evidentes, marcando em média um golo ou menos nos últimos 10 jogos. O valor em Menos de 2.5 golos sustenta-se nas dificuldades de finalização de ambos os ataques e na solidez caseira dos locais.",
-"casa": {
-"momento": "14.º classificado com 16 pontos, somou 4 pontos nas últimas duas jornadas (1-0 ao Braunschweig e 1-1 fora com o Hertha), mostrando sinais de recuperação.",
-"estilo": "Equipa muito pragmática diante dos seus adeptos (sofreu apenas 0.88 golos por jogo em casa), embora crie pouco perigo ofensivo (média de apenas 2.5 remates à baliza nos últimos 10 jogos).",
-"abordagem": "Jogando em casa, procurará controlar os ritmos, manter a organização defensiva e explorar a instabilidade do adversário para fechar o ano com uma vitória segura."
-},
-"fora": {
-"momento": "Penúltimo lugar (17.º) com apenas 13 pontos, atravessa um momento negro sem vitórias nos últimos 5 jogos (4 derrotas e 1 empate).",
-"estilo": "Tem sentido enormes dificuldades forasteiras (5 derrotas em 8 partidas fora) e uma produção atacante anémica, com média de 0.8 golos marcados nos últimos 10 jogos e 3 jogos em branco nos últimos 5.",
-"abordagem": "A precisar desesperadamente de estancar a sangria defensiva, deverá apresentar um bloco mais baixo e cauteloso para tentar somar pelo menos um ponto fora de casa."
-},
-"chaves": [
-"Darmstadt muito fiável em casa (apenas 1 derrota e 7 golos sofridos em 8 jogos).",
-"Incapacidade goleadora mútua: médias recentes de 1.0 (Darmstadt) e 0.8 (Fürth) golos por jogo.",
-"Último jogo do ano civil, tipicamente mais tenso e cauteloso para equipas sob pressão na tabela."
-],
-"noticias": [
-{
-"equipa": "casa",
-"texto": "Notícias alemãs indicam que o Darmstadt procura ativamente reforços para o ataque no mercado de inverno, evidenciando carências no setor."
-},
-{
-"equipa": "jogo",
-"texto": "Partida encarada por ambos os emblemas como decisiva para um encerramento de ano positivo na 2. Bundesliga."
-}
-],
-"apostas": {
-"ou|2.5|under": {
-"veredito": "confirma",
-"razao": "A fraca produção ofensiva de ambas as equipas (2.5 remates à baliza do Darmstadt e 0.8 golos por jogo do Fürth nos últimos 10 encontros), associada à boa consistência defensiva do Darmstadt no seu estádio, valida o valor no mercado de golos baixos a odd superior a 2.10."
-}
-},
-"confianca": 3,
-"source": "gemini:gemini-flash-latest",
-"links": [
-{
-"title": "Von Personal bis Schiri – die Facts vor dem Fürth-Spiel",
-"source": "Lilienblog",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVW43cHhya0swRnNKajdGN1JhRzctM3I5cG1VVU1XY3pQcjlKY2Y3OFNQUDNBRmxyam9HRkZFQnNhVnd3MDdzYm1TOVY3bGpQQ0NFNjIyUWl2dkN6T2JWRnZrbzZsbjBKV2YtUTlrcFNtSm9vOGtqa3Ezc1FCQUlRQ0Y4ajZGWlVjNHZCUFdHb1NPeS1DbXNBb2oxajl6c2htSWdfTHpqREZHNlBhMXZVRXJuTdIBuAFBVV95cUxPOExIVXdxYUJWWk5CYU1KSGxiMW4way14aDVNSTAwZkloSkhYRXRLZWp1Nm1sOERLNWRBZi1QdFRRVDZma2JTd01CTGJob2piOWNURkNENEJqU3lVTkYxMHhmMmJBNVpCaHdHTi05c0pKYTR1NTFjS0FUT0kxZkdHYVFQZmdXRE1mWXpsUU85QXg3aWU1UWdBVkVwYXNNTXN0Wjc3MGJWdnlnaWtkdHFWNHhDM09CMlNT?oc=5"
-},
-{
-"title": "SV Darmstadt 98 - SpVgg Greuther Fürth: Bricht Greuther Fürth den Bann? - 2. Bundesliga",
-"source": "WELT",
-"date": "2026-12-17",
-"link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWnZVWE9yQjVFUG9IZnJfUnFOeUIxSEJSTV9pWUlEN201VUk5VnpxYzdBMFJRWU5iZFlwbldQTEFtNFdVRHJrNEwwdFIyOGxhSXRQVFIxOUxaMkFyTEZrZmpGd3NEc3VkR3hZOUZFZWFkelB2elU3UE03eDhobWZicXgySG5jNjJnbE9RS0oxbk8wYndTWlRYOWpzUjVMcTBySWVBSTZ4Z0VZT01VZndFcE5LWEQtdFZhVzh4ZjF3dnZGWjN3d2R3MG0xWnNjVlBfTFRHWEJUSUsyZVdZdUdBSFZnYXFkMHJPRDhockVkRDZJSzBVdUcwVE1OYw?oc=5"
-},
-{
-"title": "Zweite Bundesliga: SV Darmstadt 98 will gegen Greuther Fürth versöhnliches Ende",
-"source": "Echo Online",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQblc3dWdTX3lKMEpBUnZaeG45VmFyMVlVZFhZcnRnT2Z4STlENzV0a2kzUENRNzNicVJUc3VFc3pxdG11NC1YTFdBVEdMYVlJZG5BZGYzdkQwUGlHajZwX0REY21FUWQ4U0FNTDFoV0NiWEF3aTEydV8wRU1tQU94ZmFIRUd3Y3psM0FIY0dhWnFzNUtOQ1FPcl9obzdNSmFmdW1IeWh5Vl9EYU05Z1A4cW5NQmFNbWtnY0lvZXBMaU16LURhazloM09KUTZQRDdqRHc?oc=5"
-},
-{
-"title": "SV Darmstadt nimmt SpVgg Greuther Fürth unter die Lupe",
-"source": "Wochenblatt Reporter",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeWhzV1lueWh2eVFialhrYTdBLXQ4NFVpUFdVY0dnZTFxYl93LXJ6RE91TmdqTzV6ZGlXanJSMFlrN3lVeTF5bTlIcThNTmZCLVVqZEZUajZDRnJaQVhIR2NhVThOZE81T0lxc3g5UHNyaFo3NXlXSXN1WDFmOHZVUDBFYV9rNUtqSmNtN0VockIxVjJzT1ZRRllOcFhZY3dWby1ybGdOZ2dVQUU?oc=5"
-},
-{
-"title": "PK-TV: SpVgg Greuther Fürth in Darmstadt zu Gast",
-"source": "Franken Fernsehen",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY2xRcFZFd1dRejNjbUlndkJCM0l5eF9YX2hrVG9mWmtOOXpWV29tbW05UXVIaXEwa29JS2F2Sk1LUHA4N2htTkV6Nmk3d21xUC1wdlQ2QndqdWs2RVNkOFEtZ2pIYnBOTkNDZmhCWUNocXNMVHEwdFF3WXZNdlZkbGNZMG1GX1VKeWdDaFJteE43YVVLVzZ0SWwyeWU2QQ?oc=5"
-},
-{
-"title": "SV Darmstadt 98 - SpVgg Greuther Fürth im Live-Stream und TV: Gibt es am 20.12.2026 für die Kleeblätter Punkte in Darmstadt?",
-"source": "News.de",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOY2s5anFwdWNfN25CTnR4clN6RkFBcnh6M01FVXRiUXFCQUJiZEc1RkswMEFGSTduSmFXUFNFSXh3N2dIb1RyR09BVHFwTU1mWHFiYnNOTFk4a2RDeGlQSmRKTEN6aHpCcTIzSnFoX3FUTDFTNmRlX0t3dWN6bHRzcUloM0UwT3UzZlkzZ0lFTEFZdUJBeGlaTU5IVXFmWGxkcy14RG95bmV0VXUxREg1cVVPQUpqd3VuUWQzUHVHRGtaeFlQdjdZR0RIb1JMdWZFNVE3TGR3NmFnOXRxcER3NWhnLXg3YlZfc3NmTUVnV1NvT0UyeXg0UHRuWENYOTQ?oc=5"
-},
-{
-"title": "Spieltagstipp: Was ist drin für die Lilien gegen Greuther Fürth?",
-"source": "Lilienblog",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMk9Mdk55ZVBONmtmbTVtTkhtZnR5S3J4ZGZoeExaemNzcDhfY243SE5POXFsRHhldHZmZWZDdkNCX1I5eHVlQlhxa1hJaVBsVmVOQXl4MUV6X0UzcDRVa2RyMFFaNzRCLXdObkduc0czQU4wN2NtWDdwN0JuOXBfZXlsbFRLcEFKdXlKTTdTZHQ3R0ZuaHBsSUNXWVYwSFFJaFRiVmpUZG11X1YzUUctSUxtbErSAboBQVVfeXFMTTNuUFQ5SGdIenVDdHl5VDNZM3hyUHNtb3RGUHVTNmJMeU5hWnh5dHNBMHZ2ZVFxVkFZQzI2cVh3VktGTnpkbzJqOVZ3X1RFbnVZVjBZSlBsWW9HdnF3aWhvTmhpYXJRaTZESEtHckx2R2QwNF8yUFZyaTZwUlNyV0RMU0pObmxpV0hReEc0ckI0TEJzeG55em83aWpKMTZFVjNfVUZWWmxuUDRfbzZCb2toVWt3VHFDQkp3?oc=5"
-},
-{
-"title": "Heimspiel gegen Fürth: Darmstadt 98 kämpft um versöhnliches Jahresende",
-"source": "hessenschau.de",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdGRxczFTNUJkcVhRcVhST2dsb01EUTFscUFaMHBFXzlzRm9tNFgyaVZ5d190eGlpUHA3UjFoUG8yRmxhLUlteGxZZzd6WUtjci01VmxWOURxT2Q4ZVJWLUk5SG85RU5raDIyX21sN2pkVTZpUE9yVlpoTy1MRnotcGRYb2FNcTBMOW1YdUVDci1saEJGczJLVldYM1lmblota2p0MVQ2elk4WHhVd0lLZzc5Um8tc1NqTHdUZXFnenNuWUV6d1JvdzJOVlZ2ZmI0OHRWZm9mb05qWXdJOTV0eEwyX0ZMNmJaRWZzODB3?oc=5"
-},
-{
-"title": "SV Darmstadt 98 vor dem letzten Pflichtspiel des Jahres",
-"source": "Wochenblatt Reporter",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU1o2cjlxS282bEZyeF9reFRPYUFGUmhWbDBtRG5GWE1VcklzRUFDUUpiZGpHdlFsRkRid1I0YkwxUjJPbzh3TVh0cjF4a1BESHg5a1JYcms3SXc2RnlMVGo5LWhOY2dIR3ljUnUydm1HbG0teUtnblA4YU5CRllDVFlycklGeVRLOWJ3ZFhkaXpnWWNfWEZqa2RxWWJsWGpkbWE3cV9yM21hMmM?oc=5"
-},
-{
-"title": "SV Darmstadt 98 sucht Verstärkung im Angriff",
-"source": "hessenschau.de",
-"date": "2026-12-17",
-"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUEVWMTl6U2poNU9XYVpoVlFHakZDRE50a3E4SzRmRVpuUkdwdk9oNldwWFlfcWJSakZGMVNrUDNNYmhkVFFJdm5hN1BKcFJER2YxelNqUkk3bWRhZ3pGVzVVZS1fZV9HOWxTRGxtSUZJNnAtR0NzNmNaUnBTckVPeGNRT3czYktEcHM1YzRRLUcwak1FOVYySS12a0pLYUJzcnkwVHRSV3pxbTUzeXgwZWhxdGZqM3ZpdVp5YUdmZkNNUTQzT29ZVkZB?oc=5"
-},
-{
-"title": "SV Darmstadt 98 - 1. FC Nürnberg Kader & Aufstellungen: 2. Bundesliga Fußball",
-"source": "Eurosport",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZzdhMmFKY1BVTDhHcTl1by11Y2dNUklseGVha0loTkpKcVcyZFFJaXFBN3RjRFRsWEdJdFFSVTlYRTNaazVaeklqWTRYQVFiYUpRTTNMZW9JTkdKYWJIbkF4UGIyWFVISjFHTVB3dFB6SkNoRGpOWVZYUEM1dm8xZENhWHdhSFkzUzBoeGtZSzBRdG5rQnlzM3lDT2JsQzBVbHQwajNFZmRsc2c0bC0xbl9pTENFOFlsbGpPUmpn?oc=5"
-},
-{
-"title": "2. Bundesliga - Darmstadt 98 will versöhnlichen Jahresabschluss gegen Fürth - Sport - SZ.de",
-"source": "SZ.de",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQV0dwajBGc1p2MzVwcDZsY1I5aVpoRkZFcEl6anZQMWtsVGlsRnhoV2RBQmZER1hhcjV5WlFPYlc5em85bUl6dzNvY3dUWG1rbDI1WnRSYi1TbzctT3U5UnhQMXpQS0NDZW1VZTJ4a3ZmSDltQTFvSlJ6ZnJONWFPc3g3VExtbTJhRkhucERBa3RFS0lQNjBqOHZLUGNyM19kcVdDM25CYk5GbFZxQkFTUU9PM2VnOG5UcWN4cGVHeEptRjJRb3drNGprTE9SWkhHQ0VFbkRDT3J1aW5LLTg2LTM1c2ZEbXpLNFVKRm5wdw?oc=5"
-}
-],
-"created": "2026-12-19T13:24:48Z"
-}
-},
-"03d1f4b1fddf44d9feb5ef15bd00c6bb": {
-"fingerprint": "",
-"created": "2026-12-19T13:24:48Z",
-"kickoff": "2026-12-19T20:00:00Z",
-"analysis": {
-"resumo": "O Almería recebe o Real Valladolid num embocadura de topo da La Liga 2, pretendendo consolidar a sua posição de subida. O Valladolid procura pontuar fora para colar-se aos lugares cimeiros.",
-"casa": {
-"momento": "Em zona de subida, mantendo uma excelente invencibilidade a jogar no seu reduto.",
-"estilo": "Equipa pragmática em casa, que costuma marcar com regularidade e gerir bem os momentos da partida.",
-"abordagem": "Vai entrar com ambição de mandar no jogo e despedir o ano com uma vitória diante dos seus adeptos."
-},
-"fora": {
-"momento": "Dificuldades notórias nas deslocações, tendo vencido apenas um jogo fora até ao momento.",
-"estilo": "Equipa que remete bastante e cria muitos cantos, mas com debilidades defensivas notórias fora de portas.",
-"abordagem": "Procurará explorar as bolas paradas e surpreender o Almería em contra-ataque."
-},
-"chaves": [
-"O forte reduto caseiro do Almería",
-"O perigo do Valladolid nas bolas paradas",
-"As dificuldades históricas do Valladolid em Almería"
-],
-"noticias": [
-{
-"equipa": "fora",
-"texto": "O treinador destaca o perigo a bola parada do Pucela"
-},
-{
-"equipa": "casa",
-"texto": "O Almería quer despedir o ano de 2026 com uma vitória em casa"
-}
-],
-"apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "Cara a cara | UD Almería vs Real Valladolid",
-"source": "Real Valladolid CF",
-"date": "2026-12-17",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM3o5aGg3UVIxMjRESG9obDNaYVJFa3lFUVFoVE5TbVJhY1V1MzIxTmhWTUFGWEFhV2pvZDlVX19POVlMbTZ6cVNITVJkLVdDWS1WZ1RiX0hGLVhMaS1NWVpJMXVJaDlBR0ZVZFBrTUVETDIzVUsxZllWaHlkVkhvanN0cVhDUTZwNEw0QThLNTl4Z2c?oc=5"
-},
-{
-"title": "Almería - Real Valladolid: horario, dónde ver en TV y canal del partido de LaLiga Hypermotion",
-"source": "MARCA",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQX3dVT0VWQTVzNXZjV0VXZzM5M2ppRXIxRnRTRk1vVGxucHg0VDRtUENUVmNQY2lCTFdxdF9YbUMxWW1oZGhCY2xqY2Z6WmxXbXY3c0kwUExQYzc4TUQ4WDFGbTZZcHE3WW43RmI5dG9BLTZWVHlULTAwWEFNclg5NGRjLU04ZWw3RGJQY3pNWEhib3U2RlJ5aFZKQ3NCeGtpU3Q3SU41UHUxVjFjQUJDVWk0SzFyeG96dEhIcnVsT3phYVhGaFl3QldkMkdETHlhQ2hfTGdB0gHWAUFVX3lxTE94R0tBSERFNzM5dTVOVTJNNHo3Nll4cWU5bW15RVA4cVlTaU5XMlBVOGoyMlB5MjNYUXgxYmZNRERVTlkzaFFnWFl3cWFjMVd5U1VCLXdIUDNGSE9BUVdWTnQwY2VOSmFaZnpSd1FBZ09kb2F2QmVyMXlPSk9HZzJlU3p1Mm52WTBMc19wWFExMU5jUm1vb1NZWkMxbkJ4VndBemVLVHlvUHphcFpmeFFpQ01rUFQzQmNvWlVVQ25KRHRRbWxUYmNnNFBYLUVJc0U5V2ViQ1E?oc=5"
-},
-{
-"title": "🎥 Rueda de prensa previa partido UD Almería - Real Valladolid CF",
-"source": "UD Almeria",
-"date": "2026-12-17",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLUV1SEJSNzJoNm9oeFNFdHdKaVlKaDIzVUpydUdiOTFOaWUxTldqZGZzSGZRUDBkdXVJUDI1NEZaRnZtUkdxU0xYU1lna3ZORlJVbENralRIYk50UjBUZVBUckltMDB4VnlnUXEwMHhxeHdaajBGVDRLSUNfRjdrN1VyZ3ktd1E4QzY5SjVvQlpxQ2t1RjBmN3ViRkVsNXlGeVR0eU9ubjRnbGtf?oc=5"
-},
-{
-"title": "Ambición para despedir el año",
-"source": "Real Valladolid CF",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NX2hUeWRaeFoxRFM0aUF3aUd6cnFFWGZvM0g1cHJYanJTbW9BcWF5TGlKeWtwaDFYTXIwRXotYUhsYzcxVzRKbUZ5cXJuY3lWcnlQM09NQkZJNEJ2V0NYRl95dGs5dVZLRFBPVDlrX0JzdW5jMFcw?oc=5"
-},
-{
-"title": "LaLiga Hypermotion",
-"source": "Canarias7",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU3ZFd0duTTZXUXJBaXRxMWJJVEJUUTBocnJnbElzTTJFQWxrQlhxbl9MVmMwQUdMZEstQkJyTlFGcDJmQi0yTHpVa3VpaW5KbDNyazVnUDVRMEh6amR1NUFZelhqWlV6VHQ3a3BiR05iYW9qcUxpMGs5eHlJVzhLcU5iUl9DeVNWMFprVnRQa25SdThzVmVDaGppX0ZLY1dIdWVkZnduNVFsRzNzZG1ZcDgtc21BMDdFd2x2WHJOUUw?oc=5"
-},
-{
-"title": "El Pucela solo ha ganado una vez en Almería en 2ª",
-"source": "El Día de Valladolid",
-"date": "2026-12-17",
-"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUDY5YzFXLTd2X2p2ZXFQWk9rZTNramhRdFZfZWhmSTJzMVNWYU9yYXF6OXFpRkpsNDBGbEhnUnpvYWhsVmVNSEVncldZN0NTOE96bFhOdWxtQ1YzMG9JdkFIeTBIaUpHZURGX2d5N2RENElxV1lhLUpWdXU4ZVhwMTFaZzU3d3BzZ0I5TjdMSkJBaHhtajI5R09iR2MyZndHUEkxbzQxWUliUnBNWGVYNTJXa2VxU09oVVRRT2g5WGtlTml0ZV9PZ0ktMGRNLU0?oc=5"
-},
-{
-"title": "García Pimienta destaca el peligro a balón parado del Pucela",
-"source": "El Día de Valladolid",
-"date": "2026-12-17",
-"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWlhKZzk3SV9GOUZ5MXRNbWhsT0RzemVpMVZBLXdETTNEUkVFbnJ5WVduS2RpVnFQOUlkNmdwNHp1cmYwT2lfNndPb2UxVllvOFNKTTB5SWNUaE1WVXFYa3J4M1dmeFBvdmJOV055NE90Z0F4MXlCSjlyNHliYlUxZWcxTE9fak04X1BydzBfRlJ6bU4zblQ4U3FXLUcxeENYZGtOOERwcHVNbHc4bG9aVWhCOWp6eV9wcGVTUTVpWUg2NDdsOFJuRWNSWmE5N2FsekIxdmRIWlBXUllsLUNv?oc=5"
-},
-{
-"title": "Víctor, jugador Estrella Galicia de noviembre",
-"source": "Real Valladolid CF",
-"date": "2026-12-16",
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUkJjVjRuXzNFVmJ0SnMwUFY0ZjFHUW9LRER6UWlCWUtOZVJjVjM5RnZMRGd1aVI1X0FuNTJLRDBmdUdDSkdiNmlKWFhQRzFyNlNuWEhXY2ctbmE4anRFX0FuZ1g0d0EySWRMVTlyd2dFRmxuUWp4YXVxT1pOYndBelJPeGhQY183cUQw?oc=5"
-},
-{
-"title": "Almería vs Real Valladolid de Segunda División: horario y dónde ver hoy por TV y online el partido de LaLiga Hypermotion a través de DAZN",
-"source": "DAZN",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPYmNSVUJCaklqeDdOc0FLOXlKOGpDT0tqVGE3Ri12Mm1tQmo4UkRPV3JjUTUwNjFQSmc3SG5kNVhabkg1MnFMcGhCTDZEbklJUVlTcktEX0xqVGd3VzgxaFNPbzhlc2tfc0ZCbG1qcUxWcVZWa3F6UXl4emlFZVExYnNFYkVQTzNNMTFEdWtiRlpUYU9wb1Q4aWJiVjJIbm9FU0RJNjdOdktYR2I1M3UzenozR2lmU1NBMUVpa0w2Z21sdlRWRWRzck5DeXZvSkwxNXNpOG84bkE4dUVMMHF1NTlCeTJINmxQdkhuVlV6YjlpTlJJaEpxZENLR0FSNVlreVE0TEtCeGQtQzhCWU9DeA?oc=5"
-},
-{
-"title": "Almería – Real Valladolid: horario y dónde ver hoy por TV el partido de fútbol de LaLiga Hypermotion",
-"source": "La Vanguardia",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVWMwUmRxYldKWHQ2QVFBRUd5d3ZWSDN0bHg4b2dydFBPRW9VLVJ0MTc2UldtYWxNUXgzbUlISUhGUFNDOVVxRTBnb3NIRXBrNXlibHZVVXl6RkM3VV8yUWQtTDMzQ0JVcmhqRy1veXNwSFNLcDNXN0JvblA3YnYtTFZVWDJXLWZHc0N6NUxIeDdoNEkwbUtvZjVNTXBIYnF2aDJMQkFLTzVTTlEzTDFHRtIBtgFBVV95cUxOblkwUC1ZNEpkSFBzQk1fYVh0M2hSY1ZlcWFXNEJMSmFTVHBEcUc4MmRlYURWN0JqTjZrTlo4OFN1YlkyZjk3ODE0RjRoSVhKR0FKbFNNNFRIMER2U0FieUF2TzZLVG9GQ0dYWW1rT2JBc0JrQVJCMlNnUzlOR01GM2VQSXBuWWJNV1psY2d5VEJyV2xvWnJLZXlYWlRZSHZsZzdoV0x3cEVmY0R1QWFtMnBZOGVtQQ?oc=5"
-},
-{
-"title": "El Almería brinda por volver a ganar y no desviarse del objetivo",
-"source": "Canal Sur",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNenBWZFQwUHV2dHJRRnIwRFkwNHVTY2E2SE43eUtYc2xZaF93VzE4U0pjMU5JN2x2SW9sX05sTWVpLVE0SlEwUDVFWVZFRHVRdDhmeWg3MDI5WEpYR1ZGeE9XamkzNHhvR19zZ0tHdVIyb0l1azN5bmViRktXN0ppSTlDX3luUUZBQzZhX200ZDIyeVA5SVhFS3pR?oc=5"
-},
-{
-"title": "El Almería quiere despedir 2026 con una sonrisa y tres puntos más en casa",
-"source": "Cadena SER",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQWFLbUN5M0txNlIxcndYZDJhSGtBOWd3UzBoZGNnTzRPRkQweDhNdmN4Q1B4OXhnTzFEQ0NXTHNYa1ZYc2NKRE1EYlJvVWtNRjd3MVR6cmx2aFdqVm1NSHBEaEcwUGRzRENUZmZLRTFkeXp0LWFSaURfM3RXUGJOOGZia0d2WkFiYkFDNmltNUJFU3RvWDFxN0k3VWxjMWFjUlU3YzVFU0s4YkpKWE5CeElNYjBrQW5mdWIybllqaElWYWtoM0JVX9IB3AFBVV95cUxPX2xoYU5HcEQ2emM2WXhyYTdmVjYzODJ2a3dOaU1LRHNlNmM2R3RtLWxvUXJ3cnFmSTl3clJkOVR4bnh2c0xLdGVxZC0wTzY2RGc1VkRxcC1ZTmtMek13VGVPZUJSWGhhOThOdXlNbldsSUdOSnZFRE1ZQnZFckdNVzhVRnhISUpvbV9BUzZOR3YyNV83djlWSFRFaGdfQTVTbEU2R2ExbEVOM1d3aDNjc1pfUnA5bmx6R29RMlAwNEZ6dGV1aGg3V0V6UGdoQURIaDEwRUpoOWxWTWhk?oc=5"
-}
-],
-"created": "2026-12-19T13:24:48Z"
-}
-},
-"28a04266220d03cc0b3885aff45d3750": {
-"fingerprint": "",
-"created": "2026-12-19T13:24:48Z",
-"kickoff": "2026-12-19T20:30:00Z",
-"analysis": {
-"resumo": "O Arouca mede forças com o Casa Pia na abertura de mais uma jornada da I Liga, com objetivos distintos na tabela. Os arouquenses querem fazer valer a força caseira perante um aflito Casa Pia.",
-"casa": {
-"momento": "Posicionado na primeira metade da tabela e muito consistente a jogar no seu reduto.",
-"estilo": "Bloco equilibrado, forte a defender em casa e com capacidade para controlar o ritmo de jogo.",
-"abordagem": "Entrará focado em impor a sua dinâmica ofensiva e somar os três pontos."
-},
-"fora": {
-"momento": "Fase muito negativa e a ocupar os lugares de despromoção, necessitando urgentemente de consistência.",
-"estilo": "Equipa que cede muito espaço e sofre bastantes cantos contra nas suas partidas.",
-"abordagem": "Tentar estancar a crise exibicional e evitar a pior série da temporada através de rigor defensivo."
-},
-"chaves": [
-"O bom registo caseiro do Arouca",
-"A necessidade extrema de pontos do Casa Pia",
-"A consistência exibicional que o Casa Pia procura recuperar"
-],
-"noticias": [
-{
-"equipa": "fora",
-"texto": "Filipe Coelho admite mudanças no plantel do Casa Pia no mercado de janeiro"
-},
-{
-"equipa": "casa",
-"texto": "Vítor Severino comenta sobre a humildade e os objetivos da equipa antes do encontro"
-}
-],
-"apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "FC Arouca x Casa Pia AC: antevisão, ausências e onzes prováveis",
-"source": "",
-"date": "2026-12-18",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268742df2e4f13a1817e0c4b8bab21&url=https%3a%2f%2fwww.msn.com%2fpt-pt%2fdesporto%2ffutebol%2ffc-arouca-x-casa-pia-ac-antevis%25C3%25A3o-aus%25C3%25AAncias-e-onzes-prov%25C3%25A1veis%2far-AA2jTX00&c=16397822195920645775&mkt=en-us"
-},
-{
-"title": "Arouca x Casa Pia – Palpites e Onde Assistir – 19/12/2026",
-"source": "",
-"date": "2026-12-18",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268742df2e4f13a1817e0c4b8bab21&url=https%3a%2f%2folhardigital.com.br%2fapostas%2farouca-x-casa-pia-palpites-e-onde-assistir-19-12-2026%2f&c=3103853442419465593&mkt=en-us"
-},
-{
-"title": "«Há quem confunda humildade com falta de objetivos», diz Vítor Severino antes do Arouca-Casa Pia",
-"source": "",
-"date": "2026-12-18",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268742df2e4f13a1817e0c4b8bab21&url=https%3a%2f%2fwww.abola.pt%2fnoticias%2fha-quem-confunda-humildade-com-falta-de-objetivos-diz-vitor-severino-antes-do-arouca-casa-pia-2026121815460489448&c=18148727970232025944&mkt=en-us"
-},
-{
-"title": "Alverca-Gil Vicente e Arouca-Casa Pia abrem 15.ª jornada da I Liga",
-"source": "",
-"date": "2026-12-18",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268742df2e4f13a1817e0c4b8bab21&url=https%3a%2f%2fwww.noticiasaominuto.com%2fdesporto%2f3102315%2fi-liga-alverca-gil-vicente-e-arouca-casa-pia-a-procura-de-um-regresso-aos-triunfos&c=5866877984138785397&mkt=en-us"
-},
-{
-"title": "Casa Pia visita Arouca à procura de consistência exibicional",
-"source": "",
-"date": "2026-12-18",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268742df2e4f13a1817e0c4b8bab21&url=https%3a%2f%2fwww.cmjornal.pt%2fdesporto%2ffutebol%2fdetalhe%2fcasa-pia-visita-arouca-a-procura-de-consistencia-exibicional&c=3000106993973367765&mkt=en-us"
-},
-{
-"title": "Filipe Coelho admite mudanças no Casa Pia em janeiro: confira os jogadores que podem sair",
-"source": "",
-"date": "2026-12-18",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268742df2e4f13a1817e0c4b8bab21&url=https%3a%2f%2fwww.ojogo.pt%2ffutebol%2fartigo%2ffilipe-coelho-admite-mudancas-no-casa-pia-em-janeiro-confira-os-jogadores-que-podem-sair%2f18160437&c=5328476993368854296&mkt=en-us"
-},
-{
-"title": "Casa Pia visita Arouca com o objetivo de evitar a pior série da temporada",
-"source": "",
-"date": "2026-12-14",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268742df2e4f13a1817e0c4b8bab21&url=https%3a%2f%2fwww.record.pt%2ffutebol%2ffutebol-nacional%2fliga-betclic%2fcasa-pia%2fdetalhe%2fcasa-pia-visita-arouca-com-o-objetivo-de-evitar-a-pior-serie-da-temporada&c=2165486686464012662&mkt=en-us"
-},
-{
-"title": "Casa Pia tenta quebrar jejum de vitórias em Arouca",
-"source": "",
-"date": "2026-12-18",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268742df2e4f13a1817e0c4b8bab21&url=https%3a%2f%2fwww.noticiasaominuto.com%2fdesporto%2f3102008%2fcasa-pia-tenta-quebrar-ciclo-de-derrotas-ao-visitar-arouca&c=9537583972267148079&mkt=en-us"
-},
-{
-"title": "Reinaldo Teixeira elogiou o «futuro» do Arouca",
-"source": "",
-"date": "2026-12-16",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268744f08d47b7ac46e58a219c9a8c&url=https%3a%2f%2fwww.abola.pt%2fnoticias%2freinaldo-teixeira-elogiou-o-futuro-do-arouca-2026121622402879869&c=15913728289229126454&mkt=en-us"
-},
-{
-"title": "Como comprar ingressos para o Arouca em 2026/27: próximos jogos da Primeira Liga, preços e mais",
-"source": "",
-"date": "2026-12-17",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268744f08d47b7ac46e58a219c9a8c&url=https%3a%2f%2fwww.goal.com%2fbr%2fingressos-viagens%2fequipe%2fcomo-comprar-ingressos-para-o-arouca-em-2026-27-proximos-jogos-da-primeira-liga-precos-e-mais%2fA~blt3b38df7d846fa125&c=15734906793839758733&mkt=en-us"
-},
-{
-"title": "Bruno Pinheiro deixa garantia antes do jogo com o Arouca: \"A equipa não está ansiosa\"",
-"source": "",
-"date": "2026-12-10",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268744f08d47b7ac46e58a219c9a8c&url=https%3a%2f%2fwww.ojogo.pt%2ffutebol%2fartigo%2fbruno-pinheiro-deixa-garantia-antes-do-jogo-com-o-arouca-a-equipa-nao-esta-ansiosa%2f18157446&c=4057276464342401677&mkt=en-us"
-},
-{
-"title": "Assistências Casa Pia AC 2021-2022",
-"source": "Liga Portugal",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU1E1UGhOZ1hrbXFWUHhTODk0Uk5NM2NLWW5XaDlVTmhJXzlOM1JIVV85bnlieTYtV3REOElQVXV0TmUxdlZFTXlnTWxUc0N6V1lHMVB4U0Nyamp0Qi0yVHR2QW85TW53dW5OeV84a09kemZCbVdkVHV6djRkaWs3NU5zRnJ2TGUxclVSTmgzQ2dDdjM3WW5NYzU4LURmSnpWdHkyb1V4NGR4MnE5NEZ2dFlOWQ?oc=5"
-}
-],
-"created": "2026-12-19T13:24:48Z"
-}
-},
-"14c4687a6704cdfd2e1fbec6e1830d9d": {
-"fingerprint": "",
-"created": "2026-12-19T13:24:48Z",
-"kickoff": "2026-12-20T11:30:00Z",
-"analysis": {
-"resumo": "A Fiorentina recebe o Bologna na Serie A, poucos dias depois de ter tido uma eliminatória intensa na Taça de Itália. O Bologna desloca-se a Florença com o intuito de pontuar num reduto historicamente difícil.",
-"casa": {
-"momento": "A atravessar uma fase delicada no campeonato, apesar do recente apuramento moralizador na Taça de Itália após grandes penalidades.",
-"estilo": "Equipa que assume as despesas do jogo, com muitas finalizações mas com evidentes fragilidades defensivas.",
-"abordagem": "Tentará gerir o desgaste físico da eliminatória copista e impor a sua identidade perante o seu público."
-},
-"fora": {
-"momento": "Campanha estável a meio da tabela, embora a jogar fora apresente resultados alternados.",
-"estilo": "Organizado coletivamente, a apostar na solidez e em transições rápidas.",
-"abordagem": "Apresenta-se com algumas limitações no plantel, mas focado em explorar os espaços deixados pela Fiorentina."
-},
-"chaves": [
-"O desgaste físico da Fiorentina após o jogo da Taça",
-"As mexidas e limitações no plantel do Bologna",
-"A necessidade de pontos da Fiorentina na Serie A"
-],
-"noticias": [
-{
-"equipa": "casa",
-"texto": "A Fiorentina qualificou-se nos penáltis na Taça de Itália ao afastar o Nápoles"
-},
-{
-"equipa": "fora",
-"texto": "O Bologna apresenta-se em situação de emergência de plantel para a deslocação a Florença"
-}
-],
-"apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "Probabile Formazione Fiorentina - Bologna - 16° Giornata",
-"source": "La Gazzetta dello Sport",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aQ3ZIZXFEOUVzVTZ3WGZnQnhzZ1RkR0JMMThBZ0ZtckxfcE8xTlYwYVhBVHNKeEk2U0k3SDhVUW43V0l5Q3RwZlJzcWF6REx4bC15ZnNQbTRzOElEQ0dEVC1hU1lrMzY2UWRxbGt3YkxxcTI4SXc?oc=5"
-},
-{
-"title": "Match Program: Fiorentina vs Bologna -",
-"source": "ACF Fiorentina",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOHNfVFRXOFdXTGVuV08tNXRfbS1YR2otTEdiTldsdE0wS0t2Z2xOaDN1bHhudWZOQWNZODVLcWVfTnY2cEkxMFBNRl9QZEVSd0x4ZWRIMkluUWhmTE5BWWxWcnFOcjdwa2EzOUVnZC1hMGJZaFoyOUo1eXJyaFBsVHFoV0w?oc=5"
-},
-{
-"title": "Fiorentina-Bologna | Conferenza stampa prepartita di Palladino",
-"source": "Bolognafc",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa2RpSjNDYlA3R3d3d1lKVXVjZGJtSnZwTWJwalJnWDUxMWYtUG4zYWc3ODRseGhweHo0YnRJYXZiSEFVUFppaVIwRGZxS0dzdU0tbXlhcTdyYjFoeDFBVG1XNE5YMDBXUjFGV2stSkVCQUljOUdfa1l5Uk5fVmFKOEVfdUJVaU9RUlNFN1VhSmVkcmpOR19vSlRrc0VBYkk?oc=5"
-},
-{
-"title": "Fiorentina, Njie non è grave: col Bologna vuole un posto da titolare",
-"source": "Corriere dello Sport",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUFIyREk5NkFuYUxpaWVTc2Z4QmRxZld0TTk5a1hFWXBHUk55U25BTzRwc2s5T2hwNy0yRlhEel8zcS13d0FoS0RhLWdocTJrX25FTmFzWTh0ZnhpZC1pSGZSUEtBZVVCT2NOUU9QVHlocmRQcTh4b09yQkdyV0JOSWdZQlNOZWFGQzVlVy1KdzRzMk1LeFZ1MEtIcTlWclZDOXZFYUVEanZpWmRuZjBiX3ZZbFZqNlpSRk9QMEEwbC1WeDZQU0FBRDdPdXkzTXRjLVM5WnNPYWlXVXlVSWktbVlKYWfSAecBQVVfeXFMTWYxU2VwbEwzY1pnajBZQlJYUGRHRF9ab2lfLXROREFXd09MUWNYZ2E1cDNGRHBfWm5Va0k2V3pXb0tBYVZxV0hDZ0NZSTlTMUpWbHFUdFVNMXVZVHFXdzhyLVAzWUl2WmJubll1bjJQQmVCNUl4WlNXUUs4S2JIMlkxUy0yaEl3VUQ3ZXBuVE95Uno0NDBuLUNuV1d1WHMyTUVjWDBfZTlWVlNCcU9BYktIdm1CLUNhbHY4MnVGaU1yVDFYT1E0TW1TVTVIeGpjNDNaalI3RmJJaVh0TkE0c1Z0YXlaX2pN?oc=5"
-},
-{
-"title": "Fiorentina-Bologna: probabili formazioni e diretta. Dove si vede in tv e streaming",
-"source": "Tuttosport",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOU2JPa3ZpaHowNm1SSEFLZi1yVnRBSDlGVzZtRm1sSjQ0MGtEelc4OWlPVWx1cHlGMFlMY2FaeDF4bHp1b0RvcXpDekhsZDg1TGdVVkpCcGxYRmxKcUxTRURyNWdzSkkwX2dSTkVNaFU4QW4tN1I3TlRwRF9EUm1ZN09xTkVBU3A3V2VVYnJ5Rnpsa3NjWmlWekRjeFZUTWM1dWYwWW91S29qdy02RVFhMEJHTkt3UlFBR195WmdwUzFhZnQtMUFPQ3V2X1I2eGFIWG1QN2lXOGdGZTRSS2kwYUVn0gHkAUFVX3lxTE1tRHJKdHdmb1VwTDI4SHNLbTB4Qm9yZjIzT2lvU3lfN2x1Q2FnWEUzdHNGM0NTLVJDdWZTZC1UMDQxVmtPU3IxdzN2VkpLVGtwMU1ac05PRVVwT1B1QUlINWlRYU1MSV9KanBlNWlKTFlzVGxoM1dPLTNZdW82WVgweFNuOEIzZERaOVAwbktzT3RpMDgzRXZ3b2hEcXQxN2hBd2t1ZlFLTFBnRjRQRkxXa0x6UkdzT21DcjJ2bFEzSXotdTViVW16cVBEOWh4Q3k1X1MyZTl1bHcwVVVKNHp5eGJnUQ?oc=5"
-},
-{
-"title": "Fiorentina-Bologna: dove vedere la partita in tv e streaming, orario Serie A",
-"source": "Calciomercato",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQVpGS0hUV0w3ZWNpSlUzWTk0bWw5cXl2eXd3QWEydzJreG51MUI3U09JamRkTDd5dnV4VHdrdGRHOEMwT1ZTeFdRRFBVdnBnaVVrcnd3ZTRueGtZZHNEUnpKZzczcnZnUnFUeTZCbDF1QjEzTkdsS0ljU2tuaHBpMkhNUFlTVkJ5eGtIODk3UXpVRVdRd2dEQVMyMG5qNFUwNzE1c3FBbkZCdVFNMW4zY3J3?oc=5"
-},
-{
-"title": "Fiorentina-Bologna: probabili formazioni e statistiche",
-"source": "Eurosport.it",
-"date": "2026-12-17",
-"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORnVwMDJMRTh1ZjlZQ3hERURlbjU5YTA0TkQtd0JEYS1pcXpmajJRdDJUT3VBejVpdEdBQ25ZMGc0SUViMjhzbkZUX2Vna0czc0J2azJ2V0N0LURPUEdTZHNqT0o0al93cnFkblR3Rl9adlVHMERPZ1BpMjdZQkFteWlxS3U0dTFDQkx5ZURYc1J3cDVKUzFDUHh2N2s1SW9ZbFZobEtfV3BtbkRTN1pUdFVybjhSLVZTNEVvWlFYWEg1S092a3R3VUh1RmpDakc0UUpXV1dNbW5mUHl2b0R4Rw?oc=5"
-},
-{
-"title": "Fiorentina-Bologna: pronostico AI, chi vince?",
-"source": "CronacaPop",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hRmpnZHludTBxQUJBWXRIZDRLb3FxRDhSSTVKYV9HRV92Y243YU9PVGdPeEhQclI3Z0xvNjNWOFl4LVNJNEM2M2s0RG1mbFlNNVl4VVY2ci15ZlZTMHNPT2FZQjF3eHFMZzEzU0pvSkVLZmZWa0E?oc=5"
-},
-{
-"title": "Coppa Italia / Napoli-Fiorentina 5-6, match report",
-"source": "SSC Napoli",
-"date": "2026-12-16",
-"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pNlFtaFpvbjRVZ3VhbEpfa1FGVk1DeTlrT1JyS0phaDhvUjBYLW9RYmhtZHo4WHVFWnpXRGRSNk9mQU5tWlJtWkJZVHlIR3FYSzZIMDB2SHdNUncyT3Z4NS13Z2FZczlNdG5uNWVjX09zcmxiYlhFOGhlQ3R4UQ?oc=5"
-},
-{
-"title": "La Fiorentina passa ai rigori, in Coppa Italia altra delusione per il Napoli",
-"source": "ANSA",
-"date": "2026-12-17",
-"link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZWFabm9JdVRaTlJUVVFhSTJIdTlTUi1Uc1dzcFJfc0xNWTBsM01ZYUdYZkJadTYtMm8wcDNLeW5yMDNCd1IwTlZLNnN6OGVkcTN2Zzg1aXN2M0hnNXBqaFhIRUtIS1dEU2tTVTI0ZXZOdFY3aDFMUi12bzI0M2luNXhNN2VHYVJjM0ozSTFwbDJCMy1GRjkzVnQ0SVp2aEltb21xUUdqMmJubUhfX3J5TmdrZHV1dVRwYVhLbGJnMkdFQ1E1ajFnaVN6bTV6Z3VzeTdOaGdocnU4T0VBd21sdE45WW9xQmtvcWtXMUxVZU1MNnVycjdsMW5R0gH_AUFVX3lxTE1CM2J5TW8xMlZWeUtWazh2QUxZYm5ZdjhaYU11TEltU20ybGN0QjlUSVNrUXRxclZnUXdNa19jOEJiQ2tJTXQzeDVKYmtwRWtDcXE3TGtULU4wSlhGbVNrWl9vYUJQOEYyNU1uS1g0aEpYbWdhcjlKYlg3QjRtbktqZ1BQZEJISG5yVU9fS1JlczdWdHZrc2JaUU5ZMkNTRXFTZzd1N0NxMjhJb1ZxakxMbkdCOGVwWnJJTjVHbnN6X1czb1VhRmdoczZMeW1BVTlTbHljMzIybWJVNFh6bV9EbllmZkpLbGxqVHNYNmgzM0QydzVOc3ZxWmVwbzk4WQ?oc=5"
-},
-{
-"title": "Primavera: Egharevba non basta, contro il Bologna finisce 1-1 -",
-"source": "ACF Fiorentina",
-"date": "2026-12-16",
-"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQU3BTMVVKckRaekZReTlWR0MzTnFOSmZJVHpwU194T3FpNWR0S3Y1RHVnRVdiNHo0UVFIZnZsTTdLMG5VSk5RbzN4NEF0WUFiTExtLS1QMlBCZTA1S3hmdVg0T2lfZzN1UE40bFNNTElxTGVzOEpkVkx5Q2NoWUZpcFN1bDVJQQ?oc=5"
-},
-{
-"title": "Rissa, rigori ed eliminazione: Napoli fuori dalla coppa e ora Allegri rischia",
-"source": "RaiNews",
-"date": "2026-12-17",
-"link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPWl9xMUQ0Q3ZqRlJNNlpXQmItdFl3QkdQa3l0WFIwaTNLQ0JqVkk0eGo2alZxWjFpRGZDcGR1VF9hYWZLQy1CT1BPWHNYNVRramItTDhhTEgxVVZQckdsZ2ZGbTc4S2gtUUhPMzFHcEdOSHZCdWdnajkxdEhOTmRPMUd2MHhXUjBGODZKQkVvcFlqclc5X2U3X2paUXUtODlETVJHbFczOXM2ZDhsaTNSSE1MWWRsMUw5ekIta0lubHRrRWJreWRYdDdvQkZMMzlQX3QxamllR1VSMlJBMjBEXzQzTUp3ejNYZEFfYi1qRkM3ZThTZTV0MUxpZk9lcWZWRWZ6MFhJTGpjNXlzcWFBY0duSGh6QdIBmwJBVV95cUxPLTBIcWxESWJUYUYtb2RrNzljbXhVUExXVVpQb0VnRUxaTmlPWXJZV3FlRWt1NC1hcXpNWDdBeVJCN1JPNXVKV2JLUV9FeVVyRGJOTTRZR09oYzRaQXh3bGIxUGJaMDlWbGNOdG82UkF6ME4wVTRnRE5HeUZpLU9Ca293cExYUzNtWGtPOU56ZkxGNkhjRlBNSUNheTk5TzNJTW5GVHc0ODY1dUFQTU5fSmdOQVB0TTJQa19GQjc0SE94RGVGZ3h2YmF1bExUbFVabTVHSkFmSVlTQlAzenNCclRwODJSZ2cyNU1FWkUzRkF3UzN0MlY2aGtFSjdzSjlvZVp5Z1hxT0J0NV9tR0VuYTAwWXZsSXNBbU5v?oc=5"
-}
-],
-"created": "2026-12-19T13:24:48Z"
-}
-},
-"f0911db757ebea907bf7ea4eef2884e8": {
-"fingerprint": "",
-"created": "2026-12-19T13:24:48Z",
-"kickoff": "2026-12-20T12:30:00Z",
-"analysis": {
-"resumo": "O Heidenheim joga a sobrevivência perante o seu público num duelo crucial frente ao Eintracht Braunschweig. Espera-se uma partida intensa e disputada, com os visitados a assumirem maiores riscos ofensivos face à necessidade urgente de pontos.",
-"casa": {
-"momento": "Atravessa uma fase muito negativa com várias derrotas consecutivas e a necessidade de inverter o rumo na tabela.",
-"estilo": "Equipa que cria muitas situações de golo e remata bastante, mas extremamente vulnerável no processo defensivo.",
-"abordagem": "Vai entrar pressionada a vencer, assumindo o controlo das operações e apostando forte no fator casa."
-},
-"fora": {
-"momento": "Mostra alguma irregularidade recente, marcada recentemente pela saída de dirigentes e turbulência institucional.",
-"estilo": "Apresenta menor produçao ofensiva fora de portas e dificuldades consideráveis para manter a consistência defensiva longe do seu reduto.",
-"abordagem": "Deve adotar uma postura cautelosa, procurando fechar espaços e explorar as debilidades defensivas do adversário em transição."
-},
-"chaves": [
-"A extrema urgência de pontos do Heidenheim",
-"A instabilidade institucional no Braunschweig",
-"A alta taxa de golos sofridos por ambas as defesas",
-"O fator casa e o apoio dos adeptos locais"
-],
-"noticias": [
-{
-"equipa": "casa",
-"texto": "Sanwald und Schmidt rufen in Heidenheim den Existenzkampf aus"
-},
-{
-"equipa": "fora",
-"texto": "Eintracht-Coach Kornetka über Kessel-Aus: Hochemotionaler Prozess"
-}
-],
-"apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "Aufstellung | 1. FC Heidenheim - Eintracht Braunschweig : | 16. Spieltag | 2. Bundesliga 2026/27",
-"source": "Kicker",
-"date": "2026-12-16",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc2c3LXk1cHFSeDloOXhRTGFCMnlVYUFzWVBfbV8zVkdoU3ZTbjJwNmQ2cndoT1FxUFFPQ3ZwWllPblVXUlZ5Qmk2dGZjd1ZTcV94SDFDS0NQQ1N4SG1ma3dkWVlock5vUkdEUlQyODJwUWItNGZGVV9Eb1lNN3ljZ0NjZURTNE9hZ2Z2T1EtaW0?oc=5"
-},
-{
-"title": "1. FC Heidenheim - Eintracht Braunschweig: Heidenheim muss punkten - 2. Bundesliga",
-"source": "WELT",
-"date": "2026-12-17",
-"link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUVQ0aFFqOUVKS3ZrS3ZvNndUNm1PNHh0WVlWR1p5QTFnamQ4Q1g4VVdqdzV3WTZ0TTVHN0VUWVNUc3lPMFE0bzVkdEVBdTVwNkdnakk0MExZbUhoQlhwdXRlenNCNThDTTUtUlVHNk4wdkdESHBsMC11WDJfb1FQaWR1bnJSUVhDU0JnV3gxbURGMTZKb292TGhkQW5zOGNaODFnT0pBVkpWNmhoLXVKcmJCU3BDNGxIeldzbjNaRHVZeFpfYlpSejl5dHNpNl9KbXVhelV0RDRNeDQ4b3pqeWJ5X3RuYVgxNEFxWU5MTFR5UQ?oc=5"
-},
-{
-"title": "1. FC Heidenheim - Eintracht Braunschweig",
-"source": "Eurosport",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRUFxcWpXUDRRenZ2WXVSS3Y2aGdLZ3RlMHNhcE1vLVh3WXZhREVmdGZOQmY0WWRxd0xieTMxV2lXbkY0cHNKWFVMRWhXNWx1NXAwOE0weWUyWExMS3N0al9hLWhuTDFHd1AzcXB3VGZyQUY3Tm1kcktkaDZnSmE2cGcwekVVS2lXenJTc0lSSHZBUm5KUjFOcnBuTXk2VHVMM2duallrQU1DRm5PQi1za0l5bXBIYUVh?oc=5"
-},
-{
-"title": "1. FC Heidenheim - Eintracht Braunschweig im Live-Stream und TV: Gibt es am 16. Spieltag für die Braunschweiger Punkte in Heidenheim?",
-"source": "News.de",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQR3dLSHdYM214b1dCRk5Ld0FPdXk0Qk5UaFhJX2dSYUNZTlVOR25VVDlmNUtPU0p4Tk1nRlBkM0RHNTZVUUdNQjZRQ2FVNnp4LWswZDhOVUR0ZEpVNXVVazdpN2VFNm9HVUlYWXFFR1dHbV9vc2dNcUpuaV9ONGpBdmVEajlXZlJhZVFhSWtTZHJxbDdhVXE1YURYd1lZWWhHOUhLTWxTVFgtX0h3UXhMSmhNZWp0Sm5OUkMzdTFKcF9lVjlkS0V4RjU5WmY0NDdXZDVoMmJmUG9MOHZTV2twX1lWRHdzNlo0R3ZRejRGcmF1T0UtMWZPaVBncEk4Ul9j?oc=5"
-},
-{
-"title": "1. FC Heidenheim 1846 - Eintracht Braunschweig Wett Tipp & Quoten 20.12.2026",
-"source": "sport.de",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYmtQVngtV2ZidGhyWFIyOVR6Z09XZVA3ZDZ4TlgzYXVMWU41cnZwWFFMYk1aWHdYVXNLVXhXQndOemtEVVE1SHZZSmVMbGt5Y2thZDRJalZvZHBMdXZ2X3Nwdy1oNFhBUlpaUDZCVjZ6dGR2Tlp5Z2lVNWVQYjdfQkJweUk1ZlUwTTgtcFhQSlEya1pBMEttQnJhTkFfcU44dXdkM1Nub0FKOUk?oc=5"
-},
-{
-"title": "16. Spieltag: 1.FC Heidenheim 1846 - Eintracht Braunschweig - Eintracht Braunschweig - Forum | Seite 2",
-"source": "Transfermarkt",
-"date": "2026-12-16",
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQemhTMERKaFc1NUlsOWduNFhHWWxOaS02LXlFV0xJTjc1RnhranRjbWZzdFlrVTlSVDExT3JVSUExU3IySHNfaFlWN1M3aXQyMFBmaDFkQXB4ejRYWlBoUHlOeDVBaTlCNHZVS29TWGFLT3V2aDNoLW8xdFpUSzctWHU5YXozUGJ5Ykl4Qy13RW9RWjNIS0lic1JlZDdZTWl6VzE0RkNhRXFLbV9Fb0FyaHUwemhiWjNValJENXJoUQ?oc=5"
-},
-{
-"title": "1. FC Heidenheim: \"Nicht zu sehr über die Vergangenheit sprechen\"",
-"source": "FuPa ⚽️",
-"date": "2026-12-17",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQamtuRGM3WFB5MWduVjdDX0V2Z3ZZUE42M0FjSXJ4M1NvWW5ad09ncllSTnc4YzllRUdrblBIcVJxZnVBc09ySExEOWRSbHY0ZC1abFpFLTQwOUNuZHZvQVdLdFZYeGhpbVpfV0lvdEtSeUFHVWtVVVYzSVMzbHh6amRRSEp3akF5amwyV3ZqSHEtOTNDYlhTSHNkUEk?oc=5"
-},
-{
-"title": "FCH legt den vollen Fokus aufs Heimspiel gegen Braunschweig",
-"source": "Heidenheimer Zeitung",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVnY4Y0pCTUkzUzJpMWhIWFRlWGZOZG5hUjRvZDNNbDB2bUxjREFBbHMyN2NtLTg3TlRINzdDZEdMM3RWYThLUWpCZXlITUJOYndvME14dlN1dGlMck94SHJveFBGRWdJQ0VDUWl1TlQ5bEVxeWM1Zk5KRTUyVDBYS2FJcktTeVVlOWJ0NFc1MkRQTjg?oc=5"
-},
-{
-"title": "1. FC Heidenheim - FC Bayern München Statistiken: Fußball Ergebnisse & Infos",
-"source": "Eurosport",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS0lLY0hjYnI0b3pqT0lxOHZiUGhwcmU3Q1dmOXFXSTdVYV8wZHcwNVNOR01QXzgtemg2QmlUOWJLY3RZTmtGa3BIdWtFaGp6b2ZUbHZSMHZvYW45TUw3YWN6d0p4NWQxLXF5NlBwTmdyY1NjSkJERW9MQnNVT1N1Z3piM3FKcXpUbXBaMUk4VlFqNFczYTY1dF9NZi1fLXM2aWp2Yi1xZ3dSSk1zR3VfUFdQV2lBeUh5LVFaVTYxWQ?oc=5"
-},
-{
-"title": "VfL Bochum gegen 1. FC Heidenheim 1846 Aufstellung - 2. Bundesliga 15. Spieltag 2026/2027",
-"source": "BILD",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeDZXczh1STdGbVEzdXFsZXpnR2hINTV2ZThkYWRoLWVOb3QybVRyeHVwaGZydzk0VjBPSWRjMVo1NXphanE5VzJrbWZDUjFaYzJvU1FyQ2hZRHAxQ0V5STZzczIxQ3hfLUpFSTVnWHZ2dlFPOUlZOEppV3JTRTBwdGxfaFEwLTFfTF9LVVB4NEFBUktsS2UtZFR0VmNkSDlq?oc=5"
-},
-{
-"title": "Sanwald und Schmidt rufen in Heidenheim den Existenzkampf aus",
-"source": "Kicker",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWnFJRGVCa0RzMFd2RFFNYXRnT3pkdENISEh6NkQyY0JxODBVcVl6cmFhUmExbFlPMWJoeXpPdzFqajFDQk9XaVVkVnBza1FmZm11WmlfMHFkWHhLVDlsS2JoNzNJcUlkblNJVW01Z1RXUnMtVWJWTE1HWFE0R2I4emxyS1d0aDBFMDU2anlzVlprT3ZrdkFuY2hFWUV2YTM5?oc=5"
-},
-{
-"title": "VfL Bochum gegen 1. FC Magdeburg live im TV und Stream: Hier sehen Sie die 2. Bundesliga",
-"source": "Frankfurter Rundschau",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSy1UQmNGbjFZcHdfekVTT1FESy1lcXdXQWhpNFdQdFdQZmxzM2dSRTg1RDJxbjMtcXRkNmhiazVNNVJtLUx1eTJxQkNPVTBfOW11UnFWUGV6T2FFRHYzZ3lUUF9raGNtT2FMcGFBWXE5QmZhcjduaUh2RkQ3OXVYczZyU3lFWm1hWEd0NERXMEthZmtoMU50V1dOUEp1TFpMcFFYbkg2NGRvWmFacEE2Y2NDYVJDbUNubXVTYTZENnlXa2VCTWdVSg?oc=5"
-}
-],
-"created": "2026-12-19T13:24:48Z"
 }
 },
 "4f187b95a94aa710c1110225c05a7313": {
@@ -1345,1162 +561,6 @@
 }
 ],
 "created": "2026-12-20T13:35:00Z"
-}
-},
-"63ec986b44f57f7b3ac8236fcb1f5436": {
-"fingerprint": "",
-"created": "2026-12-19T13:24:48Z",
-"kickoff": "2026-12-19T17:00:00Z",
-"analysis": {
-"resumo": "Choque de alto nível na Serie A entre duas equipas coladas nos lugares cimeiros da tabela, separadas por apenas dois pontos. Espera-se um jogo tático e intenso, com o Milan a tentar fazer valer o fator casa perante um ambicioso Como.",
-"casa": {
-"momento": "Em zona de Liga dos Campeões e a manter regularidade sólida, apesar de um empate recente fora.",
-"estilo": "Equipa ofensiva em casa, com média de 2.5 golos marcados por jogo no seu reduto.",
-"abordagem": "Tomar a iniciativa da partida e pressionar alto para desorganizar o bloco compacto do adversário."
-},
-"fora": {
-"momento": "Surpresa muito positiva da época, instalado no top 5 e com excelentes exibições recentes.",
-"estilo": "Bloco organizado que remete muito e cede poucos espaços na retaguarda.",
-"abordagem": "Lutar pelo meio-campo e explorar saídas rápidas para surpreender a defesa rossonera."
-},
-"chaves": [
-"Duelo direto por posições de Champions League",
-"Poder ofensivo do Milan em San Siro",
-"Solidez defensiva e rigor tático do Como",
-"Batalha no meio-campo entre gerações e estilos"
-],
-"noticias": [
-{
-"equipa": "casa",
-"texto": "Milan, Cardinale sta incontrando Rivera in un hotel a Milano: prove di pace"
-},
-{
-"equipa": "fora",
-"texto": "Como - Bologna: 2-1 | Serie A - Risultati"
-},
-{
-"equipa": "jogo",
-"texto": "Pronostici Milan - Como: battaglia totale per un posto in zona Champions"
-}
-],
-"apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "AC Milan-Como, Serie A Enilive 2026/2027: statistiche, classifica, arbitro e squalificati",
-"source": "AC Milan",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdkJNZG1UVGxENU84Y1FnY1hlcnExaUU4TXlsOFR5MGlrVXoxV0RHaWxpZkJDZEM0M0dUM3RrY0liNElETG1Da2lXa0NzdFBPZ3ppNWYzM3drRndMYmluVHlQSi0xN3p0TV9UT3J2T3FPN01XVEE2ejdqQVN0VkFkbURMak4tRTI1YklwNg?oc=5"
-},
-{
-"title": "Milan-Como, le probabili formazioni di Amorim e Fabregas",
-"source": "Corriere dello Sport",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPM1RGajc1QWhIeVB5WXVWRl9wd1pWRjR6SWd4LUpEYXBnTlQ1VnhOQWxMVG9HRFF5MTVMMUF6dU9qeW1kaWdPYnA4YUV2UHJhTUx4aW9Sc0tFSmhWUUlROVVTbTc2Xzk3UjBmQUx5akdtaXY5VmUtLVpRYkJfSk5KSXRMMTl1QWRRZUJHSkc1MlVLckVUNjdjbXNkLXV2S3FNdXQ3Rm5vQUZQYnQxMWJkbi10dGJDdU5rYnFsdmZBdGhuczVxSTVqQmF30gHMAUFVX3lxTE5kR3YxUU1OX2hVNUJoV2Q0SnpQRkgwWVBBc25namtXV3VYVG01SmU3RFNla0dZZHNsYlg0Ym1mb1pLRUczZlZPMEpROWhTdXVkXzhndEFYWVlFdWc3eGRaTTZ3blRSZm9zMmtaOVJLSGkyMHBCdjhHaTNVeGJuLWVzLU9JeHJhbTBkbzJYOVluS2s1LVN3SUlVdmhwU3N0WkVITHl1RGt1V21OT0J5NVRPYm01aVBtdktianBaTm1FOW1MTTFuX29ITTJUVg?oc=5"
-},
-{
-"title": "Formazioni - Milan - Como - Serie A",
-"source": "La Gazzetta dello Sport",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZzlMX005UGdpZ0MteXZoTmMwWWd2WUdwUDdyTEgzM01zTkQzbWdVd1Y4ZHF1bWJHOEp4VFY0UjVCSG90YVFmMFNKTjUxRldscWJlQThzRHQ0X1p3cjRPR0FPMDJicnVRZ0JmYmVSVnphWkNhRzNESnk5djBiaUVoSHN5MA?oc=5"
-},
-{
-"title": "Dove vedere Milan-Como: orario, canale TV e streaming",
-"source": "Calciomercato",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRVNDZnhxQkhITEJjaVNKSlM5c2c2aGZxNVp2clR0Z2NkREk1VmVGMjZnRXpwTjFQcGt6XzBna1drV1BmT1lqSTNiVGk4NlBOeGZoUVAwZkJJaFlvUzUxMzhGemE2VHdEY1JzM0hzY2xCU2Q5WEktVGdsTmhWNWJmMGpncl9sQlV5T1ZuQnFVNUN4eTZoWDRlZzVqYTFsVndXakdVVDBkUQ?oc=5"
-},
-{
-"title": "Pronostici Milan - Como: battaglia totale per un posto in zona Champions",
-"source": "Goal.com",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZUZnQW9sQzlBRUh2THNYcjJyYUVDbmtxUXZHcHM1M1lzMXVEeGJUVV9PSzNMemEyUXB4azlYM3hYS0pXUV9WeUZyeE1qX0NiSEtrMHgwMmtqTmlFT3JlcnBqdG5abkJvaXhPel80cHcweGxVenE5RlJnNXBjb3pUNGRUWmtJUzFUTVF1d0NIdFZJcXQ2dGlVUDFWLUZLa2JhUGhN?oc=5"
-},
-{
-"title": "Serie A, oggi in campo Milan-Como e Roma-Juventus: probabili formazioni, orari e dove vedere le partite",
-"source": "LaPresse",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNd09yNHFGeVdYVEJpcTRHT3JkUUZMLWcxUTRXNXNYaTliaGVRamZoR0wxaFpibVhNbGhJM0xzR1R5cDhOMXBzc0pYc3JOSU1jTTZkdjZYbkxIWjIzRFEya3lRbC0zQTY3YmpsTVY0V0ZXaHpPdDRKX1BvdHUxaGwxdFM4T2JiX3QtUmRmUVNaZGU3SmxoY3YxRXZqVkU4X3k3NGM1MnFYQk9COENuUmpsT2w1ZnlPZy1memlMd000MEs4ZEVlWThISWMwWTZJbWxEaEJyZEN0bDVsaHc?oc=5"
-},
-{
-"title": "AC Milan-Como, Serie A Enilive 2026/2027: Opponent Review",
-"source": "AC Milan",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSzBXWVhidkwwNjMxRFdkMFpZU25xYTJSTjZMd1RydGF1MXdYRVFMazJsSVZKeVAyeGV3TkxfRzJ4Z0UzYzY3X2xlZnZtSzQ5YkR3Q0dmRlNiUjhxUFpwWFAzQVJoM3NBckk4dkxtWS1QYzJTQk0wREV2VEY0MnJlZ1l0MkRFNDRNVVBUWHlNcGxnb1JJ?oc=5"
-},
-{
-"title": "Milan-Como, punti pesanti per l’Europa: il LIVE di Serie A",
-"source": "Diretta",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVVzlpTVVzaUNyTm41aF8zSWFVRW1pTjRWXzhhSFVLcE5fRjlMR2VOd3UtOVY4eFQ0TUY3eTdlQkI4Y3RMT0dVTjJrbTFtX3pqVjFvbUhoZ3JZQ0ttckhVNkhzc05GZjFuZGYtV2dNMGNZYk9yc0xKM2tfdUxLTFk?oc=5"
-},
-{
-"title": "Milan, Cardinale sta incontrando Rivera in un hotel a Milano: prove di pace",
-"source": "Sportmediaset",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY1hsa0pyVUYxMGxMMkJRVTd4S0ZNYnNTaDhkZFZBdnlraG5vZFZ2RFdDOGQ0a21hQVZnY3c0WHJISnJFMDBzVFZGUzNYTmg1dUNxRVlDa25rLXRYWFBoTmpYRHppQ1hWTXRDRVQzeW16UV9ydmFpM2ZHRVQwN1FhQUZiTDB6R1BRa1hTdnktTkVreUdtYVHSAXhBVV95cUxQTWJvVTRYQnVNMXJKWDVPdHVhTDRxRmg0RkZHZldYTHNTS1g3NVB6OHE1dklPYXY2MVZRWjBkOEJmeDFHUG9wWGZ6MTY3Rlo3UWc4c0hlaUswcTZqWXhTTEREa0E2bDRjbFpoZzU0cVpGUzdjTHA5R3Q?oc=5"
-},
-{
-"title": "Scheda Milan - Serie A Girone Unico Italia",
-"source": "Tuttocampo",
-"date": "2026-12-17",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbG9MbUUwQ0s5dV9JbTRUVUtCQ2xtbVpNRzFwRUJyMWFVZjZCT292RTNpLXE1UTN3ZFZGSk43Tk9TNE40MTlkODFOX3h5OTZjY3ZzbE9JemZ4ZXRXYWF5ckIzWExFMjhMNF9fR3FTZk5GTWhDMjBYc1VDdktxNEhENGowalVtWE0?oc=5"
-},
-{
-"title": "AC Milan vs Como",
-"source": "Calcio.com",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaHpEMEQ0UGNXeHE4cE1sZWc2d2JoQzMtc2ZuSnREdngxZTUzTUlIQkU3SXE2Ync5R1BTTE90RTJaMGk5cFlBTl84d2lEcUtnWFVwTnFfalctNnNUME1rUjZ2bXBKMDNKNVk0ZU1GY182V2FBZzBWOTJnYnNoTmVEYVhMOA?oc=5"
-},
-{
-"title": "Como - Bologna: 2-1 | Serie A - Risultati | Corriere della Sera",
-"source": "Corriere della Sera",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR3hTWHJFcm52OXQ3QzVhQ25RWnI5ZmtLby1rYzRiRm5hckxxbHE4S3hXZFNHcGFqLXlwRjJqZ1F0UGNZOFRydktVR1Bia3k5T1pQWE9pUjk0bm1WaGFzZXA1c1BFT3BUZ2FsbUhrdXJ3ZlFkcjZOLVRaZjNwRjFmRzBnWWxlOWZidGc?oc=5"
-}
-],
-"created": "2026-12-19T13:24:48Z"
-}
-},
-"6a21bda9a4928a268d1cf1c325cc4c2e": {
-"fingerprint": "",
-"created": "2026-12-19T13:24:48Z",
-"kickoff": "2026-12-19T17:30:00Z",
-"analysis": {
-"resumo": "O Liverpool recebe o Tottenham num clássico da Premier League em Anfield, com ambas as equipas a precisarem de pontos para estabilizar as suas ambições na tabela. Os reds registam um volume ofensivo muito alto, mas encontram uns Spurs resilientes mas irregulares fora de casa.",
-"casa": {
-"momento": "Fase algo intermitente, procurando recuperar consistência após deslizes recentes no campeonato.",
-"estilo": "Equipa dominadora em termos territoriais, com elevadas médias de remates e pontapés de canto.",
-"abordagem": "Pressionar forte desde o apito inicial e instalar-se no meio-campo adversário para criar oportunidades em superioridade."
-},
-"fora": {
-"momento": "A meio da tabela, alternando bons resultados caseiros com dificuldades evidentes nas deslocações.",
-"estilo": "Pragmático a defender, apostando fortemente nas transições rápidas e bolas parado.",
-"abordagem": "Fechar bem os espaços interiores e tentar ferir o Liverpool em contra-ataques rápidos."
-},
-"chaves": [
-"Volume de remates e cantos gerados pelo Liverpool",
-"Capacidade defensiva do Tottenham sob pressão em Anfield",
-"Eficácia nas bolas paradas",
-"Curto tempo de descanso do Tottenham após o último jogo"
-],
-"noticias": [
-{
-"equipa": "fora",
-"texto": "Mateus Fernandes should now start for Tottenham vs Liverpool, 94% and 75% stats demand it"
-},
-{
-"equipa": "jogo",
-"texto": "Liverpool vs Tottenham Hotspur: Premier League preview, team news, stats & head-to-head"
-},
-{
-"equipa": "casa",
-"texto": "Liverpool XI vs Tottenham: Predicted lineup and confirmed team news"
-}
-],
-"apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "Liverpool / Tottenham Hotspur - Premier League - Anfield, Liverpool",
-"source": "Liverpool FC",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUmgwb2lZLTJ6UFBvMmlmc205SnZPOTdseGZZNUN5RGttN0pMM193ZkxnNzdfVUxhUkExNTlVMERGTEtxeEgwamhsS0hCalFHeTBBNk9yQ1FnMUVUaGhOcVJtamtBRUc2cXFwd1hqZ1FMTHFOdjlsS21WOFRKaDZyeXd1QU56bm1NZGo3aDZUQTV0ZkNwT1M1cHNxWEZ3andWd0JGamk2U283dkU?oc=5"
-},
-{
-"title": "What can you tell us about Liverpool? Phil McNulty, Chief Football Writer, BBC Sport",
-"source": "Tottenham Hotspur",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb0FTeVhLLW1tOXpvQUxYT01teGVMemtQSHdmVkVudDNaQ1FxcFhXZWhHZWlSZlcyUko0bXQxZUtja0lKTWJLRVVhTDhQT3RYQmozWTRmUUpXVUF1Tk40b2dwSDhpQW02S0NwOE9uUmFUNHRxUnpQOWFXeXpWSVpQOG01eWFLRkVfcFd5YWJERWtjQ1hkWmpQRGhwdy1Oell0cExaVUFoMWVXMEJHLXlneHViN01Jd0JXN0laMHZSa0djSFFOVjdERjFyRXc3YVNIaEsyY08zak1hdw?oc=5"
-},
-{
-"title": "Liverpool vs Tottenham Hotspur: Premier League preview, team news, stats & head-to-head",
-"source": "BBC",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqMEo3VEFIRjF1V0pJanNVdVhFaUVkRG5YakdMVGxkd3NVWnVFZTdiTmRGUWxydGVNNWhMekdETUViSFhIZmlXekphNm9odFh2ZFZmcVRmNjFLQ1dGM3NEMU41c1lNdw?oc=5"
-},
-{
-"title": "Liverpool vs Tottenham Hotspur predictions: Bet builder and tips for Saturday’s Premier League match",
-"source": "The Telegraph",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZnFwNEQzUVNlRFZUSHJwT0VYajI3SUdsNWFDOUFMdGFVNF9MQlowamdMaEc0ZFhaTjJncTFYa3ZWUDVKek43VEZxNGlMcUlRdUFHSjNCWjRyNW5RTlQzQnZxejBGaTF1NWE0bGkxaUhNOEhNZDNQRTFXeWx6d3VlTWNmRF90Uk5OV3VfcVdBUmVub1pZZXpkSHR4Y3U?oc=5"
-},
-{
-"title": "Liverpool vs Spurs: Prediction, betting tips and lineups",
-"source": "The Independent",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYnN4OUJ6UkVnRk9XNHBTRk1YZ295eUdlVU9qZWtKVkd1Z1dqcmJMQ1lIRjhtVndVNXBoVFpTaDBMN21hUUJNcncwWFVJRlM5ZWpaTnROcTdzaXpTcEk2TlBKVnNGWHhQTmFqX3I2WGFDV0VDNnpvNkx3bjhMXzVnOFJXd1N5bTNQU2xqaEJYWWdDU1RlajhIaGtZb3Y3MlRqcm95R3hSelBqVFRLamJELU12VHdENnd4QURmcmIwYk1nS2Vaak5raHU4dHZjNkhMWnFDSUdkZW9CODJkSHBsUTRR?oc=5"
-},
-{
-"title": "STAR FOOTBALL PREVIEW Sat: Liverpool v Tottenham Hotspur",
-"source": "Star Sports",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR3lqNTNuNGdzWWFhZWlvcUoxYV9IUVlYd3FjS0wtUHMxdzQzVllmcG1rbmdHQW5VNUJxZkNCdDZYMXREeTY5ZVdEZEVpdVFLT2tnTzdxNEpwaG1MSVd2UkR6TFlkVEpRNU5SQVJuMXZucmZnN0ZGMnRIYkZObDZKVzdYSzUwenFaVVduRU1iNjM5dw?oc=5"
-},
-{
-"title": "Liverpool vs Tottenham Hotspur Predictions, Lineups, Odds & Tips: Expect goals at Anfield | Goal.com UK",
-"source": "Goal.com",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRy1penFJZXQ1eXRUME45b3JYMUp1MTd4Z3Y5STh3bDUwdDlxWm93c1p0VDYxNV9velFnRkQxcUF2c1Z4QUxqNVlHcnUwSXlGTUQxUVl2bmFaZ2VELUNRUUh0OUpueXJVUVNHUDNpNzZaWG4zMU5oZ0VQdDZDU2ZkYVFfc3FhQnhQRi1NMjhsOERrRVVUOWprcC1BSGJJcm9vY0lucllsODlpbzRPeUpaXzJvSk5CcmVQMjVwckIzc2xoMmthazJmclFkTTBmTmxfcUNwdndDY3hnYUx6?oc=5"
-},
-{
-"title": "Liverpool vs Tottenham Hotspur betting tips and predictions",
-"source": "talkSPORT",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbnk3TTNHYUppRl90dTE0RENqM2h3QTBQUnd0N0xlcVRxRWJYajdCaTZoY2Qzenk4MEtCMVAyU1dBejA1a3BFX2Z6UUtONXNHbkdvdHEyTnRRTERSeXlIY3BHd0toNHY0SEozSE8ybm5Nclc2RzB5MFpZbTNoZHIzam9YcWpZUGVIZEw4NW9PcEFrZktYN1E?oc=5"
-},
-{
-"title": "U21s team news: Giovanni Leoni starts against Aston Villa",
-"source": "Liverpool FC",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaGwxdDdoVDVwbnJ3NXhfV2pjMFBJSUN3Ul9kQWxJMTZUN05DTEtpSnpoSkVEUVFHRW11TEZrR3lEZVdOam1YQlcxb1lmLU5JZnd5OFRfTnRZdjVmbzRRR0E5RWlqc0NrdVFMMndmU29OVV8xcmppSm9BU2d0NGltUHN6MlJoQnExMDJuOVNLbmZ6OGc?oc=5"
-},
-{
-"title": "Liverpool XI vs Tottenham: Predicted lineup and confirmed team news",
-"source": "London Evening Standard",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT093RldGRFJlSVp5MVVGRFFTUVRxWUpMRW5UM2U0RkpPYVdkYmJWSFZ6RERmak5Ld3cydFFMTzRpMFpQMXkxUjJrWXY4OGRyVlNNZWs1eVB5Unp6TGQ4NGtLamMyTEh6WmxuRUNKelNEYVhhRnBOSFpkd0xTZzNEaExRWWRpQWZtNFcwU0NWaXgzaVBKSE5QZEktdTFOaWp3ZnZ2UVFNNmowZ29NMTZIcFJCeUF0ZTctQWhaWk01RkxjazdzdUNQTHgzdkFoZ1dFYkMyVVg2allURnNyRWNEa3dOcndBYjRXM1Jz?oc=5"
-},
-{
-"title": "Get your LFC Women v Crystal Palace matchday programme",
-"source": "Liverpool FC",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb3NtVkJlbUEtSVp4Vm8xS3YySEhGVzBVcVhrVlBzcGFER1ZIUUhKY0FIcGlLdktuZjFXQWpIWFNvRUZZblJ3Sy1YVVVPZ0NPZlM0MEp4RUV4QXZnU2c1VHFBcXNQOVpTOGVMaEdjd09PNWFNMzdMRnRDcWRDenpwV3NtaWtMcjBjZmhma2Z4WXY?oc=5"
-},
-{
-"title": "Tottenham XI vs Liverpool: Predicted lineup and confirmed team news",
-"source": "London Evening Standard",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYlZGOWZxV1FNV0RYT21OcXlXX3JHWW5vYy0zVHViVTFXanlrNEtmZ3k3U0Z2VGY4OVVVSGRzdl9UeHdBQl9JZU9MZTYyel9KaGpsa3dmbGlVdnpGcDB4b1hNOEJsdDRTS1dHTkNMZ3AzVmpCckZPT29XZFU5U0VDZmF1dGNmdEtwTDF2Tl9mS1YyM2dFZnp2SHFNdC1kWWg0WVVoUlJTVk5oTFpEV2tzNlhYVG1uaEVvbE5RUzJwajU1UnZxTnYtNXVLNFp5RGJJNE4tRmZ0NG1kZ2dmbXZNWUNobDhRVUlSVDc0?oc=5"
-}
-],
-"created": "2026-12-19T13:24:48Z"
-}
-},
-"031ed5df797e224f00ff459e454c7013": {
-"fingerprint": "",
-"created": "2026-12-19T13:24:48Z",
-"kickoff": "2026-12-19T17:30:00Z",
-"analysis": {
-"resumo": "O Osasuna recebe o Villarreal num momento delicado a nível institucional e desportivo, após uma pesada derrota. O Villarreal, em zona europeia, procura aproveitar a deslocação a Pamplona para cimentar a sua posição na primeira metade da tabela.",
-"casa": {
-"momento": "A recuperar de uma goleada sofrida contra o Real Madrid e a lidar com instabilidade fora dos relvados.",
-"estilo": "Muito coeso e seguro a jogar em casa, onde sofreu apenas um golo em oito partidas.",
-"abordagem": "Bloco baixo bem organizado, apostando na solidez defensiva para depois tentar sair em contra-ataque."
-},
-"fora": {
-"momento": "Em boa forma na La Liga, vindo de vitórias convincentes e a olhar para os lugares cimeiros.",
-"estilo": "Equipa ofensiva e dominadora, com alta produção de remates e cantos por jogo.",
-"abordagem": "Assumir o controlo da posse de bola e tentar quebrar o intransigente reduto caseiro dos navarros."
-},
-"chaves": [
-"A solidez defensiva do Osasuna em casa face ao poderio ofensivo do Villarreal",
-"Capacidade de reação mental do Osasuna após a goleada recente",
-"Impacto da crise institucional nos visitados",
-"Eficiência do Villarreal nas alas"
-],
-"noticias": [
-{
-"equipa": "casa",
-"texto": "Crisis institucional en Osasuna: cuatro votos de diferencia dejan al club navarro sin la aprobación de su nuevo presupuesto"
-},
-{
-"equipa": "fora",
-"texto": "Ferriols: “Debemos ser determinantes en las áreas”"
-},
-{
-"equipa": "jogo",
-"texto": "El Villarreal buscará despedir el año en puestos europeos frente al Osasuna"
-}
-],
-"apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "Osasuna - Villarreal",
-"source": "Flashscore.es",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS1M1cmx6Yy1TSzBKVlJheF8yR0NmczE2RXJTVW5iNDA3dWRtaDhqaWFES2tUbVA3Mk1vdGdkUWIwLVVWX0V6Q1BseGV2YVRvWlJEZE1jNFQxNkZ5aWRpWXlJc1JYY0Y5dGpuT3MwTW9xM1FQQ0JXMC00anNBbngwTVIwOV84YUhfMWMtYg?oc=5"
-},
-{
-"title": "Osasuna vs Villarreal: horario y dónde ver hoy por TV y online el partido de LaLiga 2026/27",
-"source": "DAZN",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd3VnS3MwaVZLcDBkb1p1djRBM0hHZ3FocXlQckxWaGxFYWJBcVQ1Tk05RUR4bU5DV05SMy1IOGlvUHgyRFNKWnRKODJuYVgtQWNFdy1JODE1T2doNkVvZ0VqZzhBcllzSVpSUjloRkE2Wnk1MjBjQmJTa0VQcHUxelM1c3p3dWdOcmZWc2xKaXhnenBuZ3cxODJSd3ZhR3poc29PdUhCajhzLWFIVHI1SUVsSEhYUmRrNkIzWFQwRVllWmRHXy1kZFBlZ2xtUU1ENlRPa3ltRFk2bllWeVE?oc=5"
-},
-{
-"title": "Osasuna - Villarreal: horario, dónde ver en TV y canal del partido de LaLiga EA Sports",
-"source": "MARCA",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZkpCaDNYN0Q2RkxIMnU4NHI5UGN5YU9XTWtQTFRWaEZrMmw1aVpMcW45V0twMDdVTWhGVTYzWmhOVUZtaFlGeVkwalVBbG83N21tc2hIcDJ6WFpRMF81YTN4MjFLRWVManFwbHRLZGRfcUxmSjk1S1BwQ2tNakFBSGpsWXhTUnozVjJOSHFwNlZ6dVA5NFVwekhWczFnWFc1UjItR2x5cTRFVlI5M0liUFdQSC1HbzA1Q3ZZYXFiZjRXM3VpdWNrZVRFRkbSAcwBQVVfeXFMUFhndEVYSmRnZ2tFaFF2SGpORDUta3BYY0pDQzRDWmdlbkpZSFV5OHNQNEF3WFRiRTlkQWJ4ODl0aEVTRjN5M3dMek5SRHRsOWttNXQ4dVdTM0NmZlQ0bVFVal9TTVZIRzNiamJtYjFlOUJONFVBU3A5MzRTWVZsYzlGdlA1SV82RFhmRXByRG5ZSlJNbldWVGZDLXA5UVpfcFN0U09GU3o0ZllxMC0tcmNJR3NZaWtfOU5FM2FmQ0lEYzhHQzlPSl9HNUNE?oc=5"
-},
-{
-"title": "El Villarreal buscará despedir el año en puestos europeos frente al Osasuna",
-"source": "Plaza Deportiva",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMUxWbTl0aDFjYXJ3ZEJkVEFaMWFNTTgxWHpTQXM5d29WVDNSMDZURnYyUE9nMzhwb1IwWVU2cUJ3WHdpbklPRzV0amRHcXRPR1pqQUM1WVZ0bkZpU3BZUmVTbHNaSldGV1FNTnB4c3FxOURmR2xYeTZIeGJiVk5kWDMwYjdZS2YyM1hOdW1uclNNekhMYzFDSUg1OW9Pdk9JS2dOcFR1eGV1SHVEU25uck1mNmtWSEpWYjFLU1VMY0locnN2RDlZc3lnbVRXUFd3SHRidg?oc=5"
-},
-{
-"title": "Osasuna – Villarreal: horario y dónde ver hoy por TV el partido de fútbol de LaLiga EA Sports",
-"source": "La Vanguardia",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVW1vSndmS1A0OHlBV18tTndqTFhsQ19aUjZUY2sxTmRfVklnV0IwV0JseXJKQW5mLUplNkY5ZXBTQm1SVHZ5Y3lPV1gyOXJiRGlZS3NNSXhnLVd0TjZjM2JIWmNyQkJEdF9HM0p1OWNCN1lsYjBYUFBBRG9lRFNSelNOVGVkem14c0p3a0VSTWlkZW44QnpPZ0dBdFlXU0gxS2dvMlFxR2tVZ9IBrwFBVV95cUxNRzlTN09fOHRlbU1aUWhZS0d4S2s3dVI0ZGptbnpaUUtHbFRWM3RLNWNHWU9FbUxMNXZ5ZEpVWm4xamQ1SEdfNjA4cjF1U0N6N2lKUF9VTThBYU5DQWlfd3MwZDJOUXg2TUUwQWlCR3VNSHJuWEpGZmlHbEJCWmllTjZJSnJDeGVjWmxnNEFSVUNpUHQ0dWNFTU1ZNjdCY1ZPanpzZ1JPYVRrbDM3d3Jv?oc=5"
-},
-{
-"title": "Osasuna y Villarreal, a olvidar el fracaso en Copa",
-"source": "Mundo Deportivo",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQTYzckkzeFcteTJFbXRqd0FaQW41VFhRVlo4VDNvdjZqTUVpbWZGY3NvY2pUYm1SeHd4YWVDanUyZmNzYjZmU2hKRU1ka2JxM2hFODh6d2NaWkNpMmN4R2hQZjZJWnNXTTRER042NXkxUUtIWnZuRnNIa1RIMFM2eElUYWg1ZGNFNXlnTXEyaC1FMW1ud1JkLWJyMHlWdUpXR2R3cUwxeTVkTnVMUXfSAbsBQVVfeXFMUDgzc0pxdWJjUVpUek0xUVR6U3JhZVNVRHJFVGlJYjFHaHJNWHNTRkJvWi1BNVJHeHVWU3dXdUY5bzVnMTEwYW5FQXhSTXFvYXh2dUdhc1ZmeEx0YU0tM19WLVNjT1ZKeFRTVEpJTXpkczg1Wl9hbFdPNnQzeXZoMDFIZXBvOHFDVlItTVVXaVYyN0hOZnhHSGs5WWJEcjhlUnB4Q1MwSUhfVl9rNmNVaVFIQ3M0WTVzSFh3QQ?oc=5"
-},
-{
-"title": "CA Osasuna - Villarreal CF | Pronóstico y cuotas 19.12.2026",
-"source": "Diario AS",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOVB6R3FQRFR0Y2ZDZ0pzYm4tVUI5bWpjbkpHckVqMTRERkExWVp3ajNfeDIyVnlvbnZ3YTJqWDVSbWlsWExJVGVCckZ2ZmlJQUdPSFoyd0tWT1hHTFU2el9WNk9Pa2Zvb2tKRTlyWkx2OHM0MFA1TnJHMzkwZnV3ZnU5ZXNUczU1VlREX1FjRQ?oc=5"
-},
-{
-"title": "¿Quién es Manuel Jesús Orellana Cid? Árbitro del Osasuna vs Villarreal de la jornada 17 de LALIGA",
-"source": "DAZN",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWF9yMHlVUmxYWFhxa0FqOUZCVWZya3JNQURGemRjM2x1V2t0UVNIbFltTVI1ejBaSTU3WWZ6V0QxYzB0OWtSUjN6ZmF6TmY0aEVHNDdsaEZFWWxaampmXzllZS11bEpSYlRPQkdObzdCYm5GODRrdU1uRlZ3NHp2bjcyVEJ3V01GQ0twSW1IMW92Z29KLVVHTUhJSDhDVFVEZUdjcFNoSDdjbjZEX3l6TXBRTkRjWHBrSG1FUk9LNGRTVzZhRnhVbVhRTkh0MndjdmNaY0xJNVpORGJtT3lFNQ?oc=5"
-},
-{
-"title": "Resultados de Osasuna vs FC Barcelona, historial de enfrentamientos (H2H) | Fútbol",
-"source": "Flashscore.es",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU0tPNktNSTJ0TXdsTHVTMEpGVVUyekZ0SVAya2sxT2ZLWjFjeXM4ZXIzU3JlMTdpME02YW1JaWd5LUJpLXNhckZvRENXYjdyTG10a3dTN0I5UDktSktwTG90aVpnYkUtRDhULThaLUJpQlRSVU1uTFdoLTlqNjlYcUZxejk4cEpWbk9z?oc=5"
-},
-{
-"title": "Crisis institucional en Osasuna: cuatro votos de diferencia dejan al club navarro sin la aprobación de su nuevo presupuesto",
-"source": "Navarra.com",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQcVJLT3VnN2NTU1l2SEJqalNrOEtOeFBpaVk4dm5TSkx6TnB0WnZFbkxLdjB2NFk2Y0hpV0VaQmFSelZjZ1E4TjZOYlN6V2ZIT0pURXFJQjlhZ2tCMTlldkxuREhnYU5ZdmtIQlh0VWRrTU5qRHlIV05VV2k4c01nUTRpa0wtTlJ3bnl6QUgya3Q2NDllR0lLWDNYRVdVeDhoQjZ6NGZFNFhhYjZLRnJVWWpaVk9XVGR6bkM4d1pwaVpTM2dZOEo2Sk9POEtwZmY4SHRVbWhoM09wd1I4amJ5UEZWUXFBX0ZhaE1NZmVMeXRORzF4eDFhN2s2eFFhQjjSAYQCQVVfeXFMT0RlckhnVzhwLW4wYnUwMC1OM25qRm1fX2ZQT0s0WWl5aGl5amtvNzBvVTZ4dEpTTEh3eDFuLWExYmdKR3FxeEV4cnZFUE9XN21yMTV3MEJKZnNnYzdjbXFZQk1IUVZnY2w4d0RQOENSMll6MllmU3lpamRVUTZXUExKQXRha1NUT0tVS3NBbVdpekVvWWpkVUVSdHJnMGctMG9jaHBQMFhmNzRQWnN5TjBjeUg5ai1sRnF1bmtjUlMySWN6dHVwWjlIcDBHbk1Na3p4aFg3cVdkUThtaVBnVHNIQkhCMFBNaFBucHpfZGt5ZDlKX05lNHZSb2dPVUExeUlnR24?oc=5"
-},
-{
-"title": "Fotos de la Asamblea General del C.A. Osasuna, este sábado 19 de diciembre",
-"source": "Diario de Navarra",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUG5YLWtLV3p4V29BU29IRjBwSGgtcnNkM25wenlXRmw5Q3dCMm5vNnViVkJzY1p2OWdVUHVsY0x4WnBPSWh2NFhnNHFhTlk5LVBEY3lqbHJQbnZYbkRIa1ZyV3k1SjFaRVlnN084clVlQ0plQVI3QjFoNUw0ZDVINFJoc0FfYmpRTkh4aE5sZFVrR0xtNnZ4N21kdE1kX0dBcEVzbWNMeFhtR1BHb3ZOVkRSZDZKS3REbFI0UlJWNndWc1Q2aHB2eHpTSWRyUkgtU2lhVjZRTkJ5X2RwV1hiS0w0dU5kMlk?oc=5"
-},
-{
-"title": "Ferriols: “Debemos ser determinantes en las áreas”",
-"source": "Villarreal CF",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkNE42eVFKd2hEWkhFbk4xZk5LdklpcGdtcDRLY1otVm1oZUllUGxzZ3ZIeUxCdTZZdm9wOVNNWTAzN25qaVhTZWp6WkUzSGRVNnFFRS1qWGdiRXpjVEM1clRiV19rSVFnRWhhNHlJU2c2N2JXUnRlMTU0clo?oc=5"
-}
-],
-"created": "2026-12-19T13:24:48Z"
-}
-},
-"68636ac76f2d2ac706276db6347b60ef": {
-"fingerprint": "",
-"created": "2026-12-19T13:24:48Z",
-"kickoff": "2026-12-19T17:30:00Z",
-"analysis": {
-"resumo": "Duelo vibrante nos lugares de playoff da La Liga 2, com o Burgos a receber o Girona em El Plantío. Ambas as equipas estão separadas por apenas um ponto na tabela e pretendem fechar o ano civil em zona de promoção.",
-"casa": {
-"momento": "Muito forte no seu estádio, onde soma seis vitórias em oito encontros disputados.",
-"estilo": "Equipa intensa, que cria muitas situações de canto e remate, jogando com o apoio forte do seu público.",
-"abordagem": "Entrar agressiva na pressão alta para sufocar a saída de bola do adversário e tirar partido do fator casa."
-},
-"fora": {
-"momento": "Posição estável no top 4, embora venha de um empate sem golos na última jornada fora.",
-"estilo": "Equipa equilibrada que concede poucos golos e privilegia a circulação de bola organizada.",
-"abordagem": "Controlar o ritmo da partida em El Plantío e explorar as transições rápidas para surpreender o bloco defensivo visitado."
-},
-"chaves": [
-"Fator casa e solidez do Burgos em El Plantío",
-"Luta direta pelos lugares de playoff da Segunda División",
-"Disciplina tática e aproveitamento das bolas paradas",
-"Capacidade de resiliência do Girona fora de portas"
-],
-"noticias": [
-{
-"equipa": "casa",
-"texto": "El Burgos CF se aferra al empuje de El Plantío ante el Girona para despedir 2026 instalado en el Play-Off"
-},
-{
-"equipa": "fora",
-"texto": "El Girona busca en Burgos una reacción antes de despedir el año"
-},
-{
-"equipa": "jogo",
-"texto": "El Girona quiere derribar el muro de El Plantío"
-}
-],
-"apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "Burgos CF – Girona FC: horario y dónde ver hoy por TV el partido de fútbol de LaLiga Hypermotion",
-"source": "La Vanguardia",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeXF3ZlkwWkxObF9NTjRVVmxTZmVBcXFTREVPT3JtdncyMUs2b3U3eTF5d1o4NGlmdDRMMHEwVjBQWlFFaU9NUF9aZTQwdHpqR3dDX2U4M2hLeWtrdjJ2S1dNQVh6M29DYkx3cWowakZYRXNYOFV5eTdaM3BPc2VQUkxKRWVYMzhOR29sNko0SjZEUVhsd202eXBIeldzaHRYZVowTnI5cHlucEnSAbABQVVfeXFMTk9POWZVOWpLemlmaW1ScmdyUDRPMURPNTRHU0J1SzhtQjhIcGI3OGNQcXAwMDZ1M3lRYjlORVI0Q19kZ0tKWHAtS25pbjRaTVFwQmZmN2dhcS0wNWhmNk4tOUhRSEFmVEZQZUxBX3pwM21JMmVfU1dQcGxEZThyMXRyc3FSX05Na3ltSXE2RnZ2WGEtOHZXbVptMjdnbUhNZnJFUHJ4ZlZCT0h5U0R1UDA?oc=5"
-},
-{
-"title": "Burgos CF- Girona: duelo de playoff para cerrar el año — ELOTROFÚTBOLTV",
-"source": "Howl.link",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9OZ2NXMVhKVURrbVRNSGJtcTNueFpTSGNReVFjaUVma1FLdTlIOHNwdV9MQWVUbWw4cXhn?oc=5"
-},
-{
-"title": "BCF RADIO: BURGOS CF - GIRONA FC",
-"source": "Burgos CF",
-"date": "2026-12-17",
-"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1RNEdFU0lqWFBLLVJwZFozNDhmRUpqa1daS1A4cXBXU3NSQnRDQkFFdWhHY2tibG44bEN5Z0pFRmJLQlNjbjBnOExFV1N4MWtKZnpJSUZrekR2MERvblhZSkVwb1ZDamgyVC1sVndCbVN6cjM5QnA3bkphNUc?oc=5"
-},
-{
-"title": "Burgos vs Girona de Segunda División: horario y dónde ver hoy por TV y online el partido de LaLiga Hypermotion a través de DAZN",
-"source": "DAZN",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRlFBT3hoMjFzTWNmVGlEak0wNGFDbFFLcmtNamRtd1p0NW1zSlhXbzRmT1VtYmNuZktqRnZtWmVubklublk0UnlFM2VqdkktTFZIZkRuOVViYXVGelMyNXlQc0lvVy1XRlhwcVc2TEItenVpUFBfOXlTaE5nSWk3ekl4eVh4MkxCYllVblVJN0xCbEZMTklwSFRqTk5abE95dFZ6R1FrVUpIbEU1TGpoS3FJLUN2cnptOG12VFlwQTRNZmhaQVZoeU81N0lveXpKMXBqLXFqcUVwYnJ4a2dNaHQ1cEZhMlBKWmNLTW1ZTmV3a1VfcDAyYWJBd1J0ZmJRU2c?oc=5"
-},
-{
-"title": "Burgos CF - Girona: horario, dónde ver hoy en TV y canal del partido de LaLiga Hypermotion",
-"source": "MARCA",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORGM5MWxWbXpPbGQxZ08zUklPLUdsREFWV0FUZjBhSWkyV21ORmRGUHV0My1fUDM0WFNLNHVkRncxU3p5S2syT1p6N3ZERDZ0eDJ2OVBqNlZEYzF6ZHF2ajJyQUtVVzJXdWxweTB0a19wa01GM3pjY3phM20yV0dkTDVFeTRWRzVNR1h2dVB3ZTNIWkRzVjI2bVVLQVlYXzcyYlpOTWk2Y0dtM2NDdmdscHEzcFlLSTh5VTZfeExqQXRRU19YYllPdWg4S2xuaWM3WlHSAdIBQVVfeXFMTWhScDZLUjdzbVN5VDJ2M1ZzeFJ2cFIzTFUwVHVEcXFORE95ZDY0eWNJWjNNY1Z0SW1MWW95SlhxNmxEalZ4Nld1Y0d2Z05weFJJSlk0Tm1hRl9KUUNJSGx3dHRlNkhvaHlmd0xQenFzX1FGZnZ1cHFJVWZTNms5NGtwRDN2RzNqQm5oeGc5MEotNGR0YndFZWlhVFZiTDd6b0hKUVRaVGpXMzh5Z0hwYUFScU0tY0dOUlRMbHZGcHFINGQzX3VLdkpVbXNmOE8xSkFR?oc=5"
-},
-{
-"title": "El Girona quiere derribar el muro de El Plantío",
-"source": "Diario AS",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQblhaRmxKeElnelZRVjJNTS1Bdl9wLTE3cXJlLThvdC16dTZXVnFMVTFhNzN5dk1Vc1Y1R0VSMDhtNm8wSVpxdDhuTDNGN2VWSnlFY1ZMUU1vSlJmSGdNNDNLN3JTc1lOQ3lSY2pYS0c1S1c0Ym85QmR5dEQxVVJkbTFWbURqemxKS3VUdHJSUURwUdIBpgFBVV95cUxOYVg2WUxTX0FTaUYxY0lwTUVCaUZOejVTelkyekZsd3pxQm05T29yYnZUeF9CS1RiR2ZLRHNqWEFxYkJKQk5VYzRybFMtUnRSRXVUTzl4WGdmMzMwSDFEbHIxT3BBVnhScDZ0eDBGakZDa1NONVhvQkxWaFBrS2RBdnVzMm5pVktvX3lENWNOcnV5ZjdPVkFvN2ZYc0FvY2hDdk93ZmF3?oc=5"
-},
-{
-"title": "El Burgos CF se aferra al empuje de El Plantío ante el Girona para despedir 2026 instalado en el Play-Off",
-"source": "BURGOSconecta",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV3VRNXp1cEJab1dPYUJzX1RkYkNTZnkwQk1Yc0lkYTRCRG40QmFyNmpkWVFPbDdwSjNERFh6UXc4RWlzcXE5NEFtVUM0dnVid3pSZFM4cVdzbEpBT3lyYk94WXZkNDh3X2dZTnFSLVk3N2dIZkxPYXJpSENTR015RzFLZE12dlJ5QzE5SzZMQVlHRmtkd2N5TlFsQlprSXJMRDc1T1pvRnR5UHk5YXBF0gG0AUFVX3lxTE53anExYm9iSkh6cFE5bjJETnAtOXl5U0gteGNqMDNFemRUY0ZtQm1yeDFSTW1qRFZKOTZJMGZ2Nm1FalpJUEkxaldTeW03Rk9TdUktOTRnamVaYVE3ZmFRNnJIOS1QNXp3Mi1GcEZEdVdraUVoYUR2dTVEaTFybVBPYjNJOU9Wblc1TUNpZGhfYV9QeWM3YUVCTUJZdzczdTdfYjlGM1lFOEpCdXBTR2VxZjB6Wg?oc=5"
-},
-{
-"title": "El Burgos, a cerrar bien un gran año hoy en El Plantío",
-"source": "Diario de Burgos",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU0dRb0lkMFJ3dE1BYno0VnNmMHcxSFJOY2pucjBBTC1BVDdVSFV5OHNXa1l6cm9OWVI3ZUZ1UkVkemFDZktHUkRYQlJvWG1mRVZmeTRjZy1NWS1WMUlVdVc0Qm1CTGN1U3RaN2FvWGswRjFvVzUyaFJyYXBGWEF1YVlnOURlakVCc3E4dV8wLURUcy1KQmZmR2NLTG5hczFQSU1rMmFZTHFOTTA?oc=5"
-},
-{
-"title": "Comunicado oficial",
-"source": "Burgos CF",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IYWNvdlZVRWlEMnRLelpxaVdWd2pud1FFdFBpMm5BZzdUYUpDYTloZGpYNTktRThJRGxJVEFCZl9YbW1lc01jWnFOQVlJalNPanJMNmxud1FuUVFkaFJlcXRaZw?oc=5"
-},
-{
-"title": "Alineaciones Mallorca vs Burgos CF | LALIGA Hypermotion 2026/2027",
-"source": "EL PAÍS",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX01mZmdZZnpXcmpzR1VUV2tzSG9XbEpJdUQ3TDJLdHk0am1ZVGhrdlJiNGZtVHMtSjhtWDZMeXllQWdtaC04enZyWTNxRFRJcTFneHFQVTZLVVR2UENfbkdvTkQ1S3EwVjlrNmgwdUYycTZqMVJvYWlBbXpWM051WUwtSndBdlo5YldoVGFvY2VLVjhBanBlWDVKMnhkVm5MUVptTm1peG9mSzE1M1ZGd0NBbDI?oc=5"
-},
-{
-"title": "Málaga - Burgos CF 3-0",
-"source": "Flashscore.es",
-"date": "2026-12-17",
-"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV3l1NGVKdzhkMjJxU3VJZ0s2Y2hmNmpPdjJhZTk4MkFnWW5YTEpGWGZFVTFjWmpNUGUwLU1GQlhhVTgxVVVpNmxHWWNHNTRqUFdDVVVRWVB4cG1hc2t3dnF1LUdBQzZsU0ZGVmpyUHFvUWtfczVENGo5OW9xYlpab29Bb3dZZw?oc=5"
-},
-{
-"title": "El Burgos CF quiere cerrar el 2026 en zona de play off",
-"source": "Revista Forofos",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc3RFbktuLUJTR3dKSUE1dEhuWWlzRDQtXy1PaVl0YloyS0Y3N3dGZHpLTDZFcnRhVnY4aGhDeGQ0Y3hVOUdUTXVvakJKSzZiZm5RTVV5YUhLczQxRDBRX2o1cVRBNjlWYm05YzdvQ3RuVV9weHRkT3BwbzJpa1ZDM0l6NU5pRERITmViZnpyWC1DWkNRdGZ2cDl6c3JrUQ?oc=5"
-}
-],
-"created": "2026-12-19T13:24:48Z"
-}
-},
-"f3b6e395fb327ab70a2c83978303586a": {
-"fingerprint": "",
-"created": "2026-12-19T13:24:48Z",
-"kickoff": "2026-12-19T17:30:00Z",
-"analysis": {
-"resumo": "Despedida do ano em Zubieta com o Córdoba a tentar segurar o lugar de play-off diante de uma frágil Real Sociedad B. Espera-se uma partida aberta, com o conjunto visitante a assumir as despesas do jogo apoiado no seu forte poder ofensivo fora de portas. A turma da casa tentará estancar os problemas defensivos para surpreender em transição.",
-"casa": {
-"momento": "Em zona de descida (20.º lugar), vem de uma derrota por 1-2 frente ao Oviedo mas procura manter a boa dinâmica recente em casa.",
-"estilo": "Equipa jovem com dificuldades crónicas na retaguarda, apresentando a pior defesa caseira da competição (1.75 golos sofridos por jogo em casa).",
-"abordagem": "Entra cautelosa para estancar os erros defensivos, apostando em transições rápidas para aproveitar os espaços deixados pelo adversário."
-},
-"fora": {
-"momento": "No 8.º posto, procura recuperar o rumo das vitórias após a derrota pesada com o Castellón para terminar o ano em lugares de subida.",
-"estilo": "O conjunto mais concretizador a jogar fora de casa na categoria, alinhando num futebol vertical e de forte pressão ofensiva.",
-"abordagem": "Assume o favoritismo e entra pressionante, procurando explorar as debilidades defensivas da turma da casa desde o apito inicial."
-},
-"chaves": [
-"A ineficácia da defesa caseira face ao melhor ataque visitante a jogar fora",
-"A necessidade do Córdoba em reagir à última derrota",
-"O fator casa e a motivação da Real Sociedad B para fechar o ano em alta",
-"A superioridade numérica e de remates do Córdoba nos últimos 10 jogos"
-],
-"noticias": [
-{
-"equipa": "fora",
-"texto": "O Córdoba CF, com os três pontos como único objetivo em Zubieta: o maior anotador a domicilio visita a pior defensa local de a categoría"
-},
-{
-"equipa": "casa",
-"texto": "Mantener la buena dinámica"
-},
-{
-"equipa": "casa",
-"texto": "El Córdoba CF quiere recuperar el vuelo ante la Real Sociedad B para despedir el año en play off"
-}
-],
-"apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "Real Sociedad B-Córdoba CF: horario y dónde ver el partido por televisión",
-"source": "El Día de Córdoba",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdzRTM1ZTMkV5a3l6ZUVWT1o2Mm9nTzFoTXhzalI4SjYwMmxiR1kzSVNfeERmVXBENXRqWWlvZm83LVdQNUNaalh4UUQ5bnNwSVJFTlFSWVRBTW1kUXpQSHBlTTYyUHh0VzA5OHJydlVwbWh6OEFBZHMzMTRHRnBBOGJiQXlhSlJHS0NXdndCMHJOcGJjdXNCRUNteFN6Y1FKczFvcVFPcE5sYzdBNi04MlMwb1I?oc=5"
-},
-{
-"title": "Real Sociedad B - Córdoba: horario y dónde ver hoy en TV y online el partido de LaLiga Hypermotion",
-"source": "MARCA",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ016ekRKeE5WQlZYYWFHVkZCTEhoUmRmQ1VoTkhlMjJ0bnl3Vkwta050ME5SY2dEMl83djJjVEZjSkpXOWJwWDlYeDdSQ1kxa0UyVUxHY0Zqa24tcGw4bzA5UkpES1VDZDgwT3hlMHdQaDAxdXMzYy1odXdRZzRYMGFKaEZVNmFid1BaMy1icEg2bTZqTi1sbEtiVWJvVzRsdEpOVk13Q3Z3ZHBPWGRaRGRJS2swaG0tazRvM0lCSDk3WGVoZXV5UWhQeGhIdS1id0J0ckpZNTdidWY30gHcAUFVX3lxTE5vaUQ5dHpfUTJuaFVhTWhGeHM3YVp4T1U1WWpmNUpqVVMwTEhONHdZdGdIeGtkbWNOR04zSmZoRkJ4U281c19PNWpLY1dIRHk0VTFfVURzMmxESV85N0xlT3RHaVQxYUFwVzNpLWZUY2U3eWFGTXpGaHJyYkxuU1ZrMzFXNGJHVk9jOXhRcXpLVnhEa3hVSWJGX3hSVExPbUtZSXlUcnBDUHA4b0pCQk5YZXkwQ3BJcWdOOUhTV0FkYWpvNGtrN3BBd01IdmE2ZW9ZdVhqb3IyLWhxcWg?oc=5"
-},
-{
-"title": "Real Sociedad B - Córdoba CF: posibles alineaciones, altas y bajas para la despedida del 2026 en Zubieta",
-"source": "ABC",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUERFYzk0UldhSzB3UWxBRVdlekdaWU02dTRRTDBxUC1UNFk5VUFZM01DOHhpc0owZVhNS3hNNHJsSnJvRUpLZXVxSUQ5aE1EZmpSdmZ5ekc0cE82RU1kMzEzN1gyT1NmRHl0NjJUcWwzWTBzREFndkNLV2RneTNpZkZyWlZhWTdqSF9CdmczWmNaNlZtM1hiVHBCdkpkeDFaUnhuZmJnbENLVW5FX1dYbEJrOVRKZVlUbXRCcEc3TGxyY0Fra0RSb3pydzVEUk0?oc=5"
-},
-{
-"title": "Real Sociedad B - Córdoba CF: posibles alineaciones, altas y bajas",
-"source": "elDiario.es",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMXl4cWNhdHg2Q2NQa2Z5UnNaNXNyTEdhYmNaclZla055akZiRFBJZERtdTh5R1FLX0piakdMbGpET0lpV05zSHkyMl9yZFZSb3VNUzlKeWJReU9SdF9OQ09TVS1LbXdDN0duQjcxN0I1R2RFekRyQXE5NTIxNS13V29qMFo0YTY4c3N2aTZqNHVMUzZfbTJyXzNvSXVCZnppdFFaN1pDdUU0eDZaWkRRajJOX1lEUUdfR1V5Nw?oc=5"
-},
-{
-"title": "Real Sociedad B – Córdoba CF: horario y dónde ver hoy por TV el partido de fútbol de LaLiga Hypermotion",
-"source": "La Vanguardia",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaEp5VHRpTUdxeWZvMHlCcXo5ZkJKUFc0dUVFSUlQTk5sUFdGWEp4MThMUVRNZ1doSWM4SFpBR0U0WUI2Wl82NlRpNk8wTTg4ODFiOUhDVmttdWxjOUtKdkNENTYxU0p2UGV6bU9uRWFrTzh4QkxNaFhtYmRLMFMyWGlLYlFvMGtEY0lGNFhvcEZtODRKN1hZWEQ0U2IyMHVHS1lmaTZjeUE3NlhlcHdYSkpzdG_SAboBQVVfeXFMTXgyemh0aDVoVWEydkRjcFlxaG9OVHpCWElhM1VpeHE0NzJDRW5ZTV96TktkazlHcEFfMFREZzhrYXJUWU43QVlQcDFyZjZlSHVOcjlJdWRFdy1BVmVSVGdCUDQyamRRYWRfZzNRbWMxOTE0V3RHeWhvNnBmU3ZmLXYteG4teER2bWRjQjk3ZTZTMEd1Vk5DN20zN3VqVTNQOTBaY09NUi1ScGVqWGp1U2xOS3lQQUl0QlNn?oc=5"
-},
-{
-"title": "Real Sociedad B - Córdoba, horario y cómo ver LaLiga Hypermotion online",
-"source": "Diario AS",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQclZTNnpBYlFNRXJhVW1WUk1laGJhODN3REhhRmF2dWFRS3d6ZllnRjdIWDhqcDJGSlFjLXg1aVRsc1ZnYmU2bHRzVFNKbGtpRXZiUHd5TzcwbFZlamxDU2E4SVI4MWYybjF0aTFzM2wzcFA0dzlBUk5QOElqcmZKUnVORldWSnpmSkZlOG85cFdMNDZNNDNmYjJpS05HYnRpd3dkaTRRdnVrRXJtRHfSAcIBQVVfeXFMT0lud3hiVjhWWTVkWk03b2hzRkh5c1JrbE1rOVo3THd1dlFxS096WjIxLV9qdWVOWDlTZEdwTWZibUJOSVJwMm11TTNNTXVROXBUR1VZc2N1dmctLXZnQmVpNHFmV2NfWUtKRW9LTmtjTXhfM0xiTTJHZnh6YkFwdG1ZQzlpZEdBY3htUm5BVFRTTnVtRDNYd2h6UC1lWEhXUkZDU0dmdWg4R3A2cnVMTkRwLXVZbDlydHg2QVZ5WHFWNVE?oc=5"
-},
-{
-"title": "Real Sociedad B - Córdoba en directo - SEGUNDA: Resultados y resúmenes de Fútbol - 19/12/2026",
-"source": "Eurosport",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUHRVam5SQWtZQnlobWJxQUVQRWN2SXFvQlJzbnp3UzhPUzU2ZFVCRTU5NEFRaF9uWlRVYkpZM3VpRWZaTV9jZG1NanF6TnkyTEdvcFhXcE9aZHgyaTVxSFUtejZlZklvVWFJRm9yUlZaUUU3c1BJU3lBeEJmai0yTUllMzRzUkswWFdDc2U1VzJyQ1dNRzRzeEY2OVk?oc=5"
-},
-{
-"title": "¿Dónde ver el Real Sociedad B-Córdoba CF?: canales, horario y cómo seguir el último partido del año",
-"source": "Diario Córdoba",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ2ZSa05mWVR6MzVrcGdLeFNMUEpfMVFBSlZSUFVmYVg4a3RWTkQ4eTdsU2tqT1laZ2tjWVJCYnl6X1cyR1BpVGY5alZUT0pfbHRBNm54UXB4M1ZGR3ZFS0YwSXFUVFo0TXJ3VktKUDBqZk5LcDBRLXR1bDZiREt5WUd5aW5vYVdUVm52aE0yNEhRVmkxd25lclBQLVpNQ0liNFp30gGoAUFVX3lxTE9QRHBUVkpuLU5wbmdzZG91c0QtZi11enBPaVBLNC1JZXdBQWluZ3FGb193WkRlYUktdEFfTnBCNUVsUGVwR0lFWHMxVWxnSWZqOVVjbnZFeEplSFI2R1BkUnFtR05ma3dUNmtXQkxwWmtFQ3JfVGkwbHVZd1ktMUlZa3o5SGt4Z05UTnhVZEctUlQwZHhxOHpGU3F5bDVYU2VVZFVMWHQ3dQ?oc=5"
-},
-{
-"title": "Mantener la buena dinámica",
-"source": "Real Sociedad",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUGM3UkNIN1NOV1FpTEdiczNzM0llRGswVElTQW9CejNTNUk5RnFJcl9DNHlKeDZHd1pDY2tQTG10VjBfYjBVOEdVWnhYR09xa0ViaEZhYURDSkdxVmxhekg2UUZuNjZBZFBndWdtdmFEc0xtOTZXbmtQVGoybFM2Rm5Jdw?oc=5"
-},
-{
-"title": "El Córdoba CF quiere recuperar el vuelo ante la Real Sociedad B para despedir el año en play off",
-"source": "ABC",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ0N6dE9JTW9nUlBfY2lTMXRpaERORFJTV1Z1VmR0WTBKNXhlcGxMd1ppUFBJbnFhNXFXdFlLd0xJUl9tSElHdlpNVnFtbFkxblpMM0o0V2Z5UUJqeWlHbkFRbl9sT19WTHFGT0tSRXJpSVI1dkd5YVJsNHUza0VTMkthc3dSdGpFLUZ5Vm9xV1dJblFaa1BSc3FadHZ3TmpsdjU2aXc3SGI5b2Q4VFBaQ3lqNk1hc3BIdE12TXdLNzgyOWFJelVJ0gHMAUFVX3lxTFAtRGJhR2VkejRwNXhoQWZIaFJpcUgySlhlR0U4UnFVOEdrUzE5SUhUZGwwekp2T0ZLZG05VkJoYXNscWtFVjFYV09LN0k5NjR1OXlZanVqS2lBcl9PZHdCY0ZRMFZLWEttbkkyRDJWWlN2M0ROdUdhV2ZRd2ZRZjRhczI1QlNkUU5Zei02S0E4TDZNYzdUWGhOOVp6LUpqS2dNeWNxd0FFSzFLNlBSRmRRNHQ4VHB0VDRmbEZ5eVBncGJZT2RGSEpBS3VyZg?oc=5"
-},
-{
-"title": "El Burgos CF–Real Sociedad B se disputará en Villarcayo",
-"source": "Burgos CF",
-"date": "2026-12-17",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUVJyRDJ0RTFYVlY2Q3dmdlh0dTh0VTRrTGNHYjd4eWhzN242eTJTb2N5UXNwQ1ZyUzkzMUJRWFpVSnZuajFyOW5GNDlleGgzSnBsV2JKRklGdGNWclQ1V3Z2YThXaWRKRUh4dTJJTjJWUjRwa0xETG9pWHJIUWZ0UjBRQ2VPQmFvZlJxQk5oWlRRUQ?oc=5"
-},
-{
-"title": "El Córdoba CF, con los tres puntos como único objetivo en Zubieta: el mayor anotador a domicilio visita a la peor defensa local de la categoría",
-"source": "Diario Córdoba",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTzFaNkdqckR0RlBTbzg4VWZjMENqd21NZktHbnlVQVpRbnduWFpmU3N2bE13NGJNQ3RBY0ZvRVM4X3Nvc01JTWhVMDd4X3djMm04TnhvWkphUzNFZExNMnNoT1NaS19CUUxPd1hUVXNMZTdiMldlcFpOWVhtcnhTNWdDcU5vdlZfMk5kTmlTYWJFa0xScG1qWG1ZNDNabHczTFVldNIBqgFBVV95cUxNOWxGcnJlVkJqdWJ1SnY3aHZ0aTVWMDFqeUJNMW1GMHNzcDVLVXVMaDU4cWx0V3VLWkRzRWxqR3g3V2l1dlhqUmtRS2NHZVdPck9qTzRLS2g1bVdGNkdQOWVDMjNsRG1NMlV1N1FwUmZ6VWZFNklEY1lnUm1WdDcyQ0s0Wm9pZGdiWWxmd1Q0U0pWY3E2cVBZSkd0d1N3Y1BYMnY1MWhrRG43UQ?oc=5"
-}
-],
-"created": "2026-12-19T13:24:48Z"
-}
-},
-"97932228df42d4a81f22f3863058756c": {
-"fingerprint": "",
-"created": "2026-12-19T13:24:48Z",
-"kickoff": "2026-12-19T17:30:00Z",
-"analysis": {
-"resumo": "Um clássico da Bundesliga com o líder Borussia Dortmund a deslocar-se ao reduto do RB Leipzig num duelo de alto nível. Espera-se um encontro intenso e de intensidade elevada, com os locais a tentarem impor a sua forte bazuca caseira perante um líder sólido e coeso. O Leipzig joga cartões importantes na luta pelos lugares cimeiros.",
-"casa": {
-"momento": "No 5.º lugar, atravessa um momento irregular após derrotas consecutivas frente a FC Koln e Mainz.",
-"estilo": "Equipa extremamente produtiva e agressiva no ataque em casa (média de 3.62 golos marcados), embora exponha debilidades defensivas.",
-"abordagem": "Entra ao ataque para aproveitar o fator casa e recuperar pontos perdidos, assumindo riscos na construção e pressão alta."
-},
-"fora": {
-"momento": "Líder isolado da Bundesliga, vem de um triunfo caseiro sobre o Augsburg e ostenta uma campanha externa muito consistente.",
-"estilo": "Bloco compacto e pragmático fora de portas, raramente concedendo espaços (apenas 0.62 golos sofridos por jogo fora).",
-"abordagem": "Adota uma postura inteligente, permitindo iniciativa ao adversário para ferir em contra-ataques rápidos e bolas paradas."
-},
-"chaves": [
-"A solidez defensiva externa do Dortmund contra o poderoso ataque caseiro do Leipzig",
-"A necessidade de reação do RB Leipzig após os desaires recentes",
-"A liderança e o momento de forma estável do Borussia Dortmund",
-"A gestão do ritmo de jogo num topo de tabela germânico"
-],
-"noticias": [
-{
-"equipa": "casa",
-"texto": "RB Leipzig: 100-Millionen-Ablöse? Nusa muss bis Sommer bleiben"
-},
-{
-"equipa": "fora",
-"texto": "Joey Veerman: Wie der Neue das Spiel von Borussia Dortmund prägt"
-},
-{
-"equipa": "fora",
-"texto": "BVB vor dem großen Wurf? Gadou lässt mit Meister-Aussage aufhorchen"
-}
-],
-"apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "Wo läuft RB Leipzig vs. BVB heute live? Sender für Übertragung von Borussia Dortmund",
-"source": "SPOX",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQeDBqR1ptVFg1cUhqaHdCamx0cDg3dW9BejVXdHZJOVlJWENvNjVwRGVKaVRtaV9NMWt5YUY1dnlTTUwybVRJQVp6UkNoaDRVWVFKU0VzRmdUcjMxYmxmb1ZnU3BMb2hLb2Z4TjhUZnhKVXBxV3BiY3BwZmNwTEtoWEFfWWtkeUZQRF9Mcmp0NnRCT0g0amNCSjN5WWhxN2NCNEdubkYzajNZWk1yMDE0c1NMdWZ5QVdzWW82TjVRZWV3MlJMbGg2Z2JqX3g4b2FHejUzZVlxazNlX1BsVTF2TURFLVpEN1N5eS0tMWRNVnV4bXR4RzFEZVRMcW9TSHBXRzktTzdMVng5eGlhZkEw?oc=5"
-},
-{
-"title": "Wer überträgt RB Leipzig gegen den BVB heute live im TV und Stream?",
-"source": "Kicker",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRVJMR2loUWFod0RwSmFwTHlTVThQSWtGUTNWa0RWV2xZcXhuekstZHk2ZUdJUExEbHhMQlVnOWJZTkRPZlpIckNUNkJFRll3R0U4T1pXQjZWeE50OEo1YTBkZWM3MnplakVZSkhCc09kNUY5aWh2b1dLZjVtS3lqdV9aUzVHdEpWdzVobGQwQVRCSmk2elNmTks3MGtzT0JfMXJKUUE2QzNqQQ?oc=5"
-},
-{
-"title": "RB Leipzig - Borussia Dortmund: Prognose, Übertragung, Anstoßzeit und Aufstellungen 19-12-2026",
-"source": "OneFootball",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY1EwQmozdGpxWTdGRWl1SEVfdmFHdndveFdIb0xzMzVyOFBrS3N4aUJ6U2lSWDFLeU5jMERiOHQ0RjZwWkUweExzaFlRRTloT1o3MkpsejdEMjJHQ3BPTUJzSUJ6TnlxeXlubXVUeVVfLUtZUUstUmJBR3p4Qk5hVndhLW9DWWg4WVE?oc=5"
-},
-{
-"title": "Topspiel RB Leipzig - Borussia Dortmund im Live-Stream und TV: Ligaprimus aus Dortmund fährt heute, 19.12.2026 nach Leipzig",
-"source": "News.de",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOV3JLa21SLXFnNmVqMGt5WEVKNXMxUWFkREt1a1g3TFJZRHhlRjVsaVd0aWVESmhHemk3Y2JIR3M1enItc1VqUkQwQWpKV3g1R1YycW1KTFdKQ1RFM3BKNmctbGNZRHhmOWU3WUd1ZEpzRlJyZkE2LUtIT3JzZ1BnOGlfWl9KRS1uUDZMMEh5RjloTkFuQXFHNEdaQVpkR2NkXzJwTE5FOEFqUHV2Slh5WGpiX28zWW1qNnhmWWVvWS1LaF9qZlZucC1sNVF1aHVzT3d5b1U3b1NUZ2dBQmVZdFdTaGFnaGN6SjB6VXBPNUdYYWFBMGFWcjRTX3l6a1F3T3Y1Qg?oc=5"
-},
-{
-"title": "Sky oder DAZN: Wo läuft Leipzig vs. BVB heute live?",
-"source": "DAZN",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRS1KZmNMdkRwdmRSek00alRQRFJ0cFBySGlZaG1SWHhhTGhaQ2dGOXplWDN1RnlKemQ4ZVREeHowZlJ6N1JnXzgyTl94SHZ1Vl9pSmpMb0RqSHNrMmI3ZmJXMEh5ZGE3ekhPcjh6OHZZdld4VURGaHJSMVdCYVpTaVhSUE5LMTJZVF9SMWRaRFA3WFVUZVlNa1VXTmphYzJwR2k1bURGQWdGZ19xem5SLXFnUmwxQlY4TFlJTW9RdmZLa3oxcFZsZg?oc=5"
-},
-{
-"title": "Bundesliga-Vorschau: Torstarkes RB Leipzig empfängt Tabellenführer Borussia Dortmund",
-"source": "Goal.com",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmliYlBJakZ6aU5GN01sakRDYXNQZkllSXRHZGMwYWhRX3RpRlVwOVZmU3k0bnMyRGdYVS1kU2ZKOTRuOXcyN3VCWGROZWt2dFIxMkQwTFA1ZTF2UWtjNjJVdTNCaFQ4bjZYX0h0RjF4OE15TGdWNGdJQTN4aHVxVjR2cHJSR3JvUWttMkVSaWtLV2dUd0lLQ0hTb05OOWFqdzN5azFKUTk1TEtCOC1wdktlYWxPd2gwQzBJZXc2bUktSEtRNjJUNUdHTnUxaVNiR2V0MmNR?oc=5"
-},
-{
-"title": "RB Leipzig gegen Borussia Dortmund heute live im TV und Stream: Hier sehen Sie die Bundesliga",
-"source": "Frankfurter Rundschau",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOY1A0S19JLVBGOUw5bFJHemNEN1JEb0JvMUEwc052b1lfOE9aOFpYNDFIbHl4aVp1SHVkR1FjLVoxZy1SeDBIcFNlSElQem9CLXg5VHFPS3dlaHhfc0EtczNyTlpIb0dNOTVtTXViakFvWEgweVViSVdZRXlZWHNtMloyMTktUzhiVS1STG9OOGdEdURFV3RJNU0tSHdud1BUSmdQVGx1V2RJWnBRQnJCeTNjRkk0Zm14YlhiMzQ5cGFnNkpCOVlrSVFFS1JGQQ?oc=5"
-},
-{
-"title": "RB Leipzig gegen Borussia Dortmund im Liveticker und Audiostream: Alle Infos, Tore, Karten",
-"source": "LVZ - Leipziger Volkszeitung",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYnBzN1FrWS05T0FDdWN0UXZ4R3VwczJMd3hGc3Mwc0V6VHItenNaLVFiLTN4UzJXRG0zS3Bxc2NKSWs1OFlsWTJtRDFheUFTc0g4Q0VrQnNwcTVKU3NMeWR4dDlyWnRnRk5ObktoUllqenZWWlBQT2xsNldSZDB3bVpvSHlnbGRrRVRJTzFwamRLQW50OV8tZWMwMS00V24ydkVxejNfbFFEREJhT0luRUJ0RXJLUWg0R0ZaSTBBNzFmSWdyX3ZDTDZiT1Q1WWtFbWtscHMycm8zd3JyblpYVWRVb2JRRDNo0gGEAkFVX3lxTE5ROXI5QzFKNGJyTXdZZlM4ZTgzREZpcXJXVFROY0tiUlNRLXZ2ZWN6cDlkbUFJRGVaTEdIZ0daWWJOeEs5RTM0YVdfMUtIWUJKTFFRb2k4b255akJLY05GZWE1bElfT00yMG9Hc3NhZzVlQ3QtTjFMQkE2bXR4UGtTU0V4bDNKU0FYNHFfRVlDMHNkaHhFTUFVT3pCSUpIZ0lwRE5xXzd2MzduU1JKbUFhdWsyeHF1dUZyV19HMm9yUlVlMXFMdjJLc0ZVZzh5Ylh0WnFyWUhWLUJiaVJ5NW1hWEhTOUd0U1ppMl9xbDBVWTJSaUg3VC1mdnRYMDk0Ukh1QnZa?oc=5"
-},
-{
-"title": "Hier läuft RB Leipzig gegen BVB heute live im Stream",
-"source": "Sport.de",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLUVrLXZhUE1MeHhqTVAwc3V6WktwSWhPd09mQWl1RkNZcGlhSjA4cXMwWjdhSE4yamRzR0RHSTBqVTU2czd4bnZqd0czdmJWM20tYWZYWk1XQktZM2NadEVPd1o1TUEzSlhCN0lvUEFtbjN5X0tFdEVHX0NhRi1ENHgzZjZHbFFURTdzV3Y3ZE1fbzVNZmlQMUxmRF9SeWFnQkpZSTY3aXI3RHgw?oc=5"
-},
-{
-"title": "RB Leipzig gegen Borussia Dortmund heute live: Wer zeigt das Bundesliga-Spiel im TV und Stream?",
-"source": "Sportbuzzer",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVG5fczExNXI2SmdHUVB5b194Z05fdXZ4eklnQzVaYV9jTnhwVkxzUEloN2lVczMyWUgzc3p1bXI0eU5jTGloM1R3ZXVXNHhNUUZGLTBrVE4yZ3h3LXBHeVN4RVQ1WEdRbElPeEYtYjVMVlNSOWhyVFduT3BPcnAwMzRpd1M5bktOdjRvaFFGQWpJSXl3bEZhTmcycWtQdEdBUEdLS2JfQXAwQUpVUWpBQUhXWHA0WU4taXZfY0kyZzlpLV9ENkE5dzQ1NmxHQ2pPT19LZFZ0TlpIY09TWW14a1I2eE1xbHlJU2RwekwwUDRhR0U?oc=5"
-},
-{
-"title": "RB Leipzig: 100-Millionen-Ablöse? Nusa muss bis Sommer bleiben - News vom 18.12.2026",
-"source": "LVZ - Leipziger Volkszeitung",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeTcwRV9XRUpWRVFmLVo3dGJVSGNxcWFpV05rUE90ejJ2ZlNwRlRRT0t1aFY3VWZuZnVsejFhRmZycUVYbW1xOGpmWXhrN21XMFE4V2NJTS1YUVpuS0pwdzBobnAtQXd2V3EyUUV6SGRJSVA0U2JKVEFSS2NUMVVpYjVkcGg1T1J2VkdjMWI0SUY2cHFHOTdsZkhaNGM3WS1xcVhTV2NJMEYzcHlZRXhBZ1R1Z2dVb2hBcWZFMlNGNDc0dFplSkhQSENlajNmM0d0TjJEVl9iN1djZkN4czZWN9IB_AFBVV95cUxOR2RRM0hFcUJkVGl1dFJHeEVrelRfeXRwQWpqU2NnRzdqLW56c3pSbHdjTnE2QWhzMUh1aVh6OU9YUUQyWDZUV0ZvRFVvak0yQlU4LW12X1JiVkNyd25RempnUVEtVTN5bjNoSGhTTEF2VWVBS2JFVEl1S1BvaG1qeUZCbER4ZFFzcHlId3JabVloM1NkVERfTHpCOHRnc3pGazdOUGZMbHlEWWd1b20zajdTdzgxakhPNTYzdWs3aVZtcHloQ0c4ZXJOMmtKUHBfR0dHa2NrU3VnM3VsdUZ5QjdzeDl4N09NZUYyY2Rtb0p5V1h2NW1SNDg0OF8?oc=5"
-},
-{
-"title": "Joey Veerman: Wie der Neue das Spiel von Borussia Dortmund prägt",
-"source": "FAZ",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTDUyY2w5blpmdHpWcV9iR3RWaW1jM28wRm9aQ1FFcjZkYzBOWDBPTm5sRlAzNEotUDdzZERvdmhjdHQ4SF9XQzN3RW5uTE1VcktGa0VhNDIzZTlmQ3RkWkhjN3pMbDI1S3RIelpfQW5aMGVhclJuN08yWGNDcTA1Y3VocHVGUlQxREEybC01aTJ3bGx0OUZnT3dEbXJka1RSUXZYQldmbjIyVW5sc19Fcl9iRjhqc21Ud3BhNEd4TVhsWkh5NzZiTVdidUlGcFpab3BjSQ?oc=5"
-}
-],
-"created": "2026-12-19T13:24:48Z"
-}
-},
-"fe59758373b7846d56700630748200ca": {
-"fingerprint": "",
-"created": "2026-12-19T13:24:48Z",
-"kickoff": "2026-12-19T18:00:00Z",
-"analysis": {
-"resumo": "Encontro de meio da tabela na Liga Portugal com o Alverca a receber o Gil Vicente para abrir a 15.ª jornada. Ambas as equipas procuram consolidar posições seguras e sacudir resultados negativos recentes frente a crónicos da frente. Prevê-se um jogo disputado a meio-campo e taticamente rigoroso.",
-"casa": {
-"momento": "No 9.º lugar, vem de uma derrota tangencial em Guimaraes mas exibe boa forma recente no seu reduto.",
-"estilo": "Equipa dinâmica que pratica um futebol positivo, embora marcada por alguma instabilidade defensiva e disciplina.",
-"abordagem": "Entra a mandar no jogo e focada em não cometer falhas na transição para quebrar a organização defensiva contrária."
-},
-"fora": {
-"momento": "No 7.º posto, vem de um desaire pesado frente ao Sporting mas quer regressar rapidamente aos triunfos.",
-"estilo": "Bloco organizado e competitivo, com dificuldades claras em marcar fora de portas (apenas 0.75 golos por jogo).",
-"abordagem": "Vai tentar fechar os caminhos à baliza, apostando na superação e em saídas rápidas para surpreender."
-},
-"chaves": [
-"A capacidade do Alverca em desbloquear a organizada defesa gilista",
-"O regresso do treinador Luís Pinto ao banco do Gil Vicente após castigo",
-"A eficácia ofensiva da equipa da casa perante um adversário com dificuldades fora",
-"O rigor tático e a concentração defensiva exigida a ambos os conjuntos"
-],
-"noticias": [
-{
-"equipa": "fora",
-"texto": "Custou-me não estar no banco no jogo com o Sporting: Luís Pinto 'de volta' no Gil Vicente"
-},
-{
-"equipa": "casa",
-"texto": "Sérgio Ferreira alerta Alverca antes do Gil Vicente"
-},
-{
-"equipa": "casa",
-"texto": "Alverca? É um adversário que vai exigir um nível de concentração alto"
-}
-],
-"apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "Alverca x Gil Vicente: meio da tabela em jogo pela 15ª rodada",
-"source": "",
-"date": "2026-12-19",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268719dcde448b93bd1e442676c1b4&url=https%3a%2f%2fwww.spacemoney.com.br%2fesportes%2falverca-x-gil-vicente-horario-onde-assistir-e-escalacoes-19-12-2026%2f&c=7399594290062221492&mkt=en-us"
-},
-{
-"title": "Alverca x Gil Vicente – Palpites e Onde Assistir – 19/12/2026",
-"source": "",
-"date": "2026-12-18",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268719dcde448b93bd1e442676c1b4&url=https%3a%2f%2folhardigital.com.br%2fapostas%2falverca-x-gil-vicente-palpites-e-onde-assistir-19-12-2026%2f&c=4988293221670106660&mkt=en-us"
-},
-{
-"title": "Gil Vicente à procura do regresso aos triunfos frente ao Alverca",
-"source": "",
-"date": "2026-12-19",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268719dcde448b93bd1e442676c1b4&url=https%3a%2f%2fominho.pt%2fgil-vicente-a-procura-do-regresso-aos-triunfos-frente-ao-alverca%2f&c=14456443650215230391&mkt=en-us"
-},
-{
-"title": "Sérgio Ferreira elogia Gil Vicente e recusa olhar para a classificação",
-"source": "",
-"date": "2026-12-18",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268719dcde448b93bd1e442676c1b4&url=https%3a%2f%2fwww.abola.pt%2fnoticias%2fsergio-ferreira-elogia-gil-vicente-e-recusa-olhar-para-a-classificacao-2026121813183542956&c=6947948959064020377&mkt=en-us"
-},
-{
-"title": "Alverca-Gil Vicente e Arouca-Casa Pia abrem 15.ª jornada da I Liga",
-"source": "",
-"date": "2026-12-18",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268719dcde448b93bd1e442676c1b4&url=https%3a%2f%2fwww.noticiasaominuto.com%2fdesporto%2f3102315%2fi-liga-alverca-gil-vicente-e-arouca-casa-pia-a-procura-de-um-regresso-aos-triunfos&c=5866877984138785397&mkt=en-us"
-},
-{
-"title": "Treinador do Alverca quer jogo sem falhas para bater organização do Gil Vicente",
-"source": "",
-"date": "2026-12-18",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268719dcde448b93bd1e442676c1b4&url=https%3a%2f%2fominho.pt%2ftreinador-do-alverca-quer-jogo-sem-falhas-para-bater-organizacao-do-gil-vicente%2f&c=8560434344111493698&mkt=en-us"
-},
-{
-"title": "\"Alverca? É um adversário que vai exigir um nível de concentração alto\"",
-"source": "",
-"date": "2026-12-18",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268719dcde448b93bd1e442676c1b4&url=https%3a%2f%2fwww.noticiasaominuto.com%2fdesporto%2f3102057%2falverca-e-um-adversario-que-vai-exigir-um-nivel-de-concentracao-alto&c=7901524553030126712&mkt=en-us"
-},
-{
-"title": "FC Alverca x Gil Vicente: antevisão, ausências e onzes prováveis",
-"source": "",
-"date": "2026-12-18",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b268719dcde448b93bd1e442676c1b4&url=https%3a%2f%2fwww.msn.com%2fpt-pt%2fdesporto%2ffutebol%2ffc-alverca-x-gil-vicente-antevis%25C3%25A3o-aus%25C3%25AAncias-e-onzes-prov%25C3%25A1veis%2far-AA2jSR4e&c=6539479837400886866&mkt=en-us"
-},
-{
-"title": "Cartões vermelhos FC Alverca 2025-2026",
-"source": "Liga Portugal",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWE5QjdvUEJMN3NxZEFVTUVPNllQTW1BTEJPeDhVaDc4TVNoUmhiTEZVOGhFSEd3VDVUdGlzRHBpbXNCeWItR29kYVctWDNJY3lZd2g5aURxYlQyV3JYYlpaVDBVdDBkRTZHRXNqUlMwYndJLWs1anhYZjdNa0oyd2F5X1E1LVMyUTYycE00dzJTSUhjRXYyMXJhZGRrTzFXVTlEWnVSZnRadGlOcFh4eGVTNGhVUXdrU1FN?oc=5"
-},
-{
-"title": "Animalife recebe mil euros por cada golo marcado no Alverca-Gil Vicente",
-"source": "NiT",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOE1XbU0ybEc5Z0ZlLTZfWmJjeXdNNGk5NnJYQlhjYkgtVms2V2poRUl5alJhQXE0UmhyRjYyc2NoNEVYWnVwY0QwLVR4SU1TV0dLNllsc2tBaFhjRHdibVFHdlBTZjNLMDg5cHpKMHN6WlNvMkdBbFpsbmxBa3AwTnE0UHE0eW5teGhyV0VIMXlRTlQ3N0tnaG15YzVkS0U?oc=5"
-},
-{
-"title": "Luís Pinto quer Gil Vicente com capacidade de superação ante o Alverca",
-"source": "Lusa",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTlFGX0taMXVMSlExTHV0R05ncmxTd3FNRm5peFRWbEpWdE5wQnNpVTFkN3ZzUW15ZEUyQ2VDQjBYTWlzT3dlT0FwX002UXNRZ1dSZlQ0UklIQmdYS29pWlg3ZnQ5UzEzTkxSSHAxZXEyOG4wYkgycjBvaDJxWGFyS201LXNYU0R0VlQyS3lxejJjWHNxTG02al9Talh2TEFVWGY5b2c0QWQ0MUt5b0NUamlmNU1zY2NSNnJVbW43Zk9hNVc0VFZQVWVMOHREUVR5Q2ZNazVNSW14dw?oc=5"
-},
-{
-"title": "Alverca F Resultados - Futebol, Portugal",
-"source": "Flashscore.pt",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qYjRFN2RmM3J6cDBjQzVvRjVIalJGV2ZYNFk0VzNUc25QU0xKUDdYWDVsdUFTQVQyWU9zRWZxakV6WTlrOXd4UUp4MVFucmx4ekx3dmd2YzZoLVp2QnlUZnBhNGVfREY1dER3eHNn?oc=5"
-}
-],
-"created": "2026-12-19T13:24:48Z"
-}
-},
-"b3b477c9804e50af5e98af16a603b3e0": {
-"fingerprint": "",
-"created": "2026-12-19T13:24:48Z",
-"kickoff": "2026-12-19T18:30:00Z",
-"analysis": {
-"resumo": "Duelo de alto nível na Serie B italiana entre dois candidatos aos lugares de topo, com o Ascoli a receber o Modena num Estádio Del Duca lotado. Prevê-se um jogo intenso, táctico e muito disputado no meio-campo, onde os detalhes decidirão o vencedor.",
-"casa": {
-"momento": "No 4.º lugar, atravessa uma fase de empates consecutivos (Pisa, Juve Stabia, Mantova) e procura voltar às vitórias em casa.",
-"estilo": "Equipa forte no fator casa (ainda invicta no seu reduto), a jogar num estilo ofensivo que gera muitos golos mas também concede espaço atrás.",
-"abordagem": "Entra com ambição e empurrada pelo público para impor o seu ritmo e quebrar a invencibilidade recente do adversário."
-},
-"fora": {
-"momento": "No 2.º lugar da tabela, vem moralizada pela vitória sobre o Catanzaro e ostenta uma defesa de betão.",
-"estilo": "Bloco extremamente sólido defensivamente (apenas 0.4 golos sofridos nos últimos 10 jogos), apostando na coesão e eficácia cirúrgica.",
-"abordagem": "Abordagem cautelosa, priorizando a segurança defensiva e explorando as transições para surpreender o Ascoli."
-},
-"chaves": [
-"A solidez defensiva férrea do Modena frente ao caudal ofensivo caseiro do Ascoli",
-"O fator casa e o apoio maciço dos mais de 13 mil adeptos esperados no Del Duca",
-"A gestão do meio-campo e o aproveitamento das bolas paradas",
-"A necessidade do Ascoli de converter empates recentes em vitórias"
-],
-"noticias": [
-{
-"equipa": "casa",
-"texto": "Arriva il Modena, la sfida più dura. Stadio pronto a caricare il Picchio"
-},
-{
-"equipa": "fora",
-"texto": "Ascoli-Modena: 23 gialloblù convocati"
-},
-{
-"equipa": "jogo",
-"texto": "Ascoli-Modena, il Del Duca risponde presente: il dato provvisorio 13.066 spettatori sugli spalti"
-}
-],
-"apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "Ascoli-Modena: 23 gialloblù convocati",
-"source": "Modena FC",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lTUpxZlFHdUwzeHlwOVFvZ3lERGc0U18wMkpxaGN1cHRqUWxyX3BrSFJ6SGxzX05Kc3pRb2JWRjhXWmhBUEVLY0xiWG9GWkJJSzNsWktTQ2RHQllqcTl2TkdFdk9tNE1WRk4zNTBKYw?oc=5"
-},
-{
-"title": "Ascoli – Modena, probabili formazioni | Un possibile esordio dall’inizio, centrocampo a tre per i gialli?",
-"source": "ModenaToday",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQlh4ZHhRdWtVRzhRN19reFQxclFXMVNUczBOanp3R3l1ZW0wN2FwdU1SX2pLNlk5aUVZNEhQMHYzRUdUeFF5MEVJVkhWckRFQXlWRU4yUXlBdHFKRVJMRzI0Y0dnOEdmbnN4VGZucEVJZlBaLVd5RllJTGNvYVlyUUROOWtnTEl5bFhZdXQ1djFRS3QzVXh5cXJJZGE?oc=5"
-},
-{
-"title": "Ascoli Modena: come e quando vederla in tv o streaming su Dazn o Sky",
-"source": "Virgilio",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zRVlqSmxfRHJWMGF0SzFUZWNqVDZ5UjE4ZW1wZ1I2S3V3bFZFV1didWliLVlJYjJVYmVPWUM3a0JGbFlBWVdndVdTOWg2eVRYNzVIb2g2YUVMTnNzX0d5VWNKaUxKemlCejdrRmxJTERfZkh5dEJyQmVKdzVkYm_SAYYBQVVfeXFMTTV0c2dlcU5iQ21CWkhKd095UFBIMHcwVE90UVN1QlZIRmF0eFY2RldKZUhSQ3ZHTDVoTEIwWnJDVHkwV0dPakNCWGw0MXVGcVQ2S19XZ3BqT2EzZFE3X3VWbmJoQlc3Z1htd1VZRWR1WjJuU0x1WHdWaThWX3JaQWZRdDZJZ2c?oc=5"
-},
-{
-"title": "Dove vedere Ascoli-Modena in tv? Dazn o Prime Video, orario",
-"source": "Corriere dello Sport",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbTlFUF84TWM2WWV6RklVbEdZc3RsMFBVX29wbGFMRjMzazVMc3VKMnZfSjhYV0k5RUNUV2N4UEszajdkYXhUSkU3dlkteHR1RWktRDRIejBmc3YxZlUya05FOGc3d1dNaWx3Q2J5cUdqYU5TeElhX3BNSEpDdEpTS0M0blNOcFBjOTJhLUVlX3lLaXpYdVZCRENiRG1kRkt2d0x2NExvYVFQWFY1Qzc4c2hQYmo3TFN4M3VQUHR1bDBfYWxWaHlGR2NNbWzSAc8BQVVfeXFMTmpYazY5SU96N1d5QXExbHNDMzctUmI0SF9FcTlqekRhN1NsMHR5MjZ4ay1GUHNaNzdsa0F6LXdCUWthSjRFZkFzdXNUSXdjYnBZVDJFb2Rvd3BUaGo3TllIN1JiNnhNdkgwbllHZ2ZjTXJvUnktMWtTdWhtSVcweDFWaXpWVXlqUU9HSU9wMERzS2Z1a0pZM1lzSHZ1WVpiX0FWWFNIM25JWTM1aTV0Qk16UDhlU1kwQzFxcFNUTUNFel9fTzRGQjQtSkZ3MmZj?oc=5"
-},
-{
-"title": "Ascoli-Modena, il Del Duca risponde presente: il dato provvisorio 13.066 spettatori sugli spalti",
-"source": "Gazzetta di Ascoli",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWEVaYzM2Smg3OVZqNm1VYVk4TXJxMWtZd2RDanNwWmktU21LQUhrTlkzSzJ5ZnVqZTNVRXZrcEZsaXpQYXI1YkNwLTNpYXl1aTZTZlh3enVYSFc2NzdkVWlzRFoxZ3hjbGkzR3N2a3hHUlk2aHpiWVhoOFZyMjhmZ3VlVTRVVEY3Tjl6cXM3Y1pXS2NqaGlPQWJoMzc3dHNMaExzMzNLckg5cWNjTm1Bd3F5Y1JiRzIyMGFqZUw5VW41bEhzMnVDUTRkakVpc0wzdUdCdFF3?oc=5"
-},
-{
-"title": "Live Ascoli - Modena - Serie B: Punteggi & Highlights Calcio - 19/12/2026",
-"source": "www.eurosport.it",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORGs5STVkUUloLXE1VXgxNlVRRkxvUzhtalFRQThyaWRZVkJreEV4NE5DbUJFTHZwSDJ1Z1N4Vm9IOGVEem1rMlBFMVZVTEI4cXVoZXd6VlNpTXVJZzYwTDNUNjV1NjJYLTdVWXRGNDdHWTRlZ252dUl1bFBYUUlCNHVoSmRBOFZkLUpaaGY3MA?oc=5"
-},
-{
-"title": "Modena ad Ascoli, per i Gialli è l'esame di maturità",
-"source": "La Pressa",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ2R4VVBRZmxfUjFGMnRpMjNJNkdrWElPM1I0ejJxLW9lN3d2dzBsa25ydC1FRlNEc2JXTzVhRG84UXFqbUFGaDlXUVBERmdZTEl6Y2VMWHhGbTAzUnJGRWhpSGRJNm83c0hsVTFOMVdWVENSY2ZzSTBIMWtJU3VGMVdkemhPQml1bmZxV0poNzk4TWxL?oc=5"
-},
-{
-"title": "MODENA CALCIO, SFIDA ALL’ASCOLI, COPERTA CORTA A CENTROCAMPO",
-"source": "Tv Qui Modena",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY0swU244UF9BTFlORDVjRjR3RmVudWk5UmthaVMyOUFHVjJaZk9za1pnNUc1b2RVeHpIWmZqWlc3ektYbFU2UkwySzRtSDlQc3Y4RFpmYkVEUjIxVjhTU1h1ZXFHenpnd2hrdFI5dW9nUTFfRGFQQWZCRzd5RWQ0djlWeTJEUQ?oc=5"
-},
-{
-"title": "Arriva il Modena, la sfida più dura. Stadio pronto a caricare il Picchio",
-"source": "Il Resto del Carlino",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMmw0RFk4Y1lxeEltVnNKTG9jeGpRUTR5Q0NUYU5MeVYwR3lTa2ZTaFU1cFRvaDM2Q0ZEajh0bHlncjBJN0RaTk1NMF9fRk5laEpVVTVWMkw1azN2U3NESTNieEJXMGhrRHVSWmlXSmIzVkprc0o5OUNMZzNiZVRHZDg2aDRZWFBWVVE?oc=5"
-},
-{
-"title": "Ascoli Calcio, prima tappa di \"Sogna in grande\"",
-"source": "agenzia fotospot",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU3NhQXJXNk5HZU9fdGVSTWgtalNpTDNuc2Z4bmZ1OGFsblZvYVJzcFhfR2VyUUxFdkhmbVdQRWkzYlAtaEJPYUJ4OWpXUlhmeHphM0dMMU1YaE40bzdDODFEbmVsTS1jYTktejNaYV9QaWgyY3QxaVVGaGVhMmlGZUotdnpXWVZkUkxZQ1hJZVB0R3c4M0NCbmx4WVkyQzZHZ0N3LUZ1Y193WkMyQzE5b1BZZjNNbDBKaUpsenBqemhCNTRFLVIxM1dFbTk1em4zUmJhNGMySXZ5NmRNZWc?oc=5"
-},
-{
-"title": "Incontro Gialloblù: martedì 22/12 alle 19:30 al Modena Store",
-"source": "Modena FC",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRlRrZmNzZ3U5dm9WcWN0UTVaMXdPOEN4WlhEOVdkUDJjLWJVajU3V1h0MFFCZjZEdUVBUm0xS3JvV1BYaUVZVEFjZTdWN3NjamdYR2tUakJXRmRmWXVpVmpBTjMxOFg1anhQdnJ4WWlTSmxKT2cwMjlrLW56ckRJWWU0d2M4ZlZXQ1lYOA?oc=5"
-},
-{
-"title": "Scheda Modena - Giovanissimi Nazionali U15 Serie A / B - Girone A Italia",
-"source": "Tuttocampo",
-"date": "2026-12-17",
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcEFPTVB4RXAxYV9UY1RfdENvOC1WWVlVNEFhQlhfVTB1aDFwR0JvTGc4dnRIaWZWaGJRM0FXcmFxRnM3Y2I3bFF4NW5BQTFsVUtudEhIQy11OExQVDhCOEdhLS1ySDZPbjJRQndzSi1GMkgzM0J2VXRNWWVFa2FJQTBLNDZhNUdaaS0tMzZ3TElkaXZ3b2M3bTN1d1FxNXBuMHNmcw?oc=5"
-}
-],
-"created": "2026-12-19T13:24:48Z"
-}
-},
-"08766679f4ad8f95c34742dba38da9df": {
-"fingerprint": "",
-"created": "2026-12-19T13:24:48Z",
-"kickoff": "2026-12-19T19:30:00Z",
-"analysis": {
-"resumo": "Encontro emotivo na 2. Bundesliga com o Bochum a receber o Magdeburg para fechar o ano em grande. Ambas as equipas estão em excelente momento de forma na parte alta da tabela, antevendo-se um jogo de espetáculo ofensivo e muitas incidências junto às balizas.",
-"casa": {
-"momento": "No 6.º lugar, soma três vitórias consecutivas (Heidenheim, Nurnberg, Darmstadt) e está em plena fase de ascensão.",
-"estilo": "Equipa ofensiva e rematadora em casa, assumindo riscos e criando muitas oportunidades de golo.",
-"abordagem": "Entra pressionante para conquistar o quarto triunfo seguido, aproveitando o embalo dos adeptos e o seu ímpeto atacante."
-},
-"fora": {
-"momento": "No 2.º lugar, continua a roçar os lugares de subida direta com uma série invicta muito sólida.",
-"estilo": "Bloco dinâmico e muito perigoso no ataque fora de portas (média de 1.75 golos marcados como visitante).",
-"abordagem": "Jogo corajoso e ambicioso, procurando ferir o Bochum com transições rápidas e aproveitando a ausência de peças importantes na casa."
-},
-"chaves": [
-"O momento de forma e ímpeto vitorioso de ambas as equipas",
-"A capacidade ofensiva dos dois ataques de topo na 2. Bundesliga",
-"A gestão das ausências de última hora no plantel do Bochum",
-"A solidez defensiva do Magdeburg fora de casa perante o poder de fogo local"
-],
-"noticias": [
-{
-"equipa": "casa",
-"texto": "VfL Bochum: VfL heiß auf den vierten Streich – doch ein Youngster fehlt!"
-},
-{
-"equipa": "fora",
-"texto": "Angriffswut und ein \"Psychopath\": Blamierter 1. FC Magdeburg arbeitet an der Bundesliga-Sensation"
-},
-{
-"equipa": "casa",
-"texto": "VfL Bochum: Das denkt Rösler über die Kwarteng-Rückkehr – wer ersetzt Meyer?"
-}
-],
-"apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "Hier läuft VfL Bochum vs. 1. FC Magdeburg heute live: TV-Übertragung und Stream",
-"source": "",
-"date": "2026-12-18",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26872431ca4db6a0275d4ca705d930&url=https%3a%2f%2fwww.sport.de%2fnews%2fne17544951%2fhier-laeuft-vfl-bochum-vs-1-fc-magdeburg-heute-live-tv-uebertragung-und-stream%2f&c=9466484801603237853&mkt=en-us"
-},
-{
-"title": "VfL Bochum: Vor dem Duell gegen 1. FC Magdeburg - Die Lage bei Bochum",
-"source": "",
-"date": "2026-12-19",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26872431ca4db6a0275d4ca705d930&url=https%3a%2f%2fwww.msn.com%2fde-de%2fsport%2ffussball%2fvfl-bochum-vor-dem-duell-gegen-1-fc-magdeburg-die-lage-bei-bochum%2far-AA2jUM43&c=17981777208541631281&mkt=en-us"
-},
-{
-"title": "Live! VfL Bochum zum Jahresabschluss! Krönt der VfL seinen Aufschwung gegen Magdeburg?",
-"source": "",
-"date": "2026-12-19",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26872431ca4db6a0275d4ca705d930&url=https%3a%2f%2fwww.waz.de%2fsport%2fvfl-bochum%2farticle413989991%2flive-vfl-bochum-zum-jahresabschluss-kroent-der-vfl-seinen-aufschwung-gegen-magdeburg.html&c=10126461083943929949&mkt=en-us"
-},
-{
-"title": "Wer überträgt VfL Bochum gegen 1. FC Magdeburg heute live im Free-TV & Stream?",
-"source": "",
-"date": "2026-12-18",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26872431ca4db6a0275d4ca705d930&url=https%3a%2f%2fwww.msn.com%2fde-de%2fnachrichten%2fother%2fwer-%25C3%25BCbertr%25C3%25A4gt-vfl-bochum-gegen-1-fc-magdeburg-heute-live-im-free-tv-stream%2far-AA2jUjfC&c=6983780998404589362&mkt=en-us"
-},
-{
-"title": "1. FC Magdeburg: Was Fans vor dem Duell mit VfL Bochum wissen sollten",
-"source": "",
-"date": "2026-12-19",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26872431ca4db6a0275d4ca705d930&url=https%3a%2f%2fwww.msn.com%2fde-de%2fnachrichten%2fother%2f1-fc-magdeburg-was-fans-vor-dem-duell-mit-vfl-bochum-wissen-sollten%2far-AA2jUbMq&c=7481626343513185461&mkt=en-us"
-},
-{
-"title": "VfL Bochum vor Magdeburg-Kracher: Gute TV-Nachrichten und drei Wiedersehen",
-"source": "",
-"date": "2026-12-17",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26872431ca4db6a0275d4ca705d930&url=https%3a%2f%2fwww.waz.de%2fsport%2fvfl-bochum%2farticle413946083%2fvfl-bochum-vor-magdeburg-kracher-gute-tv-nachrichten-und-drei-wiedersehen.html&c=9531281675979845444&mkt=en-us"
-},
-{
-"title": "VfL Bochum - 1. FC Magdeburg: Behält Bochum Rückenwind? - 2. Bundesliga",
-"source": "",
-"date": "2026-12-16",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26872431ca4db6a0275d4ca705d930&url=https%3a%2f%2fwww.welt.de%2fsport%2ffussball%2f2-bundesliga%2farticle6b22f7ef2f70ce7336a309ac%2fvfl-bochum-1-fc-magdeburg-behaelt-bochum-rueckenwind-2-bundesliga.html&c=8930582642214693508&mkt=en-us"
-},
-{
-"title": "Sonderlob für VfL-Torjäger, so will der FCM in Bochum bestehen",
-"source": "",
-"date": "2026-12-17",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26872431ca4db6a0275d4ca705d930&url=https%3a%2f%2fwww.reviersport.de%2ffussball%2f2bundesliga%2fa633088---1-fc-magdeburg-sonderlob-fuer-vfl-torjaeger-will-fcm-bochum-bestehen.html&c=622601673278898957&mkt=en-us"
-},
-{
-"title": "VfL Bochum gegen 1. FC Magdeburg live im TV und Stream: Hier sehen Sie die 2. Bundesliga",
-"source": "Frankfurter Rundschau",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSy1UQmNGbjFZcHdfekVTT1FESy1lcXdXQWhpNFdQdFdQZmxzM2dSRTg1RDJxbjMtcXRkNmhiazVNNVJtLUx1eTJxQkNPVTBfOW11UnFWUGV6T2FFRHYzZ3lUUF9raGNtT2FMcGFBWXE5QmZhcjduaUh2RkQ3OXVYczZyU3lFWm1hWEd0NERXMEthZmtoMU50V1dOUEp1TFpMcFFYbkg2NGRvWmFacEE2Y2NDYVJDbUNubXVTYTZENnlXa2VCTWdVSg?oc=5"
-},
-{
-"title": "Hier läuft Bochum vs. Magdeburg heute live im Free-TV",
-"source": "Sport.de",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUXgyQjdBWHBad0t1MXJSMmpDcVJKQm5LNkxYTk9LVjdhU3hFSExjQ2JqYXBwZm5rYXZ5Z3Uza0k0a0J5VlJ6allzM0hxTGJGelZyNXlUMDYxc3JEcDQwaGQ2dkdQb2t0TmZKN0ZvVlBwUlpnSmxZbHNUaXItbEdqUXNseC1VRzRnYVhMS0FncmtYTFB1WFF1OXNyby1KU2pjcFNjM0piaFhPcWd2djJZWFFuaFdyUlk?oc=5"
-},
-{
-"title": "VfL Bochum - 1. FC Magdeburg",
-"source": "Eurosport",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS2c0WlR4RDJ5eG5ZaUlBUEgtb0NiRFJTMkxaRVhTWE1zS1JvajBEd2NuNHlOazJPTWg2SEZSbkRzQXJrUHp5aV9ycURNeWxDc2lMem9rUWc1Mm45OFlNNTQ2aVdXUHl0U044Sm1lV3EyaTF0Y3kxbVoxdFh1Y04wOGhPem9PX0hqQTRWNjlLN3hCd0t1eS0wS1hNcm1fMWRkcDhhZ2p4dmZXQQ?oc=5"
-},
-{
-"title": "VfL Bochum: VfL heiß auf den vierten Streich – doch ein Youngster fehlt!",
-"source": "RevierSport online",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORUswUFl0ZURBbkRGUmJraFJ4OHNfcC1wX2QwdGNiOXBPVVRzZU01aGxTSVNpaHpnOWdYWG1pYVc0dVpjckJJZDNnM1k1djdDV3VzYmdQYkpKQUM4bmZzTDVVd0VzRGJJYVhzZTEwekxkWXYzRmpUaVozekk0UTZTVm1pSkFJU3A2eXdGcU1XOERjX3JzZzNkM0RDTnpROTE4MWV1NFhyVVdXZkxuek1lR2ViWUduVmlMdTNDWg?oc=5"
-}
-],
-"created": "2026-12-19T13:24:48Z"
-}
-},
-"3332f94bbeefbc2757081b37e8545774": {
-"fingerprint": "",
-"created": "2026-12-19T13:24:48Z",
-"kickoff": "2026-12-20T12:30:00Z",
-"analysis": {
-"resumo": "O Hannover recebe o Kaiserslautern com vontade de corrigir o desaire recente e vingar resultados passados. Os visitantes chegam em posição superior na tabela, antevendo-se um embate equilibrado e disputado a meio-campo.",
-"casa": {
-"momento": "Vem de uma pesada derrota fora mas tem demonstrado alguma solidez perante os seus adeptos.",
-"estilo": "Equipa que concede muitas oportunidades de remate ao adversário, revelando fragilidades na retaguarda.",
-"abordagem": "Vai procurar impor intensidade desde o apito inicial para recuperar a confiança e apagar a última imagem deixada."
-},
-"fora": {
-"momento": "Encontra-se num momento positivo e bem colocado nos lugares de topo do campeonato.",
-"estilo": "Conjunto competitivo, com boa volumetria ofensiva embora reduza a eficácia longe de casa.",
-"abordagem": "Vai entrar com cautela tática, procurando gerir o ritmo e aproveitar os erros defensivos do adversário."
-},
-"chaves": [
-"O desejo de revanche do Hannover pelo histórico recente",
-"A solidez posicional do Kaiserslautern na tabela",
-"A vulnerabilidade defensiva da equipa da casa nas últimas jornadas",
-"O rendimento ofensivo exterior dos visitantes"
-],
-"noticias": [
-{
-"equipa": "casa",
-"texto": "96 will gegen Kaiserslautern Revanche für Pokal-Aus"
-},
-{
-"equipa": "casa",
-"texto": "Hat Hannover 96 ein Gier-Problem?"
-}
-],
-"apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "Hannover, Heimstärke, Hintergründe: Faktencheck zum 16. Spieltag",
-"source": "1. FC Kaiserslautern",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VQ1lGZ3JsZzdveDdKbHFSTWpsQ1pyZGNXSG43Q21HYVNlS3ZCVFRtVjE5WDRuWGQ3cjZzdkFMaWtVRmI3NVh4SU1ReWUwZWhfYklsNUl6OA?oc=5"
-},
-{
-"title": "Hannover 96 gegen 1. FC Kaiserslautern live im TV und Stream: Hier sehen Sie die 2. Bundesliga",
-"source": "Frankfurter Rundschau",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWFpRVnZOM0tNYzlWaUxxTHNlb0ZpUFZ1b0NXYzlXaVl4WmRFVlVpYk8xVGhOQk5VUThoSUw1ei1rQkphNkUzX3lRajhYdHZNYV91RDlYTDZOOUFtTmtsLW10c0piOWQ2NHk3M3RfZHFsSXQ0ZVgxekliejVjWDc3T1RZLUctSGJaVTlQNmRTb0pNdVZzMVhxQTB2Nl9QRXFPdmxPWkZQcUl2bjhUY1ZpM242OFZqUTNxMXB1VVVUUGo0VGdCMjE3WFJjUUFBMlN4YXJQc1NwYUc?oc=5"
-},
-{
-"title": "Hannover 96 - 1. FC Kaiserslautern im Live-Stream und TV: Hannover steht am 16. Spieltag gegen FCK eine wichtige Partie bevor",
-"source": "News.de",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQb0V2eFdlQTRvTTNuYU4tbWJXTDRRWFo4Vy10Sy0tU0JDTWJNTTMzRlp4dXBBQWRMdEdTMkRZWHR2cVJrUk1qRy1CeEJVTFRtdUh5MG1ZSldHVFJvQ1hveXFRb3pJT1RJUTVOdnA4NU5CS3lzcE93M05fNDNac3hUN0YtUU0xZnVYeU5YTGtmTXpYOGViX2RFMlZfWU1Hem15czR2QUVGUTlzZXpoeHktTUpHN1lZVTRrMmVlTThqN1V6QXRzcUVBZVRXdXZWWklNWjlmcmowdzRmMFBLMXVkdlFTR25YTTBPYmJITDZUVjMwR2tlZlBz?oc=5"
-},
-{
-"title": "Hannover 96 gegen Kaiserslautern live: TV-Sender, Live-Stream und Anstoßzeit",
-"source": "SPOX",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOc1NHbktTQkJWOXB0QmtodG5TZXQ4bHFqWmx5YUt6M3dqOXJtaHhscWQ0TE1WMmdMcVVzMzRUUFhwVS1hTFJRNVM0eWtjLVp4cVo3X1NhZmZEa2hUVGYzUUtBVHlQR2F0THdZTW9SRFZHbGRLSWphQmpwTVB2Y2hwcGtLY2VnYS0wZ2FJYV9hN2NWYXVfYWRDY0JtRmJieEZCS0x5WllfSkNsd1VNNFpJU1JxS1RKUzlXWFBkVzhpaW96TmtYTHRHRURsTnRMdzBtU1o1ekU1ajdqRXhhTVcwT1EwdW1rZHZvU2c?oc=5"
-},
-{
-"title": "Hannover 96 gegen den 1. FC Kaiserslautern im Liveticker: Alle Infos zum Spiel, zur Ausgangslage und zur Übertragung im TV und Stream",
-"source": "Neue Presse",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQT1JXdnhXLVhlSjdWRmk4ZmhNQ002YkVjLVNsUU9ReFBTS0RWdTUwX3ZFWHZvQ1Nsa0phdTBtMmYybF9qdV8wUy1OQ3NNUURCN0N5c3VRbm55QjRkT0NTN3Nxcnd0WXRZVXZrNWs3YmRjc1d2d1lGZV9xdkJvTG9HaU00eDBROWt6bE16LTZKTVBFUGpVbjlxVklTN09tcElfRnoyb2pUNklNcmc2aHppeUlxUkhCeHJTeENRZkxQSk1Sa21hejNiMlQ5WjBnQWR0enpHRnhhVnBIdTJCVU0zU3JGVnViOTVjbk5ZdGEwTFRISW9La2s1amdDTndFUzQ?oc=5"
-},
-{
-"title": "16. Spieltag: Hannover 96 - 1.FC Kaiserslautern - 1. FC Kaiserslautern - Forum | Seite 2",
-"source": "Transfermarkt",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOFNMV005R19jay1qeEJZNXdxRnNpS0xFak5CSDNyZXdJQS1RNmF3dXVoN0YzTW9Ga0NkZEYzT0I0bFhCSmZtNzNUY29SVDktVHU0X3VmOWVLeUFLUUY3U3RZYXc5aHVmcURTME0xRGstQ2d4blRONFM4YVI5cV9wM0xJdjVvNTE3OF9yOVF4dTU3UHNERWNjTmtnWUdkOXQ2RTNwYW9haGdVNHlFREtMd2tR?oc=5"
-},
-{
-"title": "Wet­ter und TV-​Übertragung: Alle Infos zum FCK-​Auswärtsspiel gegen Han­no­ver 96",
-"source": "Die Rheinpfalz",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRENXOWpsR1I5MzNkejVIM1FkWkhBanl6VkZhOGt3czBaY0xnRHo1OFNWYkdUR2lqbW9TM0VqV3VvRWtKTFZlcnJoTi1SM3dwb20wbVRiU0J2Z1BTY3dHR2JocEM5NDBrT3poZW53emg5WUtlaVBhNWdLVVNMbWh5bS04QkU0T0FaT25TNEhGZ0V2eGdHMHRVU0tVX1RRVUNNRGJXOXRwOUE5V1ZwTVZVSkNzY3NfNjlLa3BwNVFFNTZyWGZuU3JLdHRMSjBqTjAyMTRBQ2hYR1NBblI4?oc=5"
-},
-{
-"title": "Hannover 96 - 1. FC Kaiserslautern: Topteam 1. FC Kaiserslautern will punkten - 2. Bundesliga",
-"source": "WELT",
-"date": "2026-12-17",
-"link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQ3pZZWEwSFlVVVY4SnJvSjk4d1ZCX1JBUWVZQWN2X1hfU1Blb002S0lDaEZTTGFKUEZhTGdXcms5X28zS2lHYnh0c0h5ZVFOc25MTmVWaHNKdF8yaXhCRVJwd3ZwOVBJeG5HcGJia1Q4dXc4T3dfV1cxSkdHa2JVcDl6TExGRWo2VVFjTHE1NVQ2QlZCME9zWnZtaFZOaERjb184bU9qb0czWXN0NHNGRWZROEZCOWlDbGJaYlQ2RXdjRWM1WEc4b0ZkRmpaMV9aRU41c3ppQUNGY041S3I4Qnc4VjI0VmRMVGhvc204Nmp2TWN5cHZBUlNrclpuMmM?oc=5"
-},
-{
-"title": "2. Bundesliga: Hat Hannover 96 ein Gier-Problem?",
-"source": "BILD",
-"date": "2026-12-19",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdFNGQXZ5UFdPNVdFSTBxRDVtS2phQ1pidXVVRjh5RGltVTNwMEpnajY5eHlHYVBGVGlZQURsemxzTFNySHdoY0V5RktSU1otWUxzOF9tUnlYV3g4OF9QVDRMN01PZFhTSWNwdGdKQmFla2pRSkk1X3NRTG9iamgya3l5WTNrWkxSaTdjaVNtcThESlRJTGk2c2NqekZ6NldNb3BKZUl1WE8?oc=5"
-},
-{
-"title": "2. Fußball-Bundesliga: 96 will gegen Kaiserslautern Revanche für Pokal-Aus",
-"source": "DIE ZEIT",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNW9jTnJxeFBzLUZYZ2VwZ2pCczhDVnNvRWYwaHJ5SGhtc2dCVmwtbDlGMExTX09yRGIxSFhGMl9mMjk2S0lyWFkxOHNKQjJDZzVKaE92M21iclVWQTA4czBCeldkYjhVLUw4UEVnN2MwVHRxXzFudjVxTGtMVnVOQjAtd0RrNFJEM1dHZzFHRVRzZw?oc=5"
-},
-{
-"title": "Vor dem Fest: Packt Hannover 96 gegen Lautern noch drei Punkte aus?",
-"source": "HAZ",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM3NVak1fd2Z6X0VVUUJyajlkcjJad1A5ekxrLTRpblpGRi1ybWxDd09wckxRbExFRmd4aHQ5anhoZV9CVGpvUzRzd19YUVJqM0VkVl95RlhkQ3k3elJsUWdoUjE4WDJmdWZQUnVVS0xQdUt3WTlVZ19YQmJyb0lISnJ1MjRyZXAxWkJMaHFMelRaWnc1LVpnY3ZWZTNmSjhDaWNfQUFaSGVwcnNWTzR6aDhsc1VTcTN4MVpvNnI0SdIB2wFBVV95cUxOV0RVR3ZVNzB4NVl1VExCSG8yenZSME9VTzNJMERuVG42cTN3SGRQRGVsQ0JsQk8tcVFwYzF2ZlBFUjRkeUNhVGlCUmpKVGdKSGp3OE0xa1pOYnhNNzhBR3RiNjV2VDVvTzZUTEljMjItbFRqVFN3NWdpZ2VaOExGRlZkdXpTZ0F3d2NLZWdvSjBxZm91SWRCUEktV21kM29xNjd3dlRkcGJjNWFvdjYyR1lJWjVxcUdIZl8wWURwSTJ0Z2hNNGxEZXJWYmhlbmFCZFFLeVJ1SXY3LXc?oc=5"
-},
-{
-"title": "Doppelter Härtetest: Hannover 96 fordert erst Düsseldorf, dann Zwolle",
-"source": "FuPa ⚽️",
-"date": "2026-12-17",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ3BVc1k3dE9MZlJ5R0N3dW96ZFBGVlZKZFROelNLakxpYkZJS2NqNVVBQ2VBTkF4ZUxkNEVEYWxEWXdFcGg1WldLNURkNWZWQk1lUTFEVGRVLTltOUltS2FWWEFxakQ0Z1N2Rmx3OXdtbTZUb01vYW1VRWRmdkU1VVdUVzBpNWtpOGI4eE5jWVlzd3BtdEJJMnhud1ZLUGN1Y3M4QW1B?oc=5"
-}
-],
-"created": "2026-12-19T13:24:48Z"
 }
 },
 "28bfbdee12aebdbb2d7447d3b355f1ef": {
@@ -5038,47 +3098,79 @@
 }
 },
 "a93e4f2c350026246c0a25c01fc0ee76": {
-"fingerprint": "",
-"created": "2026-12-21T16:59:13Z",
+"fingerprint": "golos1",
+"created": "2026-12-22T12:44:31Z",
 "kickoff": "2026-12-22T18:45:00Z",
 "analysis": {
-"resumo": "O SC Braga entra em casa com vantagem clara (modelo 1.72 x 1.0 golos esperados) e procura impor o ritmo desde o início; o Académico de Viseu, com baixa produção ofensiva e defesa vulnerável, terá de apostar na compactação e em contra‑ataques para tentar surpreender.",
+"resumo": "Espera-se um jogo com tendências ofensivas moderadas e espaços para golos de ambas as partes, tendo em conta a média de remates e o estilo audaz prometido pelo Académico de Viseu. O Braga em casa costuma criar volume, mas a solidez defensiva tem oscilado.",
 "casa": {
-"momento": "6.º lugar, 21 pontos, boa sequência em casa (4V‑2E‑2D) e média de 1.62 golos marcados por jogo.",
-"estilo": "Média de 16 remates por partida, 4.1 remates ao baliza; aposta em posse e pressão alta.",
-"abordagem": "Deve iniciar pressionando, usar a qualidade coletiva e procurar o golo cedo para controlar o jogo."
+"momento": "Vem de uma derrota apertada frente ao Benfica (2-3) e exibe um registo global positivo em casa.",
+"estilo": "Equipa dominante que procura assumir as despesas, gerando em média 16 remates por jogo.",
+"abordagem": "Deve entrar intensa no seu reduto, pressionando alto para desbloquear cedo a defensiva adversária."
 },
 "fora": {
-"momento": "8.º lugar, 21 pontos, resultados irregulares fora (3V‑2E‑2D) e média de 1.43 golos marcados por jogo.",
-"estilo": "Pouco ofensivo (12.6 remates), alta vulnerabilidade (18 remates contra).",
-"abordagem": "Precisará de fechar linhas, jogar em bloco e explorar contra‑ataques, mas a falta de poder de fogo limita as opções."
+"momento": "Alterna resultados na liga, tendo empatado na última jornada com o Arouca.",
+"estilo": "Pratica um futebol corajoso fora de portas, embora conceda um elevado número de remates aos opositores (18 por jogo).",
+"abordagem": "Vai tentar manter a toada ofensiva demonstrada em redutos de grande dimensão, explorando transições rápidas."
 },
 "chaves": [
-"Diferença de qualidade ofensiva (16 vs 12.6 remates)",
-"Vantagem de jogar em casa (ELO 1321 vs 1180)",
-"Expectativa de golos (1.72 x 1.0)",
-"Lesão de Hugo Gambor no Académico (possível ausência)",
-"Histórico recente de Braga contra equipas de topo (derrota apertada a Benfica)"
+"Média elevada de remates sofridos pelo Académico de Viseu",
+"Lesão grave de Hugo Gambor na defesa visitante",
+"Capacidade do Braga em traduzir o volume ofensivo em eficácia"
 ],
 "noticias": [
 {
-"equipa": "jogo",
-"texto": "[2026-12-21] SC Braga aposta na qualidade coletiva para bater Académico de Viseu (O MINHO)"
+"equipa": "fora",
+"texto": "Lesão no joelho acaba com época de Hugo Gambor no Académico de Viseu"
 },
 {
-"equipa": "jogo",
-"texto": "[2026-12-21] Académico de Viseu anuncia cirurgia a Hugo Gambor no joelho direito (Notícias ao Minuto)"
+"equipa": "casa",
+"texto": "Ricardo Horta atinge a marca histórica de 500 jogos pelo SC Braga"
+},
+{
+"equipa": "fora",
+"texto": "Bruno Pinheiro e a visita a Braga: Vamos fazer o mesmo que em Alvalade, na Luz, no Dragão..."
 }
 ],
 "apostas": {},
 "confianca": 4,
-"source": "groq:openai/gpt-oss-120b",
+"source": "gemini:gemini-flash-lite-latest",
 "links": [
+{
+"title": "Transportes | SC Braga vs Académico de Viseu FC",
+"source": "SC Braga",
+"date": "2026-12-22",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd3ZjdElQOHpTYkdwcWF0cHlBX01pUVZRNXdDNU1XWlZ1Y2Z2Wkp2U1dqbGpvY2dXMmxLQUY2ZjZUMTllSGJOcl9HdkE1YW9oQVlwd1BOVlFzTUwzY3BoTFdHZzkzY2VrMHdNZXlTU0ZWb1FxaTQ0V1hTQ2RYallYbA?oc=5"
+},
+{
+"title": "Hoje há SC Braga-Académico de Viseu",
+"source": "O MINHO",
+"date": "2026-12-22",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rbFVQc05ydW4xd0RwRWJyMEY2YUVSMTRqaW9FbmdyMTFWWlhOQUkzLUxuMnlvQm1BTUcxNmxOMERGZ1ozM1daUWJybmt5V2RjbUtBYURPTGxvOWJuODdPVEloVXQ?oc=5"
+},
+{
+"title": "SC Braga preparado para o Académico de Viseu: «Temos armas para ferir o adversário»",
+"source": "A Bola",
+"date": "2026-12-21",
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWl82T1R5MWt6b2RUMzdBd2ZHV1FHbUY5LThiNDdtYkpKRVR2d2VJVmNSeVJSc2JvcmRoQkM3ZFFWYkpYaUVaZi1OQmtjV0xiZW05ZnlSc1Y2WnhhbU1nQnZqa1Y3Q3laZGlWemlTZ1lSNzFWTjZKcWhlTEQ1S0phSUNGTWkxT18xWVc3Yng5MXZIbXBwUXdNSjZVZW94dkhWbUhNNFpHbXMzQ25LbTFWOUluSXJELVVHZ3lzbGhpMm9pdjR3N2JZMUJn?oc=5"
+},
+{
+"title": "SC Braga recebe esta terça-feira o Académico de Viseu em jogo da Liga Portugal",
+"source": "Terras de Braga",
+"date": "2026-12-22",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVXNObWx1cS1uMHU0ak1Vd0RkUm9pcWJoYXZkOExVeTBjQ1BabDdoTzdHbzNWUXQ0TjNDdl80T05vejZDUXg1YWJXTi1WdHNvY3FjSmV2djVUNVZXOFJLTTc1enp1enVNZEdqOVNGUGxtdndPTWxOOEJrcjZXMVhTM2dYbmZtY0hadTNNUS1BMnRKTlNLZURnUlJwYVZlbWE4NWxfWlJfaXpZY2VtWEFnbzVhMW9BN3pk?oc=5"
+},
 {
 "title": "\"Vamos a Braga tentar iniciar um ciclo de vitórias\"",
 "source": "Académico de Viseu | Site Oficial",
 "date": "2026-12-21",
 "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PeldBekp6bTVpR2p1aVF4VjZmTTNZUkFiS0lub0JrN3hiazRiQUdGSEpBcXJ6MEF1MjBLUmRsOUNxbUQzMFp2U21LcWh5XzI4YWVaYVYxc3dfZw?oc=5"
+},
+{
+"title": "Antevisão SC Braga - Académico de Viseu: Onde ver, formações e odds",
+"source": "Flashscore.pt",
+"date": "2026-12-21",
+"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQXpEWmdtblNsOHhxb1ZlR1pBZS1jMElzN2RwWmphb2F3Q0p1bEpycU1iRDNid01ON0NOZVk2WS16SHdraUlSb1drU1pnbmhjdEVPdk9XMUlPV05HN1l5TDVlLUJwX2YzUTlHQ1llcTFUcmRVRWN6TlVEeGVzY01td0syZ2hkNkFia0hiUGxCa0RpTXM2UkJwSHVRVjZjUUYtWnpCZXdxSXdmeWpiVC0tYmFqVElNX0lTMmtHWW4wRWVIZVlhcnR6TzFWMl9TR3RlcWd3OU5WbWtRclFD?oc=5"
 },
 {
 "title": "I LIGA: ACADÉMICO DE VISEU QUER VENCER EM BRAGA",
@@ -5087,22 +3179,16 @@
 "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PMFJMRGhxd09aSjBLNmdJVUNwbEVrZVdITjVKdm5EanJtZHdMVkt1UUxIemI4MU5ZQ3YtckdDTm1zOU9jb0FPSXVGODZYRWZta0h3cjRZdWpXVF9YN1N0b2dnOTdHZWRoUmMtSHdfT2J0VFBIZ2ViWU81OHIyQmM?oc=5"
 },
 {
-"title": "Bruno Pinheiro e a visita a Braga: \"Vamos fazer o mesmo que em Alvalade, na Luz, no Dragão...\"",
-"source": "O Jogo",
+"title": "Conferência de imprensa - SC Braga vs Académico de Viseu",
+"source": "SC Braga",
 "date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTkpaUnhpT3ctOWNtbDBwNjcyTTdYUzdRb2plRElxemxpbk9SZzBUYkVVN01nVF9RUUlyX3ZiaUxHOHNleXBJaE5RUGdRUkxUSGtMeXRIVjVEZHRoREdyTVk0MENOMXNBMkhacHV0N2tCVzhtSkFPNmtsMFpQdUVETDZNTHdKVUF4SkJyTkE3eW9VYmNsNXhFWWFHZGRtRDdOcWx1MWVjaWlmSk9BaE0wMkZxWm1yRnRHdTN1N3F4MVNqSXJVLUhqR0xJbw?oc=5"
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaVc1UmpWemdlNVYwMEVCTVFKdjdtTm84RjVRTndHSEozLUJzd3N4SENFQjNXTGQzUFRaOUdRUHpkcWdOZjVYUF8zV3Vpdl9nOVloclF6MHZ1eU1waVhQUXJaUVFUMU9TVEg0c0x0WXdULXF0Zm14a1UtRl9pQ1Vjd0xpRjhCVHE2TzhDYjFDSQ?oc=5"
 },
 {
-"title": "VISEU: Conferência de Imprensa de Antevisão SC Braga x Académico de Viseu",
-"source": "SAPO",
-"date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUEpBc09VWjUyVTZwQ00xNGd3dS1nYW9Ub1BWM2s5dkhfem5veUZ0TUNkUXkzTmdFV2tQUkV3WHhCUGtyb1RWaTk0ek9CaHFWLVhIaktQWG1ta3VsMjBsUk9Yc0Z4azZ6U19TYmRnRng5c1A3YktyR0Y1QUxMdDdSQ3lqcUdUak9kNm1mZGZNcmZYNHYwUERQazMtby1OV3hEYmRMcHEwanRUb3YzSy1YYW5OZm1VMHJyWHBtSw?oc=5"
-},
-{
-"title": "SC Braga aposta na qualidade coletiva para bater Académico de Viseu",
-"source": "O MINHO",
-"date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQk9IQlAtZ21hajlVcjB4RmltWElTSXhUYk0wUTl0RV95UlY4Y2xYLU5JTThSRUE3dWZLVG1NT0RGVTdDamFzbnF4Y0dyTHhRVXRiZG9uWUw4OElUelRQdnpsc19FV0Nhd0R6TEFDbHg1dmtqT2o1RlVTVjZMS2lhLUw5eUpGdFQtVFMwTkJQZw?oc=5"
+"title": "Vê HC Braga x FC Porto em Direto Online | DAZN PT",
+"source": "DAZN",
+"date": "2026-12-22",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOTAwZGxnSVVndzJqdks2RmNsSmNrcTA2VTVxN0NnNlhuV1BNSGh4NVNfUndNczJsc3lYWmVPaGRhU0FiNDExRmRtaGdZYkl5ajVXUGRDdUdkQWRTNUVhZFNQeDFzaC16ZUx6LWNHN0M1VDRKVlVsX21TZlBVLVVQLTJiemVNVmJtVEZR?oc=5"
 },
 {
 "title": "Bruno Pinheiro revela lesão e aponta: «SC Braga é um dos grandes do futebol português»",
@@ -5111,101 +3197,107 @@
 "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUVBMYkg3UVJ3TTBUODFTNDV6WVZfWUJFYnNLeDhKcE92SnVHWGpPcC1jRTNLWFgyZWNvT3VfTWVabDJRdDlPMU5iT0pUdl9iQW4tNm11NlVmbGRJS3A4Sk9TcExZdDdpcjJxTmVFNzZ6TVA3SmVWb0tueV9uNlI4dWpWZkJjN3RRRU43akFoWlFmQUZXZFEyMnhpOVF3RVFPRWxEbkFLZm9WaXoyT3ZMSlBfYlJFb21CaHJMd3FLU3k4WHRoZ0M3VGVFWXdVUQ?oc=5"
 },
 {
-"title": "Sporting Braga vs Académico de Viseu: Portuguese Primeira Liga stats & head-to-head",
-"source": "BBC",
+"title": "Gil Vicente ou Braga no caminho do Marítimo na Taça de Portugal",
+"source": "CS Marítimo",
 "date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xMG9FT25CZW5DWEdvNTR4bnVlVmVPR0N5bllSTUVlUFh5akxsV1hYTGNXYjNBZW11cUFybENGNU8xeVd5eFdTYVRwUTNlaWVOR1l4VW9nX2pfdUV5LUl0RlU4NA?oc=5"
-},
-{
-"title": "Prognósticos SC Braga - Académico de Viseu: Melhores mercados e odds",
-"source": "Flashscore.pt",
-"date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRDllekZPLUhIOGljVGpWLUhPZUJHaFlSRk52cG91VDBick9hVFMxakZQWnpoMFRVM0NOM05NY2t4X3VUQ0NIekN5TGctclN4WXYxeUc1UE5OQTNZOU9CbVVFYXNIV1N2d0JJb2F2NF9ORUF2RF9rZlpkTEROM0dKeGxNc1RKSVVBcVZQSnB0RjFzdm9DMm05S2NROFhJMVNKNUhsTHFLT05mYldNc0RvSEVHc1pnSnJZY1BkOXdNSE5uQS1DVnp3aEYta3BoN0hocVZpdE9B?oc=5"
-},
-{
-"title": "Académico vai a Braga \"para vencer um dos grandes do futebol português\"",
-"source": "Notícias ao Minuto",
-"date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWWZuRGtpZkFFeS1GZ2t5alhTbDhzY1VXLU9qdElGQ28xbmdVSjJEUm40REpoaUhYblZNOWRMcDB6RGUtVlVDMUgyeEhNdzZXRy1TbzdSLU1LUHJyNnI4di1yLXQ1Y2tQNWh5QjV2UmtBYkg2RjNjNWpydTlEeVNJRC12bVR5eXZmZjIzRzdndE5sUTd6Sy1RWkllZVZqQU9rUEtFMDk4bHVqNmpzb2dOaVBHQTJsOFQzMVQ2RDJkNA?oc=5"
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX3Faei1Fa1l2WVV5MDFzLWJLaTllc3FRMjE2eFI1SGM3dzktRUlxNWcyVEE5T3g3blpZYnpjVzI3SW9fQ2paUEtMNUFIVksySGJuUHptM3ZzckN3Y3drbHFqNzdlRXI0TUVDTmVaT21wd0JRRkJXVWJnNWNsWDEyLVZGalEwbk5icVBYUXlTeVlfcFFZcFNDeXRB?oc=5"
 },
 {
 "title": "Estatísticas SC Braga 2016-2017",
 "source": "Liga Portugal",
 "date": "2026-12-20",
 "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd1JfS1JHalIybFg0QjhzaHlrX05oOFFmSmFaeG43VTR6VDRXM2VrR3F6YnVVa19aLW5NWXRhcmw3YXpvT2lTb2J4cDczOV9CTjU2TFpVS0hlbkxKdy01eVdYVFZTYS1XVnBvS3EySUtsaTRDY2NERmJQdTBFaFlsSjFiWQ?oc=5"
-},
-{
-"title": "Ricardo Horta atinge a marca histórica de 500 jogos pelo SC Braga",
-"source": "SC Braga",
-"date": "2026-12-20",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY1R2X1UwR0JJTWhmY3pzdERwMGNKZW1uNEVXNmxQcGczS2xVVHBNZUs2YkxZY2gxS3pNQWlJWlhjQnJCNVkwdWI4VnIxN1RNOUs0WDc2RWZxSE5wdVdoUExEOHZ6aWRnaVYyOXBUN1A4NVNkNnpQTjlzSnhfRUdiMmxFdUhleWtkRG9qSkhmeFNsWFpzbVBB?oc=5"
-},
-{
-"title": "Marítimo defronta Gil Vicente ou SC Braga nos 'quartos'",
-"source": "JM Madeira",
-"date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS1IxQzZmTXpfMVZqQ2JiQkFyZGR3REVMOFpLMnRsaVFvX2NhYWtaN19fYlJjUlRoVXNZSWl2a3BBNWxta0dDSEd2cEc0SzJsS2hkNXRHUjczTWUyVkFBT2ZWMFoxdTdNUmhqelU3Uk5WcV95QjhkRWQ5Sl9LMEl1STRMMExGQ3hoZUFHYWVzeXZNWEU4VV9rZ0hVc1pwNzItZEE0VkNqWEhyX1JYN29ZLS1fd1E?oc=5"
 }
 ],
-"created": "2026-12-21T16:59:13Z"
+"created": "2026-12-22T12:44:31Z"
 }
 },
 "4f1841a9aef77583f8479fb1c91b014b": {
-"fingerprint": "",
-"created": "2026-12-21T16:59:13Z",
+"fingerprint": "golos1",
+"created": "2026-12-22T12:44:31Z",
 "kickoff": "2026-12-22T20:45:00Z",
 "analysis": {
-"resumo": "O Sporting Lisboa, em grande forma e com ataque avassalador (modelo 3.19 x 0.82 golos esperados), deve dominar o jogo em casa; o Estoril, em zona de descida e com defesa frágil, terá de fechar o espaço e tentar contra‑ataques para evitar a derrota.",
+"resumo": "Prevê-se um encontro de sentido único, com o Sporting a assumir o controlo total e a criar inúmeras oportunidades, enquanto o Estoril tentará fechar espaços para minimizar os danos. O histórico de confrontos diretos e o momento díspar apontam para um duelo onde os leões podem construir uma vantagem avultada.",
 "casa": {
-"momento": "3.º lugar, 30 pontos, sequência de vitórias recentes (4‑0, 3‑2) e média de 2.25 golos marcados em casa.",
-"estilo": "Alta produção ofensiva (17 remates, 6 ao baliza) e boa defesa (10.4 remates contra).",
-"abordagem": "Pressão alta, posse dominante e busca de múltiplos golos desde o início."
+"momento": "Sólido na frente da tabela, vem de uma vitória categórica por 4-0 no reduto do Gil Vicente.",
+"estilo": "Equipa dominadora com grande acutilância ofensiva, registando uma média de 17 remates e 6 à baliza por jogo.",
+"abordagem": "Vai impor um ritmo alto desde o apito inicial, instalando-se no meio-campo adversário e procurando marcar cedo."
 },
 "fora": {
-"momento": "18.º lugar, 6 pontos, apenas 1 vitória, média de 0.62 golos marcados fora.",
-"estilo": "Baixa produção (12.7 remates) e grande vulnerabilidade (17.2 remates contra).",
-"abordagem": "Jogar em bloco, tentar defender e lançar contra‑ataques pontuais, mas a qualidade limitada reduz as hipóteses."
+"momento": "No último lugar, embora tenha quebrado uma série negativa com um triunfo caseiro frente ao Santa Clara.",
+"estilo": "Sofre consideravelmente fora de portas, encaixando uma média superior a dois golos por jogo na condição de visitante.",
+"abordagem": "Entrará em bloco baixo, apostando numa postura estritamente reativa e em saídas rápidas para o contra-ataque."
 },
 "chaves": [
-"Diferença de qualidade ofensiva (17 vs 12.7 remates)",
-"ELO 1478 vs 1145",
-"Expectativa de golos (3.19 x 0.82)",
-"Histórico direto favorável ao Sporting (5‑0 nos últimos encontros)",
-"Estoril em zona de descida, necessidade de pontos"
+"Fragilidade defensiva do Estoril fora de casa",
+"Volume ofensivo e remates à baliza do Sporting",
+"Ausência prolongada de soluções profundas no eixo visitante"
 ],
 "noticias": [
 {
-"equipa": "jogo",
-"texto": "[2026-12-21] João Gião antecipa visita do Estoril a Alvalade: «Espero um Sporting muito mais estável» (Bola na Rede)"
+"equipa": "fora",
+"texto": "Vagiannidis faz de Maxi diante do Estoril"
+},
+{
+"equipa": "casa",
+"texto": "Peço sempre calma a Luis Suárez: Paulo Fonseca vai lançar capitão do Sporting frente ao Estoril"
+},
+{
+"equipa": "fora",
+"texto": "João Gião, o reencontro com o Sporting e Nuno Santos: É uma perda para o futebol português"
 }
 ],
 "apostas": {},
 "confianca": 4,
-"source": "groq:openai/gpt-oss-120b",
+"source": "gemini:gemini-flash-lite-latest",
 "links": [
 {
-"title": "Sporting CP 7 - 1 Atletico Clube Portugal (16/12) - Match Report",
+"title": "AS Roma 0 - 0 Sporting CP (08/12): Resumo da partida",
 "source": "365Scores",
-"date": "2026-12-16",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ3RldXlvY1d0aUQxTlNRZ3pSYWtKNVM1NW9ia2lMakRvRE9aanRCSktBQ1otaEVQNml6TkdlazA4N2ZhVmFCTU9uUjUwazVUdUM0NzQ3MHl5SHpQWDJSWGp2cE9TenJjZXFPQ0xVRU1zX1Ntem5jakgtVmdxVU14bXdKZVZFUUV4a0p5LTVfdUdILVVINWFIX2UyMVRkOFltaTBhY1N2WEx2WEI1X3dvajJhNVM5UQ?oc=5"
+"date": "2026-12-21",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTDJIS0pFbFNkZlplelZZNmlLaU5nVU9uM1EySFV2R01nOWJkeVdLYlk2NHN5UTVWNkFtYWdUZjdfS0VDeXNlTHZYSVBTMDN4YVc0Y0RVSk5XaldNekxSLXBUclRTa0RnN3k1Ri1UMWpjX3Foa0FmVG96R040eTRjdVJqamhkOHo4MFhj?oc=5"
 },
 {
-"title": "João Gião e o reencontro com Sporting: «Foi um clube muito importante na minha carreira mas quero ganhar»",
+"title": "Famalicão x Porto: onde assistir ao vivo, horário e escalações",
+"source": "365Scores",
+"date": "2026-12-21",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTVZYWFgwMWpkZEI3akJ5U3dzblRFeUdDbmRyV2RjUFFUYVV3eVNnbnFiSHAySmd2WUwxX1NNczZwWXQtenBXZjMxQkM1bHp5MFI0ZXBDQnJrdGw4WWFzSFM2VHFORGk3Z0xxRmktWlFKTEJ4RzRKYnFFVnlZem0wTHZmbllqSFVKNlNuTWFFcHBGMGs?oc=5"
+},
+{
+"title": "Rio Ave x Benfica: onde assistir ao vivo, horário e escalações",
+"source": "365Scores",
+"date": "2026-12-21",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZXFfV2FWS19EQ3JqS0J0TDBHTUIwTkZGUG5qVnZRNThGSW5LWkhxa1Y3YVMxREE1UmhUcGdJYUcxaERGU3dlM29SaTdmN0l0WkgtZzd4QmhlTWNUYVEzZVBwMDRWakxfS3NKMllCVmhDUnRGZW5uWTl2Rk10VW9iRUVZZldPNnZWazgyaFRRM0cxLTg?oc=5"
+},
+{
+"title": "▶️ Porto B x Sporting Lisbon B Streaming Ao Vivo, Dica » Como assistir - 22 dez",
+"source": "FootballPredictions.NET",
+"date": "2026-12-20",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSW5YamV3TVJITi15cVdHYU90LXJkckhWUTRsYmFJN3hrMEpZb2ZJT25kY0Jua2tORjVrcXVHNGNNU0xGOExxemZheTNCYy1ZU0ttUGNtYVFyMEdFQ2NUblJmRzdhV1BkaGcyMUpDWVlxellKbzdubEtfR0xGQndoX3ZCNEVHQVlVVWlQeU9R?oc=5"
+},
+{
+"title": "Sporting x Estoril: data, hora, onzes prováveis, antevisão e favorito no jogo da liga portuguesa",
+"source": "DAZN",
+"date": "2026-12-22",
+"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUTZaS1k2MTNzQlUxLVhFT0F0ODZIeGo3Z0dLTWhPemMzcHI1bnY5alVGTzZUTk55ME8zNm1BUWxZdzZpQ29ubGVRVDh3OGY5VDB5am96VDJfTEs0ZC1FRVBOTGJfUFdQbFd5dUVfb2V5ck9mTDc1TTZ6TjJlTFM4amhfMzNkNVZtNHE3Z2FuaTZNLW1JOUVLRlhvaUZKWEl2S2p4Q0JyS2w1S0U3Z2NXUkd2bktOemhwZGVIM1RObk9KcGhYdzZJajljRXNILUN2S25IM2xNUUFrSkUxZlJSMnk0NVNSaVFTR29Hdjk5Yw?oc=5"
+},
+{
+"title": "Vagiannidis faz de Maxi diante do Estoril",
 "source": "Record",
-"date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNSUVZQ0Fqak5RaVdsN0liT1dDWktWYVRpQUxlRUNtaEROdHZFZlU0YVFGQjlxM3c2aVFDUmEydS02X0ZBR1hGMXFJa2lxN3cxbi1nR3o3NFE1NW9NQmE1WDk1MnYtckJkQ05NZnVkeXl5cF9LcWhhNnJ6cFpKaFhqR1VCRmF4NmpMenlKdFhxd254dFFtWHFGcDhZeTZpMnpSVmZMVTd5TzRUWnJlWTdPRHE1c1ExQkhyRUhSNWRFck5BdWZhNjhwd3ZXWmJMQmd5Qk1paG40d0JuRVJBd1FGYXlDOTB6OUFGRHBqS3R4UTdvRmY2VWpkZlBYaTM2NU9STlBwadIBhAJBVV95cUxNSUVZQ0Fqak5RaVdsN0liT1dDWktWYVRpQUxlRUNtaEROdHZFZlU0YVFGQjlxM3c2aVFDUmEydS02X0ZBR1hGMXFJa2lxN3cxbi1nR3o3NFE1NW9NQmE1WDk1MnYtckJkQ05NZnVkeXl5cF9LcWhhNnJ6cFpKaFhqR1VCRmF4NmpMenlKdFhxd254dFFtWHFGcDhZeTZpMnpSVmZMVTd5TzRUWnJlWTdPRHE1c1ExQkhyRUhSNWRFck5BdWZhNjhwd3ZXWmJMQmd5Qk1paG40d0JuRVJBd1FGYXlDOTB6OUFGRHBqS3R4UTdvRmY2VWpkZlBYaTM2NU9STlBwaQ?oc=5"
+"date": "2026-12-22",
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ2NaazA2TVNQMXE0YkhZQi16QjIyMjJ4aTVHRFloOE5TNjdvSVpycVhJbkFvVGY0ZUprTmgta3A1Ymg5X0VIWUlFUGF4QzJGcElsRm1KVTA3ZU9KS0RLVEZINE5Ra3JwbUNZNGdlU3FVRWNKVzRnMjVjX1BwRi1ZWWpldzc5QTU0eXY2a3lCRVZiSmxLRTJuZVQ0QnFkb05YUkNrd05YcHdaM3ZlRjNkYlRNUGxKMjI5U0xRQlFrNXBJZUJVaTB5WlRiS0hVZHFvNWFDWDhNT1VsZzJ1LWc?oc=5"
 },
 {
-"title": "João Gião, o reencontro com o Sporting e Nuno Santos: \"É uma perda para o futebol português\"",
-"source": "O Jogo",
-"date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRVdaM0EzNDR1UEMyZUFOT25hdzhIOGU0YWRoUGN3cDZGdnU3Q3ZMZWhwUUE5OF92N0FfaGZiSGlLTDhDRUNZM1RrbGRCb0Q4S2NkWUVHeFRNamdQd2ZQc1RibTFTeVdlaWE2dkV1N2wtd1ljLXBQWUNDNlVsV0hDaUFSb2duTlRCS3NYa0plcUo1LVZNV0wxak1PV0RmT09yUXdVT21uMG52b0dGNWlIV25QSkIyblRMTHlRMVJNUUk0dXE4aWFqTFRQRWJZUQ?oc=5"
+"title": "Hoje pode ver em direto na TV…",
+"source": "A Bola",
+"date": "2026-12-22",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYnVIa1pkdlFWelZUdDNRZ054SHVGYlNST0VfMDMyRkhWWDh3STJ3WW50Z3hzbklnTm1TbDM3bm5tRmJQNkhEZFJmcGJQT19RMlRrQmJpMFM3b20yT3I2NGNYWWJ6X1c4b3MwdklWVk5wTy0zdlhKazhpSG1XR1Y5c3N3aUZvVldMdGJ4NW41ZXRuNlowMmRtU3R3?oc=5"
 },
 {
-"title": "João Gião antecipa visita do Estoril a Alvalade: «Espero um Sporting muito mais estável»",
-"source": "Bola na Rede",
-"date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ29zZ1F2dVhOR1QzNXdPS3d4RUdVQXN3YkRUQkZLUWlMNFpaSUV2Tk9xZ0Nabzh1WVprM3hOVUNralhFdmZlQVV4NEs3TWViVENSbkdZRjV5VHMxdlpVaTcySDdlUG9zUjJZTE5TRUkxbzN1cHZPdk8zc0NWSHNLdFJvVElyeDM0M1FLWDBMdVVlbW9EX3E1X1liNzNIdzkxOWdoWVhOVVJxYXYzWk81a2hiUmFDSV9FMFJzX2JhX3pMcm1TS1V0RmRB?oc=5"
+"title": "\"Peço sempre calma a Luis Suárez\": Paulo Fonseca vai lançar capitão do Sporting frente ao Estoril",
+"source": "Correio da Manhã",
+"date": "2026-12-22",
+"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN0E2UTdOQVZGYXVGbkN4UUZxTWJtZ1RNMHUtOG0xZThNTTVsakFFbUFaZGg4WFVobGdIa2pmajFZQTdRbk5FXzVLRkhudVNZck1MQUlhWHBEcFctXzNPQkxPX1R2OWdZNnd1Q2FsTzlZSks3c05IdHJkVkdEekxDaDJVbGYxa0RlTVdEY2o2aVRzaVZ5dDRnWUVQX0xTU0llMHZxT2RqLWdJdmRTdl9xNEV3TGk1VFp1R1Y2T3g0eTh0VWNzTVJtNFZvTmlQLXFZb3lUZDZtS1h3T1XSAdYBQVVfeXFMUGRoQ2pPQ2FIeDJKMjRUMjVwd0lUMG9uYXV5OFBkbW5EWEN6ZkdOWmc4OGY1cHdBZ1RPU1VIdXdZdjFWOWt6R1hDSEE1N1RJNHNzQXo5MGJjYVNZWEFYS3N4TWo1Y001WkRYT1pOSHEtYVFPdk81NUQwT1JaMlB3aHNlbG50RnNsSEkxZlE2anotTlN3TE5iNFFlSWtsUDcxTjBCVXFVb2JVVnhXRFlUSkhVbDZ3azVNNHhuVEEyVGFIUDN5LUpCQjRiMzFmd3lRaDNuQTNyQQ?oc=5"
 },
 {
 "title": "Plantel Estoril Praia 2014-2015",
@@ -5214,31 +3306,19 @@
 "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa3MwZUZaWmg0dTI2b0hROGtPWkVPbmtoQ3dCcFRWN3hTWEN1VXRZWTNsbVVSUXgxZU5aTXdweTMyWFp2U1Bac29QeDhNOGF2UlpvVFM0dXdNWXdqVzJ1R2FJNGpqbTBQemhkTFI0STFiWFYzN2QxXzNGOWhBREZXUU5Rdw?oc=5"
 },
 {
-"title": "Treinador do Estoril: “É uma perda para o futebol português”",
-"source": "Flashscore.pt",
+"title": "João Gião, o reencontro com o Sporting e Nuno Santos: \"É uma perda para o futebol português\"",
+"source": "O Jogo",
 "date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY19TaUFkY1ktVVF0OUYxWk9xa3pHSmpRc3FQVnVTZHVlVWsyTEJJdTdVaURNcG5TVzM0M2NkXzEwcTdjOU5KcHdlTGU4SGphZDJoa1U5YjZDWXFEMVg3RmtZMjBFalJObXlkblNzOVN6M3A3ZWFocFJ2c24tcnlHWi13bGdfWlU3anRTR1RJWmEzNDNaUC1uTzlxaWhUOVcwbjByTEJKZnhyemUteWpSVjRRUjZRcTk3bGcxbTczU0JZQ2FKRERiMlduXzg2ZTAw?oc=5"
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRVdaM0EzNDR1UEMyZUFOT25hdzhIOGU0YWRoUGN3cDZGdnU3Q3ZMZWhwUUE5OF92N0FfaGZiSGlLTDhDRUNZM1RrbGRCb0Q4S2NkWUVHeFRNamdQd2ZQc1RibTFTeVdlaWE2dkV1N2wtd1ljLXBQWUNDNlVsV0hDaUFSb2duTlRCS3NYa0plcUo1LVZNV0wxak1PV0RmT09yUXdVT21uMG52b0dGNWlIV25QSkIyblRMTHlRMVJNUUk0dXE4aWFqTFRQRWJZUQ?oc=5"
 },
 {
-"title": "Tudo por decidir na derradeira ronda",
-"source": "Site Oficial do Sport Lisboa e Benfica",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOalV2N3Z1alFodFR0RjBaNFhzSnlxbXJpa3JtTnY3eTJsRjUxTFFCbFdpZ1BlTkJSMlY2MUVvSVgzakt3WlEtd2NaQjl3VF9JRl9fWjB0Tll0Z1ZEZ0pxT0thRF9zaFFpVXRkMEJzY3oyVlBZYXNUTUNMZVVFTUJqUHV3YmticWR6WnlIN1pQbmJPZkFSRHVzNElIazMwaFYzVEdLVjZDZl9mbnNZQnhIX1ZuV3k2b3FId0dHTG9iNEhjVTJEajZya0xyNXh3Zw?oc=5"
-},
-{
-"title": "Paulo Fonseca: a calma pedida a Suárez, o adeus de Nuno Santos, rumores de Inácio e uma posição que não vai reforçar",
-"source": "Record",
+"title": "Futebol antes do Natal: onde ver o Sporting x Estoril Praia da Primeira Liga",
+"source": "Bola na Rede",
 "date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOX2I4QVVqZEZ4MzZteGtQSEF6azFGNUhyVm5kUkw4V3FHV1pSV3hEM3RjUlppY29BeUY3UlFsRGYteXRGcnl1ajRiV3VOYy04eFZlb3ZPU0g3eFZmTkFrYVpPTk5VZ0ZaWWpGSzBvYTFLWGpOeFJmX0hKSHVIaVV5LWRzcmlVWGI3Mks5cndObmNESGE2R29pNTNtSDU4MW5ocEV0QWZxZE5hTjJDUE1VbjNxaWdVRWZTQXNSdk1sZmd6cnduQlJ0bFoyc3o0NUU0SGFBcnZmYWdMdw?oc=5"
-},
-{
-"title": "A boa notícia do Estoril... que pode dar uma 'dor de cabeça' para Alvalade",
-"source": "A Bola",
-"date": "2026-12-18",
-"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUlNKRjBHSXhtREVicGJaSF9HX09yOWl3UXZjNVFnMWd3THBwQ1RKRTFiTTE1WHVnVWpvNGtfdXFETFppX01SUFlWaC1MSXFYcjlsaER3dTktRndld0hYMUlXTHFOelgtRURhSTdfVVFDQWdTLWw2REhON2FHWWF0Y1M3bUNuSVA2NzNSdjdZTHo3bnpjOGJHQy1CbHJWZll2SkNlRDF6UzR1Y0Vja0tFWHk1REZWTVF5RU1J?oc=5"
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPajZnR2RWMzhPc3JWUElnb0ZhWUxhLWdZdHBLdWw2SmFmYWFHX3hWbjdaZnVHenB3Wkh2UXdSNVUtUV9JUlNDeGZpYXhGb0RrWlZiN0g2NGRpOUZkNmFoUmRIS0hXd3ljQzg4WnNkRTctSkE4ZUhEbVlMaFctVWhGVk5GR0hCNGpiWWZERjNDdGlGc1BubWlBbElJV3gxeUdHSllHMElKNG04VjIzMjhKclIwWHp6bHZvSjFqZF93?oc=5"
 }
 ],
-"created": "2026-12-21T16:59:13Z"
+"created": "2026-12-22T12:44:31Z"
 }
 }
 }
