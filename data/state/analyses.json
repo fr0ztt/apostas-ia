@@ -1,32 +1,4 @@
 {
-"70331a1e2004af674f62c3517c3839c5": {
-"fingerprint": "da39a3ee5e6b",
-"created": "2026-12-21T16:59:13Z",
-"kickoff": "2026-12-21T18:45:00Z",
-"analysis": {
-"resumo": "Benfica parte como favorito segundo o mercado, mesmo fora (88% de vitória, contra 4% do Rio Ave FC e 9% de empate). O Benfica vem de 5 vitórias seguidas. O modelo espera 0,8 – 2,9 golos — jogo com golos à vista.",
-"casa": {
-"momento": "15.º da Liga Portugal com 12 pontos em 14 jogos, na metade de baixo; 1V 2E 2D nos últimos 5 jogos; em casa soma 1V 2E 5D.",
-"estilo": "Concede mais do que cria (8,3 remates feitos e 15,3 sofridos por jogo), sinal de equipa que passa muito tempo a defender; defesa permeável (2,0 golos sofridos por jogo); jogos abertos: 70% dos últimos 10 com mais de 2,5 golos.",
-"abordagem": "Muito em desvantagem (4% de vitória): é provável que defenda baixo e aposte quase tudo no contra-ataque."
-},
-"fora": {
-"momento": "2.º da Liga Portugal com 37 pontos em 14 jogos, no topo da tabela; 5V 0E 0D nos últimos 5 jogos (vem de 5 vitórias seguidas); fora soma 7V 0E 1D.",
-"estilo": "Costuma ter mais iniciativa do que o adversário (18,4 remates feitos contra 9,5 sofridos por jogo); ataque produtivo (2,7 golos por jogo); defesa sólida (0,9 golos sofridos por jogo); jogos abertos: 80% dos últimos 10 com mais de 2,5 golos.",
-"abordagem": "Grande favorita (88% de vitória): deve assumir o jogo, ter mais bola e empurrar o adversário para trás."
-},
-"chaves": [
-"Rio Ave FC com mais 3 dias de descanso",
-"Confrontos diretos (últimos 5): 0 vitórias do Rio Ave FC, 3 do Benfica e 2 empates",
-"Benfica não sofreu golos em 50% dos últimos 10 jogos"
-],
-"noticias": [],
-"apostas": {},
-"confianca": 1,
-"source": "automatico",
-"created": "2026-12-21T16:59:13Z"
-}
-},
 "725bda00c218e33bda085f87ce847b52": {
 "fingerprint": "da39a3ee5e6b",
 "created": "2026-12-21T16:59:13Z",
