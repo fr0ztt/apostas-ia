@@ -1,112 +1,4 @@
 {
-"725bda00c218e33bda085f87ce847b52": {
-"fingerprint": "da39a3ee5e6b",
-"created": "2026-12-21T16:59:13Z",
-"kickoff": "2026-12-21T19:30:00Z",
-"analysis": {
-"resumo": "Jogo equilibrado segundo o mercado: 33% para o Celta Fortuna, 38% para o CD Eldense e 28% de empate. O Celta Fortuna não ganhou nenhum dos últimos 5 jogos. O modelo espera 1,6 – 1,3 golos.",
-"casa": {
-"momento": "19.º da La Liga 2 com 16 pontos em 18 jogos, na metade de baixo; 0V 3E 2D nos últimos 5 jogos (não ganhou nenhum dos últimos 5 jogos); em casa soma 1V 4E 3D.",
-"estilo": "Concede mais do que cria (12,0 remates feitos e 15,3 sofridos por jogo), sinal de equipa que passa muito tempo a defender; defesa permeável (1,7 golos sofridos por jogo).",
-"abordagem": "Jogo equilibrado (33% contra 38%): deve entrar com cautela, sem se expor, e procurar o erro do adversário."
-},
-"fora": {
-"momento": "15.º da La Liga 2 com 21 pontos em 18 jogos, na metade de baixo; 2V 1E 2D nos últimos 5 jogos; fora soma 2V 1E 5D.",
-"estilo": "Jogos equilibrados em remates (14,3 feitos, 11,4 sofridos por jogo).",
-"abordagem": "Jogo equilibrado (38% contra 33%): deve entrar com cautela, sem se expor, e procurar o erro do adversário."
-},
-"chaves": [
-"Ambas marcam em 80% e 50% dos últimos 10 jogos de cada equipa"
-],
-"noticias": [],
-"apostas": {},
-"confianca": 1,
-"source": "automatico",
-"created": "2026-12-21T16:59:13Z"
-}
-},
-"99bda48fd8bed04e7157ac15a1b50a9a": {
-"fingerprint": "da39a3ee5e6b",
-"created": "2026-12-21T16:59:13Z",
-"kickoff": "2026-12-21T20:00:00Z",
-"analysis": {
-"resumo": "Chelsea parte como favorito segundo o mercado (46% de vitória, contra 28% do Aston Villa e 26% de empate). O Aston Villa não perdeu nenhum dos últimos 5 jogos. O modelo espera 1,9 – 1,6 golos — jogo com golos à vista.",
-"casa": {
-"momento": "8.º da Premier League com 23 pontos em 15 jogos, na metade de cima; 2V 1E 2D nos últimos 5 jogos; em casa soma 5V 1E 2D.",
-"estilo": "Jogos equilibrados em remates (14,1 feitos, 11,5 sofridos por jogo); ataque produtivo (2,0 golos por jogo); jogos abertos: 60% dos últimos 10 com mais de 2,5 golos.",
-"abordagem": "Favorita (46% contra 28%): deve tomar a iniciativa, mas sem margem para facilitar."
-},
-"fora": {
-"momento": "9.º da Premier League com 22 pontos em 15 jogos, na metade de cima; 2V 3E 0D nos últimos 5 jogos (não perdeu nenhum dos últimos 5 jogos); fora soma 4V 3E 1D.",
-"estilo": "Jogos equilibrados em remates (16,4 feitos, 13,9 sofridos por jogo); ataque produtivo (2,3 golos por jogo); jogos abertos: 70% dos últimos 10 com mais de 2,5 golos.",
-"abordagem": "Parte em desvantagem (28% contra 46%): deve ser compacta, defender em bloco e procurar as transições e as bolas paradas."
-},
-"chaves": [
-"Confrontos diretos (últimos 5): 2 vitórias do Chelsea, 2 do Aston Villa e 1 empates",
-"Ambas marcam em 50% e 70% dos últimos 10 jogos de cada equipa"
-],
-"noticias": [],
-"apostas": {},
-"confianca": 1,
-"source": "automatico",
-"created": "2026-12-21T16:59:13Z"
-}
-},
-"757d17128db67ba3b3eb351149229ff8": {
-"fingerprint": "da39a3ee5e6b",
-"created": "2026-12-21T16:59:13Z",
-"kickoff": "2026-12-21T20:00:00Z",
-"analysis": {
-"resumo": "Athletic Bilbao parte como favorito segundo o mercado (49% de vitória, contra 26% do Real Betis e 25% de empate). O modelo espera 1,5 – 1,2 golos.",
-"casa": {
-"momento": "7.º da La Liga com 24 pontos em 16 jogos, na metade de cima; 1V 3E 1D nos últimos 5 jogos; em casa soma 3V 3E 2D.",
-"estilo": "Costuma ter mais iniciativa do que o adversário (15,4 remates feitos contra 11,8 sofridos por jogo); ataque produtivo (1,9 golos por jogo).",
-"abordagem": "Favorita (49% contra 26%): deve tomar a iniciativa, mas sem margem para facilitar."
-},
-"fora": {
-"momento": "4.º da La Liga com 31 pontos em 16 jogos, na metade de cima; 2V 2E 1D nos últimos 5 jogos; fora soma 4V 3E 1D.",
-"estilo": "Jogos equilibrados em remates (15,0 feitos, 14,9 sofridos por jogo); ataque produtivo (2,0 golos por jogo); defesa permeável (1,7 golos sofridos por jogo).",
-"abordagem": "Parte em desvantagem (26% contra 49%): deve ser compacta, defender em bloco e procurar as transições e as bolas paradas."
-},
-"chaves": [
-"Confrontos diretos (últimos 5): 2 vitórias do Athletic Bilbao, 1 do Real Betis e 2 empates",
-"Ambas marcam em 60% e 70% dos últimos 10 jogos de cada equipa",
-"Equipas com muitos cantos (6,3 e 5,8 por jogo)"
-],
-"noticias": [],
-"apostas": {},
-"confianca": 1,
-"source": "automatico",
-"created": "2026-12-21T16:59:13Z"
-}
-},
-"31348cffd76312794d62f735906f8617": {
-"fingerprint": "da39a3ee5e6b",
-"created": "2026-12-21T16:59:13Z",
-"kickoff": "2026-12-21T20:45:00Z",
-"analysis": {
-"resumo": "FC Porto parte como favorito segundo o mercado, mesmo fora (71% de vitória, contra 11% do Famalicão e 18% de empate). O FC Porto não perdeu nenhum dos últimos 5 jogos. O modelo espera 0,8 – 1,6 golos.",
-"casa": {
-"momento": "10.º da Liga Portugal com 17 pontos em 14 jogos, na metade de baixo; 2V 1E 2D nos últimos 5 jogos; em casa soma 3V 3E 2D.",
-"estilo": "Jogos equilibrados em remates (10,3 feitos, 12,8 sofridos por jogo); ataque produtivo (1,8 golos por jogo); defesa permeável (1,7 golos sofridos por jogo); jogos abertos: 80% dos últimos 10 com mais de 2,5 golos.",
-"abordagem": "Muito em desvantagem (11% de vitória): é provável que defenda baixo e aposte quase tudo no contra-ataque."
-},
-"fora": {
-"momento": "1.º da Liga Portugal com 40 pontos em 14 jogos, no topo da tabela; 4V 1E 0D nos últimos 5 jogos (não perdeu nenhum dos últimos 5 jogos); fora soma 6V 1E 1D.",
-"estilo": "Costuma ter mais iniciativa do que o adversário (17,9 remates feitos contra 10,4 sofridos por jogo); ataque produtivo (2,5 golos por jogo); defesa sólida (0,9 golos sofridos por jogo); jogos abertos: 80% dos últimos 10 com mais de 2,5 golos.",
-"abordagem": "Grande favorita (71% de vitória): deve assumir o jogo, ter mais bola e empurrar o adversário para trás."
-},
-"chaves": [
-"Confrontos diretos (últimos 5): 0 vitórias do Famalicão, 2 do FC Porto e 3 empates",
-"Ambas marcam em 50% e 70% dos últimos 10 jogos de cada equipa"
-],
-"noticias": [],
-"apostas": {},
-"confianca": 1,
-"source": "automatico",
-"created": "2026-12-21T16:59:13Z"
-}
-},
 "a93e4f2c350026246c0a25c01fc0ee76": {
 "fingerprint": "golos1",
 "created": "2026-12-22T12:44:31Z",
@@ -329,6 +221,87 @@
 }
 ],
 "created": "2026-12-22T12:44:31Z"
+}
+},
+"9b2b8f1670af8c1e03edf1e9f5e2e2f7": {
+"fingerprint": "golos1",
+"created": "2026-12-24T12:32:05Z",
+"kickoff": "2026-12-26T12:30:00Z",
+"analysis": {
+"resumo": "Espera-se um jogo com número médio de golos: 2,7 golos em média (1,4 do Aston Villa e 1,3 do Leeds United). Mais de 2,5 golos tem 51% de probabilidade e ambas marcam 55%. O Aston Villa não perdeu nenhum dos últimos 5 jogos.",
+"casa": {
+"momento": "7.º da Premier League com 25 pontos em 16 jogos, na metade de cima; 3V 2E 0D nos últimos 5 jogos (não perdeu nenhum dos últimos 5 jogos); em casa soma 2V 4E 2D.",
+"estilo": "Jogos equilibrados em remates (15,2 feitos, 14,4 sofridos por jogo); ataque produtivo (2,3 golos por jogo); jogos abertos: 60% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Jogo equilibrado (38% contra 36%): deve entrar com cautela, sem se expor, e procurar o erro do adversário."
+},
+"fora": {
+"momento": "5.º da Premier League com 27 pontos em 16 jogos, na metade de cima; 3V 1E 1D nos últimos 5 jogos; fora soma 2V 3E 3D.",
+"estilo": "Costuma ter mais iniciativa do que o adversário (13,8 remates feitos contra 10,8 sofridos por jogo); defesa sólida (0,7 golos sofridos por jogo).",
+"abordagem": "Jogo equilibrado (36% contra 38%): deve entrar com cautela, sem se expor, e procurar o erro do adversário."
+},
+"chaves": [
+"Leeds United com mais 2 dias de descanso",
+"Confrontos diretos (últimos 5): 3 vitórias do Aston Villa, 0 do Leeds United e 2 empates",
+"Leeds United não sofreu golos em 50% dos últimos 10 jogos"
+],
+"noticias": [],
+"apostas": {},
+"confianca": 1,
+"source": "automatico",
+"created": "2026-12-24T12:32:05Z"
+}
+},
+"a85c893b7b5227423127b9fdfaa08c8c": {
+"fingerprint": "golos1",
+"created": "2026-12-24T12:32:05Z",
+"kickoff": "2026-12-26T12:30:00Z",
+"analysis": {
+"resumo": "Espera-se um jogo com número médio de golos: 3,0 golos em média (1,6 do Bolton Wanderers e 1,4 do Burnley). Mais de 2,5 golos tem 57% de probabilidade e ambas marcam 60%. O Burnley não ganha há 4 jogos.",
+"casa": {
+"momento": "13.º da Championship com 30 pontos em 22 jogos, na metade de baixo; 4V 0E 1D nos últimos 5 jogos; em casa soma 3V 1E 4D.",
+"estilo": "Costuma ter mais iniciativa do que o adversário (14,7 remates feitos contra 10,7 sofridos por jogo); ataque produtivo (1,8 golos por jogo); defesa permeável (1,7 golos sofridos por jogo); jogos abertos: 70% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Favorita (44% contra 32%): deve tomar a iniciativa, mas sem margem para facilitar."
+},
+"fora": {
+"momento": "23.º da Championship com 17 pontos em 22 jogos, na zona de descida; 1V 3E 1D nos últimos 5 jogos (não ganha há 4 jogos); fora soma 2V 2E 4D.",
+"estilo": "Jogos equilibrados em remates (13,3 feitos, 15,7 sofridos por jogo); defesa permeável (1,8 golos sofridos por jogo).",
+"abordagem": "Parte em desvantagem (32% contra 44%): deve ser compacta, defender em bloco e procurar as transições e as bolas paradas."
+},
+"chaves": [
+"Ambas marcam em 80% e 60% dos últimos 10 jogos de cada equipa"
+],
+"noticias": [],
+"apostas": {},
+"confianca": 1,
+"source": "automatico",
+"created": "2026-12-24T12:32:05Z"
+}
+},
+"4ef09d78018f0bcc1c0d7365760e00a8": {
+"fingerprint": "golos1",
+"created": "2026-12-24T12:32:05Z",
+"kickoff": "2026-12-26T12:30:00Z",
+"analysis": {
+"resumo": "Espera-se um jogo com número médio de golos: 2,7 golos em média (1,4 do Sheffield United e 1,3 do Middlesbrough). Mais de 2,5 golos tem 51% de probabilidade e ambas marcam 55%. O Middlesbrough vem de 3 vitórias seguidas.",
+"casa": {
+"momento": "10.º da Championship com 32 pontos em 22 jogos, na metade de cima; 1V 3E 1D nos últimos 5 jogos; em casa soma 4V 3E 1D.",
+"estilo": "Jogos equilibrados em remates (11,9 feitos, 10,2 sofridos por jogo).",
+"abordagem": "Jogo equilibrado (38% contra 37%): deve entrar com cautela, sem se expor, e procurar o erro do adversário."
+},
+"fora": {
+"momento": "1.º da Championship com 45 pontos em 22 jogos, no topo da tabela; 3V 1E 1D nos últimos 5 jogos (vem de 3 vitórias seguidas); fora soma 4V 2E 2D.",
+"estilo": "Costuma ter mais iniciativa do que o adversário (15,9 remates feitos contra 10,6 sofridos por jogo); defesa sólida (0,7 golos sofridos por jogo); jogos fechados: só 30% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Jogo equilibrado (37% contra 38%): deve entrar com cautela, sem se expor, e procurar o erro do adversário."
+},
+"chaves": [
+"Confrontos diretos (últimos 5): 1 vitórias do Sheffield United, 4 do Middlesbrough e 0 empates",
+"Middlesbrough não sofreu golos em 50% dos últimos 10 jogos"
+],
+"noticias": [],
+"apostas": {},
+"confianca": 1,
+"source": "automatico",
+"created": "2026-12-24T12:32:05Z"
 }
 }
 }
