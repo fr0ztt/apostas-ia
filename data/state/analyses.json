@@ -1,113 +1,4 @@
 {
-"4f1841a9aef77583f8479fb1c91b014b": {
-"fingerprint": "golos1",
-"created": "2026-12-22T12:44:31Z",
-"kickoff": "2026-12-22T20:45:00Z",
-"analysis": {
-"resumo": "Prevê-se um encontro de sentido único, com o Sporting a assumir o controlo total e a criar inúmeras oportunidades, enquanto o Estoril tentará fechar espaços para minimizar os danos. O histórico de confrontos diretos e o momento díspar apontam para um duelo onde os leões podem construir uma vantagem avultada.",
-"casa": {
-"momento": "Sólido na frente da tabela, vem de uma vitória categórica por 4-0 no reduto do Gil Vicente.",
-"estilo": "Equipa dominadora com grande acutilância ofensiva, registando uma média de 17 remates e 6 à baliza por jogo.",
-"abordagem": "Vai impor um ritmo alto desde o apito inicial, instalando-se no meio-campo adversário e procurando marcar cedo."
-},
-"fora": {
-"momento": "No último lugar, embora tenha quebrado uma série negativa com um triunfo caseiro frente ao Santa Clara.",
-"estilo": "Sofre consideravelmente fora de portas, encaixando uma média superior a dois golos por jogo na condição de visitante.",
-"abordagem": "Entrará em bloco baixo, apostando numa postura estritamente reativa e em saídas rápidas para o contra-ataque."
-},
-"chaves": [
-"Fragilidade defensiva do Estoril fora de casa",
-"Volume ofensivo e remates à baliza do Sporting",
-"Ausência prolongada de soluções profundas no eixo visitante"
-],
-"noticias": [
-{
-"equipa": "fora",
-"texto": "Vagiannidis faz de Maxi diante do Estoril"
-},
-{
-"equipa": "casa",
-"texto": "Peço sempre calma a Luis Suárez: Paulo Fonseca vai lançar capitão do Sporting frente ao Estoril"
-},
-{
-"equipa": "fora",
-"texto": "João Gião, o reencontro com o Sporting e Nuno Santos: É uma perda para o futebol português"
-}
-],
-"apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "AS Roma 0 - 0 Sporting CP (08/12): Resumo da partida",
-"source": "365Scores",
-"date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTDJIS0pFbFNkZlplelZZNmlLaU5nVU9uM1EySFV2R01nOWJkeVdLYlk2NHN5UTVWNkFtYWdUZjdfS0VDeXNlTHZYSVBTMDN4YVc0Y0RVSk5XaldNekxSLXBUclRTa0RnN3k1Ri1UMWpjX3Foa0FmVG96R040eTRjdVJqamhkOHo4MFhj?oc=5"
-},
-{
-"title": "Famalicão x Porto: onde assistir ao vivo, horário e escalações",
-"source": "365Scores",
-"date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTVZYWFgwMWpkZEI3akJ5U3dzblRFeUdDbmRyV2RjUFFUYVV3eVNnbnFiSHAySmd2WUwxX1NNczZwWXQtenBXZjMxQkM1bHp5MFI0ZXBDQnJrdGw4WWFzSFM2VHFORGk3Z0xxRmktWlFKTEJ4RzRKYnFFVnlZem0wTHZmbllqSFVKNlNuTWFFcHBGMGs?oc=5"
-},
-{
-"title": "Rio Ave x Benfica: onde assistir ao vivo, horário e escalações",
-"source": "365Scores",
-"date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZXFfV2FWS19EQ3JqS0J0TDBHTUIwTkZGUG5qVnZRNThGSW5LWkhxa1Y3YVMxREE1UmhUcGdJYUcxaERGU3dlM29SaTdmN0l0WkgtZzd4QmhlTWNUYVEzZVBwMDRWakxfS3NKMllCVmhDUnRGZW5uWTl2Rk10VW9iRUVZZldPNnZWazgyaFRRM0cxLTg?oc=5"
-},
-{
-"title": "▶️ Porto B x Sporting Lisbon B Streaming Ao Vivo, Dica » Como assistir - 22 dez",
-"source": "FootballPredictions.NET",
-"date": "2026-12-20",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSW5YamV3TVJITi15cVdHYU90LXJkckhWUTRsYmFJN3hrMEpZb2ZJT25kY0Jua2tORjVrcXVHNGNNU0xGOExxemZheTNCYy1ZU0ttUGNtYVFyMEdFQ2NUblJmRzdhV1BkaGcyMUpDWVlxellKbzdubEtfR0xGQndoX3ZCNEVHQVlVVWlQeU9R?oc=5"
-},
-{
-"title": "Sporting x Estoril: data, hora, onzes prováveis, antevisão e favorito no jogo da liga portuguesa",
-"source": "DAZN",
-"date": "2026-12-22",
-"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUTZaS1k2MTNzQlUxLVhFT0F0ODZIeGo3Z0dLTWhPemMzcHI1bnY5alVGTzZUTk55ME8zNm1BUWxZdzZpQ29ubGVRVDh3OGY5VDB5am96VDJfTEs0ZC1FRVBOTGJfUFdQbFd5dUVfb2V5ck9mTDc1TTZ6TjJlTFM4amhfMzNkNVZtNHE3Z2FuaTZNLW1JOUVLRlhvaUZKWEl2S2p4Q0JyS2w1S0U3Z2NXUkd2bktOemhwZGVIM1RObk9KcGhYdzZJajljRXNILUN2S25IM2xNUUFrSkUxZlJSMnk0NVNSaVFTR29Hdjk5Yw?oc=5"
-},
-{
-"title": "Vagiannidis faz de Maxi diante do Estoril",
-"source": "Record",
-"date": "2026-12-22",
-"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ2NaazA2TVNQMXE0YkhZQi16QjIyMjJ4aTVHRFloOE5TNjdvSVpycVhJbkFvVGY0ZUprTmgta3A1Ymg5X0VIWUlFUGF4QzJGcElsRm1KVTA3ZU9KS0RLVEZINE5Ra3JwbUNZNGdlU3FVRWNKVzRnMjVjX1BwRi1ZWWpldzc5QTU0eXY2a3lCRVZiSmxLRTJuZVQ0QnFkb05YUkNrd05YcHdaM3ZlRjNkYlRNUGxKMjI5U0xRQlFrNXBJZUJVaTB5WlRiS0hVZHFvNWFDWDhNT1VsZzJ1LWc?oc=5"
-},
-{
-"title": "Hoje pode ver em direto na TV…",
-"source": "A Bola",
-"date": "2026-12-22",
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYnVIa1pkdlFWelZUdDNRZ054SHVGYlNST0VfMDMyRkhWWDh3STJ3WW50Z3hzbklnTm1TbDM3bm5tRmJQNkhEZFJmcGJQT19RMlRrQmJpMFM3b20yT3I2NGNYWWJ6X1c4b3MwdklWVk5wTy0zdlhKazhpSG1XR1Y5c3N3aUZvVldMdGJ4NW41ZXRuNlowMmRtU3R3?oc=5"
-},
-{
-"title": "\"Peço sempre calma a Luis Suárez\": Paulo Fonseca vai lançar capitão do Sporting frente ao Estoril",
-"source": "Correio da Manhã",
-"date": "2026-12-22",
-"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN0E2UTdOQVZGYXVGbkN4UUZxTWJtZ1RNMHUtOG0xZThNTTVsakFFbUFaZGg4WFVobGdIa2pmajFZQTdRbk5FXzVLRkhudVNZck1MQUlhWHBEcFctXzNPQkxPX1R2OWdZNnd1Q2FsTzlZSks3c05IdHJkVkdEekxDaDJVbGYxa0RlTVdEY2o2aVRzaVZ5dDRnWUVQX0xTU0llMHZxT2RqLWdJdmRTdl9xNEV3TGk1VFp1R1Y2T3g0eTh0VWNzTVJtNFZvTmlQLXFZb3lUZDZtS1h3T1XSAdYBQVVfeXFMUGRoQ2pPQ2FIeDJKMjRUMjVwd0lUMG9uYXV5OFBkbW5EWEN6ZkdOWmc4OGY1cHdBZ1RPU1VIdXdZdjFWOWt6R1hDSEE1N1RJNHNzQXo5MGJjYVNZWEFYS3N4TWo1Y001WkRYT1pOSHEtYVFPdk81NUQwT1JaMlB3aHNlbG50RnNsSEkxZlE2anotTlN3TE5iNFFlSWtsUDcxTjBCVXFVb2JVVnhXRFlUSkhVbDZ3azVNNHhuVEEyVGFIUDN5LUpCQjRiMzFmd3lRaDNuQTNyQQ?oc=5"
-},
-{
-"title": "Plantel Estoril Praia 2014-2015",
-"source": "Liga Portugal",
-"date": "2026-12-20",
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa3MwZUZaWmg0dTI2b0hROGtPWkVPbmtoQ3dCcFRWN3hTWEN1VXRZWTNsbVVSUXgxZU5aTXdweTMyWFp2U1Bac29QeDhNOGF2UlpvVFM0dXdNWXdqVzJ1R2FJNGpqbTBQemhkTFI0STFiWFYzN2QxXzNGOWhBREZXUU5Rdw?oc=5"
-},
-{
-"title": "João Gião, o reencontro com o Sporting e Nuno Santos: \"É uma perda para o futebol português\"",
-"source": "O Jogo",
-"date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRVdaM0EzNDR1UEMyZUFOT25hdzhIOGU0YWRoUGN3cDZGdnU3Q3ZMZWhwUUE5OF92N0FfaGZiSGlLTDhDRUNZM1RrbGRCb0Q4S2NkWUVHeFRNamdQd2ZQc1RibTFTeVdlaWE2dkV1N2wtd1ljLXBQWUNDNlVsV0hDaUFSb2duTlRCS3NYa0plcUo1LVZNV0wxak1PV0RmT09yUXdVT21uMG52b0dGNWlIV25QSkIyblRMTHlRMVJNUUk0dXE4aWFqTFRQRWJZUQ?oc=5"
-},
-{
-"title": "Futebol antes do Natal: onde ver o Sporting x Estoril Praia da Primeira Liga",
-"source": "Bola na Rede",
-"date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPajZnR2RWMzhPc3JWUElnb0ZhWUxhLWdZdHBLdWw2SmFmYWFHX3hWbjdaZnVHenB3Wkh2UXdSNVUtUV9JUlNDeGZpYXhGb0RrWlZiN0g2NGRpOUZkNmFoUmRIS0hXd3ljQzg4WnNkRTctSkE4ZUhEbVlMaFctVWhGVk5GR0hCNGpiWWZERjNDdGlGc1BubWlBbElJV3gxeUdHSllHMElKNG04VjIzMjhKclIwWHp6bHZvSjFqZF93?oc=5"
-}
-],
-"created": "2026-12-22T12:44:31Z"
-}
-},
 "9b2b8f1670af8c1e03edf1e9f5e2e2f7": {
 "fingerprint": "golos1",
 "created": "2026-12-24T19:13:55Z",
@@ -2265,6 +2156,238 @@
 }
 ],
 "created": "2026-12-24T19:13:55Z"
+}
+},
+"ea74062cacb8d0c5b9267b578f2c63db": {
+"fingerprint": "golos1",
+"created": "2026-12-25T12:17:34Z",
+"kickoff": "2026-12-26T20:00:00Z",
+"analysis": {
+"resumo": "Espera-se um jogo competitivo com tendência para golos, impulsionado pela alta produção ofensiva do Manchester City e pelas fragilidades defensivas recentes de ambas as equipas. O Newcastle tentará aproveitar o fator casa, enquanto os visitantes assumem o habitual controlo territorial.",
+"casa": {
+"momento": "Em bom momento, com vitórias recentes convincentes fora de portas, embora com alguma irregularidade em casa.",
+"estilo": "Equipa vertical e agressiva na transição, com menor posse mas perigosa no último terço.",
+"abordagem": "Deve entrar compacta em bloco médio, fechando linhas interiores e procurando ferir o adversário nas transições rápidas."
+},
+"fora": {
+"momento": "Nos lugares da frente, mas com várias igualdades recentes que revelam alguma vulnerabilidade defensiva.",
+"estilo": "Futebol dominante baseado em posse prolongada, circulação rápida e constante ocupação da área adversária.",
+"abordagem": "Vai assumir a iniciativa do encontro, instalando-se no meio-campo contrário e expondo-se a transições."
+},
+"chaves": [
+"Duelos individuais nas alas",
+"Capacidade do Newcastle em travar a circulação central do City",
+"Aproveitamento das bolas paradas",
+"Eficácia dos avançados face ao volume de remates"
+],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "Matthias Jaissle poderá ponderar mexidas na defesa, enquanto Lewis Hall continua a destacar-se."
+},
+{
+"equipa": "fora",
+"texto": "Processo relativo a regras financeiras continua sob análise e sem desfecho imediato."
+},
+{
+"equipa": "jogo",
+"texto": "Partida grande do Boxing Day com altas expectativas mediáticas."
+}
+],
+"apostas": {},
+"confianca": 4,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "Newcastle v City - 26 Dec 2026",
+"source": "Manchester City FC",
+"date": "2026-12-24",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTmlNeDBxSDhHWk5vQ2I1bE1hc1VpVVdYNGF2N2R4VllrazBYR3A0Mzd4elMtNUZLSV9RTjZ2cjM1YUpsTnpZOG9NZUNpOEJzckpxYTJUQkpUR1FoQkhCMW5McEtxTF9JbENzdkROZVRfcG9aWExRS3lOQnFqRjhTRmxHYzlfOF9fMVo3NkVJdFg1TlB6U1VXVGhNdTg3ZDV2?oc=5"
+},
+{
+"title": "Newcastle United v Manchester City: Match Preview, Team News & Prediction",
+"source": "The Newcastle United Blog",
+"date": "2026-12-25",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTG5zb3RzUV84V1NBcG1JbHZfZmFBWWFzOXZsbHF6cjZxV2l4RUpQN2pVWFlNY04xVjBHa0pyM0tsMzVXZFdYTDh4R3R1NUZma3R6TXRZUzFnUmRHYXpwWTJYVUlTMURWZnpmZkdSZkkyQzRfMmRXVHdZM2hHYTY3Rm5fVHdONGM?oc=5"
+},
+{
+"title": "Preview: Newcastle United vs Manchester City - prediction, team news, lineups",
+"source": "Sports Mole",
+"date": "2026-12-24",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYkpFeWVVM1BIb2g2cVZYV3BLVU45R19SaTcyTzlJc1ZLQ1RfZHYyY2NOMXZ1N28weVd3MGkwVnNlMkpZQ0QwNTFBUEJzQy1TdUV4SVJMcmx0ZW81WWthNW9qeUlRZk9PQkxqcnBETVFxa1g3cDZRZmRfd0lFVXhnb1B1Q2ZPTy1EQ0NnVW5rZjI4TDFwUXFxeE5LZjJuNVhPX1BUcWNpS0NDelNOdy15allOcG9xQmdy?oc=5"
+},
+{
+"title": "Newcastle United vs Manchester City Predictions Saturday (8pm KO)",
+"source": "Squawka",
+"date": "2026-12-25",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSV9xazlWWEpmaFZiVVlzZDNUQi10YzR1RkhCR1lhTHlYOVdBMXF0QWxDb2xQM3MyUnQ1MnBpMTF1X2tJdENyUFo2dm1Jbl9wZUpqYjRNelFLTkRXQ0dmMW9USUw1S3g5b2RFeTdXTXpwQkZYTHlRQkFwYldCWnJOdUtIdVczT1gzVVNlQUpIUENxZHJTaFdTM056eGRvRmxwTmdkLQ?oc=5"
+},
+{
+"title": "Newcastle - Manchester City",
+"source": "Soccerway",
+"date": "2026-12-24",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa004RFVaYkg2RENvSUR4ZzdLbkZ4X1IyUUdESXdwUkJFT01DWExzY2N0Ykp5WHZ4ckpCV3F1OG9YVlVKSUplM1NBcDdpLVlsOXIwNFFLMEZ5RC1CbXRaMC1fWEpwOWpXWXg0d1lnM2tkS1huT0VTcHZiaEp4a0JnTmdPRUJsaEE?oc=5"
+},
+{
+"title": "Newcastle United vs Manchester City (Dec 26, 2026) - Premier League Live Score, Result, Stats",
+"source": "GiveMeSport",
+"date": "2026-12-25",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeXFaajRqOGc5aTduVkFtOUdsend6Mnc2UzlESFFmNE96ZHhROVFMcWxGUHFpQi1wNTlvR2IyNDNmV1ZDaEpnQUlZZ2dkREJQUnVOVXY2R1hCVnRCcWpadXJYY28xNmotbW9lVjJQWVJDM0pKMGNPZ0NWbk8yNXprdFRCSGRIQUcyTFpnbkpJVkpnRU1JQThYZQ?oc=5"
+},
+{
+"title": "Newcastle United vs Manchester City: Sky Sports TV channel, live stream and kick-off time",
+"source": "Goal.com",
+"date": "2026-12-24",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeERFSHAxTmhobnpVR1R5YVp5NThqT1lXOFIyZk5jbXJ2MDhIbjY1alY4Tk14MkFWYzlyLThKZGpoMm5BQlJVTmpwTU1WTnhsRWI1bE8wQ2YxYUMxSTR3VDV3djRyYXEyWWk0RGJHMVVvTks1VzN4cTh6VzdHSkVsYWhlemw2MUkteG9JSXh2Ri1KVFNYck1fT191OVhOcDA?oc=5"
+},
+{
+"title": "Newcastle United v Manchester City: City to stumble against marvellous Magpies",
+"source": "Betfair",
+"date": "2026-12-24",
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVkFMWHp4WjdyY2xKblFrblpzQ3ZUMmpMN3NVSWVqZm9ZQi1TaGRwUndHaEY2RU5aVTlrUUlGUzJaamhldmRObXNFc3FCd3V6X2VaTXpUblE0ZTVkZjJDMTFSbzRla05RZzVqR2dWUHhaVW8zSDluc2V4TENsQlBoaXdDMVlCSnhnNHAzalY2X2RFaFJsQnA3ODUwdGxlQkRBSER3eHE2VjdOMkt1azBDS3IwOS1zdHQ1aHRUdDBQLWEwLVZRWVBDY3NOYVNpTG5YZzIzTnZMSFozR0VzalHSAeYBQVVfeXFMTTNkc0t5MVhEbDV3eEV5enR4X1VxVWtpZGQ2b192ektndXktLVhPTnhKN2dCWDRSdnBVV2IzeUhYQjB1clh0U1BxRFZwV2gxT2IzNmVIUmZ3YVYzcS1jY0cxV25DSTNkR3JxaFZ6MVhRNnZkemhOeU5lU3l5eklmTldaSTFMangwSG1WMnAzZC1OMmRYZDQxdXplZWI3NzFVU0FJaE1abmVPel95cGtQTGdlWGxVRHoxNHYxTVBMYXBXcUc0akcwdlJfcWNQMHR1VVVacURJQ1A0T1NxU1dWY0ZMUF9jR1E?oc=5"
+},
+{
+"title": "Newcastle United get royal mention with ‘not fit for purpose’ claim",
+"source": "Shields Gazette",
+"date": "2026-12-25",
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS0RIa1lfbE5JeHZDOVFMY1VhM19Xb0ZuSUdXaHBmNDNVWTlvNS1KMnFZQ2Zsd3VqSlU3NHQ3UkJWa08tcWo2T1Z0TWI1alhiZUVEdkJheWpKeWM5OFdSOUxsTE90R2FnSEZfN25QQXB2YWNLanV2WEpfMDZrNlktTEVnRzd2TWE4elZXUlNKWE1Pcms2TlVYd2tuNDQ2WG85NEF0NmZIbkp2SUNwODc1ZVQ2UElBRi1kd2J3aFRuOVAtZjZvNGxubUEybDFidjBaQXc?oc=5"
+},
+{
+"title": "Latest. Newcastle United wrap up biggest-ever Helping Hands at Christmas campaign",
+"source": "Newcastle United",
+"date": "2026-12-24",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc3BZZTBUbXIzeHRsNVlOLWU4eVlPYkotSVY2dnZJaGlvZlBhNmYxcW1sZ04tRU4xaVBwT2dYU210a0ZhUlNmUzZOVzdfS0NEYzZkbTVhRkZqUFRlR0h3Q0pQUTlWZG9fZTEwdlE2TlgzNWNHd1BseE5CQl9SUHJHazl0OV9GRkFZZE5yQlRuenhYQ2EzSHpwZWQ0ZVZtdm1vUmZwR0ZqVTNPdC0teHlOY2tpZw?oc=5"
+},
+{
+"title": "Matthias Jaissle could push Sven Botman out of Newcastle - Expert",
+"source": "Football Insider",
+"date": "2026-12-25",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1k1eVZxTGJ2ZUdtNkQzRnoyY3lER2lqS3JzcHRMRVJObjlUQXJWSmJYcnBoLW1MbldCa1NET0RSaGdTdFBYQWpDZEF1RGRDank5eFJHSFoxZ3lWVWtyeGJIRFlQZm1VRWEyQzlaTkRVcEhYa2g1c09ZR1ZuMTczR3dyZXpJT3NZVnpNbXl6Tmd5ZEVuUmkxOUtPYzBEbG0wdm54RzAzLU5RMXRhNGlpWExyTmp0QQ?oc=5"
+},
+{
+"title": "Matthias Jaissle praises 'special' Lewis Hall as Newcastle send clear hands-off message to Manchester United",
+"source": "Goal.com",
+"date": "2026-12-25",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUFJrWHBqTWlxR2lxellSdTVOd0JFNE1tdFBvamhYQ0pWYkQ0alh6WEVwYnViLU5ta1VCOHJyZ3VoUDlVMDFsWWI0Z0RmTFJYSG5nZXlsQVpFa19jeTY3bXQ0bU0tU3VYandKN3ROVV9ra2FtNC1JeTUtU1RZd2lIb0hlcHdlblc4S2FKWHMyQUdwemFQX1RTV2o3ZU5NNkpSLTNyQWRvSFhlOTdCc0loVi01Y3JLMWFHVDktaVpwWQ?oc=5"
+}
+],
+"created": "2026-12-25T12:17:34Z"
+}
+},
+"32a32463c9642d094b2b9904ac953a75": {
+"fingerprint": "golos1",
+"created": "2026-12-25T12:17:34Z",
+"kickoff": "2026-12-27T11:30:00Z",
+"analysis": {
+"resumo": "O confronto de topo da Serie B coloca frente a frente a solidez defensiva da casa e o caudal ofensivo dos visitantes, antevendo-se um duelo intenso e disputado em zonas intermédias. A solidez do Modena em casa colide com o ataque prolífico do Palermo, criando um cenário aberto a golos.",
+"casa": {
+"momento": "Excelente fase, com o segundo lugar consolidado e uma defesa extremamente fiável em casa.",
+"estilo": "Bloco muito organizado, concedendo poucas oportunidades e aproveitando a eficácia clínica no ataque.",
+"abordagem": "Procurará fechar os espaços interiores, apostando numa transição rigorosa e explorando os flancos."
+},
+"fora": {
+"momento": "Líder do campeonato, com um ataque muito produtivo mas alguma permeabilidade fora de portas.",
+"estilo": "Ofensivo, com grande volume de remates e presença maciça na área contrária.",
+"abordagem": "Vai tentar impor o seu ritmo desde o apito inicial, assumindo riscos na construção para quebrar o bloco contrário."
+},
+"chaves": [
+"Duelo entre a melhor defesa e o melhor ataque",
+"Ambiente de lotação esgotada no Estádio Braglia",
+"Eficiência nas bolas paradas",
+"Gestão do ritmo competitivo após a paragem"
+],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "Bilhetes esgotados e forte adesão dos adeptos para o jogo grande no Stadio Braglia."
+},
+{
+"equipa": "fora",
+"texto": "Equipa técnica prepara o teste mais difícil da temporada na deslocação ao reduto do segundo classificado."
+},
+{
+"equipa": "jogo",
+"texto": "Encontro de cúpula da Serie B com grande expetativa em torno do confronto tático."
+}
+],
+"apostas": {},
+"confianca": 4,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "Pronostico Modena-Palermo: analisi e probabili formazioni 27/12/2026 Serie B",
+"source": "Calcio.com",
+"date": "2026-12-25",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVHBjMTNlN1RnbG9nZmVKSHZwM3RMZXNpWWpvZE0zQXZtV2JMUHhWdHJFNG5OSWJPNjR3WkR4MUN3MFFpUEs2NDlvQ1FfcWE0MkxFN3VLdUp3cVFaendwS2xmc1ZKbXE5N0pWNlR3Wi1tTUFPWHltV0REXzVHX3EzVTJ6M1BjLVhhUkFXamtHQjVJX3gzeDE4SFFNV3M1TVRILUROT3ptZzR5OEU?oc=5"
+},
+{
+"title": "Modena-Palermo: esauriti i settori locali",
+"source": "Modena FC",
+"date": "2026-12-22",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4V1d3YzlZRjlUOGNGWWk0NVpjUlRQNERVd1pVT29YRmVhX19vemprX0F4QU5qSnJzRGEzV0h1SFZqYW1hMElIU19pdGxQM0R5Y1dSbnoyRWdDMTFod2JmcTE0N0xnRDg3c0luTExOcG12WjdM?oc=5"
+},
+{
+"title": "Modena-Palermo allo stadio Braglia: modifiche alla viabilità",
+"source": "Comune di Modena",
+"date": "2026-12-23",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMmEwOGU5VnRPV3QtakE1aXViYk9PYk0yLVJQLUJYeVV6RklpYXVnN09IZW9qY05CZEJia0lMZlBtVU5GcTBMMklCZS1RS0RkZVBxT2VTbGhXcXhHbDdiai1lbGRfTVkyRGhEaUQyZzA4c0h2Y2dCQ2E1eU9mSjJzWkZvM3NrMGdMN3djZlVnc2M0c2tzX3p0UWF4VUJSLTkySWp1Y1FOR0g5Ymg1ZGR3?oc=5"
+},
+{
+"title": "Attacco alla promozione: Modena-Palermo si gioca grazie a due super tridenti",
+"source": "DAZN",
+"date": "2026-12-23",
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNU2R4VThaZnZpZ3FQS2JCa2ZHQ1RPZXNLMjhaTTl6VDRRZHNZZU5JSGF3bkpHa2YxdUVjUlRSbnB2X2JFaGlHYU9Pd0FKUkM5aEFWclN4LWhVWFZDdmtBaVRHRmdSbVl4T0JoWGVRRDZZV2dicFhHSW82ZF80RmJCS3RzNUJYamJFMV90X3dlVUkxR0xLb0kxcmxIVExmTlY4cTFYV3RraWw4OElHM09wRjVFUVhnQV9RS0xJOUJWakJIaG9yUUJ5MnFIWS13M3I4NTJVOGlGclU?oc=5"
+},
+{
+"title": "Modena-Palermo, sale la febbre. Bruciati quasi quindicimila biglietti",
+"source": "Il Resto del Carlino",
+"date": "2026-12-22",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQmFWWUgwRzBNbWVEX054SWo2REd2NktUbUhNSW4yYVJsM2Z6LVR0blROcnBLR1RHZ21hb2NSRDNYd19BU05YYm9jYVZZa0dnSnpnQjEtRXZoOFVXUHc2bzQ5bk9jcFdmdy1ZRHNiMGI3NlBaM210Mm1xS19uSERwbi16WUl2V1phNzh6eHN0V3phLUVpZGRkWWFiQQ?oc=5"
+},
+{
+"title": "Modena-Palermo: cambia la viabilità",
+"source": "VIVO MODENA",
+"date": "2026-12-24",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbjM5RS1iaWE2d3dpeS1sUlZ4V3ZGdEJVWndCUDdyNDF6SHM5bDRCTm1pUnZYS1EtZVFVLV9PZ2lSNUROQkdmQU9TWi1wQktfU2NoU3V2VUNOeHktR0ZEM2JkblRkS19ZZ1hINUZiYWpCUFhaN1ZRM1EwS3dxbDVvckxn?oc=5"
+},
+{
+"title": "Modena-Palermo da tutto esaurito al Braglia: sbloccati nuovi biglietti per la sfida al vertice",
+"source": "La Pressa",
+"date": "2026-12-22",
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSEZybThhZzNtZ1M5anIwMUlLUWU2eExQSVR0R1RabVA4ZVZGVzJCRExMa2tjdTIwNFNHWnVCcUJ2ZUI5UHpxaTEtdXlxS1owYXJ1N3pwMWpxeGFIc1FmWjhTbzQwRWdqbmJNYlhUUGZFM0VoMTdQNG1CeXFXV010emxPN0puUVhDdFh3M3hZQ1BNclFHY0ZyNG1Id1dKdUlSNjRqeGxaZ0NoQnh6RDZGS3NpdUN2WW16ZG9iNUFvVUtpZkdJek9feHZUSnQ?oc=5"
+},
+{
+"title": "Modena - Palermo, il pronostico sulla Serie B: super difesa contro super attacco, goal protagonisti del big match",
+"source": "Assopoker",
+"date": "2026-12-23",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYUl5azRkLXZmZURpWnV5REtGeXd2MkJWdXFqVDUyQ253U0VFQ2Y5Q09ZcUlTckFnS0ZXU2tKaWdaVnhlTlVMdmFWMm5IQlBpTDg5MFlxOWdKMEx5OC0tMU5IN1ZhNTloQzZLUUo5MU5EZVRkOGxHZHhjV1lpM1RlTnBCWW40aWNSUE9Tazl4T2FXRFc4aWdQTGtB?oc=5"
+},
+{
+"title": "MODENA CALCIO, ARRIVA IL PALERMO, CRESCE L’ATTESA TRA I TIFOSI",
+"source": "Tv Qui Modena",
+"date": "2026-12-24",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaEFWRlJCRDZ4bUxTbElJdUhnUjZvTzhSejZFT2wtUlFvOUlTVDdZN1RRQk80SmdWWmQ0aFAyNW5CWUFzeW5paWxOQWRMR1NIY2dpSVF5WlVpbXBoZ2RnYTZ4bmhGUzM0akRkcm9vd1RZalUyT2xjNE9ZWWZPQ1VraEtNN3A4SXpu?oc=5"
+},
+{
+"title": "“Under 13 e i Mini Canarini”",
+"source": "Modena FC",
+"date": "2026-12-23",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvMDdjUThoalBHOEhSX0dCUnNYQVdkSTVkc1o1MVcwX1cxYmN4R3oyV2lVbFMydFR4Zm9OdzRuV19hV0NyUC1lVVJjRVhDSGVjOU9USlE3cmFCa0VqVlFLMTN1STBxRXg5Unc?oc=5"
+},
+{
+"title": "Il fortino difensivo del Modena contro i “cannonieri” rosanero: countdown al big match",
+"source": "Gazzetta di Modena",
+"date": "2026-12-24",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPazRlMk0xTWswOXc5aXFuM1pnNmNGaVFCTjhiX0ZVRy1VLWVFYmxaNzFfNmtLcnhlMjRwTmNzM3FnZlNGVFRlT0RQWFNNNEZNSXowOXJJLVR4RjZuSlJNS0pnSENSMWM2emhpNWlIeEFvZWptb0hJM0JhNzlka1d2aldXdG91YUViTHlNXzl0RU5fLV94T1lNaFdVdXdiaklMNVlFY0VQczcyZm5ub2tzSWdQQzFmNzV6TFM4aWNha3N1Z3dE?oc=5"
+},
+{
+"title": "Modena-Palermo, i Rivetti contro il City Football Group. Due modi diversi di fare calcio",
+"source": "TUTTOmercatoWEB",
+"date": "2026-12-24",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb0lBZVYtel9vV2s0cXptMjdtLTBzbFB2SndEaEp5NDk0LXJ0NmprMUhDSkFhbllLc1pSRzIySHlFX0oxRlBHWldfd0x5Qlk1N0RJYW10dU9ZajYyVXg4MnlxOE1PSmhjellpamRqTVFZc2dfT1VJV2IwSlJwQ0wwaDgyUjRHcU53SERWN3ZqZG1BNXlTZHVrd0lqbXlxUEdxZEdFbQ?oc=5"
+}
+],
+"created": "2026-12-25T12:17:34Z"
 }
 }
 }
