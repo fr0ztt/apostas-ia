@@ -2375,33 +2375,41 @@
 },
 "35e5fdddd98872b3c4efe4a58ce46563": {
 "fingerprint": "golos1",
-"created": "2026-12-25T18:58:51Z",
+"created": "2026-12-26T17:50:16Z",
 "kickoff": "2026-12-27T14:00:00Z",
 "analysis": {
-"resumo": "Antevê-se um jogo com tendência para muitos golos, tendo em conta a fragilidade defensiva crónica do Coventry e a propensão do Chelsea para partidas abertas e com alta contagem de golos. Ambas as equipas revelam grandes dificuldades em manter as redes invioladas.",
+"resumo": "Espera-se um jogo aberto com tendência para golos, impulsionado pela frágil defesa do Coventry City e pela capacidade ofensiva do Chelsea. Os dados apontam para muitas oportunidades concedidas e um ritmo elevado.",
 "casa": {
-"momento": "No 15.º lugar, vem de um empate a uma bola com o Bournemouth, procurando afastar-se da zona de perigo.",
-"estilo": "Defesa muito permissiva (média superior a 2 golos sofridos por jogo), compensada por algum atrevimento ofensivo no seu reduto.",
-"abordagem": "Vai tentar pressionar e aproveitar eventuais desconcentrações do adversário para chegar ao golo."
+"momento": "Passa por uma fase muito difícil, sofrendo muitos golos e com várias derrotas recentes na Premier League.",
+"estilo": "Equipa que concede muitas ocasiões ao adversário e revela debilidades profundas no setor defensivo.",
+"abordagem": "Deve entrar cautelosa para estancar a hemorragia defensiva, mas obrigada a arriscar mais perante o seu público."
 },
 "fora": {
-"momento": "No 10.º lugar, vem de uma derrota caseira frente ao Aston Villa (0-2) e procura recuperar consistência.",
-"estilo": "Equipa de transições rápidas e forte caudal ofensivo, embora mostre pouca segurança na mancha defensiva fora de casa.",
-"abordagem": "Vai assumir a iniciativa do encontro, expondo-se a transições mas apostando na superioridade técnica para desequilibrar."
+"momento": "Alterna exibições consistentes com resultados irregulares fora de portas.",
+"estilo": "Assume o controlo territorial, criando volume ofensivo considerável através de remates e transições.",
+"abordagem": "Vai tentar impor o seu ritmo desde o apito inicial e explorar os espaços deixados pela defensiva contrária."
 },
 "chaves": [
-"Frágil organização defensiva do Coventry",
-"Elevada média de golos combinados esperados para o encontro",
-"Capacidade de criação do Chelsea no ataque"
+"Fragilidade defensiva extrema do Coventry",
+"Volume de remates do Chelsea",
+"Espaços nas costas da defesa caseira"
 ],
 "noticias": [
 {
 "equipa": "casa",
-"texto": "Sky Blues spread Christmas cheer at local hospices"
+"texto": "Frank Lampard speaks out on Coventry City squad size ahead of January transfer window"
+},
+{
+"equipa": "casa",
+"texto": "Team News: Coventry City vs. Chelsea injury, suspension list, predicted XIs"
 },
 {
 "equipa": "fora",
-"texto": "A Christmas Day message to Chelsea supporters from Xabi Alonso"
+"texto": "Talking Tactics: Sent to Coventry"
+},
+{
+"equipa": "fora",
+"texto": "Chelsea XI vs Coventry: Predicted lineup and confirmed team news"
 }
 ],
 "apostas": {},
@@ -2409,28 +2417,46 @@
 "source": "gemini:gemini-flash-lite-latest",
 "links": [
 {
-"title": "Coventry City vs Chelsea: Sky Sports TV channel, live stream and kick-off time",
-"source": "Goal.com",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcGN5NV9XbmVwV3ZaMGoxZ1VQVnRwaE5PVW9VamVwR3pfdHJVWFp3Mmw3emkzWXZvRDhoTE5BU1lSbXoxYTZhQzc5RHRIMTJDXzFrVG9IRllwSDRDdlZjbUNWSXp3b2dBdUYzVHloUjNxSkFUV3BaNHBsMDRaeUE2ZFIyVmtUTlZzNGh6MlR3akQ?oc=5"
-},
-{
-"title": "PREVIEW | Coventry City vs Chelsea: team news, lineups, predictions (Premier League 27/12)",
-"source": "Yahoo Sports",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeGRzVVYxYVhCVDg2ajhtMmJZVTdGSHU4T2tpaFhKVkNCek8tVzlEeHdyb3ZrLWMzZlpmX2Nwckt1d00xbW9oZ2xhX29CeDVPM2lrbGpYUGFMM3lNTWtFcmpoYUh4MVJpNW85OEdpVmF6OWFPeGtURGJzRFhObzV3RWNIZ2ZScUJfeHZ5LXdMN29UUQ?oc=5"
-},
-{
-"title": "What kit are Chelsea wearing against Coventry City? | News | Official Site",
+"title": "All you need to know: Coventry City vs Chelsea | News | Official Site",
 "source": "Chelsea Football Club",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlpCa3BLTXhSNFRnOTBMTkVKaVlKYmdCX3V0U0NoWkZRUnlUeVh4Z1JsaUhOT3FMY3YzdlF6SGp2VFh3T2h0cG9BUEJmc1VuWnBhRkRNeGk4dHpuWXZ2MnZMRkNkOWtLVGVyQ0JlN1NMMUpKSVRvMHdua01XTVBQdDdJb0h5ME53QTlfOWItb3ByVUdDVHFv?oc=5"
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMElHNjduWFFDSDFiSFhYWDFIcVNDZWhVRmRaemprTnNoN3JZRXlEYUFQcDhvUXVPcTExUXIwU3RnOUQ4NFA4andTZmQ2SkI3bmtueFpsTXhUWG10WUNYZlpsYUREVUZLOVY4MjNHQ09mWERMOGcxM0NmSmZCOUN3U21JYUx3aHRXU1FtVnYzZkM?oc=5"
 },
 {
-"title": "Chelsea news: Blues at risk of unwanted 36-year feat over Coventry City, Ipswich Town fixtures",
+"title": "Preview: Coventry City vs. Chelsea - prediction, team news, lineups",
 "source": "Sports Mole",
 "date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTUx3NzZjblBUVFdwWEM4enlwdWEtTlpXQjdNalpqSElSZ1Y2ZUlzUHVOTktENnVSME90WGFRbHkxajNfR2x3WVI4ZVpJWGJrcHh0Vl95SFVaVUhlUFJ1cHh4RUgzNjFuYXFhZmd6WTM4VUdsWUJNRUM5VVo0WVVCQ2cwUmJLbWJCeHdDb2l3dFRuQ21NRENMYXFlQUxMLXo2Z2ZTb01FTUt3c01aRFVuQk9ZUk56dFNia0x1U2M0TGJzZjltWkt4QWlvYw?oc=5"
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWUtuTlctUUxibFd4ZS1lRF8tZ21udWp4a25kVkpSblIzaXJDd1o2TEUyaDZEa0hqeTdkdXhIUTdlb09ocGJlRExxYzJZdUJPR29XT2N6QjFJbnFhWGpZM2o5NHVVX3lLTDAtQVN0ZDc5V3E0Q0VwQlhvT09CZHlUSHVTMkdDMW14S21sZVZEcmx5OGRDdXFDSzhia0Q3NUs3UVBXUDB2R25NMTVLS0wzQ1hBRnVBZnVUWUFrRHJvYXFOTzBsV0d4TDlVV3dBcEwwWVBtRA?oc=5"
+},
+{
+"title": "Watch Coventry City vs Chelsea",
+"source": "TOD",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVjJhMUczLWdCOGcwM3FVSVFTbXRvU0V6U1Zvb2kyMWlvcF9EQWZuWnpkajJyTXNRam83VndJVkEweEtVLTQ4R295dVZvNUJyeEc3NGVhbnUzcHRTbEx4bzF1RGNGTzdSWmp0SkRSRXVLUmhXcVlMV3MzRTZkeGx6RkdCc0lZX0NkeV9uTlNTTTJJX1pISnpFczVEY2xhWUt0N0E?oc=5"
+},
+{
+"title": "Coventry City v Chelsea Bet Builder: Pedro can help net 17/4 bet builder",
+"source": "news.bet365.com",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLXVhVTNIVm4tMnZVY0xGeEwxWW1ITGdrT1pEa1IwQkdaTjRMS0tWNm5IMUhtUlNBSzB6cUJkd0FZSUdLQ18wcnpqeHdHVy1heVJMSWtESGRIbXU0OEZQN2JPYWZBamtzV0pwSjN0OTIxejlaVlQ1RExpLVBWTGF5ZHR3WWhWLTA3bURwR0F3clhRWlp1QVZ1MGZfRURTTmRVa1o0M0JUZ1Q?oc=5"
+},
+{
+"title": "Coventry vs. Chelsea: Prediction, date, venue, and how to watch Premier League match",
+"source": "DAZN",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWmh5d3hwVDgzbHJicE1mRUVOa3NNZFVPb3pCUVFoRzlCc0R6b0hnYld0NldId2JmZUZxcFZzT2NmdHNDSVJMT080WFBTX0lRVkhQaXQyMzNacm9DTGFjQ0FCUm4wcXUzLXZHTlAwbF9YX19xaTZTS1Vhazh4Wmhnc3dVVTV1Y2FsM0FyTnBEallzS0ZRTWFNbHZrVEE0V3VsWERZWEp3M0ZNc0VzVGhXVEswUERuUDhyVy1hcGZBSmlMV0NBcUR0T0FRdjNVV2hPaUdibFlPZTJLXzIzRXc?oc=5"
+},
+{
+"title": "Coventry vs Chelsea: Where to watch, live stream, TV channel and kick-off time",
+"source": "Goal.com",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeWFPQXZVMFpsZ2tpcTNFY2xfbmtTQ2hXQkNyS1ZXcE0tdEtial9BajgxV2JWb1lVd0M2UlI3R0JoS1Jub0hNRlJIQkRVQ2Z1TFpvUkZXRl80SF84cC1KNWlVOUFITGp3ek9UUGNmellMM0ZJZTlCOEc2aXdQZE00c0ZaZEZ0WUNDb0xTa3NYdUtoQUNqMDE1Yk9QS0FjT3JXV05WOE1RMEFOYXZlQUE?oc=5"
+},
+{
+"title": "Chelsea vs Coventry City Box Score - December 27, 2026 - The Athletic",
+"source": "The New York Times",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVjhSc001XzRJSlZUbUp6N19vUDhQNkdWQVdKTGF3NGxtTktIVHVJbEhuUWJnbUhESnNHc09FcGRCamllUzVUUHl4cXhLN3lKXzdrTG9mVWp0czJ4c2wzdTg5VU0zNlJhNHoyeUZTRFp4VzQtMGlMYlZyb1AyNXJydUxocTFpdmZOQWFiYlktZ01IMTg?oc=5"
 },
 {
 "title": "Fan Village: Chelsea (H)",
@@ -2439,85 +2465,70 @@
 "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ENE4yNTlXdHJyT3U2eEdLdzdHNzcyRklJbklLaTY0QTUxUnFfbzRoNDllNm04OG85ZUl3UHhfU1p6cGN6SHdQVVgyb1hweWZqNlkyQkY2UjRSdGwzcVBhUDBvdE5pZXVHb1ZtZ1R6Znczek9VSjlqamN3?oc=5"
 },
 {
-"title": "Chelsea vs Coventry City - Premier League",
-"source": "The Chelsea Chronicle",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZE9HcmJQODlYMU9mOHlQR1VqVEh1OTE1b2NnOTh6S2d1X2JlRUdkLXlOMnhWWjBoQ2lSQkhZUjljZXdSUUZodjR2dVlhdjVMMDZkdEZTYmhpenRKRDdFWmE3MjZxNXdSMGQzdE80WUs2ai1ocnZ5aFNwZG9yd25SaHRpZHdWRXVkTGI2dkttNFZtVjF1QUlENG1QcUlldw?oc=5"
-},
-{
-"title": "Watch Coventry City vs Chelsea",
-"source": "TOD",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVjJhMUczLWdCOGcwM3FVSVFTbXRvU0V6U1Zvb2kyMWlvcF9EQWZuWnpkajJyTXNRam83VndJVkEweEtVLTQ4R295dVZvNUJyeEc3NGVhbnUzcHRTbEx4bzF1RGNGTzdSWmp0SkRSRXVLUmhXcVlMV3MzRTZkeGx6RkdCc0lZX0NkeV9uTlNTTTJJX1pISnpFczVEY2xhWUt0N0E?oc=5"
-},
-{
-"title": "Coventry City vs Chelsea Prediction, Stats & Lineups",
-"source": "Squawka",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRmswWWZYZnJISzhmYTRRc3RjcHlIUklMeWJMeGh0YV9FWnpUbmE5UnYwS2Q3Yjd5OWFzbmY2bzRKTkNSdVJ6RGprZTFlUVNsWXI4azFpUkZWay1zdUxnZGN1Y0Z0ZXh4bllPM3dhbmxieDhSN0RiMF9iSVJ0VVBjU2c3Qzl0eW9Tc1lIem5nYWhKWGlKU3RlVTMxckJRd2dBOEJ4TDV5RGgxUnVrV19J?oc=5"
-},
-{
 "title": "Sky Blues spread Christmas cheer at local hospices",
 "source": "Coventry City Football Club",
 "date": "2026-12-24",
 "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNXRVeUdXOFI5XzZlV3NSSFFtXzN4QVJ3dzVZSFVaM3FEaEFGZHEzQTFONEVtaWVUbndLX3gyLUpheGlDQnNTczM2Q1JsaUo0bWtmTVdPMEJiZkduYW1zZ2tBWG1KV2ZycGJ5U3dORWtmaDJtVWJlS05ScmhXV3lCU3lLLXVqYmMzT0pkSU0yQ2FWZ1JHc2RNTWxTWFpYQVcxdnR1eXlkZ3RhUG15dk5tcnBFSQ?oc=5"
 },
 {
-"title": "Frank Lampard told which goal machine Coventry City must target for January transfer",
+"title": "Frank Lampard speaks out on Coventry City squad size ahead of January transfer window",
 "source": "Coventry Telegraph",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWWdBWlhDdjFScW13Q1JWWnlzSzl6OFVjbVlrdVNNWXZTVUpnM3M5VUtkSjBvaDc2XzA2VXJ6T3g4VG9iSE9aUGRabUducUFIT0dDQ2xvZU1iR3JnbW5jbDVWMUprZU50Z2pPUFBwVTA3aDlFREQwQzRxcWd2Wl9mZXFJcXl3c2dOdjczNUdWV0EtNFFWVWxDQVdSTm05WXNvTnVxQWZfM1dfTTc4Zmc?oc=5"
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaUxIbUgwUndlejJKR2d0SFFIN3d4TkV5WUZUblpUb29UbXAtSkFzZ2xrX2VyODJwMnVoNGlaOE52SnJab0hiV3hYV214WTJmYUE4S3BoaDNBR3g1X3N6S1NpTHJTRzVyWHA1dXlqZVQ1UnVSaWRBUUJDYlNaVHZiUUhFVUpEUTFEbVFCU3Y0UTdSWnpKajFkMTVlSnlWOER5ck5rTFp5OEFGMk1XdHc?oc=5"
 },
 {
-"title": "Coventry City fans help save rival supporter's life",
-"source": "BBC",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YM1FFMndpbjNhbGNRMU9nbF9SRS1xWk52bEhjdmM1UDM0bmwyM2lnS19iTERka2FyVmgxWF9rcm1oU21NSV9SbWVOczFaZEhLYjRrLXRTMFZxc0U?oc=5"
+"title": "Team News: Coventry City vs. Chelsea injury, suspension list, predicted XIs",
+"source": "Sports Mole",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdWJfbTdraUt4MjhZd1kyWjhtRXUzMWdYYU85eDVqVHRrLVdxdUh5VmRxWjdnOGNZOXUzbmFtWHQyUnB5OHRoR1E5c3k1MWdIdWh5UlJNNjJEeE5vdjh0R0Q5bWFMdThFRlFYZlMxa3hGSHZ0ZGRDeDRTS1A3NkVRYnVUVnBmazkxbjFIQU5oZ0hULUpLWDNxU2dTYW5MN2FpTnluam93T1dXalBFWVI5VnZoVTdYM29UazlkNjFaMHQtaW5JNE5ubDVrN3pHd3pMVzdPdkNQLXNxUQ?oc=5"
 },
 {
 "title": "Watch Coventry City vs Aston Villa",
 "source": "TOD",
-"date": "2026-12-25",
+"date": "2026-12-26",
 "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYVU3dWRlSzZQc05VWTZvNDVFUFFGaUg5eGtpZ19HOWFhVHh3Y3RyWVgxVHRrTVlQdmJWTkNwZ1ROd3FoN2lzSGtGTlZXU3BMUHBmNllDOWd1dHByZVJyY1FGYUZlRVl0WkFqdTdESnNRaEMtRmhjbngwb2ZkWFFEZ0oxY0M0dWxiR1FtOG56ZExKclAzWmMzNVd4cHAxaGhrOUJTVzJfYw?oc=5"
 }
 ],
-"created": "2026-12-25T18:58:51Z"
+"created": "2026-12-26T17:50:16Z"
 }
 },
 "5b77e0ab68cd14c04418de52484a4195": {
 "fingerprint": "golos1",
-"created": "2026-12-25T18:58:51Z",
+"created": "2026-12-26T17:50:16Z",
 "kickoff": "2026-12-27T14:00:00Z",
 "analysis": {
-"resumo": "Espera-se um jogo tenso e taticamente fechado, típico de derby e com forte pressão sobre a equipa visitante. O Arezzo tem dificuldades crónicas no ataque, enquanto o Vicenza concede muitos remates e golos fora de portas, apontando para um encontro de baixa contagem.",
+"resumo": "Previu-se um encontro fechado e de baixa produção ofensiva, refletindo as dificuldades crónicas de ambas as equipas em marcar golos com regularidade. O jogo deverá ser disputado a meio-campo com poucos remates enquadrados.",
 "casa": {
-"momento": "Em recuperação sob o comando de Caserta, somando pontos importantes para fugir aos últimos lugares.",
-"estilo": "Equipa que remete para uma postura cautelosa, criando pouco perigo (média de 0.7 golos marcados nos últimos 10) e sofrendo golos com alguma facilidade.",
-"abordagem": "Deve entrar de forma prudente, explorando as transições rápidas e tentando aproveitar a instabilidade defensiva do adversário."
+"momento": "Apresenta resultados discretos, tentando estabilizar a sua posição na tabela com margens curtas.",
+"estilo": "Jogo cauteloso, com baixas médias de golos marcados e sofridos por partida.",
+"abordagem": "Vai procurar assumir uma postura compacta em 3-5-2, apostando na solidez para aproveitar erros do adversário."
 },
 "fora": {
-"momento": "Momento crítico com a panchina de Dionigi a perigar e o pior registo defensivo da prova.",
-"estilo": "Jogo muito permeável na retaguarda (2.1 golos sofridos por jogo nos últimos 10) e vulnerável a remates de longa distância.",
-"abordagem": "Vai tentar estancar a hemorragia defensiva, arriscando pouco e procurando surpreender no erro do rival."
+"momento": "Em zona de descida e sob forte pressão e contestação dos adeptos.",
+"estilo": "Dificuldades crónicas em evitar golos sofridos, com uma defesa muito permeável fora de casa.",
+"abordagem": "Entrará sob pressão máxima, necessitando de pontos mas temendo expor-se demasiado defensivamente."
 },
 "chaves": [
-"Pressão sobre o treinador do Vicenza",
-"Risco elevado de golos em transição",
-"Solidez defensiva recente do Arezzo",
-"Derby regional com forte ambiente nas bancadas"
+"Baixa eficácia ofensiva de ambas as equipas",
+"Pressão psicológica sobre o Vicenza",
+"Organização tática inicial do Arezzo em 3-5-2"
 ],
 "noticias": [
 {
-"equipa": "fora",
-"texto": "Vicenza, panchina di Dionigi a rischio: decisiva la sfida contro l'Arezzo. A sorpresa spunta l'idea Liverani"
+"equipa": "casa",
+"texto": "Arezzo, 352 e stadio pieno contro il Vicenza. Mercato, vicino il difensore Obric"
 },
 {
 "equipa": "casa",
-"texto": "Arezzo-Vicenza, il 27 dicembre va in scena il “Derby dell’Oro”"
+"texto": "Arezzo-Vicenza, Caserta avverte: Nessun regalo di Natale"
+},
+{
+"equipa": "fora",
+"texto": "Ultimo posto e contestazione feroce alla società. A Vicenza si è già dissolto l'effetto promozione"
 },
 {
 "equipa": "jogo",
-"texto": "E' di nuovo caccia al biglietto, sold out nella sud e in tribuna laterale"
+"texto": "Arezzo-L.R. Vicenza, l'analisi del mister: Sarà una partita molto accesa"
 }
 ],
 "apostas": {},
@@ -2525,114 +2536,118 @@
 "source": "gemini:gemini-flash-lite-latest",
 "links": [
 {
-"title": "AREZZO-L.R. VICENZA: INFO BIGLIETTI",
+"title": "IL PRE PARTITA DI AREZZO-L.R. VICENZA",
 "source": "L.R. Vicenza",
-"date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43SnpPZGFhc1RBb3lZLTJUV2U5U3VpcHZHMWExMDk3Yzk0V3hTX2ZfNlJFZ3JCY1dlc2RZQUZXdVJvcmpVY21ocVVqbWFxQU9pcFNRTEFFWTJrZnY2NGRHSXRfRFVmbzMydVZZdUNOcw?oc=5"
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jY3BDc2VBZHFoVHZnQ2FHOURoOWlYY2tpaVhkYjlZNkVUTDhaSGRSX0tvalBXOWhyZENXc1J3S014X09ETzNZc1dINFQ0dVNjZC1uSEZmdExkVnhFWUZndlVWU0JoLXRGWGlQYVIzcnE?oc=5"
 },
 {
-"title": "Serie B, dove vedere Arezzo-Vicenza in diretta tv e streaming",
+"title": "Arezzo, 352 e stadio pieno contro il Vicenza. Mercato, vicino il difensore Obric",
 "source": "ArezzoNotizie",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRExPZkktaGcyc2xzSEhFcFZOZGRXYlp1ZGxsVGVtTFBUZnYxUHQ1UTFfWmtneUFWUzRoSTh1S3BsSjQ2N2drSmlSelNqWkJSbHVrN3dxUTI4SkJMWUdidUl0eGVHYkpYZ21jV0lBdjJQamFIRmtXQ0NWUXBETW5IVXlwY1JhempEMndz?oc=5"
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOE9MZmItX2lyOW9MQy1KUW91QzZINnRRbkthRTkxMm1RcnZ5Y3pZNWlJb1gzR3pIZFIxOUo1cnkzQTNPZFhXaUZ4cTJKS2dOTVh2bnZmNHNVRVYyWG4yZTdkb0FvR092WTEzU3BNQ3NpdTk3d2VDYjBoT2dLaFVtSWxlWWF5TU1IYzVucjBubUpGdWs?oc=5"
 },
 {
-"title": "Arezzo - Vicenza: 0-0 | Serie B - Preview | Corriere della Sera",
-"source": "Corriere della Sera",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYnFCNF9HTkdWUUtkcFJnV0xVcHNEY3FETVZPN0NPaXRKdkJLaF9Ma1BnMTZYSk85LWtXazZYRGozQ29BRlVJSWpRamlnbm83LU5lSHpqRGF2WkhySjNvaFE4VUxnbWdLVHNsb1NnMVlWVFlNd0tsOE5jd0ZjNTFqOVNlb3pvSFoydXk1XzAyMW1hdw?oc=5"
+"title": "Arezzo-Vicenza, i precedenti in Toscana: l'ultima volta cinquina biancorossa in Supercoppa",
+"source": "Il Giornale di Vicenza",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOekhxMWw0XzhIaW15RmEtakdKbHFTYmRmUXBBQzVNeWxBTTRtQ2liSVZvZS1hcUFXSUM4U2d5RXY5SkZqNHVEOVdHa2VNTTFCbUdyMmVuQUpQWXVILTUwOEw5RS0xX2JSd2VjZmh3X1JzVXNnaGdqYm91ZUY0djE5Q2o1M1IwajhISngzSUVlOVdSZnBFalA5LTdDRXBoWjFsVzBIZGdtREdVVW4tMjNlOHN3Tl9QdDczVFpyYXRoUHFrQ3M3NFlibEF0Z2J4MS1oR0RhSmJVTl9xX3NlRmNqOEt6MWNuWUFXTVFCNnhrWnptUW43dGRidGUwb1FPNzDSAYQCQVVfeXFMTVpnNzJuejV6b1hqN2dENndCaVNiUHBqS2tPdlA1M09HWTRsYUxGTmhPbW5PSlBCMDBaUkwyMU10bFJtY3J0Y1ZkQ1dMNkxDWEFBU3RJd1p2Q3owelhTeDJ0UjZnMl9sOGZBdTFkbFE0Y2JpR05zTS1GN1BDQ2gxNTFBSG1YRzZyb3ZXYW5JTEZ0VndESW41MnVSRXJqUzRkZERoS1NtbU9sQi12eFlhSHVTM2tqbWJ3Vkd1dF9TdUJaZi1oVnNoTHp6RTRyd0NlY0tOSGdpOTJOVVBkWGpvaDdfcm14Z2ZwTzVSQTZrVXZhelMza2Rsb0FMN05GS3lzZ19nQTM?oc=5"
+},
+{
+"title": "Arezzo-L.R. Vicenza, l'analisi del mister: \"Sarà una partita molto accesa\"",
+"source": "VicenzaToday",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdzRxQUJobFY5MTFNaUdmbTMtSlFBRXhRbEdKWGh0MkxoRWRUTnVHaFFTT3NoeDBnQTJRTGxXLUhRTGxXZnJzQ1hVVFAyOVFJS3NjcFdGa3g2cUNNZm5xMi1rSktzT2JxWVFydm16aFIyUTVRaUlpQzJfT0tyVlJ4dHNwekhvOGRHQThUNlFaakVoVFNGYzhhY3BfTTNWcVE?oc=5"
+},
+{
+"title": "Arezzo-Vicenza: dove vedere la partita di Serie B in TV e streaming",
+"source": "Calciomercato",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWEdDT2xDU2QtUDJCNEI1b1VBR3dtMHRzNnB5UFVUa0ZVRjQyTHFmRS0yWXBsdVhHYTRoMXktNzB3Z0laSG1xSWZjLWxXQV9TSGVEVVFhQXNQdmVObWhuN2tDcmZfRmpUdFRiNk1fd2dRZXlqT0kzSUZEVU1pQ1dhVTRRODB2MldQVHRZSG1HTVo4YmJ0SkpmQ2tsdDhfVzZLNzRDenZIM3RsZW96bDFyYUxTOGYtQQ?oc=5"
+},
+{
+"title": "Arezzo-Vicenza, Caserta avverte: «Nessun regalo di Natale. Una vittoria potrebbe significare tantissimo per il nostro futuro",
+"source": "Arezzo24",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZk9JSHFwREJnYl82LVpZb2xHbnlhQjVJLUZzWEtzTDJjSTJHSG5CU1ZKeDAwY3NwUGx1bnNwSXhSRFlkWW1hcDBRalplWnc2bExPckZYb1RyblN3Q1o3bmR5a2ttU2x2SllNb3FBeXZVSTZPTTM5b05PLTFjX1dmY2R0RFdBNkVtVWdfUUkwaUVIbDVoc21JNFphWjdaaFdlM3hYd3ZFRG5ieTl6WjJEQTZVZ1FwNzdXVXh2T3ZsdjhQSkVSOHJwWkhaSU84WUVGUngwZG15bFc3WEV5b05kR3dCdFMwaFJ2bVdFTjJoVktVZw?oc=5"
+},
+{
+"title": "Arezzo-Vicenza: probabili formazioni, analisi e dove vederla",
+"source": "Arezzoinforma",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNHRpc2l3VDhSazhydDNtT1g0Nzhza0FUTHVkWWsyOGFXWGxLSUFSY1JwTVE3SmFXcU5EMklpZU1ld21VSnRQQnEtTDU4bEpzUWtWUDlNbzhnWlZheGJabkNmZWFRX3M4aF94clRRek8zcUI0cFRPelB3MFBFUno4VTJrTWFWTm5SOFRxX3NQRUFFQQ?oc=5"
+},
+{
+"title": "Serie B. Arezzo - LR Vicenza: le probabili formazioni",
+"source": "Tuttocampo",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVExLc1pCeUdKODZYeklZcVJILU5xT1ByaVA5TFRoVWJYMWo5LVlBeUEwTndyYXpaTTBPamZqRWMtdkk4Tm5UMzFaV0piLWhrZ1pBY1VCTl9OUC1TdkxDa0luWHYwTjFEZVlLSXQ0bUJEaHFuVFhoLWNPVFNCSVhzSVZqRVpzOHZLUkpyOGV2NVdZZzV5WXpmN3JBZWU0OHk00gGkAUFVX3lxTE1uREtrNzYwMl9EYlJ5Z2RsUTRwYjdjVUVXYU14QnZlVVZGNXZyS0RJQmoteFoxYkpOWkdIRldiVzFYSFhiZUdndVRRLUFZLVppNHJhb2lZWDcxUzRmaWw3eWRTd1BROGlpc1hpblZRWWdhWkdUVDAzMDRMaDZMZ3Bvb2w2Z21CenJSWGJiWmhmN3lSd2lrb213NW12V01VcjBpcjBv?oc=5"
 },
 {
 "title": "Arezzo-Vicenza, il 27 dicembre va in scena il “Derby dell’Oro”",
 "source": "Arezzo Calcio",
-"date": "2026-12-22",
+"date": "2026-12-26",
 "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN2RUdWxXSHJsWlFPbWkxMTJFWlFKRFlGa3V4Ym9nQkVJNUNEWnA2ZndPVDNMTlJxcWhWX3M1ZkZVeUNUUWxsN195aS1tdUctQlhiTnRLcERFWEJNMmpNZlpJTS00dWVPNE1fQXZxZU00YjEwTkloaHFZeVJHR0JKY1hQMmdRUQ?oc=5"
 },
 {
-"title": "E' di nuovo caccia al biglietto, sold out nella sud e in tribuna laterale. Album e figurine per i tifosi",
-"source": "Amaranto Magazine",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTTV0U182UGFBZnJIalJXV1c4TVVyS01qOE9PLTJvMkI3bTYzcUMzSWtHcHpZNURiY1VmMmFNUUEybWMtUnlmMWthR3dQT1plVjRuU1RiLVZYdWRMZVRGRW1YSzlONzA3dmhrYzAzOUFIaDhIYXN5RjF0YmRXdHB6THpfU1k4aTcyeTJjU0Q5cks5VTA4?oc=5"
+"title": "Mauro Ardizzone si presenta: «Pronto ad iniziare»",
+"source": "La Nazione",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMFlGMi04QllaRkNISXpCYm4wRm9RT0hyaGFCaENRZEZhSHJRTGZsVmJXUnh5WUItbDFnbmZhS0Vnb1c4bGR3THpYWGR6NUVaSXJjZVNLckd2YzM2ZWRYV3ZtU3dKTDRlWkdnZS1hNnluSS1uWEFFZjl5SW5Cekd3NWdLWXJJYnJScXE1ekhLdWc3NXFjS2xlag?oc=5"
 },
 {
-"title": "Verso Arezzo-Vicenza: Caserta ha rimesso in carreggiata i toscani",
-"source": "Il Giornale di Vicenza",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb25aeUR5N09BYTBWcFVqYlktQjROSFpiTXl4dUVIUEJwb0psT0xLOWh4by1FOWlZaUVoN2NIMERFcnRBU19yQ1FEcUE2dG9XZlJLUGNOalZRcjZyN0VrSjE3SzcyQjl2WlU5SXdNX052MVJ6cFNSaWNJd0ZhbXNyODhGZlFWX04tWl9ZcVp5VTU3enctYzduMURpbjZqNG1YbnRaWWVCM09IUnlNVERMYzlPS0dvSW11NU1rVVlKN1ZSZkU5cnVEUFZub3pHMEIxUmxlZUhXUW56Unp4ekQ00gHkAUFVX3lxTFBxcWxXaGdqSmJIOW5jbVg0V2FkYlpERzhEa1ZnSVBEVW5MWlR0UE9XTDRUVkxoclNFNHdGTmZQOXByYUlZamRUMnZLTVJJXzNSd0QxX3JvQmw2SS1OUUlUSng2eFhFY05uckZwUTMwaDVLOWNBUnEzME1hOHlsWHFLS2x4UjM3TVRpaFBuZ0g5RjliRjN2bGZRcUVhSzlGWmtsR1V3OFRFbl91MS1Sd1VUTmtRQTk4NktsblJsNVlGYVNUOUc2aVVUVjMzMXRsWHE2dThFZHFISVJJRGZCNnBYTFZxNA?oc=5"
+"title": "\"Una vittoria conta più del calcio mercato\"",
+"source": "QUInewsArezzo.it",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSy05UUpQNk5oRDloX0szbXVOcG9rUlNoQWhvS1dSTzJSZkNtRTZETDVzMnp0YllBeTRKXzFLVnhydXRFLVI2NDVMNjBKOHJLQXJyMDRNa1R1RUVvOEVmWktzOGM4NjBLOURIWE80SDNYNUJPQ3RXMlk1VGJ6NWh2SmtiVkhpS3FZ0gGOAUFVX3lxTE5XX2FyUWQzeWJONS1aNWlzRVhXZ3hEbUp6WW8tenlfX1BLdU5vMHVUNGJoX3JEMW9XNWFXdDNXaTZVYTJRNzFXTXRjTWY1bWduS19GSnpKN2VxaEZHajY5b0dPVkxJc2o0cmg5OGN3MWFHZ3lZRU5MTV9mVXdyTzlTRVJNRGxERkhXbHZTMEE?oc=5"
 },
 {
-"title": "Vicenza, panchina di Dionigi a rischio: decisiva la sfida contro l'Arezzo. A sorpresa spunta l'idea Liverani",
-"source": "Gianluca Di Marzio",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMmdlTmVOYXVIVno3RU9ORmRYUlBLaVF0U3JvZWZBVlh2Ql9NSXgtZldoSkpYUnU3elJtckVQOEFsWnBNTGJ5c196X1o0ZjlRZmM2U0I5ZWZoX0YyckFreWFaOG5yWWltdXBiU2loQjZuM2VCeHBWMk1kVDNURzhXdk44cDBZUnRjTDhoT0wyMXhMMFp2bGhHSktDTUcyWnotRnd2dUdUV3I?oc=5"
-},
-{
-"title": "Arezzo-Vicenza, il Calice amaranto: occhio alle ripartenze",
-"source": "L'Ortica",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRzRRUkVZRWUyN25lM05uVjhtQWtibWpYSDdRQjlmenM5RTFQeXViUXRKcjVFQ0FObDA1eW93Tmt5YmZZNmZMS05oZTB1bXZYMGNxMXRwRDJhUzNyczZFVXo5YXlTUnZ5dEFyZlZMLVJJQ3oySVphMDBTQ0JqcWZjU2hDZzVGaVFKUGEwUw?oc=5"
-},
-{
-"title": "Calcio, l'Acf Arezzo presenta Ardizzone. Missione salvezza",
-"source": "Arezzo TV",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONndhSEdrT0xIR1hHMTIyNUpmWUQzWDcyN2JVRmRBWGF5Z2syY1JhUkkxcWFZVjEtdEd6RWJ4dTE2WDVFM3l0anVXT3lOUEN3Z19OdEsteWVJOUkzY0UtcU5HLVpvVzZTSThXTk9KOHlybzNyc2dvMVJRN0paWWdMejJRR2R1Mk9ENlV0WEN1ci1ncUQ3Q1owNUR0bzdHOHBsTlpJUmln?oc=5"
-},
-{
-"title": "Arezzo, dalla Regione 200mila euro per il rifacimento del campo da calcio Buonconte da Montefeltro",
-"source": "Arezzo24",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOT2pBVUdTQ0RnWnh2VXZxODFZR3FsMmxNRnFGVDJTT2xFTzVYcGxyWmpVZy15X1NIb05NT240cld1SlE2anlnWlZfdGJNa29KbkluS2RpQ1ZKRlpHQWEyTFZOSjRGTEtSM1BSaVBjOTBrbHptdHNfdmNPS3FjTHM4ZnVsRE9haF9kcFdzbmtydkZ5cm9NTG1ydXN2WFJXRjJlaGRxWE1LOUMyU29ZMDVaN2dWQk5Dc2pWQ3kzb09PaHN3aVNCM3A3X1o2Ty11TXRxRlFHbTdTNA?oc=5"
-},
-{
-"title": "Arezzo, campo di calcio Buonconte da Montefeltro: 200 mila euro dalla Regione",
+"title": "Arezzo, escavatore in fiamme nella notte: intervento dei Vigili del Fuoco",
 "source": "Saturno Notizie",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZaUlvN19BWWxHQkYtWGY3Y0pwMFpacjY2RXNWSjNwMkt5dV9jY0VPQmlZZ0c5bzlRS0lIVXh3UVVsbV9WYlB3NFpFM21KTXNMZVo1TjR3NXY5ZjE4U0Faa3JwWlFhVDhwZDJCaTdBNGt0ZG5jeGFNRkF3?oc=5"
-},
-{
-"title": "Il calice amaranto: domenica un applauso per Arefeh Azimi, simbolo di passione, sport e libertà!",
-"source": "L'Ortica",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPak1EUkVQTlR0SVRVYmtaLWdxNDRUY3JFSDI2YzVOYmNKdTUxMlNINkZzeUx2X2F6Q0NtM1U4QUpGQXZrX2dZYVNDTTMwNnlMeW9hUU1pQ2xlNEt3UER5TC15eE5Yb0lUZkMydjdrSlE4czVCcDJnSi1ycXU0cU9WdHpYVlY4V2RaN3BHNmNZYUplRGxRWU5PY3NtSVFicXB4YXpjaThXZ1BpUkpUWEIwTzNvZ0l5ODhOakdfV0FlTjllQVVtS1E?oc=5"
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZzM5a2Q2RFpuLTVtMVBhNDhPT2V3ZFJVQnR1cTNTZ19XU0U3Z1M2YmJ2VDdWNWRZMXBBdVJFOUFSd0NmRTBUZ0xnNWhQMkZmUnR2TFRpNXR4T0F1dzRTcDJqWUVJY3hpZFU0dHNNcW5MMVY5RVVFWTFpaVBRZy1sRTNaM1ZKUQ?oc=5"
 }
 ],
-"created": "2026-12-25T18:58:51Z"
+"created": "2026-12-26T17:50:16Z"
 }
 },
 "da0fa9622f3aa2d6a16348bef7819c92": {
 "fingerprint": "golos1",
-"created": "2026-12-25T18:58:51Z",
+"created": "2026-12-26T17:50:16Z",
 "kickoff": "2026-12-27T14:00:00Z",
 "analysis": {
-"resumo": "Prevê-se um encontro aberto e com tendência para golos, impulsionado pela fragilidade defensiva recente da Cremonese e pela consistência ofensiva do Ascoli. Ambas as equipas entram com vocação para criar ocasiones, embora os empates frequentes marquem o percurso da casa.",
+"resumo": "Espera-se um jogo repartido com tendência moderada a alta para golos, dado o hábito recente da Cremonese em empatar com marcadores avultados e a consistência pontual do Ascoli. Ambas as equipas criam mas também concedem ocasiões.",
 "casa": {
-"momento": "Série longa de empates e com evidente quebra na solidez defensiva, tendo sofrido 6 golos nos últimos 3 jogos.",
-"estilo": "Ofensivo q.b. (1.7 golos marcados nos últimos 10), mas exposto a contra-ataques devido a uma defesa permissiva.",
-"abordagem": "Vai tentar assumir o jogo em casa para quebrar o tabu de vitórias recentes e melhorar a solidez nos detalhes."
+"momento": "Vem de uma série de empates consecutivos repletos de golos, mostrando capacidade de reação mas pouca segurança a fechar jogos.",
+"estilo": "Ofensivo q.b., com tendência para jogos com golos de parte a parte e remates frequentes.",
+"abordagem": "Vai procurar impor a iniciativa no seu reduto para encerrar o ano com uma vitória convincente."
 },
 "fora": {
-"momento": "Posicionado na primeira metade da tabela, mas à procura de quebrar o jejum histórico de vitórias no final do ano civil.",
-"estilo": "Pratica um futebol direto, criando muitos remates e beneficiando de boas transições ofensivas.",
-"abordagem": "Procurará explorar os espaços deixados pela defesa contrária para pontuar fora de portas."
+"momento": "Posicionado na primeira metade da tabela, apesar de alguns percalços recentes em casa.",
+"estilo": "Equipa equilibrada que marca com regularidade mas que também consente espaço atrás.",
+"abordagem": "Vai adotar uma postura pragmática, explorando as transições rápidas para surpreender o adversário."
 },
 "chaves": [
-"Problemas defensivos recentes da Cremonese",
-"A 'pareggite' e o tabu interno da equipa da casa",
-"Capacidade de finalização do Ascoli fora"
+"Tendência recente da Cremonese para empates com golos",
+"Capacidade de resposta do Ascoli fora de portas",
+"Regresso de peças importantes aos convocados da casa"
 ],
 "noticias": [
 {
 "equipa": "casa",
-"texto": "Cremonese, sei gol subiti nelle ultime tre gare: la solidità passa dai dettagli"
-},
-{
-"equipa": "fora",
-"texto": "Ascoli, l’ultima vittoria dell’anno solare manca dal 2018: a Cremona per sfatare il tabù"
+"texto": "Cremonese-Ascoli: i convocati, tornano Bonazzoli e Collocolo"
 },
 {
 "equipa": "casa",
-"texto": "Cremonese, Pontisso ritrova la condizione dopo l’infortunio e punta all’Ascoli"
+"texto": "Cremonese, Pecchia: Con l’Ascoli dobbiamo vincere per dare valore al nostro cammino"
+},
+{
+"equipa": "fora",
+"texto": "Ascoli in lutto, è morto a 55 anni Gianfranco Galanti, per tutti era Casao"
+},
+{
+"equipa": "fora",
+"texto": "Ascoli, Tomei alla vigilia: Faremo tesoro degli errori, ora chiudiamo l’anno al meglio"
 }
 ],
 "apostas": {},
@@ -2640,114 +2655,114 @@
 "source": "gemini:gemini-flash-lite-latest",
 "links": [
 {
-"title": "Diretta/ Ascoli Cremonese (risultato finale 0-0): le squadre si annullano al Del Duca",
-"source": "",
-"date": "2021-03-19",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ebd98d9034ff5bb8494c3a15b56f0&url=https%3a%2f%2fwww.ilsussidiario.net%2fnews%2fdiretta-ascoli-cremonese-serie-b-streaming-video-rai-marchigiani-alla-riscossa%2f2144570%2f&c=5026182798334890099&mkt=en-us"
+"title": "I grigiorossi convocati per Cremonese-Ascoli",
+"source": "US Cremonese",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KU01GRmNsZHdUbmxhdjVPc0lHYTJ3VFJscHdSRHVrSG9fenFpU3djekIyOHRiNnc3a0ZMcFV1RGJKNHR2MTZOdlRuSXpOcGR5akFvMGlPUzdNbXdwcl9JRnRNUjRxd1I1UUt4ZFgyOWFKcHZEdWtz?oc=5"
 },
 {
-"title": "Diretta/ Ascoli Cremonese (risultato finale 0-0): si chiude a reti bianche (Serie B, 16 febbraio 2024)",
-"source": "",
-"date": "2024-02-16",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ebd98d9034ff5bb8494c3a15b56f0&url=https%3a%2f%2fwww.ilsussidiario.net%2fnews%2fdiretta-ascoli-cremonese-streaming-video-tv-i-bianconeri-sognano-il-colpaccio-serie-b-16-febbraio-2024%2f2663652%2f&c=16728795761222089057&mkt=en-us"
+"title": "Cremonese-Ascoli, l’ultimo match di un anno difficile per i grigiorossi. Le probabili formazioni",
+"source": "Il Giorno",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWjdnRm1xQ003YWlOMzlQWW9KLW9PN1dNS28xcExNODZPNlNpZFdQbGVjX1ZDMVhBcEkxb0djWDJzeTdkdVhPWHZCZnRURHpTSVBXY1ZhRmlHanNrb2dXNDZHZWFBTzNfUThDcGV1dGVhYnBZck5uOUFhWWJwSXNSeFF5YURCRlBsTlJCNg?oc=5"
 },
 {
-"title": "Ascoli-Cremonese 1-3: i lombardi vanno a segno con Bianchetti",
-"source": "",
-"date": "2020-06-17",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ebd98d9034ff5bb8494c3a15b56f0&url=https%3a%2f%2fwww.corriereadriatico.it%2fsport%2fnews%2fascoli_cremonese_riparte_campionato_abascal_esordio_del_duca-5293314.html&c=3370678291826214356&mkt=en-us"
+"title": "Cremonese-Ascoli: i convocati, tornano Bonazzoli e Collocolo",
+"source": "Sportgrigiorosso",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZW9ZcFlFcjBhWVhSUENNMjRVdFpueWtjY3FNSU53T05GTmxLNzhDX2VUdHlscWdfWTlGMEFQQ0dIWVBQSHE4NWtDbUh2TTRGRE1lbGNGQ3laWlhpSVBmbU51QVF5NHR6dzFyWUVZckJ0ZTRsZ3Q4QmJScE1lM0xnNUhRY1lLNzJlNHJCOTBVdHgyYjdreHNEcGh0TzFNaTdzR0wxRGZn?oc=5"
 },
 {
-"title": "Cremonese-Ascoli 2-2, le pagelle: Coda sempre decisivo, prima gioia per Manzari",
-"source": "",
-"date": "2023-09-23",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ebd98d9034ff5bb8494c3a15b56f0&url=https%3a%2f%2fwww.tuttomercatoweb.com%2fserie-b%2fcremonese-ascoli-2-2-le-pagelle-coda-sempre-decisivo-prima-gioia-per-manzari-1879625&c=18251122816090183945&mkt=en-us"
-},
-{
-"title": "Ascoli, idea Valzania per il centrocampo: il giocatore della Cremonese ha i tratti ideali per Castori",
-"source": "",
-"date": "2024-01-03",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ebd98d9034ff5bb8494c3a15b56f0&url=https%3a%2f%2fwww.corriereadriatico.it%2fsport%2fascoli_idea_valzania_centrocampo_ideale_castori_ultime_notizie-7849981.html&c=17053545166915174902&mkt=en-us"
-},
-{
-"title": "Zaini e quel gol alla Cremonese: \"Ascoli, ora conta solo vincere\"",
-"source": "",
-"date": "2024-02-13",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ebd98d9034ff5bb8494c3a15b56f0&url=https%3a%2f%2fwww.ilrestodelcarlino.it%2fascoli%2fsport%2fzaini-e-quel-gol-alla-cremonese-ascoli-ora-conta-solo-vincere-787ea03a&c=11932177649098436073&mkt=en-us"
-},
-{
-"title": "Cremonese-Ascoli, le formazioni ufficiali: Stroppa all'esordio rivoluziona i grigioriossi",
-"source": "",
-"date": "2023-09-23",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ebd98d9034ff5bb8494c3a15b56f0&url=https%3a%2f%2fwww.tuttomercatoweb.com%2fserie-b%2fcremonese-ascoli-le-formazioni-ufficiali-stroppa-all-esordio-rivoluziona-i-grigioriossi-1879559&c=12838543772465219191&mkt=en-us"
-},
-{
-"title": "Ascoli-Cremonese: data, orario, biglietti e dove vederla in Tv e streaming",
-"source": "",
-"date": "2018-09-29",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ebd98d9034ff5bb8494c3a15b56f0&url=https%3a%2f%2fwww.goal.com%2fit%2fnotizie%2fascoli-cremonese-data-orario-biglietti-e-dove-vederla-in-tv-e-streaming%2f4yrlhx2yf2ic1azv97qi6fb98&c=1340569064591537814&mkt=en-us"
-},
-{
-"title": "Verso Cremonese-Ascoli: le ultime dai campi. Il Picchio sfida la \"pareggite\" e il tabù interno dei grigiorossi",
+"title": "Mister Tomei, alla vigilia di Cremonese-Ascoli \"Pronti per l’ultimo atto dell’anno, per noi si chiude un anno bellissimo\"",
 "source": "Piceno Oggi",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaTVuYUpDeHJRaGliMVR1cmlSazF1YWlfSHpJcTZhTW04NDc3TzIzQ28zSy1MMC1ibnJJZElaaXNoQTJNa25KRC1zWU9MQ2I5TnI0VTFPY0M3LUY2SFl1Y2ZuS3pPOGMxckpLeFRKdm5Va2JLSFJEUF9SV3JlZFhITTAxSDh0bTNyajVUMEZiYmtIM3V3eGRYLTl1c3dlQlhneVBWSXJBMVpYaENjQ2lia0VhOGhaWnpib3dPS1ZpVHFMTGFMWGVtTTdNekVFV0FyeHZ4ZWhRbVhiWVFDcXNBUlVlSldTQQ?oc=5"
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUTBOZEFwREFPTVJXNE1jQTFpUnNJa1BtaS1jYThEYzN4a2d4X2RDaVZpVW1uS2E2X2R1NzRSSmhpYmxNdnBoOUozeF80S1JIMVljazJ4aEtFSHNPbWVpdEZFMjVsNkdTejd6cXFLZXpvMG1ZbWRSVU56aE1lUWZxT01tMjNHc0g3MXhoYzc4am5IdFJDTy1hSjNGd20wRGtZWWl3b1ZtUklnckFGNTBsR2dZRUxIOHhIUk80T1NOUWVVdGE2dTljWUFkNi1vVm5oMTN5MTMxbWRWd1FLR0J5cFlDTG1DalZ4Mko1NkZXajJyUQ?oc=5"
 },
 {
-"title": "Calcio Serie B, Cremonese-Ascoli: arbitra Dario Madonia",
+"title": "Cremonese-Ascoli: dove vederla in TV e in streaming, orario e formazioni",
+"source": "Calciomercato",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVTloR2pBZkI5cm13MnczcldsOHRmSkdtcFAzSVhOaVhCNVFyQzY2Um5JZ1FBS1lqNHZvb1RmMFI5RUYtcWh4OVdwUUplRnhHR0hYMGZSby1mSzlwekhpRU1ROTZvX3FTSmgxNmNZZ1FJTUxkN3l0Q05NTXE3TnNpN3J0czFMTy1TYmx0ZDZ2ZFRZOS1WRWxQYlU2S21VeVd3VmdEMFRJcjc0Vi1wSEtoc3lDbVE1WHNRVFdjZUlkSFlZOHM?oc=5"
+},
+{
+"title": "I grigiorossi convocati per Cremonese-Ascoli: tornano Bonazzoli e Collocolo",
 "source": "CremonaSport",
-"date": "2026-12-22",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZU5FUTN4LUNlbXFwQXh4c0doNTliTXFkY1FrdGpFVjFFSVk0YjJHcW5XTGZwT2QzQ3VzV2NWdlBicVdtY3YtTGVVT1RYbWNaUG9kNGFQMzVDQm5zbU1LRWE2LUowQURTTE1hSGk3SVUwNlU0M1JhWDV4R0ZQUWtVVF8tUDJISGVyTDF3b1RhZkstdEk?oc=5"
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOck5UNFJzOGJHcDM5SlVWUTVuSFNhWDlfWnZuV0YxTm4zOWhHYTdmYndJdUZLWkdUaDIwU3VPeldzT0JrVjREWXZ2Q2VMVFJVcThtcXFzR2JObjRsSTlBS1pqakxZRTBDX2hLRnRUWWlIaW5KdXZGbDkzZGJCWmZILUV3R0w0bkh3T3E2SU54X2FUWUJuSDhCYi14ZjJwemdMbWVYVWNkcWdybDhrTUVF?oc=5"
 },
 {
-"title": "Cremonese, Pontisso ritrova la condizione dopo l’infortunio e punta all’Ascoli",
+"title": "Serie B. L'Ascoli ospite della Cremonese: le probabili formazioni",
+"source": "Tuttocampo",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQkNEX2pZMWpMVkViWF9DVG9mMGtGMnFFZFJoaTBHY3BfMjFWbC1zcjZ4Sk42S2hCNzFmTV9kRm1KQU84OWgwOS1SR3pXYlJzS3lDSjVud01KVzF3RU9ZWk9OSmplVHFLVVRHYkRfcVh4Z3NSdF9jdnRBZkVuZ1hrTHV5aFpVZ0xiY19uOTNVUEJka01ReGZBOHh0SlNwZUNhbXJvVXM5OURjWF9TUkHSAbIBQVVfeXFMTUJkSTRac0lCSE8ya3ctYVpIcEE0clJjSzdBcXc4aXdPODh4bEo1Y2lkOTJxbVIyN2hkYmxTa2huYWJTVXdJSWM4QUY4NjRreVlXWXVjU2hmWF9RRzVoaUlVczNXMlVEeUcxX3ZielE4bkhhcjNkdXBlU0FEcWJHUkVJalN1WFZiemhDemNJQUZXeFZQM2VrQUZhc2hnbmhDZWhUdktJZVRVMzJKNUpzbHFnUQ?oc=5"
+},
+{
+"title": "Cremonese, basta tradire «il signor Zini»: lo stadio aspetta il riscatto",
 "source": "La Provincia di Cremona",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN0JvUm8taURFN0dNY1V0Zk1aaThGb2JXbVVkWXJ1cEZlTHZ1bkJfbE04Yzc3Sy1UUGZFcDcyTnh2TXVkOTFwMHlQendGaTBiWXRMN2pyQXVvZFNYeEFDZ1c5OHlzeGJtRjFzN0FWRnV1WWJzYzdRYmpLVmQ0VmlWZDVUTWhLQzBrdXdvT3U4LWRMclpFdnJxdE9ubmFjZUZjYlh6ZTc0RW4tUkJfQllOYkRheTU4TlF3ZDZqMGFpM3RvRHBYU1E?oc=5"
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNTFRVE1VcHc5M1IxVXRrRk9fcHR2VzBKN0ZUdW96NUdqeFVzbm1GMW1KcmdDN21GY1l5bzNUZWhnZDRhVmc3c05WU0ZOZktpM3N1SWZxTjA0NVhKUjR3SXJmbGZiZ2pjOENXRmFELWFMYzBqQ253U0dYYVNQM01LM1Z3ZG8xX1ZhUjVKVGJqdTMzMHdUSWlXckFxekVrbENzZ0tILThqSm1DXzdhYkxyX3NBREgtUXRudjd2MXF3?oc=5"
 },
 {
-"title": "Pronostico Cremonese - Ascoli Calcio 1898 FC - Serie B",
-"source": "SportyTrader",
+"title": "Cremonese, Pecchia: “Con l’Ascoli dobbiamo vincere per dare valore al nostro cammino”",
+"source": "CremonaSport",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY2QxdE1CbDFhbkdfMmFpQmMtU3ZZRjdtdG8tUXN3cW5HbzNBX1MwODZCMzlhUEZEZllTUXM5cTdGVW1YeUxKcXZNTkhPa0FMYkRKZVdFalVIdGFTa1gxeURIZUJuYm5SU1FVUUhKMEhqc1FoRS1WY2FHdU1aQ3g0aUF3LWdCTHFQMkZ3aXR3R2lobXRITmo4OTNFMA?oc=5"
+},
+{
+"title": "Como - Cremonese: 0-2 | Coppa Italia - Risultati",
+"source": "La Gazzetta dello Sport",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc0lBMWJTejhkRG1IVGtjN2swak9yNk9VdEtQUmlNRGlDeVZDTXpkOUZNZ24xeDNaazNxZ1pEZGY5dmRWaUhkS2s3NEVDajE1dnI2MGptUmd4X3Q2YzFHSXNweHdLbFBOQXduZVhQQXJZOFBzaFdTM0hsUlFBVzJjVlNsek1uM0RsQUZF?oc=5"
+},
+{
+"title": "Cremonese-Ascoli, gli ex: da Pecchia a Collocolo e Baschirotto, fino a Bonomi. Nel ricordo di Juary",
+"source": "Sportgrigiorosso",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYzJBdEFIR1ltRFRUSWgxazZsTVVwU2dmNlA0Tm5WbU9DVERtTmtmXzNWT244VnVqZ3VxcDlURG8wU0FhWVFxbWRGZFcyTkhPTk56Z3pzY0JMelUyTVJYMzBBblZtc2I5TTRISFFhUlhtZFpYRW41ZzRNNWozTkxEUkc1UTlQa0F2RnkzTm9yaHMwUnNQanVTdUIzTENCQWZES054WXk5bUFJeVM1VG8tcWYzSG5BRC1iTmNfbzZFdTFXbXhEcHJNS3k2ZVBYRUU2dzVSaXVsTQ?oc=5"
+},
+{
+"title": "Sulla strada dell’Ascoli gli ex della Cremonese: allo “Zini” con la carica dei 1.000",
+"source": "Cronache Picene",
 "date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yZE5GTXVtTVF1LU5YU0FWRVE1clRhUDVXWk55TU55WndlTWZQdGpvenIyTS1nMGZOclgyNmg2RmxORUxoU3k5bE44TF9yYXdYSmJlTFUzdUxRSVBNX1hRZ01HOHZ2VmhmS2Vjb092LXE?oc=5"
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMzVoZzZDdnBoR1NpanIwMzBWOWRpazdKdy1Sb0l0MVZvdGRLeUN5Ni1iMU1Qbk50ZGl4WkhfVTYycnF2OUlzVmNFc1lpNDJTaGhlekhBUUZNcmhkSHVZQWJXSll5Mi1yWXdPM2s1V1BlcWpQNzdSb3RkOGw1aEhOb0g3MElQX1MtOFVCaldYblJxZUQ0ZHRtVXh6M0Q0YXY5Ql8yd29taXVaYklKQnc0WGlua2IyVkNMWk92UWl5Y3pNSTZ0c1puWQ?oc=5"
 }
 ],
-"created": "2026-12-25T18:58:51Z"
+"created": "2026-12-26T17:50:16Z"
 }
 },
 "0d2f647dc5341d3308dfff76d331634f": {
 "fingerprint": "golos1",
-"created": "2026-12-25T18:58:51Z",
+"created": "2026-12-26T17:50:16Z",
 "kickoff": "2026-12-27T14:00:00Z",
 "analysis": {
-"resumo": "O encontro aponta para um claro desequilíbrio teórico, com um Benevento dominador no ataque a defrontar uma Virtus Entella em crise profunda de resultados e golos. Espera-se que a equipa visitante crie muitas oportunidades, deixando a anfitriã limitada a uma postura de sobrevivência.",
+"resumo": "Antecipa-se um jogo com desequilíbrio teórico favorável aos visitantes, perspetivando-se golos por parte do Benevento perante uma defesa caseira extremamente frágil. A Virtus Entella terá dificuldades em suster o caudal ofensivo adversário.",
 "casa": {
-"momento": "Em zona de descida, após pesadas derrotas consecutivas e mudança recente de treinador para Marcolini.",
-"estilo": "Ataque muito debilitado (apenas 0.5 golos por jogo nos últimos 10) e defesa vulnerável perante pressão constante.",
-"abordagem": "Entrará defensivamente coesa, procurando fechar os corredores e evitar novo desastre após o 0-5 recente."
+"momento": "Em zona de despromoção, acumulando derrotas pesadas e exibições defensivas muito débeis.",
+"estilo": "Baixa produção ofensiva aliada a uma defesa que concede golos com muita facilidade.",
+"abordagem": "Precisa de fechar espaços urgentemente para evitar novo desaire, apostando em transições esporádicas."
 },
 "fora": {
-"momento": "Equipa bem posicionada na tabela, embora oscilante nas deslocações.",
-"estilo": "Muito agressiva ofensivamente (16.3 remates por jogo), com facilidade em marcar mas também concedendo espaços atrás.",
-"abordagem": "Vai assumir o controlo da partida e procurar impor o seu ritmo desde cedo, alertada pelo treinador para não subestimar o adversário."
+"momento": "Trajetória positiva na primeira metade da tabela, apesar de alguma irregularidade recente fora de casa.",
+"estilo": "Propositivo e com alta incidência de remates e golos criados por jogo.",
+"abordagem": "Vai entrar a pressionar alto, assumindo o favoritismo e procurando resolver o jogo cedo."
 },
 "chaves": [
-"Diferença abismal no momento ofensivo",
-"Impacto da recente mudança de técnico na Virtus Entella",
-"Volume alto de remates do Benevento"
+"Fragilidade defensiva extrema da Virtus Entella",
+"Ideia de jogo propositiva do Benevento",
+"Necessidade urgente de pontos na luta pela manutenção"
 ],
 "noticias": [
 {
 "equipa": "casa",
-"texto": "Virtus Entella esonera Chiappella, nuovo allenatore è Marcolini"
+"texto": "Virtus Entella-Benevento, la vigilia di Marcolini"
 },
 {
 "equipa": "fora",
-"texto": "Benevento, Floro Flores avverte: “Sarebbe una follia sottovalutare l’Entella”"
+"texto": "Benevento, Floro Flores avverte: Sarebbe una follia sottovalutare l’Entella"
 },
 {
-"equipa": "casa",
-"texto": "Palermo-Virtus Entella 5-0: la manita rosanero al Barbera"
+"equipa": "fora",
+"texto": "Calcio, Serie B: Il Benevento cade ancora in trasferta"
 }
 ],
 "apostas": {},
@@ -2755,120 +2770,156 @@
 "source": "gemini:gemini-flash-lite-latest",
 "links": [
 {
-"title": "Entella-Benevento: biglietti in vendita",
-"source": "Virtus Entella Chiavari",
-"date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRlh2XzZLUDBZTnBCVkVsazl6Y2JaQ2ZBYkM1YXdjdVJYNkkwb1dwY1c4MGlkSk9XQTNPb0VSdjdqdHQ3M3dWTDloTDNYRU9oMFFIZldDc1RpenJPbzZzeVdTTlE0SkU1QnM4bmpKb2IxYkNIVXhPczQ4enhOV2RCMUN3?oc=5"
-},
-{
-"title": "SERIE BKT 2026-2027: VIRTUS ENTELLA-BENEVENTO, DIRIGE EDOARDO MANEDO MAZZONI",
+"title": "SERIE BKT 2026-2027: VIRTUS ENTELLA-BENEVENTO I CONVOCATI DI MISTER FLORO FLORES",
 "source": "Benevento Calcio",
-"date": "2026-12-22",
-"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWjVwS1hDODZvTUN3aTR2amJUeGtsczcxV2lxbXN4YzVGZ3BRS0RLVHNFM2lrbDlOYmRZay1TUDBRMHI2WC1sY0FQVWlBc2RIbHo3NGxvU2dRQnZZbWZyelFKRno0WEhHTFpMbzhwa0p1cFIxQl84UFJ1TDJUeWFDc0dGMWJ2cHRBal9jRGl1VFd1aXo4UDFHWDVrZnlyb3lzZ21tbjF3VzRCMVpVc2ZrLUx6NE1EZEpiSXpFb1pHQmlVRzlZLWZiZkJ3NA?oc=5"
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQWk1Ynk4VzZBNEpUNk50aDRTeHh1VWpISXRJVDMwR2VzNi13aDFtM3JIVE5ueDliTDZNVk5aS3JJSEtjNXNFUzBQbnNQdTVETEcwMkFxeFFFODNISDJpZDBBS282WW53cmN1d0xadUdSZGl0bVphRzlWZTk2SU9tNWZKYmRXdlNUSmhyUjEyN0JHSXFxdE96Zl9RZGd3bmpycDVCSXp1S0RHdHIydG1TRDNkMUxzaVpReWpMenJYaW5kWWlqbVVueV9SazZCSEdVNGc?oc=5"
 },
 {
-"title": "Virtus Entella-Benevento, Floro Flores: «Gara da non sottovalutare. Dobbiamo cambiare marcia fuori casa»",
-"source": "Il Mattino",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVXBlOXVObmd2Mjd4TzZSZlVjLUMtWWxXeGhyeDlwR0RKRXhJbUZINGc4U0Q1WkEtV0pvUzh4UkJVY2EyWDhGR0RCYTVDXzZPRHJabnZ0ZWhvTmhnR3dIekVSVTFxOS1MQzgxNXNMbFQzamdEQ0FzakJSLXhWekNzRXFIZGZLZ2FxNDRIbWtwY2c5dFNLQWJpY3VYbGdkZFh5UW9wNUxjVFhvMkRSVGNPOS1sdVBROHlUWFZXdkotTEtqNkF2cDRlYkEyLTBxN1YwV3ZqSEE4Q1JZTTBOaHh0cEg5ZEFPd9IB4AFBVV95cUxNZGE3eXpKVERFbERKV2hpd1l6R3ExWlIwYUk5Y1FsbXZsQldJZkwxb3BUdEdvcWVYYU50aGd4QkczOVlYRFNkcmVSTmZLak5IR2hJUmp4a283TUJMdzNJdmlXdnVnaGR3eThtellRSGtpSy1sREdCVkVoYlNkRUVWT0oyUUVpcHZYUktwUGFqOV9jRTR2UVZSc3lwYnRXbGtOelZzLUZONy12ZHhwcWR2bTFRUDVKZVFkNmtWbGNzUnVidkFhdmpkLTNjbHhyQXpWNzZVbDJaUmdFMDNSVm1RdQ?oc=5"
+"title": "Virtus Entella-Benevento, la vigilia di Marcolini",
+"source": "RaiNews",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOd0V4b0tOTkZRZ3FWT2dZTjlrT1psMWtaTk9pWE9pOF9TSEVrc1RKZ3JQTGE5ZFBUNnVMejAyS1l6SWwxdFZOanBieC1zaXJLajhXQ3d6WUExb2RULWRHNFNxaUNnS2h0ck5EQlBtZ0VQYmhkQWwzSHJIR0wwUGc1VkkzLVIyZ0pPb29YQURNb1pMb19ZbmxEQ2lrdmo3cDVxdjNhNlQ5QldEZDY0Z1FCbXZQbVVhRVlDREpZVEpJX3B3Y3VJem5uTGpMVC1RRzhrcDdobkdZYnpvNkdpVVlKd3FRNlJ6Zkdxc29WYnJqXy1mZHJrOVBFOFdiZ09EVEs1aUV4VnVyWk5BVmx5MWtCVWt2VdIBmAJBVV95cUxPSEU5RGFrdUhPYjhrV3VfbmxtMURmYVdUZWJFa0tmWGxUc25mMG1COWV6UkxnRVc3S3RGUFQ1SER1UjB0VGpwaFhUaXRuWlpwdHBEMFI2eHVrUXRpYnNGSkhLRHZGdlRhelRFTHNDeUVqQ0k0c0lhZnRveWRzMDFGUWdMYll4MTF4TVY0TzNsckhGZUU1eGpjLUs0d1dSa0dsRzdqbVJNQS1DZEtHSjQzUUdKbm82eUcxOENiekFlTGNWa2ViWU5nNG9sNHB1NmxXc2g4dUhKTU9fVzN5cEdreWVseUNjejRfVUdCcGNmLVVRVTFDVFBiMXBKNWZ2d3Zmd1NtZmRERFl1dy1xZlk0U05pcFktT0lE?oc=5"
 },
 {
-"title": "Pronostico Virtus Entella - Benevento: analisi e quote",
-"source": "BetMines",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPR0txTEVTN1gtU3FlQnIxNEl6MFAtTUlLcjVQcTJ0LXZQZHAxd1lTcW9oek9YTk1FaWh1aXRHVjRnVXRMNzFDd2VKb3ZYMnJaX1pVcDZBRV9EYlFKVTRZQTNsT2Y0NF9WQWNFLWFYSjBrcWI5OTUzOGttUUtqUUVjWWM1QXNyY0YtUHZVcEp2SWF0ZlAxVHl2V1NUZzVQdmpWQVAybm93WHBqMkN0MnFBWTNrY1E4Y2tRbE1HNjU2bVNKM1ljMEJGVG14aw?oc=5"
+"title": "Virtus Entella-Benevento: dove vedere la partita in TV e streaming, orario del calcio d'inizio",
+"source": "Calciomercato",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNTcxZTJZTTJEVWl6MVVKakRfWTVINWsyem5VMVA4cEtKWVRRQnRwY28xVTFlQWlQbmxQRGVBUk9MeW1raHhabDN5d1VEc1p4LVV6amhVWDViY0ZDQnc5T2oyaEdORTlVQ2ZKd0FwMGh3MTd3U25TcDNLZks3OUJLRWlmUDJza05EX3NFUGtHNVBBMzhCakpaNHItS2tYX0VRV1NqQmQ2VXhiMG01ajlUN2RlUGRUbkxBQWc?oc=5"
 },
 {
-"title": "Pronostico Virtus Entella - Benevento - Serie B",
-"source": "SportyTrader",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oNHp0MFI2cUlRbUlSdHBSVHJtNjNKQ2tpMWJnd1Etb2VQMlBNVU8zZkg4SncyWURzUk5yc0gwS0pJbTlmMy15UmpKSVJ0T04zNGxObzk1TGFFVC15d3hvd1NiQ3ZqYVF0TGR1OEdPM21nRVJwN2VrV2UzVQ?oc=5"
+"title": "Calcio, Serie B: Ultima gara di questo 2026 per il Benevento che sarà impegnato nello scontro diretto salvezza contro la Virtus Entella",
+"source": "Gazzetta di Benevento",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ1pGQURUQWJvNEJVQUoyaE85WUlYTDhyelJDU05UdWlPc0NvRXd4X0hxcmR3VHBJMGZRR2lnRFc1cVg2N2YzWjQ4VXhpUXRULUZ3WGpxQk1nQWY1MlNUT0YyR0xhajdtbnRFWkE5NWFOUUJacWpFNXN2SHdpWHg5M0hxaExjZkxFQ09TQ2JIdDRaSDFSQlJ3X2dsQ1JDeC1lNHc1eUt2NUxqd29TSzJ6aU9YZkV6VTM5VWk2OF9GdlBfQVR1MEE?oc=5"
 },
 {
-"title": "Serie B. Il Benevento fa visita alla Virtus Entella",
+"title": "Serie B. L'Entella ospita il Benevento: le parole di mister Marcolini",
 "source": "Tuttocampo",
-"date": "2026-12-22",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQelJucDd6NTdJaEhtVkNpTUxnaU91YXdfS3pKNHprSWNtaHg5RTNqVlV4WkdsYVdjVE5CdjBOUzFaR015RFVHRmVCdUFTU21qRDZlaVVwTV93bkpRYmQ4RHpkbmhteE9JdUtOYWxWdnpFLVFwTl9tVWM4dENNOUxwcldieTg5SE9rVFV3a1BYdlB6Y1hQbjYwN3pJVWPSAaABQVVfeXFMT0FDenJLNkFQRDVlT1F4X2twa3N4MVBUR3JvclJrS0dBVUdUOF9xMWxuemRvclhFNHpORjZGbFJnWGJwTi1pcVVDejNjQVhoV0ZVRXp6QXcwUkxDYUNkR0x3OHVlMnl6WHpqRGhXTDRRYldGQW1PdHc2MXoyLVdFU2tQSzRITWtYbXhYTkY2MGVZejUzdXU2LVRQR1hLZmdPYw?oc=5"
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFNuTEJ5S1F4X2NEbEpfTm1YWW9CTmxjVWZiZmwxYk9zVWpqclh3SlZZUEo5VjJzYjdyeVdHaXdOdERWNzhZRlMxcjBtMVA3ODNQaHFRSzhSS1BHSm90SkstX2kweVJ1dENWZHV1TUw2S0dOdGZQa29NZGlrYlp2U1FlMTRYZXFHMC1UaUNWU19KNTZKV2QySGhDc29adjZ2YXd2YVZhanlpWFVWbWlvdU54eVJSNkhq0gG8AUFVX3lxTE9PalVFeWNsN0REMzZzT0NzRzdYR1hGOERoTTVmV1hiMS1JbXZIMVh1T0VxV1JFNUFBYzFqVlhWTVlyYUdLVFVyNW1JdnlRRHlnX2FDTUNZUFRBcWJQN1pDeTh6OXdPM3ZzQVZvbEgySzczX0dXNm1vWXFCT2x0NXVvU0ZaVnZOd3h4T2ltaE1iZnkzejZjU1hVOGpGd2J3cGo4QVZ0MFpEamJmYkktTFBrZTYxZnJHWElRTkxn?oc=5"
 },
 {
-"title": "Virtus Entella-Benevento, arbitra Manedo Mazzoni di Prato",
-"source": "NTR24 Sport",
-"date": "2026-12-22",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUkNiZW9qN1pWbDJDQlhKVndXeVJHNVRPbzlNRTBKMnMybEw3Y1VZSzZLZjAtUXhHekpPYWcwcTRKUHJqYVBPcWVWY1lQQVBHRmZIRk9tMTBoVHlEQ1V4eXkzdzNWV2xzWVM4MktQUXlYbjlGVlpkbXFfSnRjclZ6NTNsTElmRzF4ZGZTU1FLa3o3SWpTTGc?oc=5"
+"title": "Virtus Entella, Marcolini: “Il Benevento ha un’idea di calcio molto propositiva”",
+"source": "Cronache del Sannio",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON2pMc0NpRGhqSHRieEZOdTJPWnFGdkxHcEZSelp0NGZKbm5sQjA1dEI3R2otOGxHelZDSnJGMW4yTlh3dXNFSlNiZWRYTS1uOG96V24xMWpVNTlOWmthM0dMNDJZcEJXTjBNSUtTZmJEQ05qbElfa3Z2ajJnNmkyaWNDMk1zOTMtakVKaHNSOVl4WnROX0V1c05DZWVfVFAtbmFLSGNfY2k?oc=5"
 },
 {
-"title": "SERIE BKT 2026-2027: VIRTUS ENTELLA-BENEVENTO CONFERENZA PRE-GARA DI MISTER FLORO FLORES",
+"title": "Virtus Entella vs Benevento quote e pronostico - 27 dicembre 2026",
+"source": "Libero",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV3VHSHRHUldndGJXSWpETmFPNU50aUNBTEtjSktrdHZ0Mk40YmVUV2xWTkpaUElVZ3dtWldyYUxadWRpUGk0NHNycGt5Q0dWTVo0WE5BUmpSTm1nZnI3R2pWSDh2TUZPRzRkT0psR2tjYUQ3VTBqZkdNTklRLVY3cWpGU3Y5SkkxLVhpMFF0dw?oc=5"
+},
+{
+"title": "Entella-Benevento, domenica: l'Entella ha quattro sconfitte su cinque",
+"source": "Tu Futbolero",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY1ZxVDNvSWJHTEpqSHpCTTRCMTlpeGVOUjVDYU9WcExuRGZFdjdhdTFZSGtHSGRrN3Y0ekItTm90bjEtbnkzSDdDdUhvSV9UbW1hUFljWk5sd0NHcXYxVlM3WlAtR3o2UU9xVm42endYdW5Gel9qVEtkSnZKZ0w2Qll0eHh3Sm1xS29wZGY1Q096QnJCZmFTNDJCbUZWRGRHd1FvNEN5MGRfZw?oc=5"
+},
+{
+"title": "Watch Padova vs. Virtus Entella Live Stream Online | DAZN IT",
+"source": "DAZN",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMUQwUm9Bc1FwZlpOYlFQWDByMHl1TXZoX1BaU1MxWFhyR3BXaDBqQzFvV1F2UEp5bnlKbFpxcnRaVVVGNnVuNE14d2VYXy01QTNxaEhwRlNaNWxUM0dNTTl1SlJrREhxV2p0WkpYV3E2RHVfeU5hSl9CY1VsSk9OMjFZYjhUeVktODd5Sg?oc=5"
+},
+{
+"title": "Virtus Entella - Benevento [27/12/26] In live streaming",
+"source": "JustWatch",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTZFV3R2lZVFYtNHNWcTFCNWkzYzF3OUNMQ1hNSndRa010NTgwN0FxT2pQVTBqN2F4czB0TWNzT2FKclJwd0Z6YkxNMTZEQUN3Y2ZjdFRkWnhjUDYzSS1RdXlhaV9lTXEyMUNuZDJpdWI3cUh6OUhjYnItQQ?oc=5"
+},
+{
+"title": "Calcio a 5 Serie A. Benevento 5, girone d'andata complicato: decimo posto e cinque gare senza vittorie",
+"source": "Tuttocampo",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYnRvV2pfZldkZmQxOE9vNGktWmtzTlNnakp6dGd3cG9udE83eFdBU2VHMjRIUU9yeUgzejJWdU11UElzamhlTlBFTldVV1VOZ2JjUGdmaWFDbjd1TUdNc2NzWDlaRlpiSmFqR0RBQVpsSHRoSG44ellpQUp5RHhWSTlueHdHQlVUV1FOZy1RS0JLS25rTkxseXQ0aXpXZWdxUWNJOXFoNWpiT2k2TURtNENQdXU0RTRXbzNPYW5WT0dybjBUUHBTRlNHd0Z5RWpaQkFnRGtNeDNkRTBFaHfSAeIBQVVfeXFMTWNhMWpKRlNaT3VlVHkxVko3Vmx0Zm16dEcwbUdIa2tuSzRGd1pvYzJFY3czdzZIYmVCZkRXYWpMU3lLOEJ3OUl6NXZHYkh4aXlrUkduYXVrUWxnWlpHUzM5NU1lYUUtWHlHMHlFazQ1dzRmMDJHWW9wY3BoT1kwMW1STmR0VEpfUUFwWU5IZWpaVGh3amhfcFkzODJqeDJaS0ZLWlpmWWJ3dm9aRlJOZlV0aEEydWprVzZ2QkJTM1JwNzQ5UkFFVnFRajdkR2Zxa3l2ZnZTeDc0UUVhUTRxTmhqQQ?oc=5"
+},
+{
+"title": "Il Natale si tinge di giallorosso!",
 "source": "Benevento Calcio",
-"date": "2026-12-22",
-"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdXpUcFVTYW9oU2NDOGNVVm9IM3F5UHp2RkFueS1YUm1McjZSNWlhajBuWGxldW1jTE5QSUY0aDExY0tKOHRjRTdoTzlwQ05uVmF6SzdHb29RZlhBOHkzbkEydnhKNzVWcWNidFF0ODVKdFpnbndlU1gxdTBxVVZnMnlWemNiUTBWUzdUdG5kajlISXlLS3pzOUhzX3VUUGRyUHZXTXROWnpMbnI1dks4SEQ3dXBBZlZ1OFplUHZPVmI4ZGpOTFBZRGZuTXVrQjA0ZnA2b3hnWTBQeXYtRVdVRlNhc1dRcW5n?oc=5"
-},
-{
-"title": "Palermo-Virtus Entella 5-0: la manita rosanero al Barbera, gli highlights del match (VIDEO)",
-"source": "",
-"date": "2026-12-20",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ebd9fbadb4754b084a50a747f384c&url=https%3a%2f%2fwww.ilovepalermocalcio.com%2fpalermo-virtus-entella-5-0-highlights-gol-video%2f&c=1648860504506251574&mkt=en-us"
-},
-{
-"title": "Virtus Entella esonera Chiappella, nuovo allenatore è Marcolini",
-"source": "",
-"date": "2026-12-11",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ebd9fbadb4754b084a50a747f384c&url=https%3a%2f%2fwww.rainews.it%2ftgr%2fliguria%2farticoli%2f2026%2f12%2fvirtus-entella-esonera-chiappella-nuovo-allenatore-e-marcolini-a6edc929-b5c0-47b6-926f-4b0c5c371894.html&c=9467081638571354359&mkt=en-us"
-},
-{
-"title": "Serie Bkt – da Chiavari a Catania passando per Varese la storia di un tifoso della Virtus Entella",
-"source": "",
-"date": "2026-12-10",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ebd9fbadb4754b084a50a747f384c&url=https%3a%2f%2fwww.clubdoria46.it%2fserie-bkt-da-chiavari-a-catania-passando-per-varese-la-storia-di-un-tifoso-della-virtus-entella%2f&c=11853951868893726528&mkt=en-us"
-},
-{
-"title": "Palermo-Virtus Entella, Hernani: «Un passo in più di crescita e maturità. A Modena con la stessa fame»",
-"source": "",
-"date": "2026-12-20",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ebd9fbadb4754b084a50a747f384c&url=https%3a%2f%2fwww.ilovepalermocalcio.com%2fpalermo-virtus-entella-hernani-conferenza-stampa-post-partita-modena%2f&c=638637310951495211&mkt=en-us"
+"date": "2026-12-25",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNmdiOFFESTRRWmJSc0NQbnBMUDJYNkhYeW94UEIzem5sOEo3bGpyOE1mUl84dWxHVTVoUVkzTUdRYk5NbEpnbkdnNXpBb1BHX2t4dlM5bExrTE0zTTBkNDcyYnNuV1lIS3g3LXAzeHF2QjhEc1FUZDFnc1MxdVJRUHdKMmRFaHJwSDBnSW5CVzh5THVz?oc=5"
 }
 ],
-"created": "2026-12-25T18:58:51Z"
+"created": "2026-12-26T17:50:16Z"
 }
 },
 "ed51126bb981ccdc5f5eb1ce0a811f95": {
 "fingerprint": "golos1",
-"created": "2026-12-25T18:58:51Z",
+"created": "2026-12-26T17:50:16Z",
 "kickoff": "2026-12-27T14:00:00Z",
 "analysis": {
-"resumo": "Espera-se um jogo fechado e tático, ditado pela excelente organização defensiva do Südtirol no seu reduto e pelo equilíbrio competitivo da Carrarese. O total de golos tende a ser baixo devido ao rigor estratégico de ambas as defesas.",
+"resumo": "Espera-se um encontro tático e fechado, típico de duas equipas sólidas na primeira metade da tabela. A solidez defensiva do Südtirol em casa contrasta com a organização da Carrarese, apontando para um total baixo de golos.",
 "casa": {
-"momento": "Posicionado no topo da tabela e muito sólido a jogar em casa, onde sofre muito poucos golos.",
-"estilo": "Jogo pragmático, com forte organização defensiva e transições calculadas.",
-"abordagem": "Vai tentar controlar o meio-campo e explorar as falhas do adversário sem se expor demasiado."
+"momento": "Em excelente posição na tabela, somando vitórias consistentes sem sofrer golos recentemente.",
+"estilo": "Bloco coeso, excelente organização defensiva em casa e aproveitamento cirúrgico das oportunidades.",
+"abordagem": "Vai entrar com cautela tática, controlando os tempos de jogo e explorando bolas paradas."
 },
 "fora": {
-"momento": "Em excelente momento de forma, pontuando regularmente fora de casa e mantendo uma defesa concertada.",
-"estilo": "Equipa que remata bastante (15.6 por jogo) e cede poucos remates à baliza contrária.",
-"abordagem": "Postura cautelosa no estádio Druso, apostando na solidez coletiva para pontuar."
+"momento": "Trajetória muito positiva, pontuando com regularidade e mostrando consistência defensiva.",
+"estilo": "Equipa equilibrada que cede poucos remates à baliza contrária e privilegia o rigor tático.",
+"abordagem": "Abordagem prudente, procurando não se expor e aproveitando erros na construção adversária."
 },
 "chaves": [
-"Extrema solidez defensiva do Südtirol em casa",
-"Baixa média de golos esperados",
-"Rigor tático de ambas as equipas"
+"Rigor defensivo de ambas as equipas",
+"Baixa média de golos sofridos pelo Südtirol no seu reduto",
+"Poucos espaços concedidos nas zonas centrais"
 ],
 "noticias": [
 {
-"equipa": "jogo",
-"texto": "FCS - Carrarese: dirige Antonio Rapuano"
-},
-{
-"equipa": "fora",
-"texto": "Carrarese, ultima d'andata a Bolzano: al Druso per chiudere il 2026 con un risultato importante"
+"equipa": "casa",
+"texto": "FCS - Carrarese, consigliato l’arrivo anticipato allo Stadio Druso"
 },
 {
 "equipa": "casa",
-"texto": "L’FC Südtirol riunito per il tradizionale Natale biancorosso"
+"texto": "Südtirol-Carrarese, sfida d'alta quota al Druso"
+},
+{
+"equipa": "fora",
+"texto": "Carrarese, ultima d'andata a Bolzano: al Druso per chiudere il 2026"
 }
 ],
 "apostas": {},
 "confianca": 4,
 "source": "gemini:gemini-flash-lite-latest",
 "links": [
+{
+"title": "FCS - Carrarese, consigliato l’arrivo anticipato allo Stadio Druso",
+"source": "FC Südtirol",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlk4dGhvN1JxSmFRaHdPZzdIVktwdEtmQUYyUGU1a3lBSGdPTmZOblVyQUVRX05nWDRkMnM5OW5DTXoybEl4aTZ2R0VxZVpKd1NPc2hMY2J0UFdPZjlPZmZVOXJsbkMwZEtpX0oyTnE5c0VueUpSWkhBY0ZsVUxsb1ZiYkVxUl9PdmFHZFFCX1FMRFdleDZRejIwbmxBT3oxbWM5U29NdkN6WFNZejJmN2FGTlI?oc=5"
+},
+{
+"title": "Südtirol-Carrarese, sfida d'alta quota al Druso: gli azzurri cercano il colpo per chiudere in bellezza il 2026",
+"source": "Radio Bruno",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQUFXSWhlVFpxY2NDWkhMRjNUQ0ZDR2lpOVRhRnQxdTR2NkZrbFdfc0lSWHpjRG4zemx2Rld3SDRBU3FCdkNDaUtWcmNRMzlVTVhBdmFhb0lOdlgwOXVtOGdmUTlzRDU5TTU4d0Jtb2kwRUR0N3NScTNEbU5hbGV1dTcyT3l1LVJ6QUg4NDhyalFWa1NDbWNiMHMxb2NQNkpweWV1U0oxUFdBNHhNYjdwb3ZNMVNHaktDcWdQTGs3bTlSRG1mX1FRalQ5NlVKdUU?oc=5"
+},
+{
+"title": "Südtirol-Carrarese, domenica in Serie B: il Südtirol è quarto",
+"source": "Tu Futbolero",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOHZOeTByU1NwczMxa3NaM2t0MGZYQUJjc054ZnBaYUhycGl5U0d5c2ppUEdGX1BQNE9DQm1KU1Nab24tN3FtOU8zS2FfdWlaX0h2ZHVOOUFqRV82c19YTFR3Rmg0Q3hwZkZFMm5LT3k5OUxHd2RDZlJKOVZSdTZwVHBJVmJVYkVrUF9NQlRKbk1wZTQ0Y0YzdC1sUGVfUTR1NUM5dGwxNWk?oc=5"
+},
+{
+"title": "FC SÜDTIROL * «GIRO DI BOA CONTRO LA CARRARESE, ULTIMI NOVANTA MINUTI DEL 2026",
+"source": "agenziagiornalisticaopinione.it",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdXVZSzBPV3IxR3JzTDB1Tzl0N21rMjg3UnR2dUVkaHh6MGM2R1ZvQ2NfQTlGRGVMaG9Gb0UwbE0xZHd2ZnNKUTAyY1poRWMyWjRLZ3lHV3VkQmJWSXVRVWRmcHNZUmRZTC1nU0k3bmRWSk9GeUFwMUpONEdKZE1uVFBiYXFJbFhlZnItMndVMW1zOFZrUHo3cFdHcGVJUlpkR19Hc2x3dlZid09YLVpfdzFKLS1UNDVjUWdzaUdGM0RWZWlxdzB5NmVUbnlnV0ItX3RibA?oc=5"
+},
+{
+"title": "Dalla Premier al Six Kings Slam: tutto lo sport in tv nel weekend di Santo Stefano",
+"source": "Calcio e Finanza",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVnVUVEtXNC1jVVFPMXM2NGowRnhYTjZHYUt0OE03VlpSNjhYR1Fvc3Q4VVNHMWhMd3ZRUG5Ed3ZHTXk5WW41cUVSQlFMQjNPU0p5LW1jNUQ2R0NBdEx5NXF5cEVDbVlxOVJuTm9xVzVrYVVKMURjankyLThjaXpCWDA3UU1vSzJL?oc=5"
+},
+{
+"title": "Serie B. Carrarese, ultima d'andata a Bolzano: al Druso per chiudere il 2026 con un risultato importante",
+"source": "Tuttocampo",
+"date": "2026-12-23",
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPajZpVGQzYzBNRHBxMGU0QmhBd2Rsb2k5emFOWnpLZFRoTlNMVzFXSlZlSk9VQnlZUVR6dVQtVTUza1pvbmFIY0lneEV3Z3JhMWhWMkdnSHpkVzRpaWZ0OTBVSkZ3S3FzU1oyc19xVlBibGxiY1JSU2xHY00xeXRfQm8yWWtubmFHbW5vSHBGYTJzMjZMLU1Pd1RpaEotYnNmb2lMSTd1alhnRTNKOGtwOG9IVUpFUU1UaVdKMXhJc2JZTUtIejF2WFE4NV9xdUt3SFBvVVZIbWE1dnR5RnprdtIB5AFBVV95cUxPM3V3Y1FyaDI4LWZhUlljZk9DT3RBdEV3ZWpmdkJzRGRoa2lqVmZObUM5MndvSE9uYWJKVXZ6aU9FUzFJSU5DMHkwVk90TndPSGtMZDNBTjRPV05LTnpmSHBDYS16ODFwbGRGRFRGWndBc0c3dy1zNXlSQ2EzRkY3NXhvYW95RzR5bWtjRVVhYzNUZmtHakRfRjlzSUtpTXpWVXYtc28wUlg3bzNMc1NPa2NhV3Q2anM0Y2pQMnZyRmdaakFsMmNiRXV4dkEwcTdYeXFjOUQwRFZTMXZxem9xR0VZQzU?oc=5"
+},
 {
 "title": "FCS - Carrarese: dirige Antonio Rapuano",
 "source": "FC Südtirol",
@@ -2882,102 +2933,62 @@
 "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGLVl1N0dUTEIxZGE4SVBNcE9qcVBfVmVMNmZHaXE5ZTM2WnlwaUlfbnV5UnREdl9VMGpUS2ppVTNBckJHampfcV9rd0NadEVHYklyYk4yMFBzTlhJLW1qNXoydnFkbXVvZnVZZ3FOOXhQb1k?oc=5"
 },
 {
-"title": "Serie B. Carrarese, ultima d'andata a Bolzano: al Druso per chiudere il 2026 con un risultato importante",
-"source": "Tuttocampo",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPajZpVGQzYzBNRHBxMGU0QmhBd2Rsb2k5emFOWnpLZFRoTlNMVzFXSlZlSk9VQnlZUVR6dVQtVTUza1pvbmFIY0lneEV3Z3JhMWhWMkdnSHpkVzRpaWZ0OTBVSkZ3S3FzU1oyc19xVlBibGxiY1JSU2xHY00xeXRfQm8yWWtubmFHbW5vSHBGYTJzMjZMLU1Pd1RpaEotYnNmb2lMSTd1alhnRTNKOGtwOG9IVUpFUU1UaVdKMXhJc2JZTUtIejF2WFE4NV9xdUt3SFBvVVZIbWE1dnR5RnprdtIB5AFBVV95cUxPM3V3Y1FyaDI4LWZhUlljZk9DT3RBdEV3ZWpmdkJzRGRoa2lqVmZObUM5MndvSE9uYWJKVXZ6aU9FUzFJSU5DMHkwVk90TndPSGtMZDNBTjRPV05LTnpmSHBDYS16ODFwbGRGRFRGWndBc0c3dy1zNXlSQ2EzRkY3NXhvYW95RzR5bWtjRVVhYzNUZmtHakRfRjlzSUtpTXpWVXYtc28wUlg3bzNMc1NPa2NhV3Q2anM0Y2pQMnZyRmdaakFsMmNiRXV4dkEwcTdYeXFjOUQwRFZTMXZxem9xR0VZQzU?oc=5"
-},
-{
-"title": "Natale e Santo Stefano 2026 su DAZN: calendario delle partite e degli eventi sportivi | DAZN News Italia",
-"source": "DAZN",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRHJqWFEwbWFvUkFGUl9DSTl1amRWd1VOcDJ2ckFQelNtT3FBc0JPeGhXUzlObTFCbmNFVVI1a20taW5zQmhGdFZrUTRBaDd4ZUxiUXhZOGhaYkFHbW1TWk95dXBXVHlHZ2dGeTBiaHFRWDhpbkcyOC1jaWdPeWF6cmo1b2xDOUxhaDc4Y0FRUzVmQzlzZUpUdkNQUkdUdVdtaXF5bXBjQU9EdUJFTW5uaFotSHBEdkJLUk92YzVsdWk0SFZZYzk2MHBvWEJqa2s?oc=5"
-},
-{
-"title": "Serie B. Sudtirol, al Druso arriva la Carrarese",
-"source": "Tuttocampo",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZW5xcXZJeE16ZlZzR1NUTmJ5M2lIZG4tT3g0WWVLREdBVG9UUVo0MjNWM0ZjUWtjV3JIOFdIcVdBcGlsUExRVDZnZXplbUhmYk9BNm80elRDLXF0OFVyVFlKMWw0b3A1UDNiVVZFWFRkVnNHNk9Xc2Yxc3F0bF9oQWlBRGhKR2ZCUlRUeFZDX1ZGSXh0SFHSAZoBQVVfeXFMUDRPbzNZWjZtQ0Jla1N3dTBpaC1LN2dpTm5yb04ta0VsMGYweU52VnZQRGdrRWFrWHNBRXNycGRRb1RFdUQxbEZwSGdBM1RSOGlmYjB5UzBheU5sVEV3SGJheTVDcFZ3cGIxSzRyVTBiSFNEazlXb3BqVENvNTlaRjFNZ1JMSEprNzNYNjc4OFo1ZHRDVkxGSEV0Zw?oc=5"
-},
-{
-"title": "L’analisi. Cesena, la sindrome da rimonta. Quando va sotto non sa rialzarsi",
-"source": "Il Resto del Carlino",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaFRvSFhrSmxOSTM4U2liMERHSzVFeFc2Y3VISjJyOUlmVEw4dUw2QVhuSWVSc2F5U2VhRG5rN29MZ2gydm1UT0NuQklmMXNxOU41SGFBb0JwOU1vaGFUUHZsN0ttQkw4NWMwSThRWE50eUgxeF9MRVdjdVp1cGNESHFXMHl2a0kybk9BOXhn?oc=5"
-},
-{
-"title": "Serie B 2026/27: Classifica, Risultati in Diretta, Calendario",
-"source": "懂球帝",
-"date": "2026-12-22",
-"link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBka0ZIQlBrOU9EX3VzTGNhMEF1NkFHSWRfSGUzczRaUXdqSVRNUU5VRWFnUC1nZTdoR3g0Y2dIZnN4Y1gtcFkzQUNB?oc=5"
-},
-{
-"title": "Serie B, 18ª giornata: Palermo di nuovo in vetta, Modena a −2",
-"source": "Sportgrigiorosso",
-"date": "2026-12-20",
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcTRGc3BxRzAtQkdweVBoSExxN1R5b2RFc3ZXWjZuby1PMXE3cUR1bm1FcVFmNm5yMVpYSlZvSzBjZEk5ajZfLV9qSVNGdy1CSElJblhpTDFSZFpyejNRd1otR2Zrb24taWgzMTQ4WWxkWUtmUVlsWkVYdGtlTHlRUlZ0MGE5MWg3YjdfVUpuU3BJcDZ3V2o4V1lLRmNkNERueWt6cA?oc=5"
-},
-{
 "title": "Scheda squadra Südtirol",
 "source": "Tuttocampo",
-"date": "2026-12-23",
+"date": "2026-12-25",
 "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd3pEY3hhSDBkcURta29udXpVYTZ6RzhqTGREcUcxR21EMzE5eC1KRlVpMUgzQzgxdnFZMTNnNExjTU1nNm1QZlhPYk82RGpUN0NBWFlmWnRhMEpEWE04WWNaMUw0WkFkRTdjN0Uzejl6QnJaX2d2R2xsSUo4N3V1WnJmU2ZadGFtMHJZ?oc=5"
 },
 {
-"title": "Watch Remember the name | Gustavo Varela Top 10 Live Stream Online | DAZN IT",
+"title": "Watch Mantova - Palermo Live Stream Online | DAZN IT",
 "source": "DAZN",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaVRXalBLaVg2blBHN2Y3dEFoenJBSWdyenhoV1NjdFh6SHdtSGJwcnBkNU1vbWFYWFFCLUdJOElaVGZ5T29xZEc1UXd5WkgtZkpLNWpMNnZjUXFqMXZCYW81VGlzYmpjWncxUW1jYzdnSHlnRUhBM0xMQXduTVRmN1FEb09Zd0R1dUNHUk1XVVBLRG8yRkhrSkpkdw?oc=5"
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcVZYd0ZEbWJJeDVacUx3ZExUeS1tTFBScHZJVDNfdWF4dEN2MExNOGY2Q3hkWF9xbERIaEx1MkRpbXlrTDNzVHpucmxkbHNiYTBULXhUYWNMemNDeEJTNTEtdmN2UVFFWUpaekU4dWExUjZxVkxveVk3aGxqZFFQRlZuTEdDWURDa2Vubw?oc=5"
 },
 {
-"title": "Empoli-Südtirol: numeri ridotti ma passione intatta",
-"source": "Sport People",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCd2RyZ2JYeHpUNkVreHk4dHkzTUxXQ01rbjdvLThiMl9rTVk2NG05SG1sWEZLTU12RlFDLThjT19PTDVURHFRdnJuUS1BQzA4NGwwcWotWkJYYnk2cGJ3Nk9R?oc=5"
+"title": "Watch All eyes on the NFL - Ep.9 Live Stream Online | DAZN IT",
+"source": "DAZN",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaU1ubG5oeUpoY2lwaF92RDFnT285SnNNbTNiSzVJQ0E4eXp4VTFHVzBPYlYzbkJDVEVrS2pPeHhPQWtsLW0xWEtmTG11a2N6WDRyT05Rb2F0WUVoYlB6THc2TG9wQnZHVksyejBEeVIwdWRVQzBPNlJZNndRWXBLWWIzb1ZJN01oUE11dUNURTBfamZiZFFoVEw2RQ?oc=5"
 },
 {
-"title": "Empoli - Südtirol: 0-1 | Serie B - Risultati | Corriere della Sera",
-"source": "Corriere della Sera",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNVhfMGh6ZGRQeUlTc2Y4QUY4SGdTRHpQVndCUFVKVXhVMnh3Z1ozWEtoWU1xQl9MVS1HaE1qTl8tVnN6cEZKT2pRU0Q3ZW9JeUdMZVRTY0dWRUxvTFplcVhvMGU5dDBuM192ZlU1OVdlWm16MktxU0VmRG44cWJfRlkwajkyLTRRd2RZZlYtSGxrWG8?oc=5"
+"title": "Tabellino partita Südtirol vs Atalanta",
+"source": "Tuttocampo",
+"date": "2026-12-24",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN3dXYjRTZW5PVC1DbThaNEF4V2NYcTZrUGJOX0JBaHYzbTNXWFVsTWpKZzhxaGF4VzEzd04zM1ozRGo5MEpYVk5WekdNWTl0Umx5QzdqaHBpMEhiaVNLb1ZpY3FlWHFuaV95OU5xNGgzbzlSYWpjREUyLWd2dEpKcFdWUGZ6SVhFd05xYzU5TTV0cVZUNVNnaG12d1Y?oc=5"
 }
 ],
-"created": "2026-12-25T18:58:51Z"
+"created": "2026-12-26T17:50:16Z"
 }
 },
 "f33d44439415cb0af0e83757a222d3fe": {
 "fingerprint": "golos1",
-"created": "2026-12-25T18:58:51Z",
+"created": "2026-12-26T17:50:16Z",
 "kickoff": "2026-12-27T14:00:00Z",
 "analysis": {
-"resumo": "Tende a ser um jogo aberto e com alta probabilidade de golos, tendo em conta a propensão do Catanzaro para jogos com golos de ambas as partes e a extrema fragilidade defensiva do Empoli fora de portas. Esperam-se oportunidades constantes junto de ambas as balizas.",
+"resumo": "Espera-se um jogo aberto e com golos, impulsionado pela fragilidade defensiva de ambas as equipas na Serie B. Tanto Catanzaro como Empoli concedem muitos golos e lutam na zona baixa, o que aponta para um duelo intenso e propenso a remates.",
 "casa": {
-"momento": "A ocupar lugares inferiores, mas com capacidade para marcar regularmente no seu reduto.",
-"estilo": "Futebol vertical e criativo, embora com uma defesa que concede muitos golos (0.8 de ambas marcam nos últimos 10).",
-"abordagem": "Tentará mandar no jogo ofensivamente, aproveitando as debilidades da retaguarda adversária."
+"momento": "Em zona perigosa da tabela (16.º), vem de um empate caseiro frente ao Arezzo e procura estabilidade.",
+"estilo": "Equipa que cria volume ofensivo razoável em casa, mas com lacunas crónicas na defesa que lhe impedem de manter a baliza a zeros.",
+"abordagem": "Deve entrar agressiva para aproveitar o fator casa e explorar as debilidades defensivas do adversário."
 },
 "fora": {
-"momento": "Em zona de descida e com uma defesa muito batida fora de casa (2.12 golos sofridos por jogo).",
-"estilo": "Equipa que cria volume ofensivo mas sofre imenso defensivamente, permitindo muitos remates ao adversário.",
-"abordagem": "Necessitada de pontos, deverá arriscar mais no ataque, expondo ainda mais as fragilidades defensivas."
+"momento": "No 19.º lugar, interrompeu uma série negativa com uma vitória recente sobre a Sampdoria.",
+"estilo": "Pratica um futebol algo irregular, com uma defesa muito batida fora de portas (mais de dois golos sofridos por jogo em média), embora mantenha capacidade de marcar.",
+"abordagem": "Tentará explorar as transições rápidas e manter a consistência demonstrada na última jornada."
 },
 "chaves": [
-"Péssima defesa do Empoli fora de casa",
-"Alta taxa de jogos com golos de ambas as equipas",
-"Capacidade criativa do Catanzaro"
+"Frabilidade defensiva crónicas de ambos os lados",
+"Necessidade urgente de pontos na luta pela manutenção",
+"Histórico recente de golos nos confrontos diretos"
 ],
 "noticias": [
 {
-"equipa": "fora",
-"texto": "Catanzaro, dalle difficoltà alla risalita. Focus sul prossimo avversario"
+"equipa": "casa",
+"texto": "Luto no clube pela morte de Gregorio Mauro aos 69 anos"
 },
 {
 "equipa": "fora",
-"texto": "Catanzaro con Empoli per riprendere slancio nel campionato"
-},
-{
-"equipa": "jogo",
-"texto": "Catanzaro - Empoli : info e prevendite"
+"texto": "Lorenzo Tonelli apela a uma exibição constante durante os 90 minutos"
 }
 ],
 "apostas": {},
@@ -2985,22 +2996,34 @@
 "source": "gemini:gemini-flash-lite-latest",
 "links": [
 {
-"title": "Catanzaro - Empoli : info e prevendite - Home Page - US Catanzaro 1929 - Sito ufficiale",
+"title": "Mister Mignani alla vigilia di Catanzaro – Empoli",
 "source": "US Catanzaro 1929",
-"date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcERvUTYyV3dQaERDZE8wdWxpX08tU2w0cmp3d2dVNWFnWjg5NzJqWW82SXNGNnc4RHd0TGpSX1I2b2ZaTnVkRzBUQ0hIWEZ3UDFEY0Y2X1Q0cERFcEZheDFDWmc4V0tlNEZtemdnQUpZUTNBQkIwMl82dXotNlBuN2FEZDc?oc=5"
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONkF2dlA5cE9XSXZoSTRESXhxaHcyUzVUWVlpOW5GdE0xUzh0UVU4VGd1dXl4eG5GcGxWVWktbDdfZkJSVFBKb1Q2UHczVDlNZUc3TExvVFlxbm5WUkRha3FiUWdKd2ZldXh6bmxRblFkQUNJd0dxRkEwcXBQN1Y4WFA3a0MzWWRVMjJiTnMycy1scFNqbEE?oc=5"
 },
 {
-"title": "Pronostico US Catanzaro 1929 - Empoli - Serie B",
-"source": "SportyTrader",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UTFBjcHpZMXdROXhoOVhkX2trZ3NmMW1GeFBjTUJvZjQ3c1dOZDZtd2VYUXpLazRFSTBJem8tWTZYamstTllkbW84QmRxYkQzXzAzd2Jrd0toVmVGNV9mNXlXTjN0dkJHTE5hYnVCdzc?oc=5"
+"title": "Catanzaro - Empoli : Rettifica comunicato prevendite - Home Page - US Catanzaro 1929 - Sito ufficiale",
+"source": "US Catanzaro 1929",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeDRkdS1pYXpyaERPNjR6ZmFaZUw4OXVka2prSE1zZmIxcnZWSGw1VGNCRlNScXNDdUhGMnlfdGR3RktIcGxhRmFYSHRuQzdEQjRJWTZwVDFYNkY3Y1U2TTNhWWhPTm54YTF3RlVocGEyeXNFWWVPR20xUGdocHExS045dV9ZRU1pdlNyOFVaeFpGRHlaOWlB?oc=5"
+},
+{
+"title": "Catanzaro - Empoli : info settore ospiti - Home Page - US Catanzaro 1929 - Sito ufficiale",
+"source": "US Catanzaro 1929",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT2Npa0xJS0V3VVlaa0tsSXBQQk9SM2syOFFpQ3dIcTNUQl9DcC1NcFY5ODFISll3bm9zRkJybnVyMjNfT0tQZ0pvMlpiWC1RNmJzR2tVd2lwcS1ENmQxVWVyTmlfZ2MxVFhFVEoyYWNEV2VHRGFHMVF6dG83dzlIdlhPTTROYjA?oc=5"
 },
 {
 "title": "Sfida al Ceravolo contro il Catanzaro",
 "source": "www.nove.firenze.it",
 "date": "2026-12-25",
 "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vTzBOV0JrZjdNZE0zSDEyZ3hHdjY0bTQ3NnVCSnhtZ2VaSkxJMnR6aGs0VmRZbUl4aERJWnhxdnFtLWxJUkVTSVlQSWFHVXkxVmtpQTZ1X1pEYVNfM1HSAWNBVV95cUxOYVZnMUZHSXFpN0JfRXl1SndqZDlnckVWUkpGdFFBUnEyOWpKLXJhSC1zMXFwRUQtZG9qNWlyZW5iSm1idTRCM2o2cG81VDBnSGpYa3lZLVpiTTkzM01hZm51anM?oc=5"
+},
+{
+"title": "Pronostico US Catanzaro 1929 - Empoli - Serie B",
+"source": "SportyTrader",
+"date": "2026-12-25",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UTFBjcHpZMXdROXhoOVhkX2trZ3NmMW1GeFBjTUJvZjQ3c1dOZDZtd2VYUXpLazRFSTBJem8tWTZYamstTllkbW84QmRxYkQzXzAzd2Jrd0toVmVGNV9mNXlXTjN0dkJHTE5hYnVCdzc?oc=5"
 },
 {
 "title": "Pronostico Virtus Entella - Benevento - Serie B",
@@ -3015,191 +3038,68 @@
 "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tOXJUZGNIVnRKZHUycWtIUEU3QncxeWUwNDBIbDYwTW9LRTZLQV9NQVFDcnhPblY3Qk5rN0FFc1BwUlVQREFKbzlRel9CZUY2VW5ibF9NYXZtekRnN3FoT3lTZ1BYNUJtV2NJUnZsVmRHeHlzUFZtTGdR?oc=5"
 },
 {
-"title": "Pronostico Cesena - Pisa - Serie B",
-"source": "SportyTrader",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2NGZXb0VaMzd6SVZFR1I4YmF2N1dXTkg3Zmsza3c5akhUZXVobjJrNVNrZzQ2LVBHRWlYZ0hpUXVDYjZtTVJQWGY5Q2dFaHNfbmJqY0pTT1BwR3QtY2V6enFfWWxxUTBMa3c?oc=5"
-},
-{
 "title": "Pronostico Arezzo - L.R. Vicenza - Serie B",
 "source": "SportyTrader",
 "date": "2026-12-25",
 "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tRGozbG5aYV9Mc25qSTNibDZfWUxqbW9yWVJZUnplT1pOalJDUmJvaktOUEFkZE5pNnFzTDVzb3dBX0l2QVdzYko1Y0lmLW1kbXF5Ti1iRXA5MlJXb3FQdFdfZ0JnNTd0TFNLdjVB?oc=5"
 },
 {
-"title": "Pronostico Südtirol - Carrarese Calcio 1908 - Serie B",
-"source": "SportyTrader",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGLVl1N0dUTEIxZGE4SVBNcE9qcVBfVmVMNmZHaXE5ZTM2WnlwaUlfbnV5UnREdl9VMGpUS2ppVTNBckJHampfcV9rd0NadEVHYklyYk4yMFBzTlhJLW1qNXoydnFkbXVvZnVZZ3FOOXhQb1k?oc=5"
+"title": "L’US Catanzaro 1929 piange la scomparsa di Gregorio Mauro - Home Page - US Catanzaro 1929 - Sito ufficiale",
+"source": "US Catanzaro 1929",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeEF6T0lXTV8yMFNfWm9WeUJKTmZlV0pZMXFhNWdwcG1QQ0lJSVpvY1J6cmt5X0RqUGIwLXFVS1JQVUtxTjhVZWVIaUVCSkxaTlFnNVNNSWhBNFpObV8xTTdlcXNRXzdYLTE3MTl2YXY4WnhZRDJsdjE4cHZidG40VFRJc1kyMXZWZGRzdTdJQWlnT1NEb1BEMjNwVmFQLVpVckE?oc=5"
 },
 {
-"title": "Le curiosità di Catanzaro-Empoli",
-"source": "Empoli FC",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xX3FjR1ROd3E3QVZNVzFMOEt0UVIxbC1OZG11ZnRocm1ubGlBV3FfbVNFZVR0YlJuVFgwemxXbllGY3NtTndVWFBwVmMtWlhod1k0V0dERWY3SmhXQzVWZk0zQzlYbXF5eTJsai1qT2xmaXV3?oc=5"
+"title": "Lutto nel mondo del calcio a Catanzaro: è morto a 69 anni Gregorio Mauro, fratello di Massimo",
+"source": "Gazzetta del Sud",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOQUxtb2k2VWlQcFl6Yk9xNDhKVm5VbmdWbElxQ3RuN2tRLUxTZmo3eVFSd2VJQVJzaXdqR3RqR2tBZl9BMUdEX3JiN210a0RNZjdJMkV3bHhnaGNLNGloVEswb2hZQ1B0anJ6NzhXUTFkc1NzXzQ5WGZYcEcyaUJhdEUxTGJXU2R4UmpjUGw5Zzc5bVBRdC1zb3dEWFlWT2JjMmZKY3FBcDA1dTMzR0VxWEtQNHRsNnNPV3hMMEZ2cU5sSHlpbHJlaVBBU0t5NWpRSk1YQmFLVGxQNHVlX1dIc1pBT0tCUVBxOHQ1TmRiWWxYaFJDbHNrdllsMmFHSW9WN0RHTXp2eHFPcHdaX3VvVXdEOFNCSEZTTlNPZVp3?oc=5"
 },
 {
-"title": "Catanzaro-Empoli, la cartella stampa",
-"source": "Empoli FC",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GeVh5NG9rdHVTZlcyZVpfenREd1hTdXZia1pJTlNLajR6M2ViOUphNEszdzdNVEhUUllmcjBTQWNySkwwZEdFeUY3bnllSU9zR1MzYjRORUdWc2trLXg4eUFoeXlFQXJNdVBxTDdMZVpobjVaMHpmTjZB?oc=5"
+"title": "Lutto nel mondo calcio Catanzaro, muore Mauro a 69 anni",
+"source": "Ntacalabria.it",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb2NiYmF3QktVU0cxVS14WGg2RklXV2hkTWRnRDNUX3hGRndEakx3ejVjWU0zTi11cXRaamM3RXRiTEJRUWZFMHFjMzViWi00cXU0RWs1QU11eVRCUDhZOEUzNENUeG53dldreENfcWp2WFFiQTktY2J4dUt0WXctLXk3MUdBcjdSUTFnNm5qOWlDSldGMFNSYVBDR3I2TG0zVmV2V1c3Y1h2UEZDSmc?oc=5"
 },
 {
-"title": "Catanzaro, dalle difficoltà alla risalita. Focus sul prossimo avversario",
-"source": "Empoli Channel",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcm5iUU15aFdKZEhwS3VrZVgwNzVORzdjQzFsWENhYVdqRDNLU3FNc2gtemRjZndIdjRYQ1ZpaXRjcjB6WnVNblJPcTA2N05md1ZiNDhXUHZBcjFCd3NXaFp6bmxOQUlrdjl6QlB2VUNTLWFRckR4SU5rVzdVU0xyMHB0aGt0N3ItcVBtZW1ZWnE0TDV4ZE1leWVYVFRrMzNTX09Zd2FHRTNzRXRqS1h3R9IBtgFBVV95cUxPeUstRVlQV2NQRU9xQVZ5YVRadlZxTVRiQzd4RmNYZ1NEV3ptcUNIeXRkWDhtWjVKeUtnXzdLLUozSmpPYTZWdnZtR3Zzc0gtaHZtNVFjd1RQbldMcFdHM1hNb041RVY4VnU4NWpxdXBFeUhuZFo1RWI4TC1lc09peTRWR1VKS3RSMWowd3BkVk1FQnR6VUhZR0hQTHI1cVBXdDJsaS1GRXR0RFBLcVJOM2VIajNEZw?oc=5"
-},
-{
-"title": "Gli Opta Facts di Catanzaro-Empoli",
-"source": "Empoli FC",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93X3pha1Z6ODlBZ1RDVEtMdk9XRzZsQ0lqZFV0dGRWX2dhNjJGRS1hd2MycEpQbDM3UzM4YlpHdWhYU3BsOG5HX09zd3VCSWVwUlR3dWdlMlJoOE5kX1hON0ZjT2R4Z2tGdWNFY25DeUs3ZnZ5dWsw?oc=5"
+"title": "Lutto nel mondo del calcio: è morto Gregorio Mauro, fratello di Massimo. Aveva 69 anni",
+"source": "Tuttosport",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORVNUMjB6b2V2Y2ZuZGRONzdzcVl2WXEtMlJuRWc3eGJEdXJxQm9jVmxoY3hyWWo4aHJDc3JhUHhkODVLUjlLSTd0bDdvNHF3ZFFZYWNwYzRUSmtINjFoYW16R21MN25JQURTX25PUzhHSGdqVHRoQ1lBTHU1OV9BckQzbndzSnJBcjdRc0NtSFFkQjV4bVhlRGRzYnhCTFhDSENoUVA4NmlIclktS1lhdkRUNzY5UndkTVplYXZoTEFRcUZQMmthdmh3ekNZRl9PeTdzS1RlblNiSmV1YXo3bG1WMUtSbFZwNy00bWk5VDnSAfMBQVVfeXFMTXJZN1RiVzkxVm54cUl6WkdWZHFMN2FHMXgzOXRNVm9rSkR4LVVEanZTUi1pV3lfVFcwZ1htd3A4ME1pWmVxNFJJRDdJMk40bW5LZGJVT3NWQ0w4WWtIaEZSemVQYTNhRXAxa2k0dkY3Y3NyMHAxM3J0dWlMSTNSLV8wdXRQWTAyeTJNUzl2R2hBaUlEQmM2MmVTOVN4a0hYWEx5MWtVOTlPaFJXYk5KT0M3Z1d5RHhVdVlOWVdFakZiTmVMT29kN1lDSVRSSFNMR1Y1c1BXRlZIWkZRX2loSnN1SGFsbENueHZHb2dnTmtTRlJn?oc=5"
 }
 ],
-"created": "2026-12-25T18:58:51Z"
+"created": "2026-12-26T17:50:16Z"
 }
 },
 "ef2a18ca2b80e773c4191b515527af5e": {
 "fingerprint": "golos1",
-"created": "2026-12-25T18:58:51Z",
+"created": "2026-12-26T17:50:16Z",
 "kickoff": "2026-12-27T14:00:00Z",
 "analysis": {
-"resumo": "Espera-se um jogo competitivo com tendência moderada a alta para golos, impulsionado pela consistência ofensiva do Mantova e pelos problemas defensivos do Padova fora de portas. O Mantova assume o favoritismo caseiro, enquanto o Padova procura fechar a primeira volta com pontos.",
+"resumo": "Prevê-se um encontro disputado e com tendência over, com o Mantova embalado na parte alta da tabela e o Padova a procurar solidez fora de casa. Ambas as equipas revelam facilidade em criar oportunidades, mas também cedem espaços.",
 "casa": {
-"momento": "Em boa posição na tabela (3º), vem de resultados positivos e exibições consistentes.",
-"estilo": "Equipa com forte producao ofensiva em casa, rematando bastante e criando muitas situações de finalização.",
-"abordagem": "Entrar pressionante e assumir o controlo da partida para fazer valer o fator casa."
+"momento": "No 3.º posto e em boa forma, vem de uma vitória importante fora contra a Juve Stabia.",
+"estilo": "Apresenta um ataque produtivo e a maior média de remates da liga, assumindo o controlo das partidas.",
+"abordagem": "Vai procurar impor o seu ritmo ofensivo desde o primeiro minuto para consolidar os lugares de topo."
 },
 "fora": {
-"momento": "Na metade inferior da tabela (17º), com dificuldades recorrentes em jogos fora.",
-"estilo": "Sofre muitos remates dos adversários e exibe uma defesa vulnerável longe do seu reduto.",
-"abordagem": "Bloco mais baixo e pragmático à espera de aproveitar transições rápidas."
+"momento": "Na 17.ª posição, recuperou o ânimo com um triunfo caseiro recente frente ao Cesena.",
+"estilo": "Sofre consideravelmente quando joga fora de casa, revelando debilidades na retaguarda perante adversários de maior caudal ofensivo.",
+"abordagem": "Adotará uma postura mais pragmática e focada na concreteza para conter o ímpeto inicial da casa."
 },
 "chaves": [
-"A superioridade do Mantova nos remates à baliza",
-"A fragilidade defensiva externa do Padova",
-"O regresso previsto de Artistico ao onze visitante"
+"Alto volume ofensivo do Mantova",
+"Fragilidade defensiva do Padova fora de portas",
+"Disparidade na tabela classificativa"
 ],
 "noticias": [
 {
-"equipa": "casa",
-"texto": "Mantova prepara o jogo com foco no topo da tabela e apoio dos adeptos nos mercatini."
+"equipa": "fora",
+"texto": "Mister Longo pede máxima concreteza e gere opções no plantel"
 },
 {
 "equipa": "fora",
-"texto": "Padova trabalha no Natal com a perspetiva de contar novamente com Artistico no onze inicial."
-}
-],
-"apostas": {},
-"confianca": 5,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "Biancoscudati a Mantova per chiudere con il sorriso il girone d'andata",
-"source": "PadovaOggi",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmZZY2Zub3N5Y0g3WWZkY00zYzdMSXJFLTJkWW1LZElDRHJOX0UySExnU2J5RnJHdXNCemZIQXcxYjhrWkV4X1ZXZUFqMHhnbk93ekJwRmx6eV9CQ3lkNmJURVhnNzF1eDNqQ2lTZXZfeHlCdkFZeGFXUGVFaW90OFdUdFQ0Nm1kRjJJeEhPcGtKbktmbkpj?oc=5"
-},
-{
-"title": "Mantova–Padova: Divieto Vendita Dei Tagliandi Per I Residenti di Padova",
-"source": "Il portale delle Prefetture",
-"date": "2026-12-22",
-"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdjBRZDRZU0hPSk1uTmVvV2FTLUZvNUZqd0h6WlktaEltdnJCcGxzQmVVNGp5bVluWDZlblRtNnFoUlhJLS1FNHA0cW50dlkzWUVnVk9uUU5mNWtSVVczMWlnVlI2SzNkZ1hoem55QXQxY2VtTVdIMUlfM1FKbEFqeE9ZZV9RSFRPUlYwcjMwclZiV2VJSEJmUHl6ZjJxUWl6TmRWaURIelJnX1kySVloYUIxempSeVFxWU5xaFBaaDY1V0xlTHpuOGxNd1pDUXJMbjFz?oc=5"
-},
-{
-"title": "Mantova, crocevia Padova per un Natale da sogno",
-"source": "Gazzetta di Mantova",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSVZFZGtqY3BGSVh4SktqOUhVQjhyUjltMExMdm1EQVJxcjc4VVlBZXJ0WnM5VFhtdVdtaTdvWnZqc0NIcEtXWEs1bHdkNUVBSUNTYTg1VWJRTGVyWG9xSzNvZjVhNFo3cHFDTDNJYWZ1S1NzTHRzcVU2dzRGMUFPa21rVFF5OUpxaEhGMHpXWnYtUXRwV3UxSDJ3VnRwVnQtTVo0ek9YWGVDQ05feFhwa3Raa3F4TjTSAbwBQVVfeXFMTmdPSWxJTkpHZ1JWRFVuUzZYbTJYd19YbWVzOFo1R3JpYnc1M0FfbDBIQkRyMnhLZkx2SnV1b0MzMVBfZEItYzBGV3RKdV81c29kNEpDRlhaNnN2d2F2NENxdmlMbmpXWGdta2lqZEMxN3VKNVNvUXhRWkVDT0dUNTZDSUNYdDVhTWxjckJhSVNRZUtDWVhrODdzNVdvWUxWMVV0dHhVYUowMGJhUDFMUFFVOGlDT3pCNmxJRUg?oc=5"
-},
-{
-"title": "Calcio Serie B – Verso Mantova-Padova: segnali di vita dalla prevendita",
-"source": "la Voce Di Mantova",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNHFFRnB1b2F3Z1N4QTltdFhHRGdfWFlSN2tua2Q0Y1RjcUIySHp1MFN0NXlXRGRfZ0R1X0M3c09fazExNEdpLW9qbUl0bmdrY0xQUGQzTFVWcHRkSVZpWTJzM2tOdE11czdoNng0aEpGejlXMEtxS0hHbmE5WEJSTFhIT0dxYjNJOG5sRU9JWGQ3TjJNcXJKaGVLaV9WWnlCS2c?oc=5"
-},
-{
-"title": "VIDEO | Il Padova si prepara all'ultima gara dell'anno: verso Mantova, ecco come sta il gruppo",
-"source": "TgBiancoscudato",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUVRHMFpGT1FBR09OMk50R2xBdG55Y0V0bV8wcW1kTnRMTzBxQ21LZ0ZPQjhVWUNaRUxrX1ppOUpSNm93M2xKTFhBWFF1dWduTWRfY0hqalp2bC1nR2psLU5JdWFlVFFCMHdPNmhnUWVmZ3pGZE1mNjZocm0tX1R4OGpYZ0gxcVB2Q292QzQ3YllETmRhaER6UDI5QmNoYXI5WkhGNlMzY3M0Vy01cDVITTlrcFZvUUV3Slk4bTBhVU9zaHdjU2I5LUFQUERBeE1HZURlWllIV1BKYjl6Tl9rZjJFajQ?oc=5"
-},
-{
-"title": "Mantova-Padova, biancoscudati al lavoro anche a Natale. Artistico pronto a tornare titolare",
-"source": "Padova Sport",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLXdwc2o4SVJZRk5DMW9yVVNOQUFpcERack5lUXV1Z2lnN2dXU0w2aHRBRkZWSTVVUlNTUkxfQWNyUzd1enJLWnR4cjBFb0JWZFZkSktsX1NUalNkV0ZqMkJ3RGl1cDI1TlZnX0VNdFoyU1pUYndmQVRMTzZEWW10RUZKU0Y5Rzh6NU93Mk9JXzd6SjhZdS1nXy1oTkdZblFBQldfemt1elRXcHdJenVfZnlTRzhRNFlsVGVWNU9RYmp1OUhnWE5VZy1WbzZ0d3JnSDJ2SFhvZHpfZ9IB3wFBVV95cUxONWEyUjh3eUxuOUNWclhuTEVxTWEtOTR2bkM1NXVPSnNjM1pPZy01NWQyVmZJUmYxaW9qeEJQTldvdWNYay1INFhIMXJqVWJPdGhPR2FXYktOeHNkR0pRT0tqemExdjlFaEFVX0Q0SEZHM0Q3NmRwcmc4Tnc5cFZrdVlUX202V0hEQXZRWFFwOHhqcmlzV2JaMWw4N0hPUld0QXJWamUyM29fTVF6dGlENnlaRmdxVGRkd1dUMmxRa0dPYmk4cWYyamFBbTRNemNYTWJKdVhQZ25hRWhUME5V?oc=5"
-},
-{
-"title": "Mantova-Padova, Modesto vuole stupire ancora: per Netwin i padroni di casa sono favoriti a 1,50",
-"source": "www.agimeg.it",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TcUNDcFdHVFlkakg5QlJhcDZzT2p2cHJIZ0MzWWZJNGxPU293UFFhUmhaZXluajlxaEp6bE05SHBJWVRqVDBsQi1TMkhqYTlYQlZpb2N3N2xyOHlNRUtGRHpNMmI4eG5KRHQyQ2ZMZWtzMEMzb2lPeXhrQnJ6RTDSAYQBQVVfeXFMUExkeVV4MUpwNFl2eFBGOXJsTFM1NzBacTEtTVBOTklQYkk1cHlpV0ZrcU5CLTJTT184aGs0aFg2ajVUbWtNVzRfb0FJV2FzT2NXbnUwU3JTMGRPbGNnY1M1ZHdDVFJVSVphdXBCTThmSDlDVllfX0JkVFFfcERvOHFYMm0x?oc=5"
-},
-{
-"title": "Serie B. Tifosi Padova: arrivata la decisione sulla trasferta di Mantova",
-"source": "Tuttocampo",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZjZ0OFQtdVdqNzFjWjV5YjNJYnM5cVIzMUdFbWkzcUVaSWk3OXJlTWlLenFsN3Q5WHBMS19Hd1FVdUJ5dklobHlOVlFRX2NFM00zNHoxRnB3SGs1RUU2Y0NWRWZRenA4WGZzV1dIcmdrVEVzMEU5UTgtblA1Ui1sOEpQRE9BZV9ZUHdFUWFlM3dFRXJzYnVXcUZjckZTQmc0LVFsblNSdGJFR2pCM2NXakxoMVJZaXfSAbsBQVVfeXFMUC0zcGt4Y1FFNWdRNW9oMjhJNDZGaXZMaUdsellFak1ZSEx3TnFRRFdNSmV6NjBveThTbkk0LS1TLTZ1SHg5bXJWR3hORlJfRFg4TG5ZNDRsbm9kTC03WWlqX1RhUGhydEVDdi02bnpiTGdGa0Foa29HcHhQTk1KMThNMnZyMXNzdUVMNFBNckJnNDBlMTE0MGVYb3hVWUhmaV84Sno1QVFfUWlFSDdRU0ZSVk5INFMzZmJNdw?oc=5"
-},
-{
-"title": "Calcio Serie B – Mantova, il Natale è sul campo. E Piccoli incontra i tifosi ai mercatini",
-"source": "la Voce Di Mantova",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcG9IWlFtMTE5RV9EeUJWQjVEbVRrNXA3R1M0bnFMaThXUDNLclJGYS0wUVhnemducmI2NjUycG0wMWZXRm1zNlhoNkRITUtxeVZOa2VKTUhYMXNjQkpQMmpXQms2eDVyeTVDTGJnV0NtdmtzTjJlTTlXazM2czdzMVF4cmpTVkc4c1R3a0ZjUjFSME5qMFR2b1I1TUo4XzhGNWdpa1g0V1JaVEhNVDdzaTdwRWVzR0xk?oc=5"
-},
-{
-"title": "Pronostico Mantova - Calcio Padova: analisi e quote",
-"source": "BetMines",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOW0taXBIR19LS3ViSnFRSWhOZVh3Y3NBak8wTmxObUlET2ZMcHBrZnptVFVCM1FWM0o2aWxlWENSUkZ4bFloX1BocWtQa1lJYzQ1R0V5VjFwVmpNeERIYm1hNm5acGN0LXJGbktiWkg5Ymd5SUFIZmZ6ZkxaSC1tQnFvQklWRU5vQ1ZoUUcxTHNWM1RsNkNmM2lRYlNDTHhrWGZaRGVZeFl5OFp0MFlHcy14VG56WU80LU15d3laSFhzYnprbWNr?oc=5"
-},
-{
-"title": "Tabellino partita MestreFenice vs Saviatesta Mantova",
-"source": "Tuttocampo",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ01femRjamZMckhCYTcwbjh6a1Z0Q29zYUV5UUZaV19OWTNJNldXQ3RUSnVqU3dFb0lVQXE5ZDB1eUhuQWhuSHJQWGQzc2I0NmYzMk1BaS1WVkZ4QU5IdjdTbHlSOWk1WkF2WFdGcUp2dHN1VnV0XzZiaW50eTNhTTlBQlRDNEhvbHJLbmVGenhkSW12ZXFrNjEySmVJbkozLVlDSE5mZWQxQWtXd2Zv?oc=5"
-},
-{
-"title": "Natale biancorosso, Piccoli incontra i tifosi ai mercatini di piazza Virgiliana",
-"source": "Gazzetta di Mantova",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPalhlMkFIUFVRakhwNWtHUWUtY2lidFJLcDJSem9qOFZ5bldlTlBsZkc2cWJ6VTNLX2ppOEZGMUtndENUbU5rdjAyVEpnbjRsNGtpV3NiVDBza09EaUNQeVNGaTlub1dWWE0tQXlwZ2NxbTNDZ1A3Q2RTSDE2THl5Q1ItZy1FRE83cjhkWWNuVV8tX2hUUklpTTVyWk0yMlRfN0x5RFNSQ0NqazRNektuak8zMkk5SDhBTlk1dWE3dkwzbF9TbWJmSVRITVUxaW5pYzNZVNIB2gFBVV95cUxPZHVhMVlPRW9hQ3NrZko5b0hNblR5TGFvd3BTUUMxamJtYzRjLWpwOHNBNXZJZTFxeE4tVklTUzZ3MFdWMnFjeVZuZkpFa1RKdkRFWDAzamoyeVJ3X1kwSHZLMTU5X3lOU0JfOEFwa1c5elVGV3Q1SXZSSFZJdVBVWmRGdkx2TVFOSjU2R3dhRHZvUFNpSWpOSlFUYWpQdlptOXc0WHNFSnRNZkk2QmRRX3JqU1hhQWU5TzI2U25jY2pkb21SLTFGSC03Rmp1c2pkQm8zQWx3bF8zZw?oc=5"
-}
-],
-"created": "2026-12-25T18:58:51Z"
-}
-},
-"054964c59ca26de663dc123ca3d6f0c5": {
-"fingerprint": "golos1",
-"created": "2026-12-25T18:58:51Z",
-"kickoff": "2026-12-27T15:30:00Z",
-"analysis": {
-"resumo": "Prevê-se uma partida com poucos golos e muito equilibrada, típica da abordagem cautelosa de ambas as equipas. O Santa Clara tenta impor o seu ritmo caseiro perante um Estrela que cede muitos golos fora mas procura surpreender.",
-"casa": {
-"momento": "No top 4, com uma série de empates recentes mas exibições sólidas no seu reduto.",
-"estilo": "Jogo pragmático, com rácios baixos de golos sofridos em casa e rigor táctico.",
-"abordagem": "Procurar o equilíbrio e tentar ferir o adversário em ataque organizado."
-},
-"fora": {
-"momento": "A ocupar o 14º lugar, com dificuldades em segurar vantagens fora de casa.",
-"estilo": "Concede golos com alguma facilidade na condição de visitante, embora marque regularmente.",
-"abordagem": "Postura cautelosa para tentar pontuar na deslocação aos Açores."
-},
-"chaves": [
-"A solidez defensiva caseira do Santa Clara",
-"A ineficácia recente do Estrela em manter a baliza a zeros",
-"O fator climatérico habitual nos jogos em Ponta Delgada"
-],
-"noticias": [
-{
-"equipa": "casa",
-"texto": "Santa Clara realizou treino natalício sob chuva e com forte espírito familiar."
-},
-{
-"equipa": "jogo",
-"texto": "Encontro de encerramento da fase regular na perspetiva de ambas as formações."
+"texto": "Notícias apontam o treinador Antonio Calabro a caminho da Serie A"
 }
 ],
 "apostas": {},
@@ -3207,22 +3107,139 @@
 "source": "gemini:gemini-flash-lite-latest",
 "links": [
 {
-"title": "Ponto final na fase regular",
-"source": "FPF",
-"date": "2026-12-22",
-"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1OUTVDT2lUdWFRRWZ4dFNaaVVGMDhrTGFSQXduaG5vUy0xanFfYkxHOExnU2xKUi1KSWFCVWJnN09XSGZPeXJlbzZZSlZmaW1SMFFDZ2lDNkxaTUkzMjNvUHlJUHVpTTI1TVpUU2M2REMwQ18xOGgtUl9fTkJfQQ?oc=5"
+"title": "Mantova-Padova, le probabili formazioni dell’ultima partita del 2026",
+"source": "Il Giorno",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMzNCcVBGbnZHeHZzNjBra1Zrci0tUUo5UDNHRmtORzlybkh0b1FXRkw4cnRUNHZkV25PWUt3dDc5QktzSEV6clJZTE9qVzB2bUp5aEVLNWczVUYwMl9GUktHUWRyWU9QTzBnTkNlSUszX29CMlFQNnZiWHN5QWZpVTJVd0xvNXJRWlE?oc=5"
 },
 {
-"title": "Estrela da Amadora: Leandro Antonetti faz do golo um verdadeiro... Porto Rico",
-"source": "A Bola",
-"date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNy15NFZUM1gzZ0tCanhteVU5NUhTdGt0cF9UWDl6T2hCNXVRTU5VRnNuZnVSRVktZVJXQm9PVzhWelY4Wk11bE82TXhFRE1Pa3Y0U2c4SnhiZklMeU1Fek9yMXFlRkptbi1xWEhySlRxUjRUYU1rRXRjaHRYcG9FSHpwS2pHWnZWT2w4Yjl1Vk1nTDdiVnd1bkVQSEQ3Ty1XNEFRX0dEdUwzM3JqX2xYV2p4S0psTFBfUWw2VkhDYXo?oc=5"
+"title": "Lista dei convocati per Mantova-Padova",
+"source": "Padova Calcio",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFRUVIM3pSaTYwOVdpaVVja3FLWm1TNlBNdzlkSGZJdDdiai1GOFZZNEp0NWRsRndUNGhjNzBJSVA2X1AxUDhyM3J2VmczZmhFcnhjaXRUUlVLXy1TZ3RnQy1GWVBqdEhEc1ZwSDZPNVpRUQ?oc=5"
 },
 {
-"title": "Santa Clara 1 – 1 Vitória SC (Relato) | Jornada 15 da I Liga",
+"title": "Padova, esame Mantova senza tifosi. Longo: «È il momento della concretezza»",
+"source": "La Difesa del Popolo",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXZ5ajJYNm9fRTNQN2xYalc1LWliUkdWU09ZVmFCSTc1NVJHMHBBdFN1Y3FtWDR3NmhfZ3FmQ2xudmI5aDlkQ1RUNzJQa3lvNGhJdGpRbXJyUmt3SUdLYTFxczJoWW9TS3c1MXJUYWFKU0tBeEJ2ejRrUGZhOEN3Y3NSVnNqOWtmazg0cTNBUWhQYjUxcjBYN2dJX25iREhR?oc=5"
+},
+{
+"title": "Vigilia Mantova-Padova, Longo: “Siamo solo all’inizio di un percorso, ora è il momento della concretezza”",
+"source": "Padova Sport",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUTB6LU5jU0ZHZ1d1T2V5UmxUcTZXRlpFYjhOeHI2TVBPT0NlNmY2N1RkamJFX0Zzano3Y3dWNm5LRThhZlM4T3hVNUs3Zi11Qk1KbUJJYjhjYXNZQzJaU3hnVFZQc3B2R3JLRXZveUFJVDBHcUE5ZzRCeG55MTRjRlhXYkI2YURDTXdXTExhbHTSAZYBQVVfeXFMUGZya3FJbkR1Ti1jYXBvMmRxVVJTckRoMTNjSG41bDFESm54aFBVTmh2UlBmY194WmlHRm5FUEZOZ0RCQ3lyREZrS0ZQYVNtb0VBTkx4QmREMEFkekNuZEk3aDhqUE0yTFE3OTZnVkJEQU16SjE3dDlJVzJ1Q3VZUkdvZTN0Z18yMDlkdHRiclRncWpmeFRR?oc=5"
+},
+{
+"title": "Mantova-Padova: dove vedere la partita in TV e in streaming, orario e canali",
+"source": "Calciomercato",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdy1PcTJYZE9GMFZ3WklrM3lZb3FmV2dkaW9fa0RBM2d0ZWk3d1pXb2FjRDJWY1dYZWJLVEJZTkhJcWFnS0pVR2hhcWMtSHJabzhacWVCcnVwNlBXTGt3dWo0Wmk1WGlUN1RnSEY2cktnVFJpbjBJMTR2N3o3Vi1ETk4wa2w0TUJvZDItTHRSVngxU1hhd3JPQmZ0eWRCVVZSU3BMbWw1UkZ0YXhVVjgwOXZJV3Bydw?oc=5"
+},
+{
+"title": "Mantova-Padova, Longo chiede concretezza alla vigilia: Carissoni fuori, Moro e Artistico disponibili",
+"source": "Padova24Ore",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Gbm5IX3llUDg2V0tpNUxSTENBTHZGX1pmdmVfb2JtYldxaTB0VkNvOFMyRzRWVGNVeFIweWloOUZjSHlJLXY3UTQyWHVRZmJJeEtVZnB4OEZjdDRYU0MwLURncGkzZktMRkNqRFU3cTFBbGI4?oc=5"
+},
+{
+"title": "Vigilia Mantova-Padova Mister Longo: «Siamo solo all’inizio di un percorso, ora è il momento della concretezza",
+"source": "Padova Calcio",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmX2ZQWHpmeHFycExoUjNuQ0hHcFhnaGNSbnctQkRIOGpUbHdaZEZOQUFlVWR5ZWxxWHJOVlNzaUkxR0VVQWVob05VUmRTeGV4dFVGSHkyOG4temoxNHhhejVQVXNVcDlManJtVGtUQzZpQQ?oc=5"
+},
+{
+"title": "Mantova-Padova, domenica: il Mantova ha vinto 3 dei 5 precedenti",
+"source": "Tu Futbolero",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTFBsMUdwYWoxdURVOFFlV01RRnJTdFRyVXRIOERLelFkNWlSc01Gd3oyRjJ0QlkyelV5ZlBSZ1hFUFhFSVZKdFFwOWRia19OQ1U3bHpGR0tocldobWNCZll3MmVfSVFJTUV6bFRJUGJTeXctNnZvYzZvUkxLSll4UHNtWjNIbDhkWW5lT05JdERMaFZZYjRqZVMwSjVudw?oc=5"
+},
+{
+"title": "Biancoscudati a Mantova per chiudere con il sorriso il girone d'andata",
+"source": "PadovaOggi",
+"date": "2026-12-25",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmZZY2Zub3N5Y0g3WWZkY00zYzdMSXJFLTJkWW1LZElDRHJOX0UySExnU2J5RnJHdXNCemZIQXcxYjhrWkV4X1ZXZUFqMHhnbk93ekJwRmx6eV9CQ3lkNmJURVhnNzF1eDNqQ2lTZXZfeHlCdkFZeGFXUGVFaW90OFdUdFQ0Nm1kRjJJeEhPcGtKbktmbkpj?oc=5"
+},
+{
+"title": "Foto: Calcio: la nuova vita di Jurgen Klopp 'perso 20 kg e mi sono rifatto denti e capelli'",
+"source": "Gazzetta di Mantova",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSUdGQUtONThyMXNjXzMxMzFkeFM5RWdSYmhBTklJc21JWEFRMGNWNjBTOTNZY0RaMTNpZEExamJpeGctUlRRLURveUpLVUxEM3MtVTV2aUtNNVVncG1ucHlWU29WZ0l5dkUzSkFldTlrZXhsVnpwSzZCcGJqY1NhUXllbzJDUktESTNZR3lsOU12ODJzbU9JWWRqVm5ZaGJ1MlF4ZG5ySm92eXItWU9LbEpfY2dZTnM0RGVTWWl4Ym14azA4MWtDTU04ajNGRF9pd1dqZVhhQ2ExUnNodkFITnJFRmFPQS1hb2JnYml3?oc=5"
+},
+{
+"title": "Pronostico Mantova - Calcio Padova: analisi e quote",
+"source": "BetMines",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOW0taXBIR19LS3ViSnFRSWhOZVh3Y3NBak8wTmxObUlET2ZMcHBrZnptVFVCM1FWM0o2aWxlWENSUkZ4bFloX1BocWtQa1lJYzQ1R0V5VjFwVmpNeERIYm1hNm5acGN0LXJGbktiWkg5Ymd5SUFIZmZ6ZkxaSC1tQnFvQklWRU5vQ1ZoUUcxTHNWM1RsNkNmM2lRYlNDTHhrWGZaRGVZeFl5OFp0MFlHcy14VG56WU80LU15d3laSFhzYnprbWNr?oc=5"
+},
+{
+"title": "Calcio Serie B – Verso Mantova-Padova: segnali di vita dalla prevendita",
+"source": "la Voce Di Mantova",
+"date": "2026-12-24",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNHFFRnB1b2F3Z1N4QTltdFhHRGdfWFlSN2tua2Q0Y1RjcUIySHp1MFN0NXlXRGRfZ0R1X0M3c09fazExNEdpLW9qbUl0bmdrY0xQUGQzTFVWcHRkSVZpWTJzM2tOdE11czdoNng0aEpGejlXMEtxS0hHbmE5WEJSTFhIT0dxYjNJOG5sRU9JWGQ3TjJNcXJKaGVLaV9WWnlCS2c?oc=5"
+}
+],
+"created": "2026-12-26T17:50:16Z"
+}
+},
+"054964c59ca26de663dc123ca3d6f0c5": {
+"fingerprint": "golos1",
+"created": "2026-12-26T17:50:16Z",
+"kickoff": "2026-12-27T15:30:00Z",
+"analysis": {
+"resumo": "Espera-se um jogo taticamente cauteloso, mas com o Santa Clara a assumir as despesas perante um Estrela da Amadora resiliente. Os números apontam para um encontro de intensidade média e marcadores curtos.",
+"casa": {
+"momento": "No 4.º lugar da Liga Portugal, vem de um empate caseiro frente ao Vitória de Guimarães.",
+"estilo": "Equipa organizada defensivamente, forte a jogar no seu reduto e fiel a uma identidade coletiva bem definida por Petit.",
+"abordagem": "Vai procurar mandar no jogo e aproveitar a coesão coletiva para voltar às vitórias."
+},
+"fora": {
+"momento": "No 14.º posto, empatou recentemente em casa frente ao Marítimo.",
+"estilo": "Apresenta dificuldades defensivas consideráveis nos jogos disputados fora, sofrendo um elevado número de golos.",
+"abordagem": "Pepa apela à resiliência para travar o adversário e explorar eventuais erros na saída de bola."
+},
+"chaves": [
+"Solidez defensiva do Santa Clara em contraste com a permissividade do Estrela fora",
+"Apelo à identidade e rigor tático por parte de Petit",
+"Histórico de confrontos diretos com poucos golos"
+],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "Petit quer o Santa Clara fiel à identidade e alerta para o aumento do custo dos pontos"
+},
+{
+"equipa": "fora",
+"texto": "Pepa apela à resiliência do plantel perante as dificuldades"
+}
+],
+"apostas": {},
+"confianca": 4,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "Última Bola: Antevisão CD Santa Clara X CF Estrela da Amadora",
 "source": "Golo FM",
-"date": "2026-12-20",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObElQY1dNb2k1VHdmV0ZRN25SbUV6TmdDUVJHOHo4OU50RnIyamwzaG1qNHRiUG9nQTB6MjFOQ2pMZFFhZUhPaTAtZVNScEUzc2F1SkZwWVBZanBBdkRBSDlBZWlrTGpuWFRaeE1kRzYxV0pLVGkwZUxVRjZtcXEtOTktdXJnYUpjV1Q0Rkkxcw?oc=5"
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTlVZNUxOd3BtbjZGeVVqQ1A5V3FpVE55SGdNb3BHaUEyRktiQ1pFcWVVREpFUmZsdjZNeV9VZGh6eUY1bE14d0pNSVo3VXRFV1ZQNnhUNXp3Z2FPcmpMcEQ3dnNtS1BYNEVxSzVLSDZiTXZOQk5GV0NEY1pIbXBDRjdTMjJVUzZUaFpqSVdoc20wcHpScEFTcGRxalF0VnVTV1lFU2JwcGFYdw?oc=5"
+},
+{
+"title": "Moreirense e Famalicão apurados para fase de apuramento de campeão",
+"source": "Diário do Minho",
+"date": "2026-12-22",
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU3VpQnRkM3ExZVpWdzdwTF9NamExaHA0dGFhZ3U5UnE1b29XMzhfbEctb3lIa2R2ejk1SmVLOGVyVl9pamZFMFdWZGtUNFpZUGxpT3Q2SGxmbkpJQUFhSDU3SEZPWlpFR3RHd0wwajQ3X00wSlFra09wb2pZN09nWHk0Qmhvd1kwVW4wLUJFYW4xRWN3QjRtbno3V2cyZEJScURpNHEwNHFyd3pKNHg3MGtSRUFmbzVXWnB6MmdDSllJT3JaaDVCQmlEZi1KZDJmOE1OR9IB2gFBVV95cUxNdm1aT05oWW1mZGZkUTVqbEt5TFEwUFJicGZ5MTYtYmxxYy1HT3pwMHNoQVN1NlBmUmh5bmFVdE1TUWpxU1ZkSUMtaHJKbzc1bnNPb0owY2VOT1RBeHlXbUkzeGR0RGFTYVdHMm9RTE93OXdkNk5OQ3JCVF9DdFRWaXJaRWlRbk9aeGVrdWhTTHl5d0dELVNHUEJMTHotUlFyN2lvY1pFT1ZCYnBybDhwN01FcndjaU9PbWhwZTlYWEllYTNiSTFMRmc0SFVUcXNnZG9vbWpvUmxMZw?oc=5"
+},
+{
+"title": "Leonardo Jardim perto de assumir cargo de selecionador",
+"source": "Golo FM",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ0hfdzVBbUJWcnN4UW02WmYycUIxYXdvZ1JpSzJrUnZNaVM0UUdQX0F1cnA1VVVGRVJyQVhkZ0hlWUlkckxMSThBX0czeEtCYUN2TlJvVmRVd0RXRmR5SlEwODV6aTVJSFo5Y1Brcmw4R1hRdzZDX0ZJTDIwN1Vodk9Wam4yYVU?oc=5"
+},
+{
+"title": "Dupla portuguesa do Chelsea admira Ronaldo",
+"source": "Golo FM",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaWjBNT01FRFd1MkQ3bTJtMFFZb1dnQ3JGd0t0WWt4VXQ1Tjc0cEFvaHAxZDVZWFN1cmkwa3gtS3NxNExwV0lNQlFJT2xodTNvVXNmU1NVSGNvclVWdVFodXd2WXZEVm1EZUxudTgtcXhqbHAyMDZQWg?oc=5"
 },
 {
 "title": "Prognóstico Santa Clara - Estrela Amadora (Liga Portugal)",
@@ -3237,10 +3254,22 @@
 "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcWVuRVBhcVZlQ0pWbk8tYjZGemUxaXhBbVFLU1c3RDFNU3FCZDc3LUVWT2RyQ3ZxOGczd2RFelJuQzNKendtSHQzM1d3X09CNUFmUzRmd0NHUHRKNXFkUGVZdkU3NEtLTjhGRmJKclA0bklTdnZjY04xOUM0QkhjRnRuZF9UQkprbnV0b0hQTk1yVkhi?oc=5"
 },
 {
-"title": "Santa Clara: treino em dia de Natal com espírito familiar",
+"title": "Petit quer Santa Clara fiel à sua identidade para voltar aos triunfos",
 "source": "A Bola",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRDhnY19odlBmQzVHcW95TTVHVXRVODdDQTdEbjJLVmN5WEFJWGstZXZWOENoRmY4TmdqN3VjZGVyTEIxQ0FkZF90S25JRXVNUDlYT3BTU3FVMHd2WGMwVHowVTlIY18wU21OWERNLW14NU9mSU1hYUo1aG10X3hFcERNMGNrMWhLRjVUZzFIZWNPODNFUkZjQkVhMTRZSXpoUGdCb0hVSS1oUQ?oc=5"
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNemIwa3pMY0RGRFJTVmxFX3ZLZWsza19VcU1qc0ZxUjZsdnFOZ09BSGJkLTdCWExJOFBSSUtCM05QMnpMMUFOVU1iLWZ1NUt4NUdoQ1FEZ1pvTXZ2NklqMGZzdS1YR3VYeU40SFJvNzFPT0Y2dzJ1a0liLWlLQWp3OEFNWFFMOHh0N21taUFlQ1RtV3NxaDFyN3VRYWtER0JHQWpyT1RlOS1NSjk0Vm12dkFDTUEyckxKUTlB?oc=5"
+},
+{
+"title": "I Liga: Treinador do Santa Clara alerta que pontos estão cada vez “mais caros”",
+"source": "Lusa",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcnhJbDl5XzdCd3JyUmJZZTVpUXhrUWM5RGRPYWVUNWZaZlFYc1pEcy1YclZnYkRGQThBQ1MyLTZFUUwta2lCMVlneUdvcjFCQm1uTGdjMUZPYUR3U0tOb1BZc1NLZmhhNVFWSHRsT3VLcDBIWEsxNDZSbHE1cnFtQkVCS3FIajc3SmpMS1paQ2pITS01TVFTN3BNR3ZwbzY1M2FxdU44OERfb3lVQnctQXp5dDBDVXlTLWNqMzIxeXlkSWVmWXY3WURfVGR3eE1MOEsw?oc=5"
+},
+{
+"title": "Língua ajuda a explicar entendimento no Santa Clara",
+"source": "O Jogo",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVUFCRUpGRmozZm5oSnhwYl9YSFVvZ05ZU2otVTBtYzRSeDVETkJ0enJYV20yci12Z0pwWDhrQ1JpZEUyWEIxbE5fd1A4ekx3SkRON09LcnNGVFVnb3pSZkNqZTR4REFrUERJZlhudVM2dXhzUDZtT2tiNE82Sy1KZDM3b2txQVYyR0M2eVVzWHM3bkNYV1NJT3ZhYTg?oc=5"
 },
 {
 "title": "Um amigo no sapatinho: Djé Tavares cumpre promessa de Natal",
@@ -3249,68 +3278,50 @@
 "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdUdTVHNzSTB3ZDNFVFdJZ2kteXBGQm9sZUVXVHFhZ1BzR2Z3M3FzdjI4WnE2Q2NMdjRrSmpPWnhCQllWRDZMRTc0RU02cGQ4WVJpTVV2UG1Tc1pCMWFhaUNRUTRXZU0wUXJxQnUyVjZBZ2tRZjdIWmwwRnF6eDkyR1l5X0hMdXl0NTN4LXFZV08yMTVHNXZiQ09iV1FyelpWQ0ZIa1lPdmNadzduSlo5QW1LMkdPa0ZBM05FNU9nWVU3dHcxMV9TUG5FOVZsbDhLYXBLTdIBzwFBVV95cUxPM0FHNnczRF96NENUbk4zRU56R2pHblRsOXVnTHpBTll2N3RrYnYwRGpWQjIzcEpyX19oT1l3RkZVTjdnNkxQM3JrcmFhUFg5UTNvSEpDYzdiQkhFc2txejUya0t4b3hjamw1YTlMcU54YnNNSlVYUzFMdFpGbG13WkczU2lzRU5XOGpKeTdURGtldlhlMjczVmxOdlh2Sy14OGNsSnQwbVdFT2U4MDBYWW1pei1jN2N0Z0dJUTFsejlOeTBhR3hENmlKcVJhSzA?oc=5"
 },
 {
-"title": "Santa Clara realiza treino de Natal com a presença de familiares",
+"title": "Petit alerta para dificuldades frente ao Estrela: \"Os pontos vão ficando cada vez mais caros\"",
 "source": "O Jogo",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNHZ1ZE1QUG9Rd2xLTGQtYVdoN0hpRWx4Y1NIaHk3WE5vQWo5LWRMTVNkZ3pEb1NTRzVjcW9KOU5DTThERmRaVmt5NTQ1MVJKX0JYR3FOQjhFNHY2a09LWEJSTGpjYVZrM3FPcjBZOWR2R24wWTJZdmJOWUxPLU9WZmtrUVM3c2lFVkloemRVdDR1VFlvcUIzbFBmMEJqNV9UMVdjWW5TazhrVmpuU1E?oc=5"
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVG15WjlDTV9XRVFGcnB6aE9BRVJyVGVUQnJRVkoteHVrUXQyMUw5MlpMVFVMa3Rjbk5KOFVpNWwyQ1p6amo4MjNFNUtsdU9HYnlGUE1qdndFY0Q4S096YURMbDA0dVZfU2hrQTNIb3pZamFuUFlNa0UxREc5Sl9SVVN4MmZ3YkJOTHF0cmJJVlltN29JM3p2QXZIejM1S1NqYWVDZUJ0UWhOdUhXMkphT0JRdHBCZGtDeE5GNUZBMlBRX2JIMGlXbHY0cUE2Skcz?oc=5"
 },
 {
 "title": "Djé Tavares e Eliel: a amizade que marcou o natal do Santa Clara",
 "source": "zerozero.pt",
 "date": "2026-12-25",
 "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcTdzaFp0U0g1OGdCRUNObTV4TVVDcmR3MnMzOFBNajQ2ZkxaQ2ZwSkN2WnBfNXdSMUlqNlFfX0h3R2ZUMkhodEVyYWhzTml4YVVjWk5RVVRfQjMwTkJCUHNwSXpNYnpvaURBN05KNVgtV3NjZjFfdkY0MU1Ed1lES3YzWDByaGg2c2poM1pkWlk5ZHQ2T0lKNUpLOWhRdC1IUFppS3RVV2t6eWN2X3ZScTBOQk9LcUxsOWJPMlZia3RUeEpnYWZ3OXpR?oc=5"
-},
-{
-"title": "Djé Tavares e um «amigo para a vida»: a bonita história de natal que o Santa Clara partilhou",
-"source": "SAPO",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMGw4ckVpRWlsR1JwRzNod0kxTmR1TTBfV0FodlgwZEFVRVItckMtc3lCdmZwcU05TUpGVkdRTm9YMnhXM01iSU1URGRienF1eF9lMFJIX2wtOGM0c0VCQjF4NGJxSTlfNlB2bXZBODVjZl8xQmpYNWc1WER4aUpFb0REQVRfN0RmQ051cTlfX21kR1ZSMUlRUWRqcHp2ZkRCOTVUeEQxaVFvaGRzWkZxNGdZMmEwaUpEQlRyamdENzVOWnVmUFJiaDM4MkQ3Y3BXZE1V?oc=5"
-},
-{
-"title": "Santa Clara faz treino natalício debaixo de chuva",
-"source": "Record",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcTJUYVZjVXhMYXZVS0hwdE5PZFQyR192N1RSTlktcFpxMG1GN2VCX1ZPY3dRMXRNaXBOaDR6bTdlMTNiejJ0aGxCRFJLUzZsOTJ6Ums1ZlUxSnZoQ0ZpdzVIVVBoYVUtRVhRblJtcG82M1BsT3h5ZFMyejJ2Y0hFbEZmZ3hFaThyamNLdHJxOW9NOG9ROU5rRE9DQ016TWpsckNrR19ITnNWSjJoRHRZT3E3N2pWYkM0dUJ6c09VLVBmNFoyWUtsN9IBwwFBVV95cUxNR19mTFgxZG5vMm9fSWljTWpMTTF2NzNmZXFacl9PbnlOa3JVVjNuQkhKejBLallfRHUtNEgyM3JVUGJMd2d6Zk1ibmRacFVDZVJXMjN3R2huX1ozVF96RlFIS0lZakRfQTBfbUpIdWFSNXluZ08ydmlqMDlZUmN0QUtxV0lfcXBXNFFvR2lGalhpZF9TVlN1OE5LTFh4T25jU09rTTVvMVBSMGJXQW1jZy04d0J4by1vUy1iQUZjamNHQkk?oc=5"
-},
-{
-"title": "\"Fiz um amigo para a vida\". O emocionante vídeo de Natal do Santa Clara",
-"source": "Notícias ao Minuto",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbDExYnkwNy1DQ2lVSXJ6Y0M5VDkzci11RHpxNzg2ZXpVZTNvWWpsWHJGdU5TbUlVWXpHSEZ0RTRKZi10dzBjUWhCakhRaDN0dzN3R25kamNhdGZkWnVEWlVWQVNGcGpsci1JcTNKMTFFSEZ4Z1dsdlRPRGdneU42Sl9iZW9YMjhiY1FxSGJhUExZZ3VuT242OHZpNEViVnRhTFdabmd6bzYzaU1sc0x0VGZyX2VkRURBamc?oc=5"
 }
 ],
-"created": "2026-12-25T18:58:51Z"
+"created": "2026-12-26T17:50:16Z"
 }
 },
 "72759da6fb4e8aabb71b26a68f4a6dfb": {
 "fingerprint": "golos1",
-"created": "2026-12-25T18:58:51Z",
+"created": "2026-12-26T17:50:16Z",
 "kickoff": "2026-12-27T16:15:00Z",
 "analysis": {
-"resumo": "Espera-se um encontro fechado e de muitas cautelas, com duas equipas em fases irregulares a tentarem estancar ciclos negativos. As estatísticas apontam para índices moderados de finalização e um duelo muito disputado a meio-campo.",
+"resumo": "Antecipa-se um duelo tenso e aberto na Serie B, com duas equipas necessitadas de pontos e de recuperar consistência. A tendência estatística aponta para oportunidades de golo de parte a parte.",
 "casa": {
-"momento": "Em queda na tabela (14º), acumula várias derrotas consecutivas e precisa de reações imediatas.",
-"estilo": "Cria muitos remates mas tem imensas dificuldades em concretizar em golos.",
-"abordagem": "Entrar com maior agressividade competitiva para recuperar a confiança perdida."
+"momento": "No 14.º lugar e numa série muito negativa de derrotas consecutivas.",
+"estilo": "Cria bastantes remates mas traduz pouco em golos, revelando falta de eficácia e alguma permeabilidade defensiva.",
+"abordagem": "Entrará com forte agressividade competitiva para estancar a hemorragia de resultados."
 },
 "fora": {
-"momento": "A meio da tabela (9º), alternando exibições inconsequentes fora de casa.",
-"estilo": "Equipa que remata bastante mas que sofre golos com regularidade na condição de visitante.",
-"abordagem": "Abordagem cautelosa para evitar surpresas iniciais do adversário."
+"momento": "No 9.º posto, vem de uma pesada derrota fora de casa frente ao Benevento.",
+"estilo": "Gera muitas oportunidades ofensivas, mas a defesa sofre com regularidade, especialmente nos redutos adversários.",
+"abordagem": "Tentará explorar o momento frágil da equipa da casa para pontuar e recuperar lugares na tabela."
 },
 "chaves": [
-"A urgência do Cesena em queixar-se da falta de eficácia",
-"A gestão do plantel do Pisa face a potenciais saídas de mercado",
-"O histórico de empates nos confrontos diretos"
+"Má fase de resultados do Cesena",
+"Necessidade de reaccionar do Pisa após goleada sofrida",
+"Elevado volume de remates de ambas as equipas"
 ],
 "noticias": [
 {
 "equipa": "casa",
-"texto": "Cesena apela à recuperação de atitude competitiva e ideias claras para o jogo."
+"texto": "Equipa técnica apela a maior lucidez e cattiveria em campo"
 },
 {
 "equipa": "fora",
-"texto": "Pisa lida com questões de mercado e o regresso/interesse do Napoli no jovem avançado Rao."
+"texto": "Pisa chega ferido após derrota e com exigência de resposta"
 }
 ],
 "apostas": {},
@@ -3318,10 +3329,16 @@
 "source": "gemini:gemini-flash-lite-latest",
 "links": [
 {
-"title": "Cesena-Pisa, info biglietti",
-"source": "Pisa Sporting Club",
-"date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5M09sZk1VdTJoeDZJYXpwVkpDcm1CVV9TM3NWOVBLWEQ4UVEzM3dHR1hVLUpXZjBfemNpdXVad3VkYUF1T2RsLTMtNHFZcUhEVGE3bGJoRUV1OUtJNmI5T3l4aGp5bjF0TkE?oc=5"
+"title": "«Dobbiamo andare in campo con lucidità e cattiveria»",
+"source": "Cesena FC - sito ufficiale",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS3NrbDJSN3RUVFFaSHNCZUUteGpXeVgxMnZPWEhZS2NMT0ZCdWZuRmUteWVjWE9GZTZUdUJSTVpVV0Mza0M2ZE5PQ1VvenRKNFNRMG1nSGRRWjdqaU9qX1o1LXZkblJQc2FubXNvNDZOT1JOcmF5TDNQa1BDcFJpZnIxdzZMTzJ6cVYzWVQ1SzN5MmI3bmY0Ujl5dlZDSDQ1?oc=5"
+},
+{
+"title": "Serie B. Cesena - Pisa: le probabili formazioni",
+"source": "Tuttocampo",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcDRhc3dxZW1XRUcwWTlFRUVCMkt4MVZ6TkhjOXNBYmVPMWl0ZkZfcXh5c294WnNMYlpzZmtEMERocGU3SVJmeFZWbm5rd2VobzAtMW5yWHZKcHVjYjdBdHloWWc5aThJUE1ub0l1bWp4Q2JJT2JwM2YyNUdpR2xCVm54Q3R4Um50V0N3c3FadjdwMzFPLWtoeNIBnAFBVV95cUxNWW8tVHVpYThJdWRGajRGZ0xYOTNMR1JZeTR6MkljSlkxNE1tVEtWdU9iREY0eVJCNld2TkhFRGJqa3Z1eDVjQ2VvS2dKcy1IcWlmcmhXMldwbUJJU0FUcVBYUi1HaDNVMWNRRGd0M2FpdXRNNVdveUdIakpvanQwWFJzRWpfS1d1TENlUVVaTFlkQ200a01LSTJpeGI?oc=5"
 },
 {
 "title": "Al Manuzzi Cesena FC affronta Pisa con l’intento di recuperare cattiveria agonistica e idee",
@@ -3330,10 +3347,10 @@
 "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMXl2MEF6SHlxSWlMMUZJV2FHLUYwZU1uZHRzUnEwNVVtYmZiV0R0REh1UGhVS09jeHNSLW1Eb005T3pHYlk5eUh6VnBuWVZBekpFcThQcDFDY3RyUnFYM0RxZWt4Tm8ydkp2Y1JDTzNwNTRjX0VWTkg2Q2ZwUFdBY25DYk9KVmxwc0ZJQU9iaTZmS2hOZnBhXzludWJFTzliajJmaENMaUhUeWFEaXY5c0JrRGJNelhWODF3bU1tdzVqcXByZ1Vfa253aWtkV0pBZFhmaQ?oc=5"
 },
 {
-"title": "Viviamolo insieme | L’abbonamento per il girone di ritorno del Cavalluccio",
-"source": "Cesena FC - sito ufficiale",
-"date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVF9hWFg4U2Z6Zkg4NFFkWEhHSzdSMnhsNkd2aE9DVl9aRDJzR3FXR1JGOWVjaXJ0YlYyNlBjdndRazFMM1dNbnZ0N3NneHJIcEdSUEF2bW5zNDlSdXdXSzN5eTRPS20xSDM4UUM4T1FnU0JUd1RMZDdoUU9YenJ3bDNyU3cxVzFlY1hSYUhYLWoydmthLUg3bFlEc1FkMjR2OHVwNUZiRXdZUEFNREo1VzlVd1lvd2lQSWlGcTNmWTRnZ2JsTnNpbmRrNVcyQQ?oc=5"
+"title": "Tabellino partita Pisa vs Ascoli",
+"source": "Tuttocampo",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb2t2RkJDeGs1TDNLV3kzU3Qxa3B0YUpnNXRiUERTbnQtREdOTWs0VTIxeFV1ZlNWUVVLM1FzTU4zMlptMS04WW1HU0ltMGtWQnRkNi03SWRveDN1VWlESDRzR0Z3dVhVMVhINTVVZzFqVlF4QlprRUZFdzRZNFZPa2VR?oc=5"
 },
 {
 "title": "Cesena, Chiaretti guarda avanti, \"Non c'è nulla di irrimediabile\"",
@@ -3342,34 +3359,28 @@
 "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSks0aVR2OVlTRXlZTnJiUGpNbXFFNjluNVVib3Zzc3p3dmJ1Tm5mNzctRF9hTGV1RU8xUFpVal96VXZiZGpldFZ6Sm1YeTg4WldzV2lJTERmV1N6WGd2NlZ1Q2lrclpCYVhlZjRkRUMwSjg1NERPS0syNEhybWRnWmVrX3FQa082MVVvZUo4QlNyMVVCOEJUU2Y2UGEtWmlGZ3AwUTY1VUhERGZHMWZKTW1mVDNGTXAyeDVtWjhB?oc=5"
 },
 {
+"title": "Tabellino partita Virtus Entella vs Pisa",
+"source": "Tuttocampo",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWVlFckVtdFE2eWdaS1hZX25JUTZSQmJfYlcxMW9NOFU2T1p4MXN2X1dTbUN2bzFrNWVCdmZyTXpueHMwRUlJUzJTUEt3YzRLSktfdWJuVE5SSWhIQmN5TXZOTEI0S2lRN2VGalVLVnpSV1l4bjI2SHh3aDhtNWMxa1NKRTNCVmpTdmZ3Y2I1dEhnSTNvOW15Q3dXRjUyYTFv?oc=5"
+},
+{
+"title": "Tabellino partita Empoli vs Sampdoria",
+"source": "Tuttocampo",
+"date": "2026-12-24",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSXVpV0Q5OVg2RjE5ZTlITTRWRHZKcFN6aUZGTUt0c2M4b3N2SVJkbUdiUl8wZGtnVTBsbFlWME03RVh2d1BEVXVCV2FMYVpJdG1sN08zeTJ1bk5WbS1VUDNkQzhna0hSX3U4WDcxU0NObFhXZHViYnhyZ3ExQVVYZHJyRW9aWl9FaFFiTmVTb3RsVzI0NHlyaFU3Qm9ZODV4clQ5Znc4amtabWx5LWVVVWRNeGNtc01BSzFhSHVOd1ZteXVwQ2FIVA?oc=5"
+},
+{
 "title": "Tabellino partita Pisa vs Modena",
 "source": "Tuttocampo",
 "date": "2026-12-22",
 "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PSVhjTnZPZGZPTWoxRnI3NTRSLWREbGpobmtXaVhENUZQZjdwNUJCNm16cUpadFhaVk11djhiN0dqdWthY2Y4OENLUnVjWFUwUnlnc0xQeS0tSkZuT0J6OUl3S3JRRFlkajlTbWQ0cDRoUHFUS2ZXMnlVcUtCSGs?oc=5"
 },
 {
-"title": "Scheda squadra Juve Stabia",
+"title": "Tabellino partita Junior Gambettola vs Rumagna",
 "source": "Tuttocampo",
-"date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb2ZTaTFWUFBCNlIyNXdkSFBDMGdGLUd4Q0U3a3k2akk3QlhRSkZ1b2IzenRWd0ZEaGk2R2FiaWNjajRzMUZyZ3g4SnhxdDZIam8tb3lVVVYtYlBLaHMtdkttbmJINk1OaDZnZFFpMllORVhQNVg5MHhuTUZOU0I1V3NqNm14bmkwZ3I0Y1VuajhzMzJoRUs0ZWVXY3NnVnpORVpTTWkzWE5pRnJWQTJRU0tTaGxUN3plRXBiRDBZLWY0cm5aTWMxZko0TmNFUVVXbHFheQ?oc=5"
-},
-{
-"title": "Calendario Bologna - Allievi Nazionali U16 Serie A / B - Girone A Italia",
-"source": "Tuttocampo",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSURnWHdpQUVmNFo4V0w0WWNLYzU0dERXdFFyOW55dERtbk52UzRJbXZkUFMxQ3JBM2Z0cHBBZ3JDTjlqS0wtRHdtWDExTzhGRmVzWEluNHFSakZscmc5SFN4aDJPTlhRWjdDQW9laGk3ckl2RUlOQm5BTXdVWkRjQzlMOVdVeGRQTThqQjRHcHpiLXZTTXRHQVc1Slcza2hqN1FqSw?oc=5"
-},
-{
-"title": "Scheda giocatore Ghizzani Lapo",
-"source": "Tuttocampo",
-"date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLUFBdEU2U3FWSm5WYzBwYmxfZjIyRlRZTmI0Ny1tNjV1cDkwSWdJSTJVNnMtYnllQmlxcjVRVlhIbGhuX3pvMllGQ01maDZUYzFhZVYtc2hrdlJBbGgwS0k2VnpvOUhuQzVaNzZqWWFXbnUycmI2eXNXV2VWX0ROVWFNX1NsWXp5cDlF?oc=5"
-},
-{
-"title": "Scheda squadra Around Sport",
-"source": "Tuttocampo",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZnFrNVNhNUd2Z2Z5b29MM3VybzVkY3RmNXd1Wmw5M1BQOTIwdXNremNCa2dTbl9vU00wbDdOREpWR0IxLWRBbkE2LS1TWGpITVZPc3VrNTdHUURuWXU2NTVXdGJOUld1Q0pmZWdmR25SaFpjX0tfcUhMX0c0N3RFbzhGYjc1MWhwbXFPZTBkMUc5UFBDTWhMbV9wTEQtT2VKQ3U1MExISzNhQnBMQkh3ek5zUWhHUXJXTGw3ODNQZ0VJdjUxcUwzSw?oc=5"
+"date": "2026-12-24",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTjluOUNpSmItSlJXaFVfMklpdXBLeHEwYVNxUG5Ia1c0bW1uY2U1N1d3Vi1JWDRZQThqYmhxN20tUmIydk9JZFRHbjZrMTB0dXVCV3VSOFo1X28xSnFmandPdk5MZ1lkcHEzX1lSSzJ0TE5oVXNrTTBZM1BxdDNLdldCR1RDdHQyV25RUnBDOW1jbGZ5cGozclZYSC1jTXdOVThtR01lQTBtMnU3Vk00eEszY3EwWkZUWUJNdnJB?oc=5"
 },
 {
 "title": "Asp Vallesavio, continua la protesta contro i mancati rinnovi",
@@ -3378,50 +3389,50 @@
 "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWUpJRjlLbHFMaTNHZHk4dWpaZ1RpUkFnb2gtSEVES3J0YTZDSHRCSmRfVlNDSlN2OTZpWkZBUWVwd050SW5BLWRsdzJZRnZrUVhxMGtodVJJQkdSQWl6WFc3eXJhSlc1VGZybU1vVktreHNIa2RXQ2Ftd2hFLWhzNjBRNGQwLUwzRko0UDlHY2ctY3FBRDJMeXJwZjFCVW9fZk9uYUs3OW1nQlRvSDgxX2w2LU94elBJWFdXSEVld29hZw?oc=5"
 },
 {
-"title": "La visita. Cuore bianconero tra le corsie del Bufalini: doni e sorrisi per i bimbi della Pediatria",
-"source": "Il Resto del Carlino",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM2VURHI2akt3cnQybVNxMTAwZlNDbDgxZG1yclBGNmdNbkdNekhucDhEel9nUmI1Q1lkMjkwMFJqMDVYcTZYRVpZblFjNGFoYmdWTnJfX0pzVUhIc09YLVVmNkMtRnlWX3VkNDExZE1tQTJHZ0JhOTNTVTBmeFhiWTlIWlhJWGtCd2VzZ1JB?oc=5"
+"title": "Scheda squadra Libertas Futsal",
+"source": "Tuttocampo",
+"date": "2026-12-25",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdjg1My1qM25menJkbWl4SEpacUNsZURIY0FQRllPaEJXU3VWa1lOVDctWjJ4SG1FbDBmdzMzc2RKaHJqNUR6bDJBY0JmVnp0S2RnMXROMEI4Wjlyck5LLXZod3Fsb1pJT0U4ZXVOUG4tM0tsWFhPNzhMMV9rOVE3c1lBOWNWMDdodzhZNWgyLWJoUy1HRUl5cnJKTU1WcmhidUM2NDBuSktaMkVjUDRtM0NqaDFBdnJ1UEhWU29MTDBiLWVPcDBJ?oc=5"
 },
 {
-"title": "Pinuccia Niglio è la nuova prefetta di Forlì-Cesena",
+"title": "Battuta d'arresto per Forlì, Nanni, \"Ci è mancata l’energia\"",
 "source": "Teleromagna",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXVtR3paSEFONnpHVlpHVzB5NFJRekp6dzk3WmV5c0pBQVlJQWdHNTQyWWRNa3MxVndUV1EtY3Y4Mk9kQjl3NGdTb2tHTHJDR1FVOWVNWmExSHBicUNqa0xLUkFHNFpRdVF6SjhsNHF1VVVtTkRuUVUzUUJjaUxvQUdEaHU3dDRqUTlOU0lBYlB3UV9pYUtidUxNYk1jTDhaMVlNd3REbzU1cFNl?oc=5"
+"date": "2026-12-24",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa0hjU1VXaEltM3hXbGo3X2FUVk94VC1FU0VWLVczaXhIam9VelZaY0ZUWFRUNFNZVzZub25WMGROaGFjeU1TX3ZOeVBkcHh4TzFwa2hFYjlERldvWDVCcE94U0I4alcwQkRsUFU0OXBOcXBBeXNpWmNfOVdtSmc0WEFUYTdreVIydXQ2cENza0U1VWplTkR3ampLd0ItWkJZY0xfVkFVdmlYTThObXc?oc=5"
 }
 ],
-"created": "2026-12-25T18:58:51Z"
+"created": "2026-12-26T17:50:16Z"
 }
 },
 "5b74cd66d034e40568553b0e702b69f1": {
 "fingerprint": "golos1",
-"created": "2026-12-25T18:58:51Z",
+"created": "2026-12-26T17:50:16Z",
 "kickoff": "2026-12-27T16:30:00Z",
 "analysis": {
-"resumo": "Cenário altamente propício a golos e a um jogo aberto, tendo em conta a defesa muito permeável do Manchester United e a necessidade pontual de ambas as equipas. Espera-se transições constantes e oportunidades de canto a canto.",
+"resumo": "Espera-se um jogo intenso, aberto e com muitos golos, refletindo a grave crise defensiva do Manchester United e a atitude competitiva do Nottingham Forest. As estatísticas mostram uma forte tendência para over e remates constantes.",
 "casa": {
-"momento": "No último lugar da Premier League, sob enorme pressão e com derrotas sucessivas.",
-"estilo": "Permite imensos remates aos adversários e regista uma das defesas mais batidas da prova.",
-"abordagem": "Assumir riscos ofensivos em Old Trafford para tentar inverter a crise."
+"momento": "No último lugar (20.º) da Premier League, atravessa uma fase extremamente negativa de resultados e exibições.",
+"estilo": "Cria muitas ocasiões e remata bastante, mas a defesa é uma das mais batidas da prova, sofrendo golos com enorme facilidade.",
+"abordagem": "Pressionado pelos adeptos e pela classificação, terá de assumir o jogo ofensivamente, expondo-se a contra-ataques."
 },
 "fora": {
-"momento": "A meio da tabela (13º), vindo de resultados positivos na última jornada.",
-"estilo": "Equipa pragmática fora de portas, mas com capacidade para aproveitar os espaços defensivos adversários.",
-"abordagem": "Explorar o desespero do adversário através de transições rápidas."
+"momento": "No 13.º lugar, vem de uma vitória importante em casa frente ao Everton.",
+"estilo": "Equipa compacta, perigosa nas transições e com capacidade de aproveitar as debilidades psicológicas e defensivas dos oponentes.",
+"abordagem": "Aproveitará a instabilidade emocional do adversário para explorar o espaço nas costas da defesa."
 },
 "chaves": [
-"A extrema fragilidade defensiva do Manchester United",
-"O elevado número de golos sofridos pela equipa da casa por jogo",
-"A pressão psicológica sobre os visitados a jogar em Old Trafford"
+"Péssimo momento e fragilidade defensiva extrema do Manchester United",
+"Pressão extra e medidas de segurança reforçadas devido a protestos",
+"Histórico recente de confrontos com muitos golos marcados"
 ],
 "noticias": [
 {
 "equipa": "casa",
-"texto": "Manchester United enfrenta enorme pressão na tabela e debate reforços para o ataque."
+"texto": "Mauricio Pochettino pede foco aos jogadores e confirma trabalho no mercado de janeiro"
 },
 {
-"equipa": "fora",
-"texto": "Nottingham Forest prepara deslocação difícil a Old Trafford com bilhetes esgotados para os adeptos."
+"equipa": "jogo",
+"texto": "Polícia confirma medidas de segurança extra para o encontro devido a protestos"
 }
 ],
 "apostas": {},
@@ -3429,10 +3440,46 @@
 "source": "gemini:gemini-flash-lite-latest",
 "links": [
 {
-"title": "Preview: Manchester United vs Nottingham Forest - prediction, team news, lineups",
-"source": "Sports Mole",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRkJEN0Yzd0RHS3V1cnQ4NG8xMWNEZWxRZnl2QmdrZWJGMk9UMlhaNWtERHlGd05OZ2dHZjJxWnM5RWxJemxVQ0t1S0ZPTy10M0lvUnl4eXpwZW1PSldSWWJzUktxcXB5a2pKcDM0RGp5dVBRa1RpWXVyZkVyY3pWaFNfQTRNZ2lOVk9YdDNsN2dPQnE1N0NKRmJRdzRUTXpZNTM5YUM1UW9iX0xwbkIwQ2E5LS1ORV84enc?oc=5"
+"title": "Man Utd XI vs Nottingham Forest: Predicted lineup and confirmed team news",
+"source": "London Evening Standard",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPQkVab3dYZ3g0Q0V6ajdxVlJUVHJRSFpXS0Y3N3JQUUV6MF9feEtvbEVqWjdWcUU5X2FBeVVWbTVyRklhdEdJVnoxTjRrNlZwZm13LVJkRldmNjl3eldwVUlxMHNwZ3BGTjcwMGxMNEItNWhhbGRCY0hkenRXV08xTlBva3lzcFJWVlFYejlpNGlmZlZISWprUnIxZkFmTTRlLXRYU3RQTEo0TjVJd1A3V00xOEJqbVA0ZnlGZEcyTHRYc2tNN3ZDU09qRmtuTEpHcjJHNjNTLU1uQnJxTVBFa2RRQTkzREZEd1d1R29sWQ?oc=5"
+},
+{
+"title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+"source": "The Guardian",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaWViNGoyeG1DbFptWkt2a1RqS0J6QmRtSEY3MXZYay1aQjl5ZVJmRFpJSGFYVFh5akJXR2dXMFFTRWxWVVZmSVViTHBwMmp6ajdpZ2xDV0d4enhUNlZnaGlpalAtdGlha05VSUxuTU12ZnZRQ0lFNHNuamN6Z3dmYVk0R0JhY1c1UjRCeENKNVpiNVlHaFcweW1TWHlBVWFWV0N1Y0p1V0ZicHRUc3cxNlhiVnl0em01X3g4RQ?oc=5"
+},
+{
+"title": "Manchester United vs. Nottingham Forest: Prediction, date, venue, and how to watch Premier League match",
+"source": "DAZN",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNOUdiNGQ1ZGRXdzJWc3JGdkNHMTVaRFlrODgwYnZ5ZzBxTXNiUVM2ZmlWczNSMEowcEpTZVV3V2c3NmR4aE5PR1BMcW1JNk1FeWFadnRHOW9PMUhOMmNIV1pDTmszbTNZeVE0aElVRkt5MGowMVAzR1RUQWp2elpNU21BdTlOeUJ1QlVBWGxwUWNXek1hb1dQUURIdndOQ1RRMU9WRkVEOExLWVRyMkg3TFhyQmtybk5nM1lNRFpPbHdlNU1SY3pTdE9FZnlZeDdPN0xfZS0zeFVadjhyMjFVVUl1eEVjSThlUWNXNEFhNWNaQmkwb0E?oc=5"
+},
+{
+"title": "Premier League predictions & Jones Knows' best bets: Manchester United vs Nottingham Forest, Crystal Palace vs Arsenal and more!",
+"source": "Sky Sports",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPZWtuazVVMHhxMlF0R01mSDJ1T1M3NlYybVpGcG9hTWIwd2Ixb3dkdEFzNEQyckNJTTVNRnY5NTdSaHFaOW8xVEVfOVVvNGF3QkRfR3JrS3RlS2cwWVBqMW9FdVhTRVZfaklyZmRwcEMtdTY3ZFlCZVY4VFE4dHYtUFNKTUZFTmotZjhNZXRsTUNyUk4wZFI5bERSWFR5M3lSWVJlcGF0VU9acEIteDhNcHFtZDF0OUdNM0s4OGk4eU5SS1BVb0VVX3pkd09mT05ydDA4dFBtSjZMSnhtRWNKeXlIRld5cFlkbThHUUplcnNPV29kS0lITW1vTlhoVW9JS1drak1n?oc=5"
+},
+{
+"title": "Manchester United vs Nottingham Forest: Premier League – teams, prediction",
+"source": "Al Jazeera",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObF95M0NILUN5eXExelo5SlZuUTFFTE8wYm9rekpsNG1FVnNwSXJxOVQycFBhdlVVUDNWUHZCTzBPbTVQZjFlaGlqTkZzZzhYZG1zUW0wU0M2Nk9TbHIxcngteVlUU2VONXhsMW1DVTRPLWZHdVlqdFlqc2xjVFcza1ZOMGRYUDJrZ2d0RlJ1OXZnZjFabkxnUlpJU2o1empfVFpPTmtPdFllekFOWHd1MzlIY3rSAboBQVVfeXFMUEhHM2ZnbkIyOEpSazh4WjN0Tm1xTGFaczMwdVZxLUNHWmFPNUNyVjczeVVEWFBMNHdFdXpZUTdRV010RkZpRVRvVnYwOFVrQ1lLY3BzRmFxYUtqT0hWeUFjLUJmMXEtcHg5SkRwQ3M4Q3c1WUVqZjFTNXUyVDRFNFJpazhLN2lnRW5Hc3VnSHM5ekoyLWEyek5UNkZjbW5kZHhLYVJuU0xWdzRuZVlwWG1xcDlLUHI2R1JB?oc=5"
+},
+{
+"title": "Manchester United could add three players to their strongest team vs Nottingham Forest",
+"source": "Manchester Evening News",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOGxnMGR3aTRiV2ZhanFTUVdEMDlMV1BiZHVtS1d0a3kyekk1RFd2cGZFOHB2TkV4TkQ2eENwcHc4NzV3eVFqWHBDYzNTR1c0ZlhTY0lhMjRCdFNoN2xBQnFUd0FPbHhpUDhNazktbW1qVEk2YTJLOWkyT1paOGZRN0h3ZjVtNDdheTNGOG94SW1PUGFZa3FQamIzajVJUdIBowFBVV95cUxPczh1X2xOc0RxSzZGTFNaa2tCTUJlb2g3WXF5NjJSZEV4OHF2UXBCX1ZLNm03MVpfT1RUSnFKWkFibF9iTV9iMW5hWUYwa0JsXzBIOEo5aDg3NnZ1YXMtNjRBUWVHQUNCSl90NlVFdngxeW9ReHZ2eGFlZUwtSlQwS1dIWTdZM3VQRHF2UjRXZmlEM3kxUElEMzZaUEp5bmVVUUZV?oc=5"
+},
+{
+"title": "Policing operation in place for Manchester United home fixture",
+"source": "Greater Manchester Police",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNczg1UzNhbmxnaktiSTJtLXdLU04zM25nNWdGdTNqdDhXTXRJUVczLXlpQmpCbG9pbUF6bkdfWC03STlDRTVFM0tqUWpLYlIwLXA0UTFrSnp0ZE8ySEFBUkE5dGFOU1p5am5vMDMxZHVReFBEV1BxeFN1cFlnWHBMZi0tcG1wdW52ckw2SXlaVlBQTjB4YmJLbkNkSVFvTDd0djFlbEc4QkJ1SE9sNlFQazY2UzdzeGpJaEY3QWtYeG9SazNDSDdJT1h5ZmJiU0U1ZFAw?oc=5"
 },
 {
 "title": "Manchester Utd - Nottingham Forest",
@@ -3441,104 +3488,101 @@
 "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUUN5MTBPQnkxRnNZNUctNjI3MEZQYlR3MS1nRDhrRFJVNzlIekhYSkF2Z2FjbWFadnU2WVNrT0xhZXJINTBZb0xoOUg1UnBydGFybVczSVpFZk0wOGR0SkZmaXlZTWNrekl0OEwxVE9ZNmZ3cEV0RE9LQ2FzQnhlVm8zUWpDb1l5aGloWmd4a2pfY28?oc=5"
 },
 {
-"title": "Manchester United vs Nottingham Forest: Sky Sports TV channel, live stream and kick-off time",
-"source": "Goal.com",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2ZCMW8yUXVvZHVmczhOanFfTF9ZSmtQYzV0ZXFWSEFYOHFNQWFlSi1iQ3BlRXNKaE5fWFMzV0lsUFl6U2RGNE9xU2pSQ2hvYUNhQnFsd25QNnF6ZkFLWWZ1ZjkzNWNRLUlOR3ZqNjZzY3dfdkh5OHNDY2ZBQlc1ejY0Sk85ZGQ5Z3NWWTZVckZwV3VzWjllc19DMklBY2RsRkV3?oc=5"
-},
-{
-"title": "Tickets available for Forest and Sunderland games",
-"source": "Manchester United",
-"date": "2026-12-22",
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLTRDNGdvcU9raDdPWVNzbjZXUVhCcjJyMUJmRk1Ec2hBR1JFLUpaeFBxYjZsY29hVFBBS29yVEJtUDZ3TWNYWEwzUEt4UmNfaEtBelRBWVB1b2Q2dkV3YUluSXJuU05VcXlsTVFYdXR4bExfLUtHVWJnelFwZHFfdThWQll4ak9fWFJnQg?oc=5"
-},
-{
-"title": "PREVIEW | Manchester United vs Nottingham Forest: team news, lineups, predictions (Premier League 27/12)",
-"source": "Yahoo Sports",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa2c5TGNKZjNfUElwOEZLMFRId25CYW5JTE5vLVU4cHdyallHdXA2b29BcjduSE9mRFprNXJDaGRPWUhOZy1IU2hqTVJjOUJJMUFKekt6WHJqVlpkQXBZSjZkNngzZjcxUnR2VlpaNWZMblpaeW1TN2ZtRkxxLVNadFozRDRiUDBjNWtOYnZIV0xxZUJaV3NJN0lMWQ?oc=5"
-},
-{
-"title": "Manchester United vs Nottingham Forest - Premier League",
-"source": "United In Focus",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGlKWjJmX2dkYm9KWjhIMV9QNGFsbUVfSXhmazEta1duU3lTVEFFSnZlcGFpb2dTSktCazVMVkRoNGJyWFp5WDBlaGx1ZUFYc2M3LXFwVWFnNXdIZ1Iyd3ZDWHpqZGtYN0NOX1lyMUd6d0tUOTRCaHphZzdkYnROTnNHNTRXQkdxX21uRkRfOGt3bDhiaWQtVHpBc2F4ZkVsMVNuZVpfQXY?oc=5"
-},
-{
-"title": "AWAY VISITOR GUIDE | MANCHESTER UNITED V FOREST",
-"source": "Nottingham Forest FC",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQXzJBTXRadHgyTHl6VjdoVTdFOG9TNU1BamV4LVcyZHFaN0ExZlBBNEt0YjZpZWdNSDQ3V013THhYeGFZNVR6cWx1YkVSLWtLNE9rNUNkaUpweFp2V096MjlmOTZFbkQ4NXgxNjNXem92WXRVRm1lYzRMZGF6cjR4NVVRdDlGOXlUTjhPdW15Ql9XTmU1VFRkTm94bk9Kd2dSQXNIbHk1dTd3QQ?oc=5"
-},
-{
-"title": "Manchester United vs Nottingham Forest Predictions Sunday (4.30pm KO)",
-"source": "Squawka",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS25NcERQTl9FUXdtQWZtTDE0T3d4NEV6OFhmVmRsZExkNDZQMGx4R1duQ044bjdUbXM5VVAzalZfZU1JZWR4U293UHlRSm5rUGlyRlJPSG5hNkJfcC1KX3gxMWRJanp5bW1xWEZzaDFOYWxWNUp0aTY0cDFwN28tZHU1c2pFRUt3b2RZQ1BPX3FsR05pZUE4QkN2OWVzY1ZMZDlJQ0hXT2hvZzY5ZEhB?oc=5"
-},
-{
-"title": "Old Trafford ticketing update for 2026/27",
-"source": "Manchester United",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTFZ4MjJaU2lrbjdqb1hTeG5TUmVtTWFfOUpLUmM2UEh0ZHY0VEV0cnpiV19XU2tKS2FNdEFSY3JpVDIyV0RNQ3RtWGdKbG81WDN2cURSak9Xb2RsUGRDbzNwbzBqcVYtOTI0cFJ4NXJCY0hxa3lxb3dPbExQdmg4NFlhLUU?oc=5"
-},
-{
-"title": "Fernandez has told Man Utd his transfer preference amid Milan links",
-"source": "London Evening Standard",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOENTOGFsRkV2LVJHLTZLUlE0aGk3TlRMOVoyVHkyMURhTDk0QW9zQVZ6emx1NWhfNWhUU3VtYVowcnpoUlREMlJyRXN6NFlZQU1sLU5abTN3aVgxV3hEZk9NM0MyMWswTUFvNHJqZ2c5NzhWN2dTQ1RqeFBSR0U0b2F4aElGZGh2bnJaZ1pKZzVWVTROcnRaMmkzRQ?oc=5"
-},
-{
-"title": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
-"source": "The Guardian",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWktfMTJOcG1KQTZnMzhNSXl5SEdKS3lKam8yUk1HRFF4Wm5wZkg3M2lyQVluemZkcUp4S2ZuYzdja0RtdFE3WnIyc0pZVnVUazRhcmU2M0hwRHJwYkY5NFFibkdsdDdGQ0NkRGdMRTFrdlVYQS1KMnhVUVR4Unc1OHMxa2JXd3JETzVmUTIxQ1dmb09GOEpFY253cFk0NUE1UVJEZk9VRExwSzZrVEg2Z2FjRQ?oc=5"
-},
-{
-"title": "Man Utd want to reunite Mauricio Pochettino and Folarin Balogun, with Crystal Palace star Jean-Philippe Mateta 'very open' to joining - Paper Talk",
+"title": "Mauricio Pochettino gives Manchester United January transfer plans update: 'We are working on it'",
 "source": "Sky Sports",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPbFpLc1ZyOEZqZGJsQjF4RjdqaUF6UUl5b2w5Zkh5SHdtVERjRFpib3dsY1NLNHdLajh5UHVacEgwcjhqWUctbnM1N0FvZ2lMc2VzQkNmT0pKSDRnS25mYkROU1EzaWZXM0dmZU5jc2VFZGZINVdvbkNjazlBWVk1cXFRVGRNSFpVSGFpeUJVZXZiLUc2NVoyRzBTMkN6WXJPb0JXN0xtZXBFZzdMMXF0S3pkTzFsbUkwakVjSmlxXzBLTVBGSFBpOVlQdEtoRDgtbk1ZanRXR0lEUDV4RmNsNVQ2R0xjUmI1MXJwYnRhSkI0ZVREX3JteHJhdVczaU54S2VLTXZSQnhZM01oRlpuTFFPcEZxb3BBVVJkeUV0TEgwb2NkX3JOVktETXNCdw?oc=5"
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPREd5Vk9zTDYwVEt3SlJXSjc3RGJRRllXRGo0MTRudVdoMnN6cEw4cTRabkJzTFpiRnVGdkVfRkJ4VEZQMHNYb0hDV0h5blNtaURobmw3QWRiVEdfNllEXzk1TGtBMDlqNFcxVXljZUNoNHNrSEd2N3dod3F4LUJtTGtVejVCN2djYmFGVThVMHN0LVBmcFdzSUFVNnFrNFo4QUkwczJ1WWtwaGY5WS1IcW9mUWtmYzJZcVR2RzN6WFM0ZnZieU16cV80VXU4S05zQl9OY0QwRHNzU2kt?oc=5"
+},
+{
+"title": "Pochettino wants Man Utd players to ignore transfer rumours",
+"source": "BBC",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMMzZuazNOdWlmMTVfSlJDSFNZa3AtWGNCUWFUMWJrcG5Gd0otOG0zUGNXVUdhREpiM2pqV3JLdGFtamlYaElfNFB6X1ZxMnpaZVVQQ25mLUhudmNrbDZtSjRIMFBrX3lv?oc=5"
+},
+{
+"title": "What United are gaining from double sessions",
+"source": "Manchester United",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYm5BSmh4WERiZDR4UjNOWGpaUjlnOVMxY1loRU1rUkhOZWROTVVQVVp1WjQ3WUhiZTR3UWNUeS1leDY2aXQ2RGh6Tjc1emtndE42aTgzekVTVjhQYm9LRlh4dzRQZW1QODlzTXdJNHhjWl9oU3B2amxUQWNSU2ZoN0JHamFxTzNfN2o3eTFOUnAxQzZ3eUNhRThn?oc=5"
+},
+{
+"title": "Man Utd dealt four huge transfer blows 24 hours before Nottingham Forest clash",
+"source": "Daily Express",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZFI0eHNYWTkxRXZCWkZkZFBNb0s2QkU0U0NCVHZKQ24tUWRMN2w4X0JubG9wZEg0WkRLa2tOZUFWaHV6aUIyeEhkYld4VFJrcGEyVUlTa0pVWkhtQWFTMlplZmxPMXhKOE5OZWdQb0poa0RyYnUyckFwSmJyNXEzcGNtWm85VWp3TFNHLTZn0gGTAUFVX3lxTE9KR1hub0pWdklOaHJ0MXIzRU14YTZidzVvSU5BX2ZpTWJITkFKajEzcHhpZUFDb0tWYnExTVVSMGdWcEJ6R1RHZS1Na253blhnY1ZWVHlCOF9ITk5jSi1LUFFJVGtIbjB1WllOOUttWnZweldBaU14RV9NT3RqY2Q5MlQzRTJDLUQ5c0pGckVvQlpqZw?oc=5"
 }
 ],
-"created": "2026-12-25T18:58:51Z"
+"created": "2026-12-26T17:50:16Z"
 }
 },
 "d82b64ce7620886067e5225b534eaf21": {
 "fingerprint": "golos1",
-"created": "2026-12-25T18:58:51Z",
+"created": "2026-12-26T17:50:16Z",
 "kickoff": "2026-12-27T18:30:00Z",
 "analysis": {
-"resumo": "Jogo de toada tática e baixa espetacularidade esperada, com duas equipas muito niveladas a meio da tabela da Serie B. A solidez defensiva relativa e a prudência estratégica devem limitar o número de ocasiões claras.",
+"resumo": "Espera-se um jogo tático e com tendência para under ou moderado em termos de golos, muito devido à irregularidade ofensiva de ambas as equipas na Serie B. A Sampdoria em casa aposta na solidez para contrariar um Verona que fora tem dificuldades em vencer, apontando para um encontro fechado mas decidido nos detalhes.",
 "casa": {
-"momento": "No 11º lugar, procura reagir à derrota recente fora de portas.",
-"estilo": "Equipa mais forte em casa, onde consegue superiorizar-se defensivamente.",
-"abordagem": "Controlar o ritmo e explorar o fator casa para somar três pontos."
+"momento": "A ocupar o 11.º lugar com 23 pontos, vem de uma derrota por 2-0 frente ao Empoli mas tem demonstrado forte apetência caseira (5 vitórias em 8 jogos).",
+"estilo": "Apresenta uma média de 1.2 golos marcados e 1.1 sofridos nos últimos 10 jogos, com registo de 1.62 golos marcados por jogo em casa.",
+"abordagem": "Vai entrar a tentar mandar no jogo em Marassi, aproveitando os recentes regressos de lesão para reatar o caudal ofensivo."
 },
 "fora": {
-"momento": "Logo abaixo na classificação (12º), com um registo de muitos empates recentes.",
-"estilo": "Cria muitos remates mas peca na concretização fora de casa.",
-"abordagem": "Fechar os espaços interiores e apostar num bloco compacto."
+"momento": "Segue no 12.º posto com 22 pontos, logo atrás do adversário, tendo empatado 2-2 com a Cremonese na última jornada.",
+"estilo": "Cria muitas oportunidades (média de 17 remates nos últimos 10 jogos), mas fora de casa tem apenas 1 triunfo em 8 partidas.",
+"abordagem": "Procurará explorar o contra-ataque e gerir a ausência de Sarr no ataque, tentando capitalizar as debilidades defensivas da Sampdoria fora de portas."
 },
 "chaves": [
-"O recente e importante prolongamento de contrato de Lorenzo Insigne na Sampdoria",
-"A eficácia reduzida de ambas as equipas no capítulo ofensivo",
-"O equilíbrio histórico entre os dois emblemas"
+"Capacidade do Verona em traduzir o elevado volume de remates em golos eficazes.",
+"Impacto imediato dos regressos de Insigne, Esposito e Verschaeren na manobra ofensiva da Sampdoria.",
+"O desempenho caseiro forte da Sampdoria contra um Verona historicamente frágil fora de portas.",
+"A necessidade de ambas as equipas pontuar para se afastarem da zona inferior da tabela."
 ],
 "noticias": [
 {
 "equipa": "casa",
-"texto": "Sampdoria garantiu a renovação oficial de Lorenzo Insigne até 2028."
+"texto": "Insigne renovou contrato com a Sampdoria até 2028."
+},
+{
+"equipa": "casa",
+"texto": "D'Angelo recupera Insigne, Verschaeren e Esposito para o encontro."
 },
 {
 "equipa": "fora",
-"texto": "Hellas Verona leva muitos adeptos deslocados para o reduto da Sampdoria à procura de uma vitória urgente."
+"texto": "Baroni estuda o ataque do Verona sem Sarr."
+},
+{
+"equipa": "jogo",
+"texto": "Treinador da Sampdoria, D'Angelo, antevê um adversário forte e pede uma equipa a jogar a viso aberto."
 }
 ],
 "apostas": {},
-"confianca": 4,
+"confianca": 5,
 "source": "gemini:gemini-flash-lite-latest",
 "links": [
+{
+"title": "Sampdoria - Hellas Verona, le probabili formazione | Baroni studia l'attacco senza Sarr",
+"source": "VeronaSera",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY3hEVUh6UVllOFkxbm5NdmpGMzZESXZMNjMzV1NqckFEenRsYTlzbGJoUDFTV1lELXdVUDByX0pBQzZTcGk5Rl9iLWhTa0lTLVVFbGFWU0w4Rl9VNXNiS3QwcVNEWGJ0UUgzWVJhbGpmX3pvUlVUQVBDYzl2bGN4eWplVHRNeGZHcEVodVFWWWV5elotaGZJN3V2bmZsbDA0b1pGdnFPWWU?oc=5"
+},
+{
+"title": "Sampdoria-Hellas Verona: dove vederla (Sky, Dazn), orario, probabili formazioni e classifica Serie A",
+"source": "Il Messaggero",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOU1VTbUZxU0xyNmJfdmFFQnV2cmdFZzMyWXNqRC1tZU16QlExUXEyOFhfQzZXUlA2SlRIXzkwcGYzREtRSDJiUXhjd0ZJSEZRQXlVWGpzb3NpN2QwTm85dHpUNERBYVE2cXNLTGNQXzR5QldmT1ZsNzFaN0VleHFyaEx0eE05TWV2U1YxWEtaU1FHVkRyVDFNMnRRZmQ2dDVFNVRkSTVCcVdzZER0QkNXOXVwR08xY3BLazhRXzZBQWlLbXhmdTZLMHpyRk5YS05lX0tMTkV2X0U3LXlGVERZ0gHkAUFVX3lxTE92WVN4eVczNGt0QXhQSXNuSWZsRmdiYlp2dlNpaWlmcjdVZURrZm9pWVc4MVdXMXRmc0lYejVsYVBSdWRDc01GajRGd3FZMTdKTkpfTWtSY1J0bGVWVjdza19mdGVpYWN3dFVlb21ZWmdsdVBfU2phOVk2QzNxUzA3SVFNdWkxbE1nRWVscWxlcnZNY2pGa0FTbkpoWUZiVkI5bktnbjdFYV85Y2ZlcVFzWERYWW9uV0I0VVFXUDBHbDVXV0UzOVNVckloalh1N0xGYk0yRjRkY3BWMDNIMHlfWFFaaA?oc=5"
+},
+{
+"title": "Sampdoria, contro il Verona D’Angelo può ritrovare Insigne, Esposito e Verschaeren",
+"source": "Primocanale",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYlhxQkkxNU05Q1pwTGh0T1djUmdqUkMydlotOUt0eFlvNUZQMGw5TUFPSjFyTDd6RDVJdjFONVU2SV9jcHNIWWdGWGJXS2Y0b1RmRTVOSW5fR2FPNUhVWGN2aEx5LXFNRGlISXVMUUhUVHktWURHY004WVVucWtwYWxRc1J0X0lQbHF5NFZPT2wyMjVSNWlzRTJYRWhCSDlNem5rN2twbnZFT2xaYVAtUUU1WXN4NG_SAbwBQVVfeXFMT3NOMnNaUEtObC1aOTlhMjJqdWxzcUwyQzNpNkt0S1FLMkFCZmF6TFM5d3oyZ3VZNjdJTkFYOEdXWFFEc21jR1FYd0tDaEQybDIzUF9mdUZxRDhHRGhiNXZLUWZpS0J5SzdMX3hXV3dqQm5wTG5jbUV0OFZWMF9hekc5SE12UkRkX2hfcGpwSHF0b2RidXRvTmJyQWE4ZzV1ZURmNGJSWjBQSWdYdkwxYlY4eGFxNk9fN2Y5RzY?oc=5"
+},
+{
+"title": "Sampdoria-Hellas Verona, a Marassi l’ultimo esame del 2026",
+"source": "Daily Verona Network",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRm8wU3p6eWpvRmVPS1k4UGJvdUF6RnAwdDlvRW5LazBpVTMzREtWWEt1UUFqRHpzaUJSZUptNE5ldm5HOXkzcnAyTGltUEpuMmJlTUU2UU5PSmlncTZmOGlSdFhYY3dYMklmQnlzajRWdkRycU9ERERDQVlMcXl0TmNyUGtOTzRLWk1pMjF3dWpGUnJYM1pWU2U2OEk?oc=5"
+},
 {
 "title": "Opta Sports: il match program di Sampdoria-Hellas Verona",
 "source": "U.C. Sampdoria",
@@ -3546,46 +3590,34 @@
 "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd25mRUNYV0JMYmZZdEt4dGRfY2paUkxjQl9SZ2ZxR2x1R3lkaE9BcllpMzl4SFN6S3RWVmlfWFJDSXlNMEdWWnhpS1BmTUlVdHZPSFJ1NEk2T3FNZC1xVkxQeVdhMWhMZ25EZVUyS1pGWk1oM0VVakJiMi16YnJjVkpvYVh3TXZLVkNua3VXT2UxVGVZcFRlVjl4RFJsSWJxZWdueGFnaw?oc=5"
 },
 {
-"title": "Serie BKT 2026/27 | #SampdoriaVerona: info biglietti Settore Ospiti",
-"source": "Hellas Verona",
-"date": "2026-12-21",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUlpQckJzRXo0NUZnRFFtY0hyT01UV1E4S1NOOWJ6YmVfb0xIQkZ6aVJfbGpCR3JKc2ZLR3M2ZG8yRG9aUFpzUWxEVU40TTRyRWhvYldjcXh4UUZDNnVySW8tVkdnWUVQaHZjLWltcV9fMEVJcF81OHV2NHlsQ2xNOUZTcDNjVmlnU2kxS3d2OWJhWE1Mc1FRaVhzejU?oc=5"
+"title": "Vigilia di Sampdoria – Hellas Verona, D’Angelo recupera Insigne, Verschaeren ed Esposito",
+"source": "Genova24",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcDh1SVpnYS1Od2d6Qy1zN3FnelpZeFl3WEF5RjdzbjNlZFZIZER5cmRNOHFtOFZpY0o5RlFtN3JjMGY5WmhHYm92NXBRb1VpNWpEUGIxYlNtVXpZSXF4SUVfR1p2NkhOMGlIc3NMQXpQZVkyVkN0WHpQcHFDRG1peGNhQmswYllkRWc?oc=5"
 },
 {
-"title": "Serie BKT 2026/27. Sampdoria-Hellas Verona, venduti ad ora 1013 biglietti del Settore Ospiti",
+"title": "Numeri e curiosità di Sampdoria-Hellas Verona",
 "source": "Hellas Live",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaXNvV1FDSVk3TXB2VVFMeGRsTVZ2cTFEaHJjelViY0k3WGxKRzl6bDJ1NzVQYVktM0o2SkNWOEIxT2pfelA4SWJzdFlCaGxsa0YyMHRBeDNFUmREZFU5Yjc1MFpIZ2I4QWhXTHVEM2dIdXpOakstc0V6NnNsbGFIUGJncGw1YmVnOHd3TUN5TkJVN0F3RzZRN1V5QWlCTXd1YUcwYnZPOEJtNnNoZTV1MURqZVZoR0dUcXg3cg?oc=5"
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdFM0NzBtazdtcGdQMG50NXFJaXowcV9tVU04Vk5IdGhqS0UzUzZqNkw5TFNfVnR6S3ZUQ3RPTnVESkNBUURvYmlYT3dTTDlXOHVmUVprTkFrOWIwQm5walkwd1NBQ29laUxFRjl1MGZqM0xJRkF2NjVFdXk0N2dUQ0otRnk?oc=5"
 },
 {
-"title": "Sampdoria-Hellas Verona, quota maggiorata StarVegas: Over 0,5 a 8",
-"source": "www.agimeg.it",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ2tDdGJ5WVRyZWFpNUlPWXNYWlVkdHpWakpyTGVhVVM3ZkhsMTB3Q2V6bnl6VG5FWnBhamg2RlVwNEp2SWhEenVfWEc5Zzd3d2luWnlJR1V6Uk5rTkZMZzEzSHBkVXpCNUZTYklFWXR4ckI3THlQQzd0cTJ5WEp1SFotNW5VTFJqa1E?oc=5"
-},
-{
-"title": "Pronostico Sampdoria - Hellas Verona - Serie B",
-"source": "SportyTrader",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tOXJUZGNIVnRKZHUycWtIUEU3QncxeWUwNDBIbDYwTW9LRTZLQV9NQVFDcnhPblY3Qk5rN0FFc1BwUlVQREFKbzlRel9CZUY2VW5ibF9NYXZtekRnN3FoT3lTZ1BYNUJtV2NJUnZsVmRHeHlzUFZtTGdR?oc=5"
-},
-{
-"title": "Sampdoria-Verona, gioco senza frontiere: le più esterofile della B",
-"source": "Il Secolo XIX",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObVZNUTBnWHpiRnVUTXFQQTZzMldOS2dYODNmTFNrM0dqV1h3ZU0tbm1YV21Cc2J2ejFjWS1ZQV91Z1UwODE5Y1FnOG1JdW53RFNQbDQ2eGlWejZPZHVhUGlJdmJueW54Sy1DQzZ4Qm5LV0xVOFpxS2ZvQ3RuVVVfejVCUlV0dUx3?oc=5"
-},
-{
-"title": "Serie B. Hellas Verona, l'andata si chiude a Marassi: sfida alla Sampdoria per risalire la classifica",
+"title": "Serie B. Ultima sfida dell'anno per la Sampdoria, D'Angelo: \"Il Verona è forte, affrontiamolo a viso aperto\"",
 "source": "Tuttocampo",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZjJ6MzkxQ09PTmNFN1dfbk81NFdXejU2QkZOZ09wYjFCb1JISGFoRlBjZy1oZGpIWk4yQk02TjNabU1lMFo5Q18zb2dQYWxUbkpZTG5KSHY2UEhTTGpZR3JTN0xQajJWVE4wdTRLQmRyb0hiQUNWdG8zMGVSODJtdWJWbHBQYVNBSVpiNmxjTGFZMzkxdTlYVnZQMGNRQlhmNGktY19LWEJwVEpJSjRRWEk4SExkWnVfa0puNE5UWjhTcUNiOHVILVNQSGdyNGxxUnY2WmhpN2UzeE9l0gHgAUFVX3lxTE5GME1NeU9hd1hkdlh5STh3SFdYRHVkSVo5LVkzOUd0SHdlR0JqR0M0Ul9IdVhjMWszODZFdHZaa3JvLVFSNFRtTDVDRW4wVkRPNXBZYXVWS0FvU2cxT0JZdGMxY2ctdk5hUFFESnZWRmxlNmtpckpBdnVSYjR3TG5YVlJ4aFc4YXNVR1laelF1c1hGeGZXVXdWRk52NnRuMlhNcUFEQzhDOTg4YlU5VkZMTEthR2I2NDh6QVQ0cWhHZEVkUmZEby1keWJ0U0tiaWRHUWJFRmhnNmdBOVRVelg2?oc=5"
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZXB3MEduR1JJMFdUbU1JT0xVd1VGUzlFUnJIZWdzN0ZHQjRDbDlMMG5EaWZmWFlyTklJT2RrT1U5TW96X3VuQ2ItUi1WLTNyRnZoZjNEaHRpMU1FNVBSM19QTnFVZFVqQmUxLUJSbDVzTHQ1N3RkZjhWVkM5Ql80NHZVMHZWdm9heC1EV1RBczZYZ2NVYzFPYi1PSWJkWFNKVjY3bzhpQWxxRmgyVFZsckdzR3VVZm9DNlh6RERxUE44eXNqb2tKa1dHSm52aTFxSXJSTU9EdW9FbDVoWGhBYUVkTEU2ZEXSAesBQVVfeXFMTS11YTlUZHRxYXVLLTZYaDBoZmwteXhUOVdDNWNaYWVueFVxWEItaWF2enJvMWR5bUMwbDNqWjdGbXBBOWh5U0t5N1diblhfclZUazJ6RUFsSUh0OUxDZXp4RHBiZHZKdlNNT29xTUdfS3BpNVA3OFNDeTduQmo3b3pEUDhLNjdZYTNRRlQ0UVZCN09kT081WUhab2lQZGFIcmlDSjcxbDNsYjgyREQtVXhQSmpUVTlManl4a0xMMmwzTkxkV0Vndk9jZDFFQkZ3Y0M4RGVZNnR1YXAzSnVwVUVFbjgxQTBJalltRQ?oc=5"
 },
 {
-"title": "Hellas, serve cambiare marcia: 7 punti in 8 partite. Con la Sampdoria non si può più sbagliare",
-"source": "TgGialloblu",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQd3JfS1RlOG1NTXpSQ0Vkcm5GNExqUnB4TUVVTTZDZ0lmZ1dUc0UtRENPQTBxM1VodDlTZ2E4VEJEOHNTcHRDZ1ZISnp0TFpPVlpzTTV5aW9yZXlTXzRWYXFFb0Q1dDZLVDZtNUdIM2RIOUJTVjdneDg0NktrWS1SdC1CUE9Vb0h2dUpkRWpBT3k0UkNQQjUwTE5JMXdwR3I3ajhxXzExTm9pMFVWaDFXM1JidGkteGRoNE5vRUtoM041UTBuT0xUc2FqYWdJUFRzSlBtQkcyZmxQN2R0ZVNidXRabw?oc=5"
+"title": "Sampdoria-Verona, probabili formazioni: le scelte di D'Angelo e Baroni. Tre recuperi importanti",
+"source": "GenovaToday",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZi0yX25YRkFvdm93UFFUdnZBb0hhWC1wX0hJekwyVUR2UnVudWRCbnJNYk8tNFVmZVJKWGU0c2tjWC1ycGdCQlo3T0dSNlhCbFF2b0Q2ZE9fTnpITmttLXVPZ05MaU40SXJhWGR5d2NqbVE5QnRjbUFKVU0yQUhvY2t6TFVRNTJzT3Z1bDBoRWg?oc=5"
+},
+{
+"title": "Sampdoria, lo striscione di Natale al Ferraris: «Buon Natale a chi crede in un calcio giusto e popolare",
+"source": "Liguria Notizie",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRl9oNm9hc3JpUDdTcXc3eXdZeU41RVFWMWo0UEpHQTVRRkE2Q1dCVzBHRDZOTlg5SzhVRzVIaGVfYjR1cXZETmhxSFk2eFlybkU3b0tId3BVVngtNnRnaWJaV0lfSnhfWU1uVFZFU1U0N3dCRG10dzZYeVZMalhTTnFBZ014WEpROWRDSWIyNXVjM0xrR0RtSnQydWxOMld0b0E?oc=5"
 },
 {
 "title": "Calcio: Sampdoria, Insigne rinnova fino al 2028",
@@ -3594,25 +3626,13 @@
 "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTGVYWXVGWE1tNEtwUldjb2VyOVFDMVZPNGE5bEhpOEZFR1A1N2VXRkR0RUxEYkhyLVlSMFhQUzZjMU40RWQ2T3cweVc3dGg5MktDQ2JTSnhsQ2QtQnI3SEVRMHYzTmM5bVdxWW9hREVFQk5CTkh2WC1LUmFGUVpjVnIyQXV1VjhGd0FoX0pSVU8yTXlyWEZUMHU5bDFpZGhmQ2tIYlhrck81QXdTYVV2RXBTMmNPUFRWQWE5NjdtOGU1ZnhOMTh6NXBpRjQ4ZzjSAdQBQVVfeXFMTmE3a1NZdEJyeXIwbzNwNUpIR1g0dlVhd21YeWlpR25WUTNrTDRWY29jTFZ4cmljYll5SFpnRGhWQklacW5sTkFzTWFxNmNFVEFKRF9KWldPcUoyZzJlVnNoTHdBLUhOUDBHN2xMLXhlMi1QdF9ONmRoZG83YlJIWFN2SlVjdlVhNjZ3MHRORDdra1pOZzVpRHNDc1RJemtaYzRGYkRQdmFSM2UydWsydWdHYjJldW9XV05NWV9lY0R4TWNrMlZQWDVHREhhS0UyS05ySFU?oc=5"
 },
 {
-"title": "Insigne, la Sampdoria scommessa da vincere: Natale col rinnovo, è ufficiale",
-"source": "Tuttosport",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVXkzMkphVzZIck9YTm9DWlBUSVEtLVNwYl9wbVBidVdGWVJkeW9QRzJaM1pGSUx1MmQyX240TWs2YlYwS0JDZHgwN3gyQVRMVkZpMzV3YVhXTERzblUyazdkVF9oR05wd2x5M0xmQ1BqTk1MQ3JoMmlIWU1qeU83X3E5WFZZUi1oNjBfOU1kVTF3aUFzMXhMSmFER0ROcDZvcmxWelNsbWFlMGh0Z2doSExIbmlIQ0d5alc1TEI3SGtxd09WY2htYzhkWVUydWpMYXJkdXZzUGRobmUx0gHfAUFVX3lxTE1LOUh1NzdKanVfMEVaR1F3WEM4QlIzbTBsbWVYVC1fZnBsRjhpakxWZXNybUVvR1d1eUp2aTExQjVGV2JSRXdWdXNPUE9rRFRmTW1sd2dua0gtZmdYeEZzUU9Kc1J5ZkRUNGItdnMzc21DWlN1UHdCbERFaHkwV28yVmZTLTcyQTdDVVo5TGRYZHdadXhJWkc2a3VicC1wMGw0VEVDb2VLZ1ZOS1B5NUROUUpUeUE5bzNLNk5Yd0k1S1YxLXpGUkdPTmsyNGJzb3hFbVhfM0hYT0JDU1FCelU?oc=5"
-},
-{
-"title": "Lorenzo Insigne e la Sampdoria continueranno insieme fino al 2028",
-"source": "Giornale di Sicilia",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTG1MYnRxeTlMZjhvcXJ4amo5VnJjN2F2UGUxOU9ycHFQN3otSFlUNUZLMWtKd05vT19hcDNqMlhiNThmTWhPNHlGTklpaWlLZlBWejJaNjM0a18yZFg1N0RoV25jVTQ2bVg5UVg1cl9Eald4cjloSGZ6dWdUNFdyUEl6emN3VDdENTd0cmdTcWpMZmVnRWt0UEZVa1lVMTcxYTZzdEtwb2hra0ZXZ1RqUDNLa2FpSmdIRmoyMHJURndWdEY2N0phUXkwaUJYOUI2WG5zUTFDZ014WmpTdWc?oc=5"
-},
-{
-"title": "Sampdoria, ecco il rinnovo di Insigne: la nuova firma",
-"source": "Radio Sportiva",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTm9vRlVfUE9pY1lacXBla2NJZElqSk5QUzRJdERTRUJwVl9nb1hZcTZxQzFsSmI3aTBSUHVTWUdOR0V6YmVtQ1JPSGtMaXI5WFJOTENQS1BOOG8xRGZ1MXN0cmgyU1RFM2xQRzVXTWdLYk1HSnhtb29FaUxJZDNxMTh6VlZwZUNpX1MyVzJxaFJVLVE?oc=5"
+"title": "Insigne e la Sampdoria insieme fino al 2028: \"Qui ho trovato una famiglia\"",
+"source": "GenovaToday",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVndqT011ZUxoM2JjMnVweXNOZlVoR2ZLSUxyVzJBTWw3UV90eXJFTFhROUkwZlhiSmtFMWVoN1JaUE5lanhTOHhUWUxSdHlrcFpDby1KQmZhcjZkS2t3ek5CX3JfNHBGOU9QbXprQkZCd3J0VEM3OXFEMW8xckRxakIyalBoQ1hzTndwRkVvMA?oc=5"
 }
 ],
-"created": "2026-12-25T18:58:51Z"
+"created": "2026-12-26T17:50:16Z"
 }
 },
 "66cb0f1b125af7ca4659af3183762b24": {
