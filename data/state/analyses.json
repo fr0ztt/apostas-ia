@@ -3517,122 +3517,118 @@
 },
 "d82b64ce7620886067e5225b534eaf21": {
 "fingerprint": "golos1",
-"created": "2026-12-26T17:50:16Z",
+"created": "2026-12-27T18:14:05Z",
 "kickoff": "2026-12-27T18:30:00Z",
 "analysis": {
-"resumo": "Espera-se um jogo tático e com tendência para under ou moderado em termos de golos, muito devido à irregularidade ofensiva de ambas as equipas na Serie B. A Sampdoria em casa aposta na solidez para contrariar um Verona que fora tem dificuldades em vencer, apontando para um encontro fechado mas decidido nos detalhes.",
+"resumo": "Espera-se um jogo tático e equilibrado, com tendência para uma margem curta de golos. Ambas as equipas revelam alguma irregularidade ofensiva e os registos recentes apontam para duelos fechados, onde os detalhes vão decidir a eficácia.",
 "casa": {
-"momento": "A ocupar o 11.º lugar com 23 pontos, vem de uma derrota por 2-0 frente ao Empoli mas tem demonstrado forte apetência caseira (5 vitórias em 8 jogos).",
-"estilo": "Apresenta uma média de 1.2 golos marcados e 1.1 sofridos nos últimos 10 jogos, com registo de 1.62 golos marcados por jogo em casa.",
-"abordagem": "Vai entrar a tentar mandar no jogo em Marassi, aproveitando os recentes regressos de lesão para reatar o caudal ofensivo."
+"momento": "A Sampdoria tem alternado resultados em casa, procurando aproximar-se dos lugares de playoff.",
+"estilo": "Aposta numa estrutura equilibrada, criando oportunidades sobretudo em transições e lances pelo corredor central.",
+"abordagem": "Deve entrar cautelosa para controlar o ritmo, tentando impor superioridade física perante o seu público."
 },
 "fora": {
-"momento": "Segue no 12.º posto com 22 pontos, logo atrás do adversário, tendo empatado 2-2 com a Cremonese na última jornada.",
-"estilo": "Cria muitas oportunidades (média de 17 remates nos últimos 10 jogos), mas fora de casa tem apenas 1 triunfo em 8 partidas.",
-"abordagem": "Procurará explorar o contra-ataque e gerir a ausência de Sarr no ataque, tentando capitalizar as debilidades defensivas da Sampdoria fora de portas."
+"momento": "O Verona tem acumulado vários empates recentes e precisa de somar pontos para subir na tabela.",
+"estilo": "Assume uma postura mais direta, gerando um volume considerável de remates mas com pouca eficácia na concretização.",
+"abordagem": "Vai tentar explorar as debilidades defensivas da Sampdoria em contra-ataques rápidos e bolas paradas."
 },
 "chaves": [
-"Capacidade do Verona em traduzir o elevado volume de remates em golos eficazes.",
-"Impacto imediato dos regressos de Insigne, Esposito e Verschaeren na manobra ofensiva da Sampdoria.",
-"O desempenho caseiro forte da Sampdoria contra um Verona historicamente frágil fora de portas.",
-"A necessidade de ambas as equipas pontuar para se afastarem da zona inferior da tabela."
+"Menor eficácia recente de ambas as equipas no ataque",
+"Solidez defensiva relativa demonstrada em casa pela Sampdoria",
+"Volume ofensivo elevado do Verona fora de portas",
+"Batalha pelo meio-campo no controlo do ritmo de jogo"
 ],
 "noticias": [
 {
 "equipa": "casa",
-"texto": "Insigne renovou contrato com a Sampdoria até 2028."
-},
-{
-"equipa": "casa",
-"texto": "D'Angelo recupera Insigne, Verschaeren e Esposito para o encontro."
+"texto": "Sampdoria-Verona, stasera al Ferraris i blucerchiati cercano l'aggancio ai playoff"
 },
 {
 "equipa": "fora",
-"texto": "Baroni estuda o ataque do Verona sem Sarr."
+"texto": "Sampdoria - Hellas Verona, le probabili formazione | Baroni studia l'attacco senza Sarr"
 },
 {
 "equipa": "jogo",
-"texto": "Treinador da Sampdoria, D'Angelo, antevê um adversário forte e pede uma equipa a jogar a viso aberto."
+"texto": "Sampdoria - Hellas Verona, le formazioni ufficiali. Cerbone confermato titolare, gialloblù a caccia di punti preziosi"
 }
 ],
 "apostas": {},
-"confianca": 5,
+"confianca": 4,
 "source": "gemini:gemini-flash-lite-latest",
 "links": [
 {
-"title": "Sampdoria - Hellas Verona, le probabili formazione | Baroni studia l'attacco senza Sarr",
-"source": "VeronaSera",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY3hEVUh6UVllOFkxbm5NdmpGMzZESXZMNjMzV1NqckFEenRsYTlzbGJoUDFTV1lELXdVUDByX0pBQzZTcGk5Rl9iLWhTa0lTLVVFbGFWU0w4Rl9VNXNiS3QwcVNEWGJ0UUgzWVJhbGpmX3pvUlVUQVBDYzl2bGN4eWplVHRNeGZHcEVodVFWWWV5elotaGZJN3V2bmZsbDA0b1pGdnFPWWU?oc=5"
+"title": "Serie BKT 2026/27 | #SampdoriaVerona: le formazioni ufficiali",
+"source": "Hellas Verona",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWkhWZXRBZ085ejJnTUZNUlp6MFlsSzkwOHZ6MG5qaXJ6QVNabzRGbkZQUnlFS2JMeEZiMF9yYzhQc2dqM3hibDBMYWE4RlJ3ZWk2TjNmMGRFQUl3UmF5bDFWMG9RRTJ1aGxfb3M0NDRJTTVTYi1Gd0FvVDFaVWtpNjRTMDJaT2VGbXlJTXo3WkE1VEJQ?oc=5"
 },
 {
-"title": "Sampdoria-Hellas Verona: dove vederla (Sky, Dazn), orario, probabili formazioni e classifica Serie A",
-"source": "Il Messaggero",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOU1VTbUZxU0xyNmJfdmFFQnV2cmdFZzMyWXNqRC1tZU16QlExUXEyOFhfQzZXUlA2SlRIXzkwcGYzREtRSDJiUXhjd0ZJSEZRQXlVWGpzb3NpN2QwTm85dHpUNERBYVE2cXNLTGNQXzR5QldmT1ZsNzFaN0VleHFyaEx0eE05TWV2U1YxWEtaU1FHVkRyVDFNMnRRZmQ2dDVFNVRkSTVCcVdzZER0QkNXOXVwR08xY3BLazhRXzZBQWlLbXhmdTZLMHpyRk5YS05lX0tMTkV2X0U3LXlGVERZ0gHkAUFVX3lxTE92WVN4eVczNGt0QXhQSXNuSWZsRmdiYlp2dlNpaWlmcjdVZURrZm9pWVc4MVdXMXRmc0lYejVsYVBSdWRDc01GajRGd3FZMTdKTkpfTWtSY1J0bGVWVjdza19mdGVpYWN3dFVlb21ZWmdsdVBfU2phOVk2QzNxUzA3SVFNdWkxbE1nRWVscWxlcnZNY2pGa0FTbkpoWUZiVkI5bktnbjdFYV85Y2ZlcVFzWERYWW9uV0I0VVFXUDBHbDVXV0UzOVNVckloalh1N0xGYk0yRjRkY3BWMDNIMHlfWFFaaA?oc=5"
+"title": "Sampdoria-Hellas Verona: le probabili formazioni. Telenord in diretta dalle 19",
+"source": "Telenord",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcU1ZeVRaazBhVndXVnlWVVZKYWlWVXh4Wmp0TTN3N25pZDhhRU9MSnFSOTEtcnZ2RVRDUnZzZEZ2Wi05Z1JzOGNSc0hiQnU3LUZadk1RN09Zc2VyalIzMG5VOEJfcngteWN6Sk5GdHlaZWE0YW9mMnVSZ3doazhaY0J0MUhHVmVjTFNfcDdTdw?oc=5"
 },
 {
-"title": "Sampdoria, contro il Verona D’Angelo può ritrovare Insigne, Esposito e Verschaeren",
+"title": "Sampdoria-Verona, stasera al Ferraris i blucerchiati cercano l'aggancio ai playoff",
 "source": "Primocanale",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYlhxQkkxNU05Q1pwTGh0T1djUmdqUkMydlotOUt0eFlvNUZQMGw5TUFPSjFyTDd6RDVJdjFONVU2SV9jcHNIWWdGWGJXS2Y0b1RmRTVOSW5fR2FPNUhVWGN2aEx5LXFNRGlISXVMUUhUVHktWURHY004WVVucWtwYWxRc1J0X0lQbHF5NFZPT2wyMjVSNWlzRTJYRWhCSDlNem5rN2twbnZFT2xaYVAtUUU1WXN4NG_SAbwBQVVfeXFMT3NOMnNaUEtObC1aOTlhMjJqdWxzcUwyQzNpNkt0S1FLMkFCZmF6TFM5d3oyZ3VZNjdJTkFYOEdXWFFEc21jR1FYd0tDaEQybDIzUF9mdUZxRDhHRGhiNXZLUWZpS0J5SzdMX3hXV3dqQm5wTG5jbUV0OFZWMF9hekc5SE12UkRkX2hfcGpwSHF0b2RidXRvTmJyQWE4ZzV1ZURmNGJSWjBQSWdYdkwxYlY4eGFxNk9fN2Y5RzY?oc=5"
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa0hOQ2JteGNGUDlPcVhteVRsYTExTkN4MmlZWTFSNkMzZjhORWViSEVqRnRTUXZuNmwzckZ2LVE1Y1VqSGE4RnJSTlBHYWdUUzhsbVBTSHhrTk9maDBUSTBoZDdVb0NOcGtpUUxfQ2Jrcm85V2dLek5sUDRlOU9uMlF6bHJZMnVCdXJ4ZEJlcm82UGxMdVdTUGRHLVVxckItN2dVZjZpTVpjNnFKUmN1OG5sXzZrazRJ0gG-AUFVX3lxTE1yZGxpdGp6eXRzbnZWWmpjUU1KRUVPdENWZFVpZW9YSDdaaFhZU2o1NThyS1I5RWthZWg4T1hGUUNKdXhKdzRjczFuRUpiM09DaURLMzJEQWsxZG1pdUVvX3Z3YXg5VmVWT21CNnRNUG43elFnRWh5bXlKQUEzSmFoTGE2S0dBRjczdHdzSHIzYm9hTUtyVktPLVVCV2g1NzRpLTh5czhWRHFrUC1wS3EwaDVRTE5iTjluTmhEMFE?oc=5"
 },
 {
-"title": "Sampdoria-Hellas Verona, a Marassi l’ultimo esame del 2026",
-"source": "Daily Verona Network",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRm8wU3p6eWpvRmVPS1k4UGJvdUF6RnAwdDlvRW5LazBpVTMzREtWWEt1UUFqRHpzaUJSZUptNE5ldm5HOXkzcnAyTGltUEpuMmJlTUU2UU5PSmlncTZmOGlSdFhYY3dYMklmQnlzajRWdkRycU9ERERDQVlMcXl0TmNyUGtOTzRLWk1pMjF3dWpGUnJYM1pWU2U2OEk?oc=5"
+"title": "Sampdoria-Hellas Verona: dove vedere la partita di Serie B 2026/27 in tv e streaming",
+"source": "Calcio e Finanza",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZC1SQXYxdklQdVdxVW8xdnN5a2FQdEdQaDRtNjRrczBsZlNRVGw0dXZEUWpqUGstOEdXc2xMNEZISVAyeXNHZXEtN3BtN2E5SzM4RUdHaTRldmJlUC1Sc0tVUVUtTWV4VmpvRy10bHB6Tmp3OEpKMnI4SC1rRlNnS3hKUWtCaWJVMHQ0cU9OSQ?oc=5"
 },
 {
-"title": "Opta Sports: il match program di Sampdoria-Hellas Verona",
-"source": "U.C. Sampdoria",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd25mRUNYV0JMYmZZdEt4dGRfY2paUkxjQl9SZ2ZxR2x1R3lkaE9BcllpMzl4SFN6S3RWVmlfWFJDSXlNMEdWWnhpS1BmTUlVdHZPSFJ1NEk2T3FNZC1xVkxQeVdhMWhMZ25EZVUyS1pGWk1oM0VVakJiMi16YnJjVkpvYVh3TXZLVkNua3VXT2UxVGVZcFRlVjl4RFJsSWJxZWdueGFnaw?oc=5"
+"title": "Sampdoria - Hellas Verona, le formazioni ufficiali. Cerbone confermato titolare, gialloblù a caccia di punti preziosi",
+"source": "VeronaSera",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOTZZQ250dnZLOFJ6aU1Vdld0MEVOU1oydXFTVXRxbW1jNUxHSWV3MUxTS1p1WHZ2OThkdmI2TXB4bnNnbS12RDFhMVBYZWFLY3k2Tk9rRXJfcVN2dU5SbUNWX2lMZHhXSHhYbVhZekQtLWl4bEJtOExGOTR4WXpXNGZwS2pHRXFubjR2VDI2cHVvSHNXODFkWU5uT20yalFFR1hpZ1c1YXE?oc=5"
 },
 {
-"title": "Vigilia di Sampdoria – Hellas Verona, D’Angelo recupera Insigne, Verschaeren ed Esposito",
-"source": "Genova24",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcDh1SVpnYS1Od2d6Qy1zN3FnelpZeFl3WEF5RjdzbjNlZFZIZER5cmRNOHFtOFZpY0o5RlFtN3JjMGY5WmhHYm92NXBRb1VpNWpEUGIxYlNtVXpZSXF4SUVfR1p2NkhOMGlIc3NMQXpQZVkyVkN0WHpQcHFDRG1peGNhQmswYllkRWc?oc=5"
+"title": "Serie BKT 2026/27 | #SampdoriaVerona: info biglietti Settore Ospiti",
+"source": "Hellas Verona",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUlpQckJzRXo0NUZnRFFtY0hyT01UV1E4S1NOOWJ6YmVfb0xIQkZ6aVJfbGpCR3JKc2ZLR3M2ZG8yRG9aUFpzUWxEVU40TTRyRWhvYldjcXh4UUZDNnVySW8tVkdnWUVQaHZjLWltcV9fMEVJcF81OHV2NHlsQ2xNOUZTcDNjVmlnU2kxS3d2OWJhWE1Mc1FRaVhzejU?oc=5"
 },
 {
-"title": "Numeri e curiosità di Sampdoria-Hellas Verona",
-"source": "Hellas Live",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdFM0NzBtazdtcGdQMG50NXFJaXowcV9tVU04Vk5IdGhqS0UzUzZqNkw5TFNfVnR6S3ZUQ3RPTnVESkNBUURvYmlYT3dTTDlXOHVmUVprTkFrOWIwQm5walkwd1NBQ29laUxFRjl1MGZqM0xJRkF2NjVFdXk0N2dUQ0otRnk?oc=5"
+"title": "Serie B, Sampdoria – Hellas Verona: pronostico e probabili formazioni",
+"source": "SNAI sportnews",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWGQ3WUJYRTMzTU9Sdk5Rd1NQYU9Zenl1cTlBWnJyOWZkMmF1c0ptdnFXSXNMajdVOVVtenNaRS1hZEM4dGhKM0FJVmlXNU1ORTZxMmcyRmxKUDNsM3h3c0FZMnlFQjktNy1tbWhyeFlmSXBSdEhacENTczlTLXFUdmRiam4zdzRmU1JXR2NmcmNaV0prQ1Frd3c0YkEydDg?oc=5"
 },
 {
-"title": "Serie B. Ultima sfida dell'anno per la Sampdoria, D'Angelo: \"Il Verona è forte, affrontiamolo a viso aperto\"",
-"source": "Tuttocampo",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZXB3MEduR1JJMFdUbU1JT0xVd1VGUzlFUnJIZWdzN0ZHQjRDbDlMMG5EaWZmWFlyTklJT2RrT1U5TW96X3VuQ2ItUi1WLTNyRnZoZjNEaHRpMU1FNVBSM19QTnFVZFVqQmUxLUJSbDVzTHQ1N3RkZjhWVkM5Ql80NHZVMHZWdm9heC1EV1RBczZYZ2NVYzFPYi1PSWJkWFNKVjY3bzhpQWxxRmgyVFZsckdzR3VVZm9DNlh6RERxUE44eXNqb2tKa1dHSm52aTFxSXJSTU9EdW9FbDVoWGhBYUVkTEU2ZEXSAesBQVVfeXFMTS11YTlUZHRxYXVLLTZYaDBoZmwteXhUOVdDNWNaYWVueFVxWEItaWF2enJvMWR5bUMwbDNqWjdGbXBBOWh5U0t5N1diblhfclZUazJ6RUFsSUh0OUxDZXp4RHBiZHZKdlNNT29xTUdfS3BpNVA3OFNDeTduQmo3b3pEUDhLNjdZYTNRRlQ0UVZCN09kT081WUhab2lQZGFIcmlDSjcxbDNsYjgyREQtVXhQSmpUVTlManl4a0xMMmwzTkxkV0Vndk9jZDFFQkZ3Y0M4RGVZNnR1YXAzSnVwVUVFbjgxQTBJalltRQ?oc=5"
+"title": "Sampdoria-Verona, le formazioni ufficiali",
+"source": "Gianluca Di Marzio",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM2VHNHVxMnpkU1h5VTByRk9EWmg1RFpHX0QwZ1VSbHF1dGd5cTZhOF96TENmMGw5NTlIYVlFd3ZEYkVuV1Y1QWk5c3lSTEFhZE5ZZ0FQWWkwb3FYMEZ1TmtkM3pBWDdkbHlOaVlCb3NOVmFwei1kOHJTanFJZU9VWjhlaGdfZWZYakx4a1R2VVVqaFF4TlB6MnUwMmtadkphZTU5Wg?oc=5"
 },
 {
-"title": "Sampdoria-Verona, probabili formazioni: le scelte di D'Angelo e Baroni. Tre recuperi importanti",
-"source": "GenovaToday",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZi0yX25YRkFvdm93UFFUdnZBb0hhWC1wX0hJekwyVUR2UnVudWRCbnJNYk8tNFVmZVJKWGU0c2tjWC1ycGdCQlo3T0dSNlhCbFF2b0Q2ZE9fTnpITmttLXVPZ05MaU40SXJhWGR5d2NqbVE5QnRjbUFKVU0yQUhvY2t6TFVRNTJzT3Z1bDBoRWg?oc=5"
+"title": "Dove vedere Sampdoria-Verona in tv? Dazn o Prime Video, orario",
+"source": "Corriere dello Sport",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYXJrZzFodGEzQ0RwX2pDN2djX2F3RkNGNEwzaXY4UHVPaXJzU2FJQnhwdldHUmZjV2RnNHlzQUtIcEVsVFB6OWJrQzlYS0UxR185amhhX09kcjlGc1RtaUwxcmdRWG1DUkU3UkF4ZFBZU1N5cHlWTVMxRXlyckJ4ZXBJMVFsZ01La0d3Nm5iaWs5NDZBQVc0MVprWTZFbVhqNUFRaHRqMDBfMHRiRFVTWkdIXzluakhmaGdFMzUtQk52b0RyVUgxTVFmSmd0WG9m0gHTAUFVX3lxTFBxdDZVa0F6R3NsdnE3Si02eE5mRGxOTGVUQzJPaHRpSS0zcnZ3WTRIWmt2OGhSZ2djc2hGalJ2VnpNSGVDckI3ZjRmTHg0dFRTWkdTUEd4NFgyb2VMZ3RKUlFndmloeGdGQ3BkY25CN0FleEw5VjRrT1Vta1Fqc2FMdEgzV29WVU03Wng0dkwyUTFNOHoxOUthUU9lSkhVODEzeXpkVHNDbFFQRkR6eXpWODBZYU4wVWlCdG9GT1FpNmhtZGJOZHktWU5LeVpfSFlwalU?oc=5"
 },
 {
-"title": "Sampdoria, lo striscione di Natale al Ferraris: «Buon Natale a chi crede in un calcio giusto e popolare",
-"source": "Liguria Notizie",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRl9oNm9hc3JpUDdTcXc3eXdZeU41RVFWMWo0UEpHQTVRRkE2Q1dCVzBHRDZOTlg5SzhVRzVIaGVfYjR1cXZETmhxSFk2eFlybkU3b0tId3BVVngtNnRnaWJaV0lfSnhfWU1uVFZFU1U0N3dCRG10dzZYeVZMalhTTnFBZ014WEpROWRDSWIyNXVjM0xrR0RtSnQydWxOMld0b0E?oc=5"
+"title": "Sampdoria - Verona (0-0) Serie B 2026",
+"source": "la Repubblica",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOTc4NFlRRWEwUTRhVjBJYnpqcHdmcExSd0NERW9ZdTltZEdha0tsLXJ2ZVpERTV4d1B2S3oyeXlJWFloV2JjNl9hcWZ1OUZBOGt6T1lKV1lBQkRPNVVoWDlOZ3ZfMGJFc1lGVC1DUkdRUnZhRXoxYzU4c2EwNHNZSDVFTko3b0lmMVIwVHI4NW1NVnZqNG9BRDZ3?oc=5"
 },
 {
-"title": "Calcio: Sampdoria, Insigne rinnova fino al 2028",
-"source": "ANSA",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTGVYWXVGWE1tNEtwUldjb2VyOVFDMVZPNGE5bEhpOEZFR1A1N2VXRkR0RUxEYkhyLVlSMFhQUzZjMU40RWQ2T3cweVc3dGg5MktDQ2JTSnhsQ2QtQnI3SEVRMHYzTmM5bVdxWW9hREVFQk5CTkh2WC1LUmFGUVpjVnIyQXV1VjhGd0FoX0pSVU8yTXlyWEZUMHU5bDFpZGhmQ2tIYlhrck81QXdTYVV2RXBTMmNPUFRWQWE5NjdtOGU1ZnhOMTh6NXBpRjQ4ZzjSAdQBQVVfeXFMTmE3a1NZdEJyeXIwbzNwNUpIR1g0dlVhd21YeWlpR25WUTNrTDRWY29jTFZ4cmljYll5SFpnRGhWQklacW5sTkFzTWFxNmNFVEFKRF9KWldPcUoyZzJlVnNoTHdBLUhOUDBHN2xMLXhlMi1QdF9ONmRoZG83YlJIWFN2SlVjdlVhNjZ3MHRORDdra1pOZzVpRHNDc1RJemtaYzRGYkRQdmFSM2UydWsydWdHYjJldW9XV05NWV9lY0R4TWNrMlZQWDVHREhhS0UyS05ySFU?oc=5"
+"title": "Sampdoria-Verona LIVE su DAZN: dove vedere il match, formazioni ufficiali e risultato",
+"source": "DAZN",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQS20wYWY2UGt4SlRMZlVnTllqakJndFR2aW1mWTROd1J1NWFvSXFTVzBDZUprNno2SkZDc2JfSEdFQ1BjRFBVak5WR0JUZXpfeXU2UjR2eHNGU01vb0FCNnc3ZlU3SURISi1MNVNjQkhvY1IzU2dITnE1d1VCUkRHM2ZiNTFKTmZ4NHRPcmg2ckZIaElXdVJxMjVOM2pzODNITjIxU3BJa1pMVm50WWJLZDJ6emg1VDlqN2U0R0dJQWJBLU91ZmQ5WVNmLTE4cVBQZGdjT3FvaWVOUQ?oc=5"
 },
 {
-"title": "Insigne e la Sampdoria insieme fino al 2028: \"Qui ho trovato una famiglia\"",
-"source": "GenovaToday",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVndqT011ZUxoM2JjMnVweXNOZlVoR2ZLSUxyVzJBTWw3UV90eXJFTFhROUkwZlhiSmtFMWVoN1JaUE5lanhTOHhUWUxSdHlrcFpDby1KQmZhcjZkS2t3ek5CX3JfNHBGOU9QbXprQkZCd3J0VEM3OXFEMW8xckRxakIyalBoQ1hzTndwRkVvMA?oc=5"
+"title": "Sampdoria-Verona, scontro fra le scudettate di B",
+"source": "RaiNews",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYnYwYWN0ZU1EWGZwcnppWWRTeGVBSUYtMURKWUhjMC1jVzc2UHMwT3lCWldlOXZiMkVZemZEbFhHZTdxMHJfVUx6SElvdTQ3QmdDMGNMR0l4Vmw1UGNkdzlXbW5mS2ktM3ptN2NRV1VPRUJxQkZYZXNPOEhZb3ZNUHZDZk1JQVhJdS1rZmdXbS16NnRYaklTNnNEeS01WEc4c2dla3FrNzVEMFVjVm40aWFwLWtYeWxPVjdYdXo1WDdOcmFMODZhNHBtbHdNUWtWOVFfRk1BVzDSAd4BQVVfeXFMT1BlV2ZlUUxScVhaUkRab1ozQV9jN3pleTRnU1NBeVpybmRXeF85N1J3dU9Ha282azBhbU1PTVE2QUZnaXFzRmN1N0lnZ21NYS1WSEZqRTJzOWFnS2owbDh1elJiYlNta2E1em9OMDd2Sk42dXZBcUFjN3JfSHhwQmg2cnBhMjAzUWRkRmltVENQZG55MDczU0hTTjNiYnRydlduUWxmb1R0YXJtZjlXMUZPQUVvV0RrQUpiTy1CQWtkbmt2Z3EzM2xXdUpRY0tUSEV6NWd0YUZFdklEeUl3?oc=5"
 }
 ],
-"created": "2026-12-26T17:50:16Z"
+"created": "2026-12-27T18:14:05Z"
 }
 },
 "66cb0f1b125af7ca4659af3183762b24": {
@@ -4097,6 +4093,122 @@
 }
 ],
 "created": "2026-12-27T11:50:36Z"
+}
+},
+"e071b095b2c65b9f2657cef50f475b7b": {
+"fingerprint": "golos1",
+"created": "2026-12-27T18:14:05Z",
+"kickoff": "2026-12-29T18:00:00Z",
+"analysis": {
+"resumo": "Prevê-se um encontro com intensidade disputada a meio-campo e oportunidades repartidas. O Wrexham privilegia uma defesa sólida no seu reduto, enquanto o Blackburn exibe fragilidades defensivas consideráveis fora de portas que podem abrir espaço a golos.",
+"casa": {
+"momento": "O Wrexham tem mantido uma excelente consistência no seu estádio, somando vitórias importantes.",
+"estilo": "Equipa organizada defensivamente, concedendo poucos remates e apostando num bloco compacto.",
+"abordagem": "Procurará explorar a fragilidade defensiva recente do adversário através de transições rápidas."
+},
+"fora": {
+"momento": "O Blackburn atravessa uma fase negativa, com derrotas consecutivas e muitas dificuldades fora de casa.",
+"estilo": "Apresenta uma defesa muito vulnerável que concede golos com facilidade, contrastando com um ataque regular.",
+"abordagem": "Terá de assumir riscos para colmatar a má fase, expondo-se inevitabilmente aos contra-ataques caseiros."
+},
+"chaves": [
+"Forte desempenho defensivo do Wrexham em casa",
+"Elevada taxa de golos sofridos pelo Blackburn nos jogos fora",
+"Regresso de ex-recordista de transferências traz novas opções ao ataque do Wrexham",
+"Necessidade urgente de pontuar por parte do Blackburn"
+],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "Return of former record-signing is massive for Wrexham as their play-off push continues"
+},
+{
+"equipa": "fora",
+"texto": "Blackburn Rovers 0-2 Birmingham City: Blues earn seventh away win to get back on track"
+},
+{
+"equipa": "jogo",
+"texto": "Preview: Wrexham vs Blackburn Rovers - prediction, team news, lineups"
+}
+],
+"apostas": {},
+"confianca": 4,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "Wrexham AFC vs. Blackburn Rovers FC",
+"source": "Decrypt",
+"date": "2026-12-25",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDOEN3YkRyOThyVkJ6aF9iWmU5U1VBMXFXZXRCVnFleW9yMTBDMUdTaGtwdGgzbzgyanNGUXI1Qk8xLTZfdGt4QXVEeXotWklTV1Y4SGd0ZjNaNWJUUjZiLWhUYlFKaEd0M0hTTXFvd1dzLTRueTVB?oc=5"
+},
+{
+"title": "New Wrexham Kop Stand footage offers ‘different perspective’ on expansion progress",
+"source": "Football Ground Guide",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV3ZnQnNpUmJKV3NlOTFXSUFNM1VIWHZZaFJTMmwwZVhiMXRRTTNweW9vbDVsUllpbWp3ZTlQTmczdzZiR3JqSUh3U3pIcXBQcXpfQ0lxNGNhS3dHYUtLeW5iX2gxNTZyUWQtRW1qSlBpNnVaWUYzMEFhalgyTWN0bXBZb1lOd3daR1VVOVlpV1AxbkotYlRwdjdxRDVxN3BmTjJLQTM5bFdDWTFjTkwyc2VrQ0ZBc21SZnBrZkdnYw?oc=5"
+},
+{
+"title": "Wrexham AFC vs Blackburn Rovers on 29 Dec, 18:00 in England Championship | Football.com Nigeria Live Betting",
+"source": "Football.com",
+"date": "2026-12-23",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc3Y2U0duZzZiNmJXV0FFRkRCazdyVFJhUmw0N1BVSUtQd200MDlzWnEyTlUweG10VG83a3N1bXZ0elBOOFNLZGNJWkdFcVJxMmp3S3JTWDFMZDVNQWZRNGtsTUF0RTkwOVVEbUJEZlRlYmpSQVVObnpsNkhaTjRFTFQ3RWhGNTVxRmlCX1RKQ3pSQ1pxdExJX2pVV0pTTE42OXNsbmhLLXFmM3B4THRqaDJkMA?oc=5"
+},
+{
+"title": "Blackburn Rovers - Birmingham City FC betting tip & best odds | 26.12.2026",
+"source": "Futbol24",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSXJwN2dnelA5NEoxVUM0RkQ3Vjd0TkdvbC1OaHNKUElPemt5dmVlbG9HbEpuTVJnY092OUpjN0RBd3hSZEk3SkVhMTRFQm04YXFFVlJudWRSMEdyYjNVOWg3VmFHeTl4aEtxSFI4MjVwOURrUUE2eDlJQXlXazh0dHZ2ZllNQ1RfTmljdlJKdG9ZdXRTd0VJZWhZdDZtTUJNdlRGdVNXYnk?oc=5"
+},
+{
+"title": "[LIVE STREAM] Blackburn Rovers vs Birmingham City Live Free EFL Championship 26 December 2026",
+"source": "Steady",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSmppb21mWWZzd3FpS0lKUE1xSGFDTE5DWE1jMjVOMjZGZjU2cGV1cTNYY1ZDejJyeGRRcUtFa2tzZmxZWUhYTXhHXzNtZjRtMkp1aHlZZDVmS0JmWm9GbG1CQmpENlYxa0hxcU1palN6SEZDaEtNQUpWSGllQTNzU2g0eWZzQXhPeElXMW9oZUJqZGJ4UFpSOENmN1RTcE5tT1Ezc1dR?oc=5"
+},
+{
+"title": "Where to watch Wrexham today? Live stream & TV channel for upcoming games",
+"source": "Goal.com",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRzZiRHVRVW1jdEFsb25BRWExZzhIeVR1SE9wdHZEWndMRzV5UFVRb2xXWFg0N0prMHhUWE9EeHl5ajBVU3VrX1Fzd3d0MnF5bXMyUHlLX1F2V2NHb1RHRUcwREtPRF9yU21WeG4ycjBQNE5BcFpXVGF4aUp1MXI1OWxqOFM2UXlCZjZsd01KSQ?oc=5"
+},
+{
+"title": "Blackburn Rovers land five selection boosts for Birmingham City clash, but concern persists over 20-year-old",
+"source": "The72",
+"date": "2026-12-23",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTk03cnRmZ0wyZEp2dV9rZkR4NEVpNlhVNUtYVDNXV3dpM3VTLXpSWVVyLVdSNkZmSTkyd3hoUHlDS1BWZ3ZDZ3RxUEF3RjczdnBPTVRhTWFyUTlwWjRFNXBMdG9yYmNhUndRR1Y4R281R09jczlfQU1abTZqWTBidjdqcW16SmdIek9EZlFYY2g?oc=5"
+},
+{
+"title": "Return of former record-signing is massive for Wrexham as their play-off push continues: Opinion",
+"source": "The72",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUEhvMkFNVlhzdnBiQ08wYzllY3BOSXFIYlYzUVlwSWduZXNETFhwLVJvQWNVc2s2dWdiQlFEbkpZX3hZMUZMN24tMi0yV09VQWRXMnpwY3JHLUdSNl9uTnBXT3ZfaXF0NC1VODJkSkttblo0RWp0N0lVdzZUQWFSelFpV1dDVFFkZXZIUXlSS0djdw?oc=5"
+},
+{
+"title": "Wrexham Association Football Club",
+"source": "Wrexham AFC",
+"date": "2026-12-25",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcHItU2lXM0Nyakh2d0JaQ0lQVDR2a0c1OFBQVjBUNl9fcVZHOUlxVXhWYlpGazcydXdNdDNVYVc5cFMzSjRrTmJLYXZZaHlRUnZIbmthcXZHeGZsa3BReVI5dF95V2Vic1AzMzJBbWxKRnNwLTk3QU5OczFUZG45cWhRUm41a2owUzdmd1pyRkJJRVJxTXdzX0dOcTZLNW8xZ1h3S0YyQkx1MzFfR1Vhaw?oc=5"
+},
+{
+"title": "Wrexham Football Club rebuked over building work begun before planning approval",
+"source": "Herald.Wales",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQnRabm1mNEczSVJ1SS1ET3NrdUdQYnhhTlZuN3MyWGlsTjNYU0NNODJndlBDb045cjB4eXZfbE1oTVhfTXdvWnFDNkhWNTNjTWNiSEdUcTZPUTFyWmc0bUctdlVDRjlDRnZmX1J5U2Qxczl4QTBvWEFTOEFzdjRRSEFyS1RVV0NCM1dac0JDWHM0YUp5QUtDMmN5RmFSRnRhTnhKMHBNNXk5V2J2dUppRFg2QV9FRVBrMjhtTy1ncExwTG9UaE9mVUF0UmFjUQ?oc=5"
+},
+{
+"title": "Wrexham AFC vs Bolton Wanderers on 01 Jan, 15:00 in England Championship | Football.com Ghana Live Betting",
+"source": "Football.com",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdW5hc3BpMjItM21OZWVBUWlmNTVKQzRURWR1V21BOTQwLS1BbG1qS1A0Q2NVU2hfYllCU0dUV2dsRWgxanoyUDRLbzVnaHJYSmw2YmFyVTNra1hZaDllYTlzdkgyU25xWXh4UktxaTZuaTFzWENkdS1JSTRMYTZLVUxqNDFxWUpTeVNnTk55S2NqM0h3UUtmandKVjZqMnc5TjRfMW5yeVB0NmVoVGhHd2xZVQ?oc=5"
+},
+{
+"title": "Wrexham's Chelsea clash and Mold restaurant closure among March headlines",
+"source": "Leader Live",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS09TYU94VHA0ZzY2bzFvRk5KZnNxOWZhMlktMjhzeHVSNjRyS0V1b2ZYVE0xa2hERUVUSGFNU2NIRXQtenFGMm5YTVkyTmpvSGdaQ2JsdHlySWoxcVRUWHFhaGF2R3hibVoxS3lRRkVkeWFnSzVNUmdhZ18weUNLNG00QmkwV2RLR0w3OTdFd1d1b0FoSF9rNVZMdw?oc=5"
+}
+],
+"created": "2026-12-27T18:14:05Z"
 }
 }
 }
