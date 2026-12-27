@@ -3637,115 +3637,466 @@
 },
 "66cb0f1b125af7ca4659af3183762b24": {
 "fingerprint": "golos1",
-"created": "2026-12-26T11:43:54Z",
+"created": "2026-12-27T11:50:36Z",
 "kickoff": "2026-12-27T19:00:00Z",
 "analysis": {
-"resumo": "Jogo aberto, tendência a mais de 2,5 golos; Arsenal controla o ritmo e cria oportunidades, enquanto o Palace tenta conter e contra‑atacar.",
+"resumo": "Espera-se um jogo aberto com tendência para golos, impulsionado pela fragilidade defensiva extrema do Crystal Palace e pela forte capacidade ofensiva do Arsenal. Os visitantes assumem o favoritismo e criam muito, enquanto a defesa da casa tem concedido golos em Alerta Vermelho.",
 "casa": {
-"momento": "18.º lugar, 3 vitórias em 16, forma irregular (1V‑2E‑3D).",
-"estilo": "Defensiva, poucos remates (9,6) mas muita pressão adversária (19,0 remates contra).",
-"abordagem": "Jogará com bloco baixo, buscará bolas paradas e contra‑ataques rápidos."
+"momento": "Em zona de descida, o Crystal Palace vem de empates ricos em golos e sofre uma média pesada de 2.6 golos por jogo nos últimos 10.",
+"estilo": "Bloco muito permeável, com enorme volume de remates permitidos ao adversário (19 por jogo) e incapacidade crónica de manter a baliza a zeros.",
+"abordagem": "Vai tentar fechar espaços em bloco baixo mas a pressão adversária vai obrigá-los a explorar transições rápidas sempre que recuperarem a bola."
 },
 "fora": {
-"momento": "1.º lugar, 11 vitórias, forma ofensiva forte (2V‑2E‑0D nas últimas 5).",
-"estilo": "Posse e ataque equilibrado, 13,7 remates e boa eficácia (1,8 gm).",
-"abordagem": "Pressionará alto, controlará o meio‑campo e tentará romper a defesa compacta do Palace."
+"momento": "Líder da Premier League, o Arsenal chega moralizado após vitórias intensas e jogos recentes com golos em ambas as balizas.",
+"estilo": "Equipa dominante com alta percentagem de acerto na finalização, equilibrando solidez defensiva com ataques incisivos liderados por figuras de topo.",
+"abordagem": "Entrará a impor o seu ritmo habitual de posse e circulação, procurando explorar os flancos e a instabilidade defensiva do adversário desde cedo."
 },
 "chaves": [
-"Arsenal superior em fogo ofensivo (gm 1,8)",
-"Palace vulnerável a remates (19,0 contra)",
-"Ambas as equipas têm boa probabilidade de marcar (0,58)",
-"Expectativa de golos >2,5 (total esperado 3,13)",
-"Histórico recente favorece Arsenal (vitórias e golos múltiplos)"
+"Crise de lesões no setor defensivo do Crystal Palace",
+"Média de 2.6 golos sofridos por jogo pela equipa da casa",
+"Regresso de William Saliba à defesa do Arsenal",
+"Superioridade do líder da liga nos duelos individuais"
 ],
 "noticias": [
 {
 "equipa": "casa",
-"texto": "Crystal Palace January Transfer DealSheet: Can they source at least one centre‑back and some pace? - The Athletic"
+"texto": "Crystal Palace facing injury crisis pre-Arsenal clash"
+},
+{
+"equipa": "casa",
+"texto": "Three defenders Arsenal must start against Crystal Palace amid costly chopping and changing"
 },
 {
 "equipa": "fora",
-"texto": "Arsenal line‑ups vs Crystal Palace decided as bold William Saliba and Max Dowman decisions made (Football London)"
+"texto": "Arsenal predicted team vs Crystal Palace as William Saliba returns and three huge calls made"
+}
+],
+"apostas": {},
+"confianca": 5,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "Preview: Crystal Palace v Arsenal",
+"source": "Arsenal.com",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZY255dWtwR09zUHpqWUhwWkxMRm1lTnI5cHY1dXY0ekhWbnNJY0dJRmtHaFk5ZHZ4Wnd1Sy1hRXdPaTZ1NExQTnVORlE1ek16LV9NZFdpMWdGU0RCTU1sMFRDNWotbVZSY3c3cWRWZG83dk9GSm0xT3Z6eGlKaDg?oc=5"
+},
+{
+"title": "Crystal Palace vs Arsenal: How to watch, TV channel, live stream, NOW TV and score prediction",
+"source": "Sky Sports",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWFVDMzVKUFhjY3RsNV9pVXdMV3RwOF85dHZKOThXek8wdmEwcDd5UWRDMnBwaFZVZ0RtLWlHY0xrU3Y5M3NyNlMxZGVBTGI1OEVUNkpUZHVIUjJqQXZQTXRiMHRINmtxMjdLRUlrMkQyQUdKamRxeE1aSDhhMXc1WXRQY3IyRFFnSWxOR2pjNmZCVXdrT1gzNUZoR3I0UlU3dDRSdjBveXppeHYxMFJRQnpsTUVEOE1GZVg2MWU1dkN4cHlKaGY4bS1kVUlzLTVHWHJFMA?oc=5"
+},
+{
+"title": "Arsenal XI vs Crystal Palace: Predicted lineup, confirmed team news today",
+"source": "London Evening Standard",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONVJoSlBPOC1Ca0YxeGdiQkFmeHdEekNuUjVac1Mya3hrRExWNHN5bUxsS29CMkFneTZKemFBNE9xN01BQU1zMTVad3pjX0ViMUVPSVdOMTA2SUNPS0s3ZVo3cTdUb0JPU05idzhaeU1DZEIxNkZIUjFLenNqbWdTTFpwaXU4RWJZblAzZDhNOWhqYnV4SlowXzNoZHN1N1Q5ZEZ3ZURWd1BUWm1PN0QtOTJ2M0FReEVIQlY2cF9Sb2lpNUQyTUpsZVN6RWstVm15WU5mSmpubEhMdmpJZ0hOaldqQ1RCWjdscTExbEpXdDF1ZnJ5cjFz?oc=5"
+},
+{
+"title": "Crystal Palace vs Arsenal: Premier League preview, team news, stats & head-to-head",
+"source": "BBC",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NWjk5My1nQjZwNTZUQjJGaktBUmtuSEFCeTFwam0yQmhaby10bjRONjhibW00SkV2N2ZxckViQk1XUlEzOUJGT1hEaXllY2pFNFFRcmR4Mlc5cW9Wbm9pSHczdWFmdw?oc=5"
+},
+{
+"title": "Crystal Palace vs Arsenal: Prediction & Betting Tips",
+"source": "The Independent",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeF9mYkFmTUlINnVQYkhxanNyVGtySUItRmNVWmNBemJBNHo4TGRHRExVTFhxSmQza2lOYXk2ekdDZk9UVDBnbWN2d3dpd1ZkUVhMTG9adzhFNjlHYzJUemhIS0t2c3BnNjhIajlJaXIyQTJMOFEyN3NIaEN0emRpd3h1cEJEM0VhaDMtM2hQS05CX0gySzZEM3dkeWFLYzFvYzVINERvcEVpU0RzempPcHgtaW1nV3VDanB6bTJWUFYyRFhaV1RqUXF6QzRPVjRRX0hvYlJlX3FUU3MzNm9uMG03bEdvdGxXNzVj?oc=5"
+},
+{
+"title": "Crystal Palace v Arsenal Preview: Predictions, Team News & H2H Record",
+"source": "news.bet365.com",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM2JWdjRQbi1JSTRKYVI0aUJyS0NqMEVUYzFrY0I1TWJKYWlfUUZkYzloUk5QS25ncmpOeTBKQ191Z2sxMThSX2ZfNVVZR1FoeHNULUpUQ1llenlzZ0hHUEVtSzk3bTFpdUQxU1loOWRXSEpvQU1yMlZPWkJLeDhoOVhGR2l4dFpOcFJILTdsdFEyVGlzRlVuN2hROU04OXNEU2ZEbVdhdkEyZnI1RWc?oc=5"
+},
+{
+"title": "Crystal Palace vs Arsenal: Preview, Prediction & Lineups",
+"source": "LiveScore",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLUNxRmF5RzJoZXJybDQyNWtaZlZJdS1EaDJQbkRQMktUNTJXTTlISEo2TEZTOExMLUJyMjRoRGNfb0VtLWwzUEhrWnR1QzU5Y040UWhqcW54dWZwMnFnRGFkdTA1R2pXTld0a2UxTFpHTnhLTmRmN1F3SDllQUpuOWN2cUd6enVDRjV0SnNoRFhFcTBmMkFpV2p6Rm03YmJYX29hS25yYk1QY1JuOXUxU3ptM0tsa0laLUdCM2IxLWFEb1BxZE02cFQyMA?oc=5"
+},
+{
+"title": "Crystal Palace facing injury crisis pre-Arsenal clash",
+"source": "Daily Cannon",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BSGxHd1hfS1dOREw3RUtXZXhIZ0hZUGZ4ZjBldzZpSTdUUTgzaHE5SDB1TVRucFdSMFRhcC02MTRPWmNkck9LVi1vU0NraTUwT0txUWVxMzRuSlhUM0ItVTA4M1gxSHEzU3JFRFg0bXFjWHFCMW1rOQ?oc=5"
+},
+{
+"title": "Where to watch Crystal Palace today? Live football streams and TV channels for upcoming games",
+"source": "Goal.com",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUx0c3FPOUExUlFKdG1oS01CV1duNWpkVkZJN1JrTTJjeUhwdEJqYUVjS05wUHBROEptdjk2S1RBUHpSS1VDaTg4bWdaMWVyODJ6eFZWQjI2QmpNellESzZXYUlQVjhGanZGWGFSR3VoWWNYNC1ZR3NvVTZjRzFpVGNuWGJiRHAweFlvUEVtT2FCa1ByZ3doMQ?oc=5"
+},
+{
+"title": "Crystal Palace - Bournemouth Live - Premier League: Football Scores & Highlights - 30/12/2026",
+"source": "TNT Sports",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWDM5UU4tYUJGbzM0OUltbkNBNzhGVlVHNVEtal9qU28xTGtQSTEtc0ZseHFVSTJScnhLVnEyY3FmU05CckJuZ2haVkpqYzBPUkZNREtKMFRwdjZSaFJpWHZuaVVIN2ZKWGFhV1VFQlBRNkRnYjNnR25qNG5ZU2V2Z090RzZaeG1BcnBnOXhDSGZ1WFM5dVBOTjVIRktQLXpNaGpSR2pqeFFKSzJYOWYxVg?oc=5"
+},
+{
+"title": "Crystal Palace vs. Arsenal: Prediction, date, venue, and how to watch Premier League match",
+"source": "DAZN",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcV9HTVZRblFiZ0xiaTJZM2NiMkFjZkYyWGxmY2lFbUtQa2FQWC1nSk1MMUxVX3ZSWXByOFdtSVlIMHRFU1RzUnpobXVyTGwtQUVnWXFMSWRCSTRZUU1vWUVzUGNrYll3OS1rTzJidU9LWWpnY2NkUjRwcWdwMzRnYUJtVzdqOHM2MUZlQ1lzNFZOVGNrY1dudFZwdWJfOW9SYXA2MnJYOG1PallLRjdWT0pHNi1XQW9ON256bU5JTi1rVC1qRHpjeWdBUTRxQTVob2g5TDBoc0Y2YU1rWVo4VVBGLXZJejBv?oc=5"
+},
+{
+"title": "Three defenders Arsenal must start against Crystal Palace amid costly \"chopping and changing\"",
+"source": "Sports Mole",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOGN3b0poYVBjeGptREZKWlVmTHFaczE3Q0FxWnczNGZKTVJsd3ZBdWNwS3huVi10RzRJWTlwSkFRaVJqTnZ2VGhJQkdCU09IMFppOXhVcEFmLU1va1htQl9DVF9MQ1VLdTRmN1NZdW9JOEZ2REF4ZFR6RTgtZXpRbnVoRFEyTHNJd3pZOXZNTzh2RDFzclhmVGI4dE1uUDM3RGVvcGl6LTdHSHpwMk9neXU2cTdJMlhyODR5T0JYYVZzd1UxNHJHVzYwNU9BN0tNV1NNVl9R?oc=5"
+}
+],
+"created": "2026-12-27T11:50:36Z"
+}
+},
+"85f79b3f855635cf843b25a46139b0d8": {
+"fingerprint": "golos1",
+"created": "2026-12-27T11:50:36Z",
+"kickoff": "2026-12-28T18:00:00Z",
+"analysis": {
+"resumo": "Prevê-se um encontro disputado, com o Braga a assumir as despesas do jogo perante um Marítimo em dificuldades mas a jogar no reduto próprio. O histórico e as estatísticas recentes apontam para uma partida com golos de ambas as partes.",
+"casa": {
+"momento": "No penúltimo lugar da tabela, o Marítimo tenta respirar e vem de um empate fora, procurando pontos cruciais na Madeira.",
+"estilo": "Equipa com dificuldades na finalização mas que concede muitos espaços atrás, sofrendo em média 2.4 golos nos últimos 10 encontros.",
+"abordagem": "Deve adotar uma postura cautelosa no arranque, apostando em contra-ataques rápidos e bolas paradas para surpreender."
+},
+"fora": {
+"momento": "Na 5.ª posição, o Braga vem de um triunfo caseiro sofrido e procura estabilizar a sua campanha fora de portas.",
+"estilo": "Ofensivo e criativo, com grande volume de remates (16.3 por jogo), embora mostre algumas debilidades defensivas fora de casa.",
+"abordagem": "Vai assumir o controlo da posse de bola desde o apito inicial, pressionando alto para desatar o nó defensivo adversário."
+},
+"chaves": [
+"Fragilidade defensiva crónica do Marítimo em casa",
+"Volume ofensivo elevado do Braga",
+"Necessidade extrema de pontos da equipa da casa",
+"Disputa intensa no meio-campo"
+],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "Um bilhete gratuito para cada sócio no último jogo de 2026"
+},
+{
+"equipa": "fora",
+"texto": "Bruno Pinheiro suspenso e multado após jogo em Braga"
+},
+{
+"equipa": "jogo",
+"texto": "SC Braga bate Académico de Viseu FC e regressa aos triunfos na Liga"
 }
 ],
 "apostas": {},
 "confianca": 4,
-"source": "groq:openai/gpt-oss-120b",
+"source": "gemini:gemini-flash-lite-latest",
 "links": [
 {
-"title": "Arsenal XI vs Crystal Palace: Predicted lineup, confirmed team news, injury latest for Premier League",
-"source": "London Evening Standard",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOT0w2VU9pM19hemZ3aHY2NEVsQ1YzV1F4dmtlSW9xZVpEZzViZFc2cTNTRTJxVkpLNnp3d1BSS0tWdmFpR0hQX051X1RhNHJTWTRHWVFBR3NrVHFFLU91MjVwRF80R3ZGUlB2ZGotV1VoemdkZ0JBSnBhbzAybVBjR043cWRWVHh4R2FqRWNZYlllMjBLVVI1N3RJVHVUbHp2MFpHZHRPd2FXUHdPR0p2NDlkSXVmQUhFSVpERGRVMkN3Q2lLS0ppMFg2bE5nOGw1RmRGZVdjV05QN1dkb3lTMS0tenZZZzFNWkJhaUR5MA?oc=5"
+"title": "Acreditações J16: CS Marítimo – SC Braga",
+"source": "CS Marítimo",
+"date": "2026-12-22",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5rX0dTTmNBRVJwdWNPeEtGbXVNaVZjaTdiaEFvRUg5czI4MWRMWUtSeWl4UndwaVVUUm9PRW9XVzlDZ1d0Nko0dTktS2RKQ0xISXBPMjhkY18xNVN5Z3h6V3hyNmUzdU16a0Z4TzZ6OVRNSm13bklB?oc=5"
 },
 {
-"title": "Preview: Crystal Palace v Arsenal",
-"source": "Arsenal.com",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZY255dWtwR09zUHpqWUhwWkxMRm1lTnI5cHY1dXY0ekhWbnNJY0dJRmtHaFk5ZHZ4Wnd1Sy1hRXdPaTZ1NExQTnVORlE1ek16LV9NZFdpMWdGU0RCTU1sMFRDNWotbVZSY3c3cWRWZG83dk9GSm0xT3Z6eGlKaDg?oc=5"
+"title": "Um bilhete gratuito para cada sócio no último jogo de 2026",
+"source": "CS Marítimo",
+"date": "2026-12-23",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZDF3ZWhDcmhsZGh6ekFoTlRmX05yR1REUU95MkxuVnd5RUhUeDRTcEhfQWQtVDVyYXRHdEhNSVR4TjRtaGdSUjgxQjZ4RW9pT3B1UDJjYjIyNGJYNEM5WDRtSERPSlFxU2VIV0Q3UFcwb0JuYWdCMW5JNjYwQUxLeWU0c0NiR3ZVWlpGX2lDWTFybGc?oc=5"
 },
 {
-"title": "Arsenal line-ups vs Crystal Palace decided as bold William Saliba and Max Dowman decisions made",
-"source": "Football London",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdnVqaEZQNFhGVFlJOUNRT1ZuamZEaDVFNXFjSmhqa0wxeEdsb0ZkX2dYaHpNR19pcWJPMW9DTjQ4UXd6VHVpbzN6Z19jaFQ5MWlfWVRlaC1hbFRtS2FraUNaVW9ZZ3ZYWnE5OVNzZ2JGakoyTGR5MmV5Qm5JMV85R0J2dzB4eVhHdHQzdUsxUjM5SW92eVRBdtIBngFBVV95cUxOR29mdXdLRWNXVkVhS3JOeVdHN2t6clFzZHowckUwd2R2M0lqeWpHb1NXTXB4M1EwVE53TUlPTWFaemRJQmt3S3lWZ3I5VExwTjB2OGNwQXd4a243LXZ4bDlHbl9SOTVRQTJDTHUwVWgtNy1pTy1hVlgzXzhXTW15bHJWbjBNaU9jRzMtSW1kVERKTkwwdDJ5ZXJfQ1FyQQ?oc=5"
-},
-{
-"title": "Preview: Crystal Palace vs Arsenal - prediction, team news, lineups",
-"source": "Sports Mole",
+"title": "CS Marítimo - SC Braga Stats: Football Scores & Results",
+"source": "TNT Sports",
 "date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeXgzSU5lZHFmZV9keUxGZGh5bWw2clE3NnJDOTEtRlhfM281VVBYREluaWxZSUVDak1ldjBmSmR0bVhCMVVpbjNlSkJCRFB3X1dyUTA1RmtYYkg2LXRPM2dHM0duc0l2SFR2N3BTc1JzUHBpWFFfdHp6LWVHcHUxYnJrRkhMbU1IR3pRbEkzTnM2NDhmZ3hKNXBkZi1iVVM4ZkFUY2JjVTBjLWVRT3lqSXZ2T2x6dF83MW80TQ?oc=5"
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVnVhYUdLSWRmd3FjYjZaMzNFN0o4Yk14ZGhHQ2dXRkxla2tUMDJGblNMWDExTXNqYTJLbGtObXRBaFRIeW1vYWhZWklBLUNNbDJNRHlHcnAwcndHS1FudTJqN0pGUjRBTU1iT0NYczI4SXl6c3VtZlh2ejJaOTFuTVBmUHo2MGdSQ1hHVENHSFdNTGJrREV4Nkt6ZE9HQ0E4SjUtSFk5SWhNLW13WGxB?oc=5"
 },
 {
-"title": "Arsenal at Crystal Palace preview: Injuries, suspensions, and predicted lineups",
-"source": "The Short Fuse",
+"title": "SC Braga bate Académico de Viseu FC e regressa aos triunfos na Liga",
+"source": "SC Braga",
+"date": "2026-12-23",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcnplSHFZY05iY1JwSWIxOW14bnRyZFQ0OVFsUWpOck5QNUdYeXozZlo4QkcwMDFvWS1jRkdFZDRTOW5wZWVldVlONWtLT3MzN3VBVkRmcUp5NmhfQ2FrZEpnWXlfTFY2WGpVazg4Mk1NaGI4OC1CZEpSbW9XOUxaSUZOQUhIa2hCZjlwUVFMY2tGTFdoa1N4NkFR?oc=5"
+},
+{
+"title": "João Pinheiro apita o Nacional e Miguel Fonseca o Marítimo",
+"source": "dnoticias.pt",
+"date": "2026-12-23",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTFdjVGJZWG55S19sSThJa215RlpkSWhHT2RiY2k2SkRONklyUm9taGppd2VLM2JhWUFGNG5wWEtaT3Jyc3hMcU00S1F0QlRvSDduZ2hCQVY0cTZCR3QzdGktODYwRkJ5VGV4TUo5c0NiVmtsclpmbzRNN2pIcHVXdUhFVU1GZ3ZnV3h5OFJQd2VIUmh2U2NHOVZWeDVyR2c5NHZ3Sw?oc=5"
+},
+{
+"title": "Sócios aprovam contas do Marítimo com prejuízo: «Não podemos dar um passo maior do que a perna»",
+"source": "Record",
+"date": "2026-12-22",
+"link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxON3hocTQ3YWQ4enpET1F6NXVGOXhIenpwSzF0djJIZVJKRGROTGREWGJZX19oMFJ2eVBUcy1sVXczUlF2UE5zX1E5aFQtZjd5MmZjLVVTNHVTRURfMElzUVNwb3UyMTFLVnhiWjYtVkM4b0ozVFl3c05kZnc2bGpHczhHbzZLTFVsVHY5SERuTTJXQUljNl83NlpjQld4WWtHc2xiMjBwMFhqVmVGRThSNzhseVhuOEZIWGlwbUEza0NvQWlINm02aGMxWXlkdWFFcDA1NnRIMnZXLVBFRGpRNUtwMDViRUd3dHJFMVluaUE0WExEemtYa9IB-AFBVV95cUxON3hocTQ3YWQ4enpET1F6NXVGOXhIenpwSzF0djJIZVJKRGROTGREWGJZX19oMFJ2eVBUcy1sVXczUlF2UE5zX1E5aFQtZjd5MmZjLVVTNHVTRURfMElzUVNwb3UyMTFLVnhiWjYtVkM4b0ozVFl3c05kZnc2bGpHczhHbzZLTFVsVHY5SERuTTJXQUljNl83NlpjQld4WWtHc2xiMjBwMFhqVmVGRThSNzhseVhuOEZIWGlwbUEza0NvQWlINm02aGMxWXlkdWFFcDA1NnRIMnZXLVBFRGpRNUtwMDViRUd3dHJFMVluaUE0WExEemtYaw?oc=5"
+},
+{
+"title": "A temperatura das bolas :: Colunas de Opinião",
+"source": "zerozero.pt",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4d09xRzQ5SnIyMFVuUUZ6ZjFsTFFGUDczdng3bWVfeFU1OU9Kb3FyWEhMbldpWk1RaDdrYWpxWWJJdFlraWRHTWROYUMwVzZ1SnVuYk0yWEJ1RVE5SWhhLXExZExQUGFBTkdwaA?oc=5"
+},
+{
+"title": "Mensagem de Natal do Presidente do Club Sport Marítimo",
+"source": "CS Marítimo",
 "date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRkl1MDQ3aW1MTzlzV2FlbzQySEh0V0U0Tm9VQjFqeGpPcnV6Q0VxRWNMdDZJTTZ3enBmd1U1RWNsTXNBQW1GV2VVNl9ENHpSVTI4cjV0UHl5OXdaM05feDdUZV9PTEpQMjNzR3JhRVBUakZTd1YzaHNId0hHbTJUUDBLUjA5aXVkVUdVNVpsM29neTNWUW5xMW5WTnNjT2lVMHZ0U0cwUEVnMl9LYjlwVVRkeHlwTFhuaEVvX3VYeXR2aFFaSEx1ZWhXZ0xOcHVscWQwd01TVHAtTExKYWRNZXNB?oc=5"
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1F5dG94SGVYZFZkZ0djdUs2cW5hVEdINVRQR2hzbDBxX1d6VkxaOUdGdE52QzFzVjdVTTNSSmVVemdaWFVxU0hRRWpmelZnZkRSbmpQQjMydXc1YmxTdlpKR0lwWGE5dTM0WHJ3cUsyRk5FRkg1WWYwbnp5cWdONjBLYmttbFNXZ2FYVVNR?oc=5"
 },
 {
-"title": "Crystal Palace match referee has 50/50 record in Arsenal games",
-"source": "Daily Cannon",
+"title": "Marítimo: Samy Bamba começa a justificar a aposta",
+"source": "A Bola",
 "date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EZGY0TjFnbVUyTkFteFJZYWNDdlJBWkM3UjA3eFY3a1NYcllXRDQzc19leldCSTBqMXM2NlJ3WF9QdVB3R0FLNXVNQUt5Zm9xbHdoUzU5dEVrVzJxOE1fWW5pWE1teHFYRXJZSTVSSng?oc=5"
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd2JHd2RPZ0tDei15VmYwellGZEN2SGdMV2dJS0h6SUFTWlBCa2d1QkdvQzR1RnFiZjZ4ZmczOVk4UFZWM2NmNEo0T1VaeFh3MzNzOUZZNUlDVnZHOURwZzZmZkpydE1Pcndkd1E5UjUyTERlNXZpdllHWnhQVVRPN3ZOYnFIY3VaUVJzM2dGcHI4WlB0STVXT3FJWDdjZTA?oc=5"
 },
 {
-"title": "Crystal Palace vs Arsenal Premier League preview, team news and predicted lineups",
-"source": "VAVEL.com",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPU0Y2Z3ZOelhyYjh0THdWUU5kQ0d0c09MQUJCWk5xNlh3a056QnJxTW9MUmJGa1ppV1RmWVZtRkgxT2l1eWFEWVY3YmVoWE5LOG5EaFU5eFNzcHRyWnBLN1JUbEt2TkZTTW0zMkt2UG5MUDhxR2N4bWdsTmx3eHdCSU5NWnJmMTJlb2JNa254VmFkY3EzYngtSDh6MURJd3RSZ3hlUTJnV3d5X24wSDBqSE5NN3pqZHhpNHk1TUpSemR6MmluOWNvQlNDTXkyRFJkTHVZVg?oc=5"
+"title": "Mexidas são inevitáveis no Marítimo",
+"source": "SAPO Mag",
+"date": "2026-12-25",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbGo3V0d5cHE5Q1NIbE5qQ09KTC0xTEZVZXF2Z3Y2ZnVCTGFXV01PNld3Q0xYSHBTUzFydk15aThyeHBRSVhaTjhVdTF5V0hnTjE4aDhIbWVVRVh3NDlOQ0dnSGdndU9tTS15UmIwMVZ5akl0NENhcU5Pek9CXzJJZWg0ZmFaZXp2cktZ?oc=5"
 },
 {
-"title": "Premier League predictions & Jones Knows' best bets: Manchester United vs Nottingham Forest, Crystal Palace vs Arsenal and more!",
-"source": "Sky Sports",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPZWtuazVVMHhxMlF0R01mSDJ1T1M3NlYybVpGcG9hTWIwd2Ixb3dkdEFzNEQyckNJTTVNRnY5NTdSaHFaOW8xVEVfOVVvNGF3QkRfR3JrS3RlS2cwWVBqMW9FdVhTRVZfaklyZmRwcEMtdTY3ZFlCZVY4VFE4dHYtUFNKTUZFTmotZjhNZXRsTUNyUk4wZFI5bERSWFR5M3lSWVJlcGF0VU9acEIteDhNcHFtZDF0OUdNM0s4OGk4eU5SS1BVb0VVX3pkd09mT05ydDA4dFBtSjZMSnhtRWNKeXlIRld5cFlkbThHUUplcnNPV29kS0lITW1vTlhoVW9JS1drak1n?oc=5"
+"title": "Carlos André Gomes: «O Marítimo é Madeira e a Madeira é Marítimo»",
+"source": "A Bola",
+"date": "2026-12-25",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdVljcHc1OFlvS2xITnZGaXlSSnpvWDBnRjkyaUFfczZyc0s0WWZNWEg3alFtRjFaM0IxV3hyaXlXTE9aZ3ZuTFc1R1ozVjd6SDBIQWw4N2JpQUtWUHRYVEctY01EZks2ZTFReVlOZmlJYVJzR0VtOVVaRW1hV0hKQl9wVWx3QmtEZU93R2lkX0lISHlHYUxjVEx6amczZGFaZ1lvNTQ3VUpzRGV4SmhJc1FR?oc=5"
 },
 {
-"title": "Man Utd want to reunite Mauricio Pochettino and Folarin Balogun, with Crystal Palace star Jean-Philippe Mateta 'very open' to joining - Paper Talk | Football News",
-"source": "Sky Sports",
+"title": "CS Marítimo",
+"source": "Transfermarkt",
 "date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPbFpLc1ZyOEZqZGJsQjF4RjdqaUF6UUl5b2w5Zkh5SHdtVERjRFpib3dsY1NLNHdLajh5UHVacEgwcjhqWUctbnM1N0FvZ2lMc2VzQkNmT0pKSDRnS25mYkROU1EzaWZXM0dmZU5jc2VFZGZINVdvbkNjazlBWVk1cXFRVGRNSFpVSGFpeUJVZXZiLUc2NVoyRzBTMkN6WXJPb0JXN0xtZXBFZzdMMXF0S3pkTzFsbUkwakVjSmlxXzBLTVBGSFBpOVlQdEtoRDgtbk1ZanRXR0lEUDV4RmNsNVQ2R0xjUmI1MXJwYnRhSkI0ZVREX3JteHJhdVczaU54S2VLTXZSQnhZM01oRlpuTFFPcEZxb3BBVVJkeUV0TEgwb2NkX3JOVktETXNCdw?oc=5"
-},
-{
-"title": "The 8 players set to miss Crystal Palace vs Arsenal as Bukayo Saka update issued",
-"source": "Football London",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMVF2bk5zZ3MxUV9HZ3E4TjB5bGFzVzM0ai1iSktJdVpobEtPUktET3I4ZnUwUWtGV3I5WFBTcTNOdC1FUmRvZkNSZXdtSmVud1hUeHBCMmJuaXJNd1dRMGlSUlVyeHdYVk1KWUZUVFAxTHdxOGIwdklRT3lSSVhVaV9rc0hqQdIBiwFBVV95cUxOU200TXlCYmlrcFFVZkotR29FU3ZndE5ibnJJbzBUbnNqRl9LU0ZidWhrVzg0dWFPQ251ZjgtVFNHUWJ4a3QwWDB4akFkQnltaFhRblVXNm5CTjQ2Skx3a2hSS1NfQ0E5S2NfbVFLeGRuZDVod3otaTAtMU4tOFNVSkxld3ZfcTE3dmZJ?oc=5"
-},
-{
-"title": "Crystal Palace January Transfer DealSheet: Can they source at least one centre-back and some pace? - The Athletic",
-"source": "The New York Times",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOXzhkRDZGSE5oMTRvS000RFJVUmRvUFRscXpXVHNPVFFCWHJIcEJZcW5uYXNwWVRwdFZjM25UMGNxNk9lN3k4TnFmUTBOdE5NT2ZSTFMyZGlFbk5iUFhtc2ZnZU1RSlk5Y3NHNzJwTEwwVkZ3eTdGdW5HRzlHdlZ4NEJwLWtqZWRaN0FtOEo5U25zNC16eFNnSy11YVR0RWtUNGlR?oc=5"
-},
-{
-"title": "Crystal Palace vs. Arsenal: How to watch, date, time, live stream and TV channel",
-"source": "Sports Mole",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNN0pxRUMxa0xQc2ZDejQyUl9WNFhsbk92NEptMVRFa3duaWdDREZETmFIelRCeTBxV0dWVDd1R2pVREVoMk9KdlBZdlMwbGR6SkpVdEpILVMzLVZ6QW9FdEdMakJKQ2xfM1g4aF94U3RNemFhLVZFbW1Sd3dPb1NsZjdrTW9YNWdvbmk4d3lkd2ZlUTlKNU1rVHZndjJhdVd1REI0aTFYc20wTloyM3diWjhDYlRVWWNJeHpYZkJYUlZaZzIyZE1YREM2MUk4SHc?oc=5"
+"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOa0pxVXQ4U3duNTlGaW9ZeTk5aGlXOVJlY3lpYUpTc0ZkcDZVU001RlUxZmRIVThnZGRNQmZUcDhQVjV3LVFtTnNKcVFXZmt4elhZWjFWU0dwSXlySjhWWFNOZjNBU251M185dTYwZ3phRUhXUTBKcmJjeGFxWU9pbEVBb0FlS08waGZLejg4RXBubXVEYVR0eHlPeTFRNkUwS0Jza0xXVDNSQkFtZUxvb1JHWjh4bEdVNVFEazQzLTlLamhQdjZvOENiMXlFMkdKcU4zcGx3UGxRanp3MEhCXzdPQVBrOU1QVmxN?oc=5"
 }
 ],
-"created": "2026-12-26T11:43:54Z"
+"created": "2026-12-27T11:50:36Z"
+}
+},
+"c8d41176481689263151f32863984f04": {
+"fingerprint": "golos1",
+"created": "2026-12-27T11:50:36Z",
+"kickoff": "2026-12-28T18:45:00Z",
+"analysis": {
+"resumo": "Espera-se um jogo tático e fechado, com duas equipas muito equilibradas na tabela e com médias baixas de golos. O histórico recente de confrontos diretos aponta para empates renhidos e margens mínimas.",
+"casa": {
+"momento": "No 6.º lugar, o Gil Vicente tem oscilado mas mantém boas ambições de chegar aos lugares europeus.",
+"estilo": "Bloco compacto que privilegia a segurança defensiva, marcando e sofrendo em média cerca de um golo por jogo.",
+"abordagem": "Procurará ter a iniciativa do jogo com cautela, evitando conceder transições ao adversário."
+},
+"fora": {
+"momento": "O Arouca vive o melhor arranque da sua história, ocupando a 7.ª posição após um empate recente.",
+"estilo": "Equipa organizada, pragmática e difícil de bater, com um rendimento muito simétrico a jogar fora de portas.",
+"abordagem": "Vai entrar com linhas juntas, apostando num bloco médio-baixo e saindo rápido para o ataque em transição."
+},
+"chaves": [
+"Equilíbrio estatístico acentuado entre as duas equipas",
+"Histórico de empates nos confrontos diretos",
+"Rigor defensivo e pouca largueza na finalização",
+"Ambição europeia do Gil Vicente contra a solidez do Arouca"
+],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "Gil Vicente procura quebrar malapata contra o Arouca"
+},
+{
+"equipa": "casa",
+"texto": "Gil Vicente está de crista apontada às competições europeias"
+},
+{
+"equipa": "fora",
+"texto": "Arouca celebra 74 anos com melhor arranque de sempre no futebol português"
+}
+],
+"apostas": {},
+"confianca": 4,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "Gil Vicente procura quebrar malapata contra o Arouca",
+"source": "Record",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaUNoOTZYdE9kdzNxZ2VqdTRiRjAxYmpsQi1zOWJvS3FyN3A5WTIzRXk2dXZaNEtWd3BqR3FhMzNFVEhoWHdTYXlXWklucXFMaVZBYTF6YWc3cExlRDJzM29ZemxkWk1naXQ0bUZpSkdjZ3pUbDNtcEdKQ1I2TlprbUdPWEJPTGhWMk0zU056azFRVUpla2tEcFRKT3RiNW5fTFBhRFhwVGNkbW5VakxLVzJGVVdJNGw1OVdUblkxU1JYbEFqZHFsMDlfNTXSAccBQVVfeXFMT1BoVUNOOVd3TVBoaXk5enpHQUJjcV9VZl9iNXp5Mml5U0UyVU93UzZYdnpfQTc5S2pmU3ZNU0JCRVdPUW80MjBlVm14WGY4YWRFaENfaW1tNkJFbjNGN04ybjN5TDhMcWk2UXpOc3ZQdUdCT2FaX09seE9HZ1B5SzYyLXp1cVc1T0ZZQVAwTHlOZjU1SDBMZHBYMkhER2kyZHQxc3FXdXRrOVlVUnYyTkxnb3Vlbk8wTm9OQ3A5cWxoSjdNS09VQQ?oc=5"
+},
+{
+"title": "Gil Vicente está de crista apontada às competições europeias",
+"source": "A Bola",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdldaUHA1Uk1DZEhmdUJPOWNCWFVSdTNOOFNIVGNuWjYyNmVhV3JXNTR1TmtNX2NlUWFfcC1iTU1ObnFkUlZBR0hpTy1hVjRGUnpRdnp3VldNaTF6TXdURUpweEhjeTZXR1FDdFpSVmpKTHN0U3dteWtUUzV5ZkI0UFJ0cms2ZDZIUDRHdzlSVFdxb2s4enMtNi1JTE0yZk1CZVNUVklHWkoxNWJuWGhZ?oc=5"
+},
+{
+"title": "Arouca, um clube que aprendeu a reinventar-se | Futebol nacional",
+"source": "Público",
+"date": "2026-12-25",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWWJoQjdXNko5WkIyNldYVENfXzF6MEdZRjZMMUx4QzZNN1JfV3ZnSVNWY2xjVHI0cm94ZEdyX29iZGhQakJZdHl4cjVZSFdDSVJKTTRlbUlEMVJRRHlPUGhla24zUldvZWhNOEVSSVZ3TWtpbW5OS2k5M0JqZEkxVEpVSU1jdTNYeFN5Rnk3U1hfMEQ5UnpWbw?oc=5"
+},
+{
+"title": "Calendário da liga portuguesa 2026/27: todas as jornadas",
+"source": "DAZN",
+"date": "2026-12-22",
+"link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbFpPSlFnelJJdnAwRFhmTnM3NVFPaVNuWDJGTWN1X0xYR1lHd05yS3l5TGRMYmFnb2trVl91MnpKYUNSaVhqMjE4VXYzUk5sU1NMd0ZVWFdpLTFuQjVuRlhRNlFmVUNTZVJSVjQwRWl1RkJocF8xeVA2STk3RFphMEpUa0R5Y040UmVBOXh6dUFZVU1ERTFmanVhNUhDZW0tUVNXdklrTktCcmhGMFdVU1MxRFR6QkZHZXFLbkd5YXFvU1FDandEUVhjX0pLZ1FGRVR4MWxfNjNQQjhuTmJZa01aYkxZbDdwa0pONTd6ZU8?oc=5"
+},
+{
+"title": "Gil Vicente x FC Arouca Palpite Inteligência Artificial",
+"source": "Livetipsportal.com",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMjZETE9abkNObk5iWWhxeGthUVFDcVhWR2dIRGk4bTE2ME9NdU45WUlrbF9UT3pzSk9qM2t6alhUTWRPd3dyd05scHV6UTlCTmJVUDFsQ2dVLVNvY0d0VldPUzQ4M3BNOHFKb0JZZW4yTmlRai1MR0lvSlBLaDBtR3Zvb3lDSW02MDFZYXdIMEFhZ0ZpR0E?oc=5"
+},
+{
+"title": "Gil Vicente vs Arouca: Portuguese Primeira Liga stats & head-to-head",
+"source": "BBC",
+"date": "2026-12-23",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IWjhpRy1STTFIcmVVQ3lVSDJoVFA4X29QQ3llYTZOd0FjbGF0aGpMb29BcjFlek11Nk1wM010SHdaVmdrZ3p3QTBjbFIzM1dUam9yeHN0cW9mcWIxQnJMby0yUklGQQ?oc=5"
+},
+{
+"title": "Gil Vicente x Arouca: time da casa busca encerrar jejum de 19 jogos sem vencer o rival",
+"source": "懂球帝",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43M3R6V050blNxVVAyd0dsQTQ5QmNabXA0U1Ezb2dmcE1ERzhqTFlFZWV5OER2S2o0ZDMwV193V3FpZ3RKQ21XSnprekpDbmc?oc=5"
+},
+{
+"title": "Casas de apostas no futebol: a mão de ferro em Inglaterra e o braço-de-ferro em Portugal",
+"source": "Público",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ2hCV2Mzb3M5cG1ieGZGXzc3LTJlaXlYSUhkS0M0UFREbVJZU3VmQk16dHluRHdQajJpOThtUmtNMFA3M3dTS0l5Zy16NWYxalJ6YlNvbFBtRzRmR1E3UlBNejkxTGdacndmM2d5MGo3Tl9Pai1VT3dqUENaYzkyYmJxS1g2LXd2bTVLUjc2TFVfWVk1bjhvUmJfak00NG1GMERkZFZzNTFpUWY2Q0wxbjFfUGtRM1Q0aU10M3g4dnM?oc=5"
+},
+{
+"title": "Presidente do Gil Vicente aponta a conquistas futuras: «Continuaremos a honrar a nossa história»",
+"source": "SAPO Mag",
+"date": "2026-12-24",
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPM1JtRTFtOGEtbk1veEJUUTNMMjVwdk8xMllPTHRDYkhCMEp2bFFtMjNMWnhrdE5aejN2U0gyUExMUzZRMjVqWjZLSkxLUm9fZkdGcFZpbElaRkh4eUI3OWJpb3BLemEtTldqdDZvSTROSlFJaHZsQV91SlB6QmtfSWVsSDVxVnhGOXQ1dDM5Y0ROQUNYVlRPS2RQOE9QOHJ1SS1ucDZiUGZ3QTNDRlJpcWU3WnZ0bDhDUFE5NEY2LVZiV2MydGJZcEd2cHplNHpYdnE4MGdtc0Y?oc=5"
+},
+{
+"title": "Grandes atuam em casa nos quartos da Taça de Portugal",
+"source": "RTP",
+"date": "2026-12-24",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdFd1T1RHOWpSc0kxLXlGQ3ZJZWdDSlM3TmJQY1NaWHdrMURiU05tY21BRnVjSGNadHpTeGVzZG5sWjhkVUxIa2Z3cUtZdkpwUXdIQjRkcENhTHMxdTJYYzdYRU5jTTFaWHl4UG9YUUNZUFBybEthQk9vZDl6VnF2bWVkcF8zTTZaWHoySzlMVHY2WmlmX2E5cW9qd3RoRkFramV3SHhJb2FkMnc?oc=5"
+},
+{
+"title": "Lucão explica o cabelo verde no jogo contra o Sporting: \"Disse à minha esposa que este ano ia pintar de todas as cores\"",
+"source": "O Jogo",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNN2trclF6NTAtNm5VYkZhdVVuNXl3R0VTU01NV0RXU1o4c0tORU5wbmJXSnlrMzYzTzJYVjJqZ2FGdG05NHdPbE43cnlHOUd6Q1N4M1FfbnVfNjVXWUZBb2NUOHFVQ2syd2NyQnJiYzlIdWtUMTJJVk82MEtHYkQ3c3ZyU1VnNE1TeXR1UENZVWlTS1VhUUxoR2RmQnRhREJHblBBbjRWX2Y0emY0dW54Q2Jpd2pvVVUxRkxNYi0tUmZtanhWMWhZTGVrVnlSWGRWVUtaY2t4cEhwYVdXNXBnVjZOdFQ5cTJTNjhkSlFQTXZ1Njg?oc=5"
+},
+{
+"title": "« Honrar a nossa história e a projetar o nosso Clube para novos desafios»",
+"source": "Diário do Minho",
+"date": "2026-12-24",
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOenBsR2dNWGI3dmhNd1NwZWZoMzVvdE9Hb0ZMbDg3a29WM1VRekZIZjltcTA4WTQ3Q28tQVlOR1lHZXFHRzBzTExadlRZWHB4SFN5XzhSdDB1MzBMS1pmWWExSmNyOXdwRXlZWVRDc21NZzF3YjBBdFVQRHV4ZU9IQ3VLTzlqaEtDbUtYWTc5SS1WZUVCenhJSWEwYm84RlhaTTBqOTAtby12N0V2UFlYbFBfR0xVNXF0US15bEpPYTV0Mk5sbjdnS1ZGM01FLVRCRFZrSEpVQ0JrZ9IB3wFBVV95cUxPVGhUYXZpak5BUXlEZDhpcnBmRVFqM1B2dDZ6V0RlalhkbzJGZFI5MTNSVG81SF9YZDlrbGZGc1RrYlRWbGpWd2Vhdm9VYTVjU0wwTUNlTVlRT25BbnJHdVhhRV93NHcyVk1RajU4dHhKZkpHQWtGWkk5czF3NWtNZm9OQW5Pc0VkTi15VW93VDVjTkFwRkVMaEFaQy01YVpyTjVFaWZZOUdmVUxQX29EY2ljUWhfcmcwX1o4N05zTnpTQWFJTGIzWUxpcmxCeUJ1bTlObmUzRTlaakx4aV9n?oc=5"
+}
+],
+"created": "2026-12-27T11:50:36Z"
+}
+},
+"fdb2a62776da25e9c6cfea171b08cec0": {
+"fingerprint": "golos1",
+"created": "2026-12-27T11:50:36Z",
+"kickoff": "2026-12-28T20:45:00Z",
+"analysis": {
+"resumo": "Antevê-se um jogo de sentido único, com o FC Porto a dominar por completo as incidências ofensivas frente a um Nacional remetido a tarefas defensivas. A alta produção de golos dos dragões em casa promete um encontro produtivo no marcador.",
+"casa": {
+"momento": "Líder isolado e invicto, o FC Porto atravessa uma fase avassaladora, marcada por vitórias recentes renhidas mas muito produtivas em golos.",
+"estilo": "Equipa extremamente dominante e vertical, com uma média de 2.7 golos marcados por jogo e um caudal ofensivo avassalador no seu reduto.",
+"abordagem": "Vai entrar pressionante e com intensidade máxima, sufocando o adversário no seu meio-campo defensivo desde o primeiro minuto."
+},
+"fora": {
+"momento": "A meio da tabela, o Nacional vem de um empate caseiro e procura gerir as emoções numa deslocação de grau de dificuldade máximo.",
+"estilo": "Equipa recuada que sofre bastantes golos fora de portas (1.5 de média) e aposta em blocos baixos para estancar o caudal contrário.",
+"abordagem": "Vai abdicar da iniciativa para se fechar com linhas muito compactas, tentando resistir à pressão e saindo esporadicamente em contra-ataque."
+},
+"chaves": [
+"Poderio ofensivo implacável do FC Porto em casa",
+"Diferença abissal de qualidade e momento entre os dois emblemas",
+"Capacidade de resistência do bloco defensivo do Nacional",
+"Gestão emocional dos visitantes perante a pressão inicial"
+],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "FC Porto retoma preparação para a receção ao Nacional com apenas duas baixas"
+},
+{
+"equipa": "fora",
+"texto": "Técnico do Nacional apela à gestão das emoções na visita ao FC Porto"
+},
+{
+"equipa": "fora",
+"texto": "João Henriques: «Vamos tentar parar o FC Porto»"
+}
+],
+"apostas": {},
+"confianca": 5,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "Notícias - De volta aos treinos a pensar no último jogo do ano",
+"source": "FC Porto",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUjJWUzFBTFFRYWduQVZyRnBCQTZUb2VEdGZTUEZpaXFkc0t5MDNnX0dVclk0cmpfOVE3MUFKRG5jT0JkVlZ1enhCczR2b2taWGF3OE9VSG04bUdNc2g1NE41LV9fcmNFLTYyaWpoODJRajJXQTVFX0tOWGN3aFRsbDB4emJTT3hZUTZLNl9BRUZwQUEtS2FFZEhSYUFqT2M?oc=5"
+},
+{
+"title": "Apenas uma opção contrária a Farioli: o onze dos leitores para o FC Porto-Nacional",
+"source": "A Bola",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbjZsdkdJSlhWUFh3VDJFaDlaRnViS1dMWFo5UF9GZXg3VFpUN3JITlJpYkxINzUxYjdCV2JUVUpJR1NpT2VKbUZEbzB5ZUVDV3FlQS11bGZnU21OdlFQLWg1SWh1OURfY3NyX3RIbVk1TF9Zb0ZRYkdDZW9YTy1HYWhyZ1pETl9fNnFyQ19MQmU0OTRNcDVsVWtOOFUyYlNFd1hVaDJnazdCdmp0dEk2UGtNcG1rUkNuUlZya0p3cmxkNExHSVliSWJYbw?oc=5"
+},
+{
+"title": "Técnico do Nacional apela à gestão das emoções na visita ao FC Porto",
+"source": "RTP",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcUUwOGp3blV3NnZndnZob3AtMzloRGZ1WVdvbVRvRXd0MF96OHhrSXVodHh6OGVTa1NhVXVVRUJTQ3VTMGdyNVhfeHVtd2IyZHprNDhrTDYzWjBRaS1MMmx1TVgwQl9IbUdfZlIwUnlRZzFFNlNzY2hRNmVReWxrUkgwcW5YSURjY2FBZVdSaUVsMThhcExIRUNpV3dTQkVNeG82R1RJS1F6UExDMTVaRjNnTXRiY1o0a3BmRVhMQQ?oc=5"
+},
+{
+"title": "FC Porto retoma preparação para a receção ao Nacional com apenas duas baixas",
+"source": "Maisfutebol",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUWxCb0Jyb1NLYTZpOXY4OFJrZzVnbWZjbzltYll3NWlOdzdkNF9jeFUweENLenN3cEIyd0ZFMHBoZ2hqYklLR0t5dVVFWWNsUDhuT0Z6OWpTLTVUU3BZTVdMN1ZjRXQyd05FZW1HZ2VSUUt2aHAwV0QybVZvN0xxN3hDN09iamxFMTRmem9CdnF5ZktfRWRGV0NDVWdvcE5OSjRvV2g4dFRWWXprVzNMTTlaTk5wMy1U?oc=5"
+},
+{
+"title": "João Henriques: «Vamos tentar parar o FC Porto»",
+"source": "Record",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc3NMSVRIcW56ak5PbDZadG1wQjVrVkNqWGJCY3hoX2pqQXB4LWdPcE1FeTJfaE5ldDVSWnZUaER0ZkF6Q1VTQ2ZsUFZPMVgydTZEVHpQdURsMGlfa2xWLUxwVFh2VTdjczNmdW1NZjJxSDdHeEFiQWVJTjNNdzNod2hmSDVYN0lhakZucGp2TE5fb053QTJ3RjRGS3J3bFlyRU1DRlV6WkNnMXJoZHc3VldLeGlESTVqNnA3d3BR0gG4AUFVX3lxTE5FaWlfd25FWW4tLWlacWxTZ01qbFQ3cEdTT1BrQlMyLWY3U3FMTjVfd21iUG4yZlF5dHZmOWNVUjhVaER2bGZoVGFseTdGOXBPbEJLWEotdWg5NGFmRVFmZ0JzOG94RXdTLUs1czZRV1RKdFpfN0prdXFTbk1DTF9oSThnRVdPQ0NLU1EzMy1pM3RNYmI2aVNpZ1UtcWxPUF9LLXJCa2RfNzFuWEhxNHJlSEhROHlyUmE?oc=5"
+},
+{
+"title": "Prognóstico Porto vs CD Nacional - Liga Portugal (28/12/2026)",
+"source": "Observador",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY2FsMmlyVnBzS3NSb2t5MFB6X2t3OVJrNml2b2g1bmlodnJqbWdXZWpyLXVqam56bTdCN0ZwcWVNQjRJMjF2cTUwQXk0SGgySHZYMFpndHNXeXUtTGp0anZYMUlUS2txdmZIN3ZpM3NTRUJ3MlVrcmU5RFdnSG9RVEF5RlNpVU9HTG5mQVBVNU9raUc5SkpHUg?oc=5"
+},
+{
+"title": "João Henriques: \"FC Porto? Não há impossíveis\"",
+"source": "Sport TV",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSFdkU3NTSzFmOFFsc244OGtSSlY2NHh6MlRVQTd3bDJIQ1hjeldNRXZDN0kxRERDT3lFaU5zTVRTTWlselB2UGxGQUo1a0FjeFhzeHdlem5iVkxJQllkU1VZZG1tTDJvMF9mcFJkWUgwYzE3akJtS25QY0lGVzlfN1htY1h4c1NP?oc=5"
+},
+{
+"title": "«Preferi treinar na rua do que trair o FC Porto»",
+"source": "A Bola",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSlBLVzBuMGNGZDJ2T2NIT1BVN0hYeFdqaFB6VmZTdUxNQ3JRRzBCM3h1N1A4NFRCWk95Sk9IVkNWN21yOVpXS0F2UmsybnQ0WDIzd1RxV21oM3V1dkZldDJsZnFKaEFfRDNyd0FTaE9FR3RVLTk4anVKUFBuNW5hUGpnaTdlV0gwNXpwSVZLZkUzYzFDVy1aTmdaNVk?oc=5"
+},
+{
+"title": "«Ficou claro que o grande lema deste FC Porto seria 'contra tudo e contra todos'»",
+"source": "Record",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUEJTalVWYUtBOXAxOC1mSXhROU9YYURsZmZDVldEejZhOExiX0UwV3FOU2x1SmxzdWl6Snc5aFFfdUliNUpxaXduTlY0NEtpLUFCM0JmR2RiaWFSYjRBZ1BNY3JYQ01tMXR3LXRTRGsyYnhaOEM2ZTRvNzlBTVZpMXdDYlc0TG11cnpIOTR3dnA2TUF3YWh0N3UtekZ0RkgwT0lTb21FUzl0SzBpSEdpdG13aEJjQURRSFVEclpaWGhqUE3SAb4BQVVfeXFMTTVLZ2NSQzdYNngyZHRiRi1MX2lFY2xTNDFLRDhHOFBEcHRrVGdkNFVWa3djeFg3Y094RDNmVEd2SFZvMm82ZlpkWTdBQUJSeGJjeEJIVk9vTF8zTERmS3dJLXhkY25BY1h6Y0dhaU5lU09HS3JETDY2eVRNYmFIOV8tY2lvUEx6NlZiWExoaVk2V1hzWTEzLVRtdy13M0F4a3g5Z3NhdE5mNjFBRThMaW9mSjM5LTNQaXVLdWdMdw?oc=5"
+},
+{
+"title": "Avançado do FC Porto apontado à saída em janeiro",
+"source": "Sport TV",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONm9uaXRJMzJZejFxR2JuM0dxdkpXMzF6X0ZYdkd3S1Y1dS1ZMW9ZYnlWZno0ODc3N2NGdVB2VEJTdEZVOWFZbWdfUnNUSjUtMUF5VW5MY2NfSDJBX01LanBCcGFRR1ppUnRDeDZ6SHlEZGE3aC1yQmVndzRmem96SDUweXBqWXpDV0Jyb1YxSVI?oc=5"
+},
+{
+"title": "Um homem de missão: ex-FC Porto quer voltar a jogar... aos 53 anos!",
+"source": "SAPO Mag",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaTRvZUsyOTYxdEVXSUhUcGtjN2d3UFdsX3pwU3JCOTJGbEdHUXZzT1FzNU5zVTFrRWNueVlsTjlYVzB4TUtMTnBLOTBnWUJQZHFWZ2VnNml2dG56QzBaYU4wbjVlWUtIb2JTMTZCYldrUWo0a29YbllENkFnTUlhVlktZ0pvZnh3b0ppc2V6bUp5X1REeUNtVlB6VmNFdllZbVhVSHhuSERpQ19CZjBn?oc=5"
+},
+{
+"title": "FC Porto já marcou mais de três mil golos desde 1997?",
+"source": "Polígrafo",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVjFYZHNXbkU2ejRqanJVdFpvSklsRUJGZVhXampfMDRoYmtralozUFVhay03ZkpYcl9hekUyaWhGVk9oeFJVRkZnVlRzckFtSWFRVEY2SHZKVkhueWpaTWVIc0ZuS2FJRHhRcEZwajlVdEptX3VHSUZIc2lyN0dXRVpnMnVXenE0ZzFXTGJxdjJZbVlZN0pNR0tKeDMtQQ?oc=5"
+}
+],
+"created": "2026-12-27T11:50:36Z"
 }
 }
 }
