@@ -1,341 +1,4 @@
 {
-"9b2b8f1670af8c1e03edf1e9f5e2e2f7": {
-"fingerprint": "golos1",
-"created": "2026-12-25T18:58:51Z",
-"kickoff": "2026-12-26T12:30:00Z",
-"analysis": {
-"resumo": "Espera-se um jogo tático e cauteloso, com tendência para uma margem curta de golos devido à solidez defensiva recente do Leeds. O Aston Villa tenta impor o fator casa, enquanto o Leeds aposta num bloco coeso para surpreender.",
-"casa": {
-"momento": "Em boa fase, vindos de uma vitória sólida fora contra o Chelsea (2-0) e um empate caseiro anterior.",
-"estilo": "Equipa ofensiva que procura criar muitas oportunidades, com médias elevadas de remates por jogo.",
-"abordagem": "Deve assumir a iniciativa e procurar quebrar o bloco adversário logo desde cedo."
-},
-"fora": {
-"momento": "Consistentes no topo da tabela, com apenas uma derrota nos últimos compromissos e uma defesa muito sólida.",
-"estilo": "Bloco organizado, forte a defender com baixas médias de golos sofridos e perigoso nas transições.",
-"abordagem": "Entrar coeso defensivamente, gerindo o ritmo e explorando os espaços deixados pelo adversário."
-},
-"chaves": [
-"Solidez defensiva do Leeds fora de portas",
-"Capacidade criativa do Aston Villa em casa",
-"Eficácia na finalização em jogos de menor espaço"
-],
-"noticias": [
-{
-"equipa": "casa",
-"texto": "Aston Villa’s Emiliano Buendia signs new contract through to 2029"
-},
-{
-"equipa": "casa",
-"texto": "Unai Emery makes ‘worrying’ Villa Park admission despite Aston Villa's impressive unbeaten run"
-},
-{
-"equipa": "fora",
-"texto": "Daniel Farke reveals 'biggest task' that comes with managing Leeds United"
-}
-],
-"apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "Unai Emery on Boxing Day bout against Leeeds",
-"source": "Aston Villa",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU0MwT0p3UVBWN3BvRFZHelN5VHYxS0xWUi0za25HM29scFNOMlNKUmlVT3dTSzVWNjlwWTdrUGlKZnU2NzR1NTNqcDFmYWpaUHB4QkVpWmJISkFKYlJYOG9QcXh4Ui1vQWpxU2RYekhtM3ppMDlJYVZZR2tMSUh2MFZ6VHZJcG9KbGZ3MVJtMkZuUGlieVBvOA?oc=5"
-},
-{
-"title": "Boxing Day clash! How to watch Aston Villa vs Leeds United",
-"source": "Leeds United | Official Website",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS3QwN29MY2tsSFEtejJsa3RRa0V4OWhnUHk3a3VsOU1yMnU1OXNRV2Y3UTVQMUVMQVFfSV9BdWRhU2FnM3JIc0RQQ1VEMEcwam5udlM0MkJWUlhxb3pZOXdOalluR2EweEh5MXNPa0p3dVlOeDNtY0RBV0pyRWhxbVRjdEd5SDJtOWxQb0l2MG9zMUx6Yk80dg?oc=5"
-},
-{
-"title": "The key TV and streaming details ahead of Aston Villa v Leeds United",
-"source": "Yorkshire Post",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeEhUNUYwU3diT0ttdEFtQVhpbUhZQTROdWwyeklhR0YtY2puMHZLVVQ5eUVnVURMcVpPYS1JTXlYdk9DQWpKNmRGUDM5Zk5TbWR2R2IzNDBkb2hoNHJfSkZXUkRDOVVGd21UNVRqS1cxa1czaVFIRTFzNmFIV1gyRWhWa1l1a3pQcjRlQjVZdE1JSEdYMXZKSXRiSGo4amVGQm5PU3VQai1LYjBDY1hkVkNPaFVyZw?oc=5"
-},
-{
-"title": "Villa vs Leeds kick-off time, TV & stream details for Boxing Day clash",
-"source": "Yorkshire Evening Post",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd0U5YWRkb0NYR3d3VS1qZktvbllvQkZhdTh2VTgybUYwSWhtTGNEbDNwc2dvQ19kS1FMV3FzWWU4Y3lGY0Q5bFNEQ2g2dXJMSlZ3VHgyTU5zUmdHR2E2VExzX0pIZEpJUXpJX01uOGVGQWpaZXZrRmZkeTk3azJNSlRGX3lHR0hSTEg5WHUzZjRUMUQ3R0o5YzY3TndPT042LVhzOVp5emhwYnkwaFp5bjFYamlmVmZqeEF4Snp4Tm9tNGtSMzgyZ3FfZG5Rdw?oc=5"
-},
-{
-"title": "Aston Villa vs Leeds Prediction, Stats & Lineups",
-"source": "Squawka",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLXhuamFpUDUxSUNvUjNIYjBTZUFHYk9Wcml4Z0lXWVBIVG9kdWpOdF8yRnZ1dExMUVdvSjNxeUhyQXhzX1ExMmJocnlwbENmY3ZjWDJNS1Z2NUVRYmc3TjAtamxvTFo2MUpNMlRZcVlxNEt3T3lSRjZwSmlodFNWTEhDeUZHcXJ5STVUZXpWRHZKZVpremxQSEtRVFVLN3BlbGNkLW5FZldCUQ?oc=5"
-},
-{
-"title": "Aston Villa vs Leeds United: Where to Watch, Live Stream, TV Channel and Kick-off Time",
-"source": "Goal.com",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUZxUmhWb1c3SzhSQVhYaGVnMjRDQUR1dmVYQzZGNmRKdDZuLWYxRjdXR0hrNGE2S3hjRWl4MWNZTHNaMWE2OU96R3hDclNYdzgwMTBub1ExcWZ5bEJBWHgwc2J6eDJQNWtLbW5nRzI1VEc3UnJBRHpLRlZ6aEh1NUpvM0owT2lmMHVLTlM2WE4xZzZjcWc0ZkQ5LUppWjlwY2JCM0NXWm5XNkw5bDM4X3hn?oc=5"
-},
-{
-"title": "Preview: Aston Villa vs Leeds United - prediction, team news, lineups",
-"source": "Sports Mole",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNjBWVFh3azZLVDJRMTJCNVpQVlpHNC1pNzNkZlJOX3UtSExySmZDczdnY2ttdDkyT2t1eGJiSUxaWjJaTzgyS3M4N0p1R0tUN2Z5OHFYREVhRWRfWEozTjMwYkgwZDdpblZpLWk5YldxWnlaVkRfckl3WWVqLXhxUTVJdzMyWjh4RHJWQ0EtbnpqWjNuRElna1QxU3RGYi1fYXIwTXg5eHo1SGpTd1hoaWxRNTJYRkhjcTU4?oc=5"
-},
-{
-"title": "Aston Villa vs Leeds United Prediction: Premier League Preview",
-"source": "Opta Analyst",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZnNweGxXcG9iZ3JNNHUtQXh5WXNxT0RCNFk3Z1h5Um1lVVZJNE01Q1lnYW93T2ZHTzVFRDlBeFByX2tDWDNBeXJUSWNyV19paHo3WU1DVlp3bmprbWhibDVzN0U5ampjSi1DTEpSWDhKZk1mSXMwR3JMOUN0dHBORnM3ZE1fTTduYzdmV3FNUEFHS0EyNXQtV01POUhndExsRXVj?oc=5"
-},
-{
-"title": "Emi Buendia contract U-turn surely on the cards after Aston Villa latest",
-"source": "Football Insider",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV1U3N0FoSGxsUUdOc1FMZEFXN2hvVTV4RzB6OVlvaHBCcUEwU1h2TXc4T0VsTzNRSU1PaDZta1BwY2NNbzA0Y0t0UXZUT3YwT3oyc2RjV25mS282d0pKLWFNR2puZVBPYjh6VmFqa3dFSk1CSWFibE5maEFIWmdYamU0UUh1Z2VtREdCbjZwUXdOVGQ1cURQeFBtbkVESTlwSVhHNmpCRmI0VGFXeVhTUHpheUhQZGkwY2Mw?oc=5"
-},
-{
-"title": "Aston Villa News Today: Buendia signs new deal until 2029 as Emery wants a Villa Park fortress",
-"source": "Dave.Sport",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Xck52QjE5Skd3aWtpVHV5N1ptYjBvU2tkbVBNaGVsaVh3U1E1a2laekd2MkJXSjBFcEFxNzBSZjRYdlBLUWNfTDIxMWUzOVdMYUd5ZUhHdXp1NFFnZEh2Y0tjRW1qdDdGeFNGN1BPRXNhUQ?oc=5"
-},
-{
-"title": "Unai Emery makes ‘worrying’ Villa Park admission despite Aston Villa's impressive unbeaten run",
-"source": "Football Ground Guide",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeGxJRVplTG1PUlNBZE1MNUFhaDJ6Q0lQaGhEQS05SVBGb0pycmlxQ08xQkE3TWZsb05ad0gyaUdBVmlvS1BnX281OXhPbkd4MGZhT3AyMmxrQkJVSUljYTZVdkdWM192YXMxMzV4NDFENTJJdFo1ZEhXTmZCMGVvdHJ6bmRUX01rTHJsTV9jb1Z0VHpNZ3VxcmZhaDVzYTk4ejY2aERqb0xkYXA2bi1CTVdrZGxGeTdCWllxNWlMLTdQN3d3UlJYbEk1cVVQQQ?oc=5"
-},
-{
-"title": "Team News: Aston Villa vs. Leeds injury, suspension list, predicted XIs",
-"source": "Sports Mole",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVTBkWGlRWW1KaVFBSjZjYlBlTzhXM2xzVHdNM3JrQXhfMC1pbE1EV1Jjd2x6Vzd2MTBqTFhTc05xXzVMMVFablRrdHA2U3BDZXdtSTQzNUl6Y3dmVFlSU1ZXUlZQUGVPd1BWcHV6TFJ6U1NEVGdDUGRRUWM0cTJpTm5LSVFVV2toMnhpU2dxcVIyMTNpMlM5Rm95ampPUzM0TUVjSFR5bWJSaUtVa0JkMEFpWGpBMEwxaEltY29MT0F6MGhxVGRub1NteXY0Slk1djM2WkRKZFE?oc=5"
-}
-],
-"created": "2026-12-25T18:58:51Z"
-}
-},
-"a85c893b7b5227423127b9fdfaa08c8c": {
-"fingerprint": "golos1",
-"created": "2026-12-25T18:58:51Z",
-"kickoff": "2026-12-26T12:30:00Z",
-"analysis": {
-"resumo": "Prevê-se um encontro aberto e com várias oportunidades de golo, impulsionado pelas debilidades defensivas de ambas as equipas. O histórico recente de golos sofridos aponta para um duelo com múltiplos tentos.",
-"casa": {
-"momento": "A jogar com alternância de resultados, mas com processos ofensivos produtivos apesar de sofrerem golos com regularidade.",
-"estilo": "Jogo direto e ofensivo, gerando muitas ocasiões mas concedendo também bastantes remates ao oponente.",
-"abordagem": "Procurar impor pressão alta e explorar as fragilidades defensivas do Burnley."
-},
-"fora": {
-"momento": "Fase muito difícil na tabela, com dificuldades em fechar os jogos e somar vitórias.",
-"estilo": "Equipa vulnerável a defender em zonas recuadas, com médias elevadas de golos sofridos fora de casa.",
-"abordagem": "Tentar estancar a sangria defensiva e aproveitar as transições rápidas."
-},
-"chaves": [
-"Fragilidade defensiva crónica do Burnley",
-"Alta incidência de jogos com golos de ambas as partes para o Bolton",
-"Momento anímico após a retirada do embargo de transferências do Burnley"
-],
-"noticias": [
-{
-"equipa": "casa",
-"texto": "Bolton Wanderers defender Richard Taylor charged with rape"
-},
-{
-"equipa": "fora",
-"texto": "Burnley have transfer embargo lifted by EFL after late filing of accounts"
-}
-],
-"apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "Wanderers TV | Wanderers v Burnley FC",
-"source": "Bolton Wanderers FC",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwbl9veVNfaEtYUlFwQjZqNG1YU1BHQkhzUEZoSjlrYVhYRjFHMmN5UlhWMlBXcGJOaW50dEkwUDBlTGtwczVlaHVjdjhCQWtiOE84ZU5qNnBIeUo0eGx2dU93dTRSaHRRbG1jV1F1emM?oc=5"
-},
-{
-"title": "Burnley’s mixed Boxing Day record ahead of Bolton Wanderers clash",
-"source": "Burnley Express",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOenVxQWVmajhzcnRpcUlRVDQyVEVSLXNHZEdxZmZ3VzQyQ25vOHc3LTV5QTBXN0l4NEdwNVEwVzlzQzZZUVkwVWsxZGZYZFRNOGFka0ZObDlrZmE0YWRPWEN6aS14Z0VpZFl5N3RuZ21kVVRxNm81WVk2aTZJYVQxSWdDTzBYQVE0eHZyV3pBMzhiU0lEREFGZmN5dldkWG95QzJnS29SaTdBelBjWGJSQkNFTQ?oc=5"
-},
-{
-"title": "MATCH PREVIEW: BOLTON WANDERERS V BURNLEY",
-"source": "Burnley FC",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUFkzSUVtdnQ1MVBsMXpwRVVpTkFRQi1sc3VCOG54YWZmMGp2TGxsVnRJaFNveXZQX1NmM2QtVGpxVE1jdHZ4MnhDT0tQYjMxVUJqNzNjaW5RNTQ2NVpGcW1QcWdmZjlBTTU2bkZCcE13Z1pFUC1Wdkt2WmpGb1I5OFd6QnZWMUZ3WnJfYWhQTHl2Mjk2?oc=5"
-},
-{
-"title": "Match Preview | Wanderers v Burnley FC",
-"source": "Bolton Wanderers FC",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0ycDZmTDVuNmlKMW8zZkNJSGpSYVkySm1PY3N0akFVdmgwcngya0puM2VJblhtQmI1Y3NVQl9aWVFRR2ZucDZKVWpwY1lDQkdPYTctVXJPUEpZdnRmeUVvVzkyU2NjVnprZVczeVBMdmFIUQ?oc=5"
-},
-{
-"title": "Wanderers players won't be forced to train on Christmas Day - Steven Schumacher",
-"source": "The Bolton News",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR3MzVERfdkVhUkgwNGdHNzBWWTZnaUpYcThlaXhUWjlDb1pQYVVxZzk4T2ZkX1ZodXo0czdBUGl5aXpvQjE3eUpyMXFYdUs4WEZkNURfa2VPNFVuWUtOVE9YUmdlTmtrZ2wxWXdKd0FtREx2cEdRWVphZXpFUjNBUDBfQmc5WVZpYXBpbkhsaFp1UEgxMzlYWThoQjVqV1dNMVE?oc=5"
-},
-{
-"title": "Pick of the stats: Bolton Wanderers v Burnley",
-"source": "BBC",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXWVluV2ZMdG95ZHZ4ZWh4MzJOM3RndEV4U3A5c3hKSGhaQ3liNjRLUkZxLU1LVDQ4bTZXSEhHMVFEZmhjaGxEQUxvd2pQajJYMGRkSUJDamJ0UmUzTlpGWlhlS09kYi1T?oc=5"
-},
-{
-"title": "Watch Bolton Wanderers vs Burnley live today: Who is broadcasting the match on TV and via live stream?",
-"source": "Goal.com",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRWVFNVA0T2JiZjI3elhocV94NHpKem1mWmk5MlpHbEZpakx3cmNSb2YxWm1MQWx3dmZMLWhYOW5paURmblNiZ1p1blZyandHVmpGXzBGVWRvM2VRaS04ckVmYXZZLUp6cE13THhaY0plLXpvY25qQmNzUXpDbWc1MTN6UDVhR2gxTW1wZ2RHdTNHTm1PbXpFeTRqQS1wUlVrUkRuODRmdzlFSjRWZzAxbnJmRjdEUQ?oc=5"
-},
-{
-"title": "Preview: Bolton Wanderers vs Burnley - prediction, team news, lineups",
-"source": "Sports Mole",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTFBQMlR3dXhFZS0xZjVPRS14SUZxel84QVowOGxZMURxdHdyMDZIYW05RnQtT3VMSkZ3RW84d0lld3VJM09MVjhncVNheHI4VU1iNlkwSUMzMjR2b1hZWlV3SWVsU3dhODdMUWlkeEdQbnNoWW0tNE1iV0UwbjhVT2JWcHZ0V2V1VHpRWEdWR0VnSTRRU2xHcFo3dmc2bHp1MkJkeFA5UUJmV3dOSUFlU2VPbHBDQl9oR0xmVVZ3?oc=5"
-},
-{
-"title": "Club Statement",
-"source": "Bolton Wanderers FC",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01bFB2VzF3akR5R0NZTHpmU2t0R2kzOGdFV2R0aVU0UVp2U09saDg5RWZIUU9ySFBFZGZzVGJrd1FsY3lTeTF4dXM4c2FfNkJtVVJkVVFiQQ?oc=5"
-},
-{
-"title": "Where to watch Bolton Wanderers today? Live football streams and TV channels for upcoming games",
-"source": "Goal.com",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZlk2cHFnX1BaVC1jQzFyTG9tOUZ0SU5xeThhMmwwZmJQbzRZd09YUUFqUHJyNzJkemZraTVZZzBoR0JBaVVGTUFhQ2dkdGV5RE1zYnRZbWUyYzVsTUJ3Nm8xckdGX1Z5ZU84Y3F2MnZaQm5rX2hZSjRWT1c5OHgtREQ2X3AwVTBUR25QTVJZRW9adVBjTG9jemZySQ?oc=5"
-},
-{
-"title": "Bolton Wanderers defender Richard Taylor charged with rape",
-"source": "BBC",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1bFhUcDNRaV9OU0RzY0EyalJFcHVlcHpaZzQyTlh1Vy1HWTFXVnF4VzJackxjNzROTXotYTk4bldFa2NWNGlZS0JhVFYwbkRSR2tTSEZmdkR3Z0E?oc=5"
-},
-{
-"title": "Bolton Wanderers - Burnley Live - Championship: Football Scores & Highlights - 26/12/2026",
-"source": "TNT Sports",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMEFqWjJ4R0NoM1J1UmxWS2pJTW1mbWdnTDlPNXNzRmlSZ0dfTFR4V2VRLWkxdTlVSllVekRXNVhlYl9oUzVmTFhvaHlqZnZvdm1pSkNMT0NPWGxuSFFwT3pqMTFIQXhVNDhZNl91b2c1T2R2eEZqbVhPQ1FrY0JTN2ZGN1c4YU1SWGh4MkdUQ3puNWNqVi1EN09jYzUySnctZEJ5Qk9NN0U2OFE?oc=5"
-}
-],
-"created": "2026-12-25T18:58:51Z"
-}
-},
-"4ef09d78018f0bcc1c0d7365760e00a8": {
-"fingerprint": "golos1",
-"created": "2026-12-25T18:58:51Z",
-"kickoff": "2026-12-26T12:30:00Z",
-"analysis": {
-"resumo": "Antecipa-se um jogo disputado e táctico, com o líder Middlesbrough a tentar superiorizar-se fora de casa frente a um Sheffield United forte no seu reduto. A tendência estatística aponta para uma partida controlada e com poucos golos.",
-"casa": {
-"momento": "Irregulares nas últimas jornadas, tendo sofrido uma derrota recente fora mas muito fortes em casa.",
-"estilo": "Bloco compacto que concede poucos remates à baliza quando joga no seu reduto.",
-"abordagem": "Entrar organizados para conter o ataque do líder e aproveitar bolas para o ataque."
-},
-"fora": {
-"momento": "Liderança isolada e em grande momento de forma, com sucessivas vitórias recentes.",
-"estilo": "Equipa dominadora com grande volume ofensivo e forte segurança defensiva.",
-"abordagem": "Assumir o controlo da posse de bola e procurar furar a defensiva caseira."
-},
-"chaves": [
-"Solidez defensiva do Sheffield United em casa",
-"Poderio ofensivo do líder Middlesbrough",
-"Regresso de jogadores importantes aos convocados do Sheffield"
-],
-"noticias": [
-{
-"equipa": "casa",
-"texto": "A gift of two returning players in SUFC predicted XI to take on Middlesbrough"
-},
-{
-"equipa": "fora",
-"texto": "Middlesbrough's Sunderland FA Cup ticket allocation explained as Boro left 'extremely disappointed'"
-}
-],
-"apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "Middlesbrough predicted team vs Sheffield United with one change from Portsmouth win",
-"source": "Teesside Live",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcTRuekJ1X3hMYm5fcklPVWZlWU5oT0RIWnBmeEQ5WjhDMlhPZmdIXzF6dzdLZ1ptdVozTzJ3bUlvVGVWaHVEV0ZPU0kteGVxX3lxMjZwYTY1UlZIcHZzTnJMR1pXZERBZU9naHJaMVlrYnpUTW5lRHpFMUVnNi1BOE5zOWUyQnBjbm1Wd1FCczA2Z0dHTXRySnZFYUlxRjVXVG91dXdfLXBkUHI0Y3fSAbMBQVVfeXFMTVRNdmJzeGQ4LXY3VVAtVHU4REw1ZjRONDZ2bHVpSC1SSG41WnF5YWJVd0xaNmtEM3BIMVU1NklEU2tNNDE0dld6QlNiRWJwLVM1VmYyb2QxQXFVeE13VDJWQXdVZnlTUGVDWHNncm1mdEJRcjZiM1otZ0Y2RkV4RnlKSTZKQlpadXprbDljVTJXUmNwZVdDakxFZ1RESVQ1VHJ2YkJZb0hUcE51U2ZobWpWSVU?oc=5"
-},
-{
-"title": "A gift of two returning players in SUFC predicted XI to take on Middlesbrough",
-"source": "The Star",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMjZ1OUIzOVUyY1JlcGI3dFJwaERqZGl4NU84UU1DT19QY1JnV2swcjlWeGQ5dU9wRHBEZ2tMX2E2TGZrR01qQWpQSDJ3YTBZNVZ0ZXR6RzZjZWFubEFwQkdYR2tuRlB6NGxRVmxSZzBUYjROSjBudXBrT1Z1Qlk5azBISTFyVFRpeDYzTzFLdDMzVzFZb2huZUx5S3hhclEzSDJRTW52aDhodw?oc=5"
-},
-{
-"title": "Pick of the stats: Sheffield United v Middlesbrough",
-"source": "BBC",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VVzRSZkFEU25vRTJ6UHNnS0c3VzB4ME9CMVpPNEk3N0U2UjZFY1lmSloxLS13a3hFR0ZGVTJwX2M0M21RMVlUckdKSm9yM3N3SU5LUjdXWjh5TUxUNmNzcWFaZ0g4WFJJ?oc=5"
-},
-{
-"title": "Watch Sheffield United vs Middlesbrough live today: Who is broadcasting the match on TV and via live stream?",
-"source": "Goal.com",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUtzWHdqTGN5M0VobVoxZTVxZEdISVNXOV8wU3VMMkI1WGNoRTZoRzlSNERaVHNLUjJsRURrMXNDSmdOZkV3YWhiekltVEx3MkNZSnNNYlM1VnU2ZHp0NERVQlVqRGluSW1qRlJRQWNQOU04dWw1alVMZEh5bzVKanozYUFJbFo5NXhyNkpwc0tydDBidVNNeVp1ZW95V3RxalREeU9pR05fWlpPY3gyTi1tdXY0WWp0LWN0TS13?oc=5"
-},
-{
-"title": "Preview: Sheffield United vs Middlesbrough - prediction, team news, lineups",
-"source": "Sports Mole",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQXdVdXkwMHJUcWp3eDk1SEhPWnVNM1N3OW0yemFQMDM3S1lQQTNfTUxSZ0U5MF8zM2Y0VUxqcnAteV9RcldMX0hRd0hOQ0Z4ZW4wYnpwTHFXM0ZZY2xDeXJRTUJOUjlyWGlKdU82S2w5V2VycnZSNEVLRVFBdFN2ZS1LSDVJTzJoak5YcEpycnFsOUxKbEQ3Yy1fQXVmMG5BYlppTGJiX09RZjhQaHJMdDdLazIzRGRNakRCS1d3TUxqbjhxa1VFN053?oc=5"
-},
-{
-"title": "Sheffield United vs Middlesbrough Prediction, Betting Tips, Lineups & Odds | 26 Dec 2026",
-"source": "Sportsgambler",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTEhsM3hYdklyTG9Ic0hjdHc1U19WWWo3VWJ2cnp1QmxrUUgzQ3R5eDYtVG5LRW9EcGp4eEZ3QmJBR2pMRGY0dU9LR25iZFJqc180NmpLVlc5Q0RDZ1ZOalM3VE5IVTdIUldiX0dqRHNSNTc1NFJHQmdTYXExMUI5VTlfaHU1cmJEQzBlTjFXWTR1c21kdHRRQWV6Q3RKVWpMWXdrV2RQMlRia3RMMmp3TlpMLWlrQXRiaGJ1NV9n?oc=5"
-},
-{
-"title": "Sheffield United - Middlesbrough Live - Championship: Football Scores & Highlights - 26/12/2026",
-"source": "TNT Sports",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbWViank5ekdOWmJPbTRSYkZjaTg0c1BOODRDTTgzQWUwcjF0ZXlPdE0xQll5UWlHTzM2UWNCek54VU9uU1Z5Mjl0VnVxSW5nWlZaZWJOWWlvQVRmMHFxQUpBVWFUbVBCd2hRdFJ5eHlud09UaHM1WVloMGNEVUpCNFpfaWg5bWtPNUNqUlp0SndGa0JQRk5XMGpDcjJiaERCcmtuMFl6ZjdTUHpYZHdqUGRnaw?oc=5"
-},
-{
-"title": "Sheffield United vs Middlesbrough predictions for Saturday (12.30pm KO): Leaders to edge another away win",
-"source": "Squawka",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWmlBaGI1RUIxUHNYMWV1aDVUOEgzTHg0SGFwRUg4cExnUzV4MmU0c0R2elJwWUt5SFY2b1FkckN1a1ZWRkRaUnpXS1otR1FrMnk5TUE4VXZrdnJYUGFGWTBoUnd0cDBrSWR3RzY5clJyamR4bi1PTVF4blVsNVNDblR2cVhKTlZqaExLRlhRcDZOcE03WEhGX2FhbjZBdjdaTkRRRTFMWElNdW8?oc=5"
-},
-{
-"title": "Blades v Imps: FA Cup hospitality now available",
-"source": "Sheffield United FC",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZbEZ4cDc3Z2p2YzRtem5BcTFhVTNvNlBLV1ZXNnZZV0FQU3dQRjZ0bVFfUkZXRFFpc2JCU05jZmhjOGJOcFBOZG0xUkpYOUgtZTNzQlJmbTVWd25uTlNQVHF1NWthOW5pRER4SGZVQ2JXdw?oc=5"
-},
-{
-"title": "FM27 predicts every player Sheffield United will sign if promoted",
-"source": "3 Added Minutes",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVWdUd3FJREtOME8tWTEtd015emgxQUFQeG8xWHdmdG4yRElnaW9Kck50dDlpU1dDTHlNRWRHM0kxTzQ2UnpKNmo1cmJJOWh6cUV5QWJtTi12c1NabzRUQi1YLXJoc3hNaDJLeVg5eVVlM0NRc0NIZUlhVGpkNjBhY2xlZC1vNkhFS0c5TlJnN0JjWFA2c1ZpaG91M2NFX29XdVJ4dGRyZHZ2Y3hhY2NZdW16bTliQTNZdjBLY1dSZGg?oc=5"
-},
-{
-"title": "Manifesting and remembering a double-promotion for SWFC and SUFC",
-"source": "The Star",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQU9PdFpwalViNTJYVElsa2ZtZmxrQ2k1enpELVNXYmxSbzBnSVdtQS13bWtGQmpISUNFZWVrMkdWdTVTY3ZJYnNyWjdtVFNNZ3hFZmpkVVFCVTlNdVRRZlJUazZNVzk4bUZTSGFMS1d2SEhlZU1WeWdFckpjdWRXMktVYkRqNlhfVjE0NENRbDdIbm95cFhIZGQtQQ?oc=5"
-},
-{
-"title": "Burnley FC v Sheffield United | Live Video",
-"source": "Burnley FC",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSnlFdzEyS0gxa3Y3ZnNsNzlWS1ZTSUJsRmR5OVhGQ1VZSnBfS216em1vWThSNnNPWnBJZk5fOGE2OERpbkRmdE9YZ0JQT3IzWHg3VnZpSm0xbTMzZVJXdFA2NjVnMHQ0UzlfV1kwVklrUkdhMjU3eTZ3bUJJS01PbkZOU1I0VzZGcHRlTWlYeUVJQQ?oc=5"
-}
-],
-"created": "2026-12-25T18:58:51Z"
-}
-},
 "0b8ecdf8f5e3a8d2aed9fb8c890c0f25": {
 "fingerprint": "golos1",
 "created": "2026-12-25T18:58:51Z",
@@ -3749,38 +3412,34 @@
 },
 "85f79b3f855635cf843b25a46139b0d8": {
 "fingerprint": "golos1",
-"created": "2026-12-27T11:50:36Z",
+"created": "2026-12-28T14:23:46Z",
 "kickoff": "2026-12-28T18:00:00Z",
 "analysis": {
-"resumo": "Prevê-se um encontro disputado, com o Braga a assumir as despesas do jogo perante um Marítimo em dificuldades mas a jogar no reduto próprio. O histórico e as estatísticas recentes apontam para uma partida com golos de ambas as partes.",
+"resumo": "Espera-se um jogo com tendência para over e oportunidades de golo, impulsionado pela frágil defesa do Marítimo e pela necessidade de afirmação do Braga fora de portas. Os insulares sofrem golos com enorme facilidade, enquanto os bracarenses criam volume ofensivo suficiente para explorar essas debilidades defensivas.",
 "casa": {
-"momento": "No penúltimo lugar da tabela, o Marítimo tenta respirar e vem de um empate fora, procurando pontos cruciais na Madeira.",
-"estilo": "Equipa com dificuldades na finalização mas que concede muitos espaços atrás, sofrendo em média 2.4 golos nos últimos 10 encontros.",
-"abordagem": "Deve adotar uma postura cautelosa no arranque, apostando em contra-ataques rápidos e bolas paradas para surpreender."
+"momento": "17.º classificado, em zona de descida e com uma série longa sem vencer, precisando urgentemente de transformar exibições positivas em pontos.",
+"estilo": "Bloco mais vulnerável, com grandes dificuldades para segurar resultados e uma defesa muito permeável (2.4 golos sofridos por jogo nos últimos 10).",
+"abordagem": "Entrar coeso defensivamente mas com obrigatoriedade de arriscar mais na frente para tentar sair da corda bamba."
 },
 "fora": {
-"momento": "Na 5.ª posição, o Braga vem de um triunfo caseiro sofrido e procura estabilizar a sua campanha fora de portas.",
-"estilo": "Ofensivo e criativo, com grande volume de remates (16.3 por jogo), embora mostre algumas debilidades defensivas fora de casa.",
-"abordagem": "Vai assumir o controlo da posse de bola desde o apito inicial, pressionando alto para desatar o nó defensivo adversário."
+"momento": "No 5.º posto, vem de um triunfo caseiro sofrido frente ao Académico de Viseu e procura estabilidade pontual como visitante.",
+"estilo": "Equipa dominante no capítulo ofensivo, com elevada produção de remates e capacidade para criar perigo constante na área adversária.",
+"abordagem": "Assumir as rédeas da partida desde o primeiro minuto, explorando as fragilidades do eixo defensivo contrários."
 },
 "chaves": [
-"Fragilidade defensiva crónica do Marítimo em casa",
-"Volume ofensivo elevado do Braga",
-"Necessidade extrema de pontos da equipa da casa",
-"Disputa intensa no meio-campo"
+"Fragilidade defensiva extrema do Marítimo",
+"Volume ofensivo superior do Braga",
+"Necessidade urgente de pontos da equipa da casa",
+"Exposição defensiva dos visitantes a contra-ataques"
 ],
 "noticias": [
 {
 "equipa": "casa",
-"texto": "Um bilhete gratuito para cada sócio no último jogo de 2026"
+"texto": "João Pereira quer transformar «bons sinais» numa vitória diante do SC Braga"
 },
 {
 "equipa": "fora",
-"texto": "Bruno Pinheiro suspenso e multado após jogo em Braga"
-},
-{
-"equipa": "jogo",
-"texto": "SC Braga bate Académico de Viseu FC e regressa aos triunfos na Liga"
+"texto": "Franclim Carvalho não quer Sporting de Braga a dar 'borlas' na Madeira"
 }
 ],
 "apostas": {},
@@ -3788,16 +3447,22 @@
 "source": "gemini:gemini-flash-lite-latest",
 "links": [
 {
-"title": "Acreditações J16: CS Marítimo – SC Braga",
+"title": "Antevisão de João Pereira: CS Marítimo x SC Braga",
 "source": "CS Marítimo",
-"date": "2026-12-22",
-"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5rX0dTTmNBRVJwdWNPeEtGbXVNaVZjaTdiaEFvRUg5czI4MWRMWUtSeWl4UndwaVVUUm9PRW9XVzlDZ1d0Nko0dTktS2RKQ0xISXBPMjhkY18xNVN5Z3h6V3hyNmUzdU16a0Z4TzZ6OVRNSm13bklB?oc=5"
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOclc5em1STzBpdkhWakt2VnBmZmlqd28wcHdXcDhYZDBYaVprVDd2WVZ6WlVORlRYY1F2eUQxNHAzbENyOWVaNGNyLUkwSEZ4QWJVOG5BN2FlOWN5WHFwbU04T2l1ZjdZWng3SkZrYTNkQzVxMzJXckJ5enBISmlfbFZjYlQtZw?oc=5"
 },
 {
-"title": "Um bilhete gratuito para cada sócio no último jogo de 2026",
-"source": "CS Marítimo",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZDF3ZWhDcmhsZGh6ekFoTlRmX05yR1REUU95MkxuVnd5RUhUeDRTcEhfQWQtVDVyYXRHdEhNSVR4TjRtaGdSUjgxQjZ4RW9pT3B1UDJjYjIyNGJYNEM5WDRtSERPSlFxU2VIV0Q3UFcwb0JuYWdCMW5JNjYwQUxLeWU0c0NiR3ZVWlpGX2lDWTFybGc?oc=5"
+"title": "Conferência de imprensa - CS Marítimo vs SC Braga",
+"source": "SC Braga",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRmM1eEZjYlBCMUo5dXNhQUVCTjh4LXg4VGJtRmRJcFNWckwxUjdsbUR4N0dldW9OdFV3aXZWV21feDRWcDRyRDdIZXFvVDRQdWI5TVdac3Y2RHIwN1R2eFpNVFFhQkp5azUxVmZQTUxybkR6S011WVIxYjdMWlV5WFVvd1E?oc=5"
+},
+{
+"title": "Marítimo x SC Braga: antevisão, ausências e onzes prováveis",
+"source": "zerozero.pt",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM0x0SXdVNjRaWTRiU1B6TE4zZXppaTk0NDFKZTBVTGhyRUFESVJkXzZsbXdQNElUTXRFOExXUFJONGhHb1NKZnliX1RhblVXMVV0dVM5WEZRMjFpZXhMQjJTY25OTWNDV0NTdFZ0RjJxc1p3ZWJOSkM4bDFHRGxMMjh2VUNNRkRkUWxEd2JYUHczU01LdGgtM2ZQaHpGVHc?oc=5"
 },
 {
 "title": "CS Marítimo - SC Braga Stats: Football Scores & Results",
@@ -3806,34 +3471,40 @@
 "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVnVhYUdLSWRmd3FjYjZaMzNFN0o4Yk14ZGhHQ2dXRkxla2tUMDJGblNMWDExTXNqYTJLbGtObXRBaFRIeW1vYWhZWklBLUNNbDJNRHlHcnAwcndHS1FudTJqN0pGUjRBTU1iT0NYczI4SXl6c3VtZlh2ejJaOTFuTVBmUHo2MGdSQ1hHVENHSFdNTGJrREV4Nkt6ZE9HQ0E4SjUtSFk5SWhNLW13WGxB?oc=5"
 },
 {
-"title": "SC Braga bate Académico de Viseu FC e regressa aos triunfos na Liga",
-"source": "SC Braga",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcnplSHFZY05iY1JwSWIxOW14bnRyZFQ0OVFsUWpOck5QNUdYeXozZlo4QkcwMDFvWS1jRkdFZDRTOW5wZWVldVlONWtLT3MzN3VBVkRmcUp5NmhfQ2FrZEpnWXlfTFY2WGpVazg4Mk1NaGI4OC1CZEpSbW9XOUxaSUZOQUhIa2hCZjlwUVFMY2tGTFdoa1N4NkFR?oc=5"
+"title": "Watch Benfica vs SC Braga",
+"source": "Fubo",
+"date": "2026-12-24",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HR0ZJRnJhNkJpcTNsZlJUNVFZNVJ1MU4zT0Q5Z3lEa3E4T0pfOFpJTjdxdi1NV2hkZTZIMmV1QVlXMnJoaGljZ3R5SnQwSWFCUDFuUTZxbVduSUhPcHFF?oc=5"
 },
 {
-"title": "João Pinheiro apita o Nacional e Miguel Fonseca o Marítimo",
+"title": "CS Marítimo x Sporting Clube de Braga onde assistir: horário, transmissão e informações",
+"source": "ContilNet Notícias",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSGZ6Y3lkaThOcGNQbjhrM2pxbzU2RkttMDE4M1M0a0wzX3pjUzFNcUpEdGJGcV9hS0l2M2xyRk1EdEFHZWp2SDRaMmE1ck9TbGtlT3QtM01IUjJPOUhiVWFMOHRpV3ZjdUhSRGJZVjk3Q0kxaUlPRmo3bjEydFdJQnFiVEJubk1LMnVMNzdNc0RXUGZWTWJEcExHZ0V4RWR1UU1GX0U2eWJYTm5GdDNmc01tY3AxTXh1Y0s1RGJXY0gzU3Jic3c?oc=5"
+},
+{
+"title": "FC Porto busca vitória contra Nacional para pressionar Benfica no dérbi",
 "source": "dnoticias.pt",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTFdjVGJZWG55S19sSThJa215RlpkSWhHT2RiY2k2SkRONklyUm9taGppd2VLM2JhWUFGNG5wWEtaT3Jyc3hMcU00S1F0QlRvSDduZ2hCQVY0cTZCR3QzdGktODYwRkJ5VGV4TUo5c0NiVmtsclpmbzRNN2pIcHVXdUhFVU1GZ3ZnV3h5OFJQd2VIUmh2U2NHOVZWeDVyR2c5NHZ3Sw?oc=5"
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRTdPU1JpVTc4RVRpVlJ1Y3dmTmozRXcxRzdwTTNpckUzNDBKR1BXc3hoVEdDQU83dVBUMGdUcV91aW1WUklTeXNOWW1ZRngxV1JCeU9aX0FqWXVyNVYwWmdUaUxacDhfQWZZRFlVSHd0bzJhQi1mcjlHaHVnYmZiVlZDLUVmemJmSERMVjgyWGJoMzE5ZWtaTGtIT2JhU3Vqb0dKUm1YOUVJbjc3SV9Yem1WWUJ3QQ?oc=5"
 },
 {
-"title": "Sócios aprovam contas do Marítimo com prejuízo: «Não podemos dar um passo maior do que a perna»",
-"source": "Record",
-"date": "2026-12-22",
-"link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxON3hocTQ3YWQ4enpET1F6NXVGOXhIenpwSzF0djJIZVJKRGROTGREWGJZX19oMFJ2eVBUcy1sVXczUlF2UE5zX1E5aFQtZjd5MmZjLVVTNHVTRURfMElzUVNwb3UyMTFLVnhiWjYtVkM4b0ozVFl3c05kZnc2bGpHczhHbzZLTFVsVHY5SERuTTJXQUljNl83NlpjQld4WWtHc2xiMjBwMFhqVmVGRThSNzhseVhuOEZIWGlwbUEza0NvQWlINm02aGMxWXlkdWFFcDA1NnRIMnZXLVBFRGpRNUtwMDViRUd3dHJFMVluaUE0WExEemtYa9IB-AFBVV95cUxON3hocTQ3YWQ4enpET1F6NXVGOXhIenpwSzF0djJIZVJKRGROTGREWGJZX19oMFJ2eVBUcy1sVXczUlF2UE5zX1E5aFQtZjd5MmZjLVVTNHVTRURfMElzUVNwb3UyMTFLVnhiWjYtVkM4b0ozVFl3c05kZnc2bGpHczhHbzZLTFVsVHY5SERuTTJXQUljNl83NlpjQld4WWtHc2xiMjBwMFhqVmVGRThSNzhseVhuOEZIWGlwbUEza0NvQWlINm02aGMxWXlkdWFFcDA1NnRIMnZXLVBFRGpRNUtwMDViRUd3dHJFMVluaUE0WExEemtYaw?oc=5"
-},
-{
-"title": "A temperatura das bolas :: Colunas de Opinião",
-"source": "zerozero.pt",
+"title": "Marítimo: João Pereira quer transformar «bons sinais» numa vitória diante do SC Braga",
+"source": "A Bola",
 "date": "2026-12-27",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4d09xRzQ5SnIyMFVuUUZ6ZjFsTFFGUDczdng3bWVfeFU1OU9Kb3FyWEhMbldpWk1RaDdrYWpxWWJJdFlraWRHTWROYUMwVzZ1SnVuYk0yWEJ1RVE5SWhhLXExZExQUGFBTkdwaA?oc=5"
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTG50Z283aTFsVVBXay1EWWRDVjNreTl6NFpfMjdaQ3hDTkMwNHFyMW53NHpRN2sxLUo2SW9ZRWZ3SlVNSVpWeEhRNTl5eWF2c2pFeFl5N1ZnbklBOTJjdl9JNzV3ODB2OUZ0a1FsaERaVlQ2eFNPWUVBXzB5NGhBSE02dV9UbnZzMGJqSFp6UDRKcHQ2SklYc3pOaWJKajhrUDl0MHlkbzNDZmZXcVN0QXp1UWMwUHlHbE5fT1VBQzBTSnVaZ0dKMzFPTDk?oc=5"
 },
 {
-"title": "Mensagem de Natal do Presidente do Club Sport Marítimo",
-"source": "CS Marítimo",
+"title": "\"Queremos passar de uma equipa de bons sinais para uma equipa que vence os jogos\"",
+"source": "O Jogo",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdG1TUW53RFA4MjlvemlHa0w1Rk9lUXBLOUsxVktoRy1JVnZVU3plb1J2Tk5fQ3FNRGFrUlRYcl80NEs4M3Eyak5zYmt4cFRkUWh3cTFYOUVDajd1QWNGSUU0dFM5OGduWkJUdUxUZlBWZWhnOEItekdKN0JoSWVUVkh1VGZPcE1KSnlFU2gtS0Vibnd3d3ZlUUN3Q1pqaHUyNFVXTHB3LTFieTVoclJwd0loX29XWkxNODlVd1d3eVB3Zw?oc=5"
+},
+{
+"title": "“O Marítimo é Madeira e a Madeira é Marítimo”",
+"source": "dnoticias.pt",
 "date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1F5dG94SGVYZFZkZ0djdUs2cW5hVEdINVRQR2hzbDBxX1d6VkxaOUdGdE52QzFzVjdVTTNSSmVVemdaWFVxU0hRRWpmelZnZkRSbmpQQjMydXc1YmxTdlpKR0lwWGE5dTM0WHJ3cUsyRk5FRkg1WWYwbnp5cWdONjBLYmttbFNXZ2FYVVNR?oc=5"
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdEo4X1NNYlRIckRTUFhqTW9EMzl3VU9xZXhrZC1wcmxfRHl6dnlDLVRrTUJ2ajJ2cDlfSllwQ0Ftb0VpMXFtaUk2UnpSczAwa0VTTnp3TlU2OTFfazVFNnZIajVYZHEyMy0yaHpUYkhIQ2RWemJVNkk4VDFaUjJiM2RfLXJEcEhXNVVNcVp1MW8?oc=5"
 },
 {
 "title": "Marítimo: Samy Bamba começa a justificar a aposta",
@@ -3846,57 +3517,41 @@
 "source": "SAPO Mag",
 "date": "2026-12-25",
 "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbGo3V0d5cHE5Q1NIbE5qQ09KTC0xTEZVZXF2Z3Y2ZnVCTGFXV01PNld3Q0xYSHBTUzFydk15aThyeHBRSVhaTjhVdTF5V0hnTjE4aDhIbWVVRVh3NDlOQ0dnSGdndU9tTS15UmIwMVZ5akl0NENhcU5Pek9CXzJJZWg0ZmFaZXp2cktZ?oc=5"
-},
-{
-"title": "Carlos André Gomes: «O Marítimo é Madeira e a Madeira é Marítimo»",
-"source": "A Bola",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdVljcHc1OFlvS2xITnZGaXlSSnpvWDBnRjkyaUFfczZyc0s0WWZNWEg3alFtRjFaM0IxV3hyaXlXTE9aZ3ZuTFc1R1ozVjd6SDBIQWw4N2JpQUtWUHRYVEctY01EZks2ZTFReVlOZmlJYVJzR0VtOVVaRW1hV0hKQl9wVWx3QmtEZU93R2lkX0lISHlHYUxjVEx6amczZGFaZ1lvNTQ3VUpzRGV4SmhJc1FR?oc=5"
-},
-{
-"title": "CS Marítimo",
-"source": "Transfermarkt",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOa0pxVXQ4U3duNTlGaW9ZeTk5aGlXOVJlY3lpYUpTc0ZkcDZVU001RlUxZmRIVThnZGRNQmZUcDhQVjV3LVFtTnNKcVFXZmt4elhZWjFWU0dwSXlySjhWWFNOZjNBU251M185dTYwZ3phRUhXUTBKcmJjeGFxWU9pbEVBb0FlS08waGZLejg4RXBubXVEYVR0eHlPeTFRNkUwS0Jza0xXVDNSQkFtZUxvb1JHWjh4bEdVNVFEazQzLTlLamhQdjZvOENiMXlFMkdKcU4zcGx3UGxRanp3MEhCXzdPQVBrOU1QVmxN?oc=5"
 }
 ],
-"created": "2026-12-27T11:50:36Z"
+"created": "2026-12-28T14:23:46Z"
 }
 },
 "c8d41176481689263151f32863984f04": {
 "fingerprint": "golos1",
-"created": "2026-12-27T11:50:36Z",
+"created": "2026-12-28T14:23:46Z",
 "kickoff": "2026-12-28T18:45:00Z",
 "analysis": {
-"resumo": "Espera-se um jogo tático e fechado, com duas equipas muito equilibradas na tabela e com médias baixas de golos. O histórico recente de confrontos diretos aponta para empates renhidos e margens mínimas.",
+"resumo": "Prevê-se um encontro tático e equilibrado, com as duas equipas a anularem-se frequentemente no meio-campo e a registarem médias baixas de golos recentes. O histórico de empates nos confrontos diretos recentes aponta para um duelo fechado e decidido nos pormenores.",
 "casa": {
-"momento": "No 6.º lugar, o Gil Vicente tem oscilado mas mantém boas ambições de chegar aos lugares europeus.",
-"estilo": "Bloco compacto que privilegia a segurança defensiva, marcando e sofrendo em média cerca de um golo por jogo.",
-"abordagem": "Procurará ter a iniciativa do jogo com cautela, evitando conceder transições ao adversário."
+"momento": "Ocupa um confortável 6.º lugar, procurando manter a consistência e aproximar-se dos lugares europeus.",
+"estilo": "Equipa pragmática, capaz de alternar momentos de bloco baixo com transições rápidas, mas com alguma ineficácia recente.",
+"abordagem": "Procurar uma postura proativa perante o seu público para quebrar o enguiço histórico frente a este adversário."
 },
 "fora": {
-"momento": "O Arouca vive o melhor arranque da sua história, ocupando a 7.ª posição após um empate recente.",
-"estilo": "Equipa organizada, pragmática e difícil de bater, com um rendimento muito simétrico a jogar fora de portas.",
-"abordagem": "Vai entrar com linhas juntas, apostando num bloco médio-baixo e saindo rápido para o ataque em transição."
+"momento": "Logo atrás na tabela (7.º), vem de empates sucessivos que demonstram solidez mas falta de eficácia ofensiva extra.",
+"estilo": "Conjunto organizado que gosta de ter posse de bola e privilegia um futebol apoiado e seguro defensivamente.",
+"abordagem": "Manter a identidade coletiva, controlando o ritmo do jogo e explorando os espaços deixados pelo adversário."
 },
 "chaves": [
-"Equilíbrio estatístico acentuado entre as duas equipas",
-"Histórico de empates nos confrontos diretos",
-"Rigor defensivo e pouca largueza na finalização",
-"Ambição europeia do Gil Vicente contra a solidez do Arouca"
+"Equilíbrio pontual e exibicional na tabela",
+"Historial recente recheado de empates",
+"Baixa média de golos nos últimos jogos de ambos",
+"Disputa acérrima pelo controlo do meio-campo"
 ],
 "noticias": [
 {
 "equipa": "casa",
-"texto": "Gil Vicente procura quebrar malapata contra o Arouca"
-},
-{
-"equipa": "casa",
-"texto": "Gil Vicente está de crista apontada às competições europeias"
+"texto": "Luís Pinto quer Gil Vicente proativo para contrariar futebol do Arouca"
 },
 {
 "equipa": "fora",
-"texto": "Arouca celebra 74 anos com melhor arranque de sempre no futebol português"
+"texto": "Arouca aponta à vitória em Barcelos"
 }
 ],
 "apostas": {},
@@ -3904,10 +3559,64 @@
 "source": "gemini:gemini-flash-lite-latest",
 "links": [
 {
+"title": "Gil Vicente X Arouca - AO MINUTO",
+"source": "Maisfutebol",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE45MGtSYlRvNC1GS2QxM3RUOW5aakNRcERDZDNTRnFqNWlKWHI4VWktOFd0eXRJRENrOU4tOGxQVEw4OEczMXFQMFAtNk1GRkxDaEFoY0NMNGdaQ0Fic0hLSkJIUVZGWHMyVDFVZFh6NFcza2xiakx3?oc=5"
+},
+{
+"title": "Gil Vicente x FC Arouca: antevisão, ausências e onzes prováveis",
+"source": "zerozero.pt",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU0tDUlBTOVc4b2xIV293TFFLVDA5UFdEdHg3Z0Z5VUo4a2hnZG5DaGJqSFZsWENKNDB6emRkaXhRNV9pdFRqRlFLX3VnZ3dzRWRtV1hIUWVqeUwzTm5YdGczczFaeUMtMWNsX2I0ZURLU0R2RmVkem50ZTdfbjg2RjBKYTF2UFNXZ0twc0dlV2JsUDNUaW1qR2NpTkM0UEc5RkxxMQ?oc=5"
+},
+{
+"title": "Gil Vicente vs Arouca: Portuguese Primeira Liga stats & head-to-head",
+"source": "BBC",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IWjhpRy1STTFIcmVVQ3lVSDJoVFA4X29QQ3llYTZOd0FjbGF0aGpMb29BcjFlek11Nk1wM010SHdaVmdrZ3p3QTBjbFIzM1dUam9yeHN0cW9mcWIxQnJMby0yUklGQQ?oc=5"
+},
+{
+"title": "Futebol: Gil Vicente recebe esta segunda-feira o Arouca em Barcelos",
+"source": "e24.pt",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15Q09KNGxxdGFqVEZWVDk3dmVSd3JzbXgxWkNidllJYUhWbUo5Zy1VQmVQNG5WVi1XR3lDWWZ1Tm92RHdBWmxVRGd4d3BBOUpHbWVHakZLZmRHQUNqR3JlMlI3OA?oc=5"
+},
+{
 "title": "Gil Vicente procura quebrar malapata contra o Arouca",
 "source": "Record",
 "date": "2026-12-27",
 "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaUNoOTZYdE9kdzNxZ2VqdTRiRjAxYmpsQi1zOWJvS3FyN3A5WTIzRXk2dXZaNEtWd3BqR3FhMzNFVEhoWHdTYXlXWklucXFMaVZBYTF6YWc3cExlRDJzM29ZemxkWk1naXQ0bUZpSkdjZ3pUbDNtcEdKQ1I2TlprbUdPWEJPTGhWMk0zU056azFRVUpla2tEcFRKT3RiNW5fTFBhRFhwVGNkbW5VakxLVzJGVVdJNGw1OVdUblkxU1JYbEFqZHFsMDlfNTXSAccBQVVfeXFMT1BoVUNOOVd3TVBoaXk5enpHQUJjcV9VZl9iNXp5Mml5U0UyVU93UzZYdnpfQTc5S2pmU3ZNU0JCRVdPUW80MjBlVm14WGY4YWRFaENfaW1tNkJFbjNGN04ybjN5TDhMcWk2UXpOc3ZQdUdCT2FaX09seE9HZ1B5SzYyLXp1cVc1T0ZZQVAwTHlOZjU1SDBMZHBYMkhER2kyZHQxc3FXdXRrOVlVUnYyTkxnb3Vlbk8wTm9OQ3A5cWxoSjdNS09VQQ?oc=5"
+},
+{
+"title": "I Liga: Luís Pinto quer Gil Vicente proativo para contrariar futebol do Arouca",
+"source": "Lusa",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb2hsYmV3alZiZmttTkF6Y0xmT0VQaGozUFRGcG9tOWZFZWxKa0s4SDZYeXlwS2p5VVVMSlRwWllmTzl0N0ZzVHc2MU5xbWNLYm9EMEJpTjAxT1Z4OXFNc1ZJalVwVzVKSkIyQ2FlRlRQQVJpQWJvaVI4d2xWWVg2N1lINEx0LVZLWnFPT3YtY1hMOWc0Nzh4bC1Ydk5VZ2w3ZmYtOENETWJZUzhreGFDdGZGdjNsUV9hV29vM2NqLURsdk8xbHJqOEZVY2FZVlQwMXZBZ3p3?oc=5"
+},
+{
+"title": "Gil Vicente FC recebe FC Arouca nesta segunda-feira",
+"source": "| Radio Barcelos",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNXFRdmZiT2tDVDZvVVZmRnVUQTdfS3BQbDV5T3M0R1B5cVltT3BMMUFuYW5YSmdPaU9yaWhiMm54UUxqSjhGZjNYQk5TQS02WXZJV29faEhhZ2ZYeG95dTRFSDl3Q2Z1Wm1XMEdJaERKMmdWVUVSb2pndkdhUUVoZWNXRWxHQQ?oc=5"
+},
+{
+"title": "\"Arouca é uma equipa que quer ter a bola e que nunca abdicou do seu jogo\"",
+"source": "O Jogo",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVWZ1eEhrN0hidWZLM0U1UTg5bDdqb0dJUDZtdnZ6cEQzenFQa1FROGkwMGxIbXJyZnVpQnNsdTlpZlhTaTdOWGdJV2NobUktcnlJVkxUX1BsaXYySXV4bDVBbjVtaWI0dmJ2Y2N3YWlUVFhka1czcEQzenFldWl5amk5TmpBOFNpRWlla0xFcnBEa04tdTJMdnlIZnZESjN2QWl2QUd4cWNDbldJWEp5VG1xcW9YX3M?oc=5"
+},
+{
+"title": "Vê BC Barcelos Gil Vicente x Esgueira Aveiro Ecovalor em Direto Online | DAZN PT",
+"source": "DAZN",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc2lTSkl0eC10bUZYdnVlTC1JT0JPdk10OU5NaENNY0ZtLXVRbHNzTk1YYkxzWnl3V1FBcjdXMGhVaEFRTjJldWRmdU9BNmVSODlZcVlxbzViRkRLTS1oQTEyS095bGtudXNROGpRT0RSMFRXa0NCTVVRZUU3WW1rMlVKUS14UmlSV1d4NA?oc=5"
+},
+{
+"title": "Vítor Severino promete ambição em Barcelos: \"Vamos lá com o objetivo de ganhar\"",
+"source": "Maisfutebol",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORmtjMklsbjlmdHBJNGFESDBCSkNrcWVpZDl1UTlMcFFSOXdNV2UwVndEODZXRVJFLXRGeE1Ga0VqN01QZTM4WGt3Q280Mm5VSlhreThiWW5FYUVHcXctT0ZaVnpsekZTbWRSd3BlX3pIRkFIUVZkaGFOay1LdWpXT2lJSTBSVWd6ZGw5dml1dU9KOWpUYlVuTHVsWHg0QUVWVzJGMFlCTE5mdmM2M3dzN1ZFd1FpZw?oc=5"
 },
 {
 "title": "Gil Vicente está de crista apontada às competições europeias",
@@ -3916,103 +3625,45 @@
 "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdldaUHA1Uk1DZEhmdUJPOWNCWFVSdTNOOFNIVGNuWjYyNmVhV3JXNTR1TmtNX2NlUWFfcC1iTU1ObnFkUlZBR0hpTy1hVjRGUnpRdnp3VldNaTF6TXdURUpweEhjeTZXR1FDdFpSVmpKTHN0U3dteWtUUzV5ZkI0UFJ0cms2ZDZIUDRHdzlSVFdxb2s4enMtNi1JTE0yZk1CZVNUVklHWkoxNWJuWGhZ?oc=5"
 },
 {
-"title": "Arouca, um clube que aprendeu a reinventar-se | Futebol nacional",
-"source": "Público",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWWJoQjdXNko5WkIyNldYVENfXzF6MEdZRjZMMUx4QzZNN1JfV3ZnSVNWY2xjVHI0cm94ZEdyX29iZGhQakJZdHl4cjVZSFdDSVJKTTRlbUlEMVJRRHlPUGhla24zUldvZWhNOEVSSVZ3TWtpbW5OS2k5M0JqZEkxVEpVSU1jdTNYeFN5Rnk3U1hfMEQ5UnpWbw?oc=5"
-},
-{
-"title": "Calendário da liga portuguesa 2026/27: todas as jornadas",
-"source": "DAZN",
-"date": "2026-12-22",
-"link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbFpPSlFnelJJdnAwRFhmTnM3NVFPaVNuWDJGTWN1X0xYR1lHd05yS3l5TGRMYmFnb2trVl91MnpKYUNSaVhqMjE4VXYzUk5sU1NMd0ZVWFdpLTFuQjVuRlhRNlFmVUNTZVJSVjQwRWl1RkJocF8xeVA2STk3RFphMEpUa0R5Y040UmVBOXh6dUFZVU1ERTFmanVhNUhDZW0tUVNXdklrTktCcmhGMFdVU1MxRFR6QkZHZXFLbkd5YXFvU1FDandEUVhjX0pLZ1FGRVR4MWxfNjNQQjhuTmJZa01aYkxZbDdwa0pONTd6ZU8?oc=5"
-},
-{
-"title": "Gil Vicente x FC Arouca Palpite Inteligência Artificial",
-"source": "Livetipsportal.com",
+"title": "Vítor Severino: «Gil Vicente está muito próximo de nós, emboram tenhamos estilos diferentes»",
+"source": "sapo.pt",
 "date": "2026-12-27",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMjZETE9abkNObk5iWWhxeGthUVFDcVhWR2dIRGk4bTE2ME9NdU45WUlrbF9UT3pzSk9qM2t6alhUTWRPd3dyd05scHV6UTlCTmJVUDFsQ2dVLVNvY0d0VldPUzQ4M3BNOHFKb0JZZW4yTmlRai1MR0lvSlBLaDBtR3Zvb3lDSW02MDFZYXdIMEFhZ0ZpR0E?oc=5"
-},
-{
-"title": "Gil Vicente vs Arouca: Portuguese Primeira Liga stats & head-to-head",
-"source": "BBC",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IWjhpRy1STTFIcmVVQ3lVSDJoVFA4X29QQ3llYTZOd0FjbGF0aGpMb29BcjFlek11Nk1wM010SHdaVmdrZ3p3QTBjbFIzM1dUam9yeHN0cW9mcWIxQnJMby0yUklGQQ?oc=5"
-},
-{
-"title": "Gil Vicente x Arouca: time da casa busca encerrar jejum de 19 jogos sem vencer o rival",
-"source": "懂球帝",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43M3R6V050blNxVVAyd0dsQTQ5QmNabXA0U1Ezb2dmcE1ERzhqTFlFZWV5OER2S2o0ZDMwV193V3FpZ3RKQ21XSnprekpDbmc?oc=5"
-},
-{
-"title": "Casas de apostas no futebol: a mão de ferro em Inglaterra e o braço-de-ferro em Portugal",
-"source": "Público",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ2hCV2Mzb3M5cG1ieGZGXzc3LTJlaXlYSUhkS0M0UFREbVJZU3VmQk16dHluRHdQajJpOThtUmtNMFA3M3dTS0l5Zy16NWYxalJ6YlNvbFBtRzRmR1E3UlBNejkxTGdacndmM2d5MGo3Tl9Pai1VT3dqUENaYzkyYmJxS1g2LXd2bTVLUjc2TFVfWVk1bjhvUmJfak00NG1GMERkZFZzNTFpUWY2Q0wxbjFfUGtRM1Q0aU10M3g4dnM?oc=5"
-},
-{
-"title": "Presidente do Gil Vicente aponta a conquistas futuras: «Continuaremos a honrar a nossa história»",
-"source": "SAPO Mag",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPM1JtRTFtOGEtbk1veEJUUTNMMjVwdk8xMllPTHRDYkhCMEp2bFFtMjNMWnhrdE5aejN2U0gyUExMUzZRMjVqWjZLSkxLUm9fZkdGcFZpbElaRkh4eUI3OWJpb3BLemEtTldqdDZvSTROSlFJaHZsQV91SlB6QmtfSWVsSDVxVnhGOXQ1dDM5Y0ROQUNYVlRPS2RQOE9QOHJ1SS1ucDZiUGZ3QTNDRlJpcWU3WnZ0bDhDUFE5NEY2LVZiV2MydGJZcEd2cHplNHpYdnE4MGdtc0Y?oc=5"
-},
-{
-"title": "Grandes atuam em casa nos quartos da Taça de Portugal",
-"source": "RTP",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdFd1T1RHOWpSc0kxLXlGQ3ZJZWdDSlM3TmJQY1NaWHdrMURiU05tY21BRnVjSGNadHpTeGVzZG5sWjhkVUxIa2Z3cUtZdkpwUXdIQjRkcENhTHMxdTJYYzdYRU5jTTFaWHl4UG9YUUNZUFBybEthQk9vZDl6VnF2bWVkcF8zTTZaWHoySzlMVHY2WmlmX2E5cW9qd3RoRkFramV3SHhJb2FkMnc?oc=5"
-},
-{
-"title": "Lucão explica o cabelo verde no jogo contra o Sporting: \"Disse à minha esposa que este ano ia pintar de todas as cores\"",
-"source": "O Jogo",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNN2trclF6NTAtNm5VYkZhdVVuNXl3R0VTU01NV0RXU1o4c0tORU5wbmJXSnlrMzYzTzJYVjJqZ2FGdG05NHdPbE43cnlHOUd6Q1N4M1FfbnVfNjVXWUZBb2NUOHFVQ2syd2NyQnJiYzlIdWtUMTJJVk82MEtHYkQ3c3ZyU1VnNE1TeXR1UENZVWlTS1VhUUxoR2RmQnRhREJHblBBbjRWX2Y0emY0dW54Q2Jpd2pvVVUxRkxNYi0tUmZtanhWMWhZTGVrVnlSWGRWVUtaY2t4cEhwYVdXNXBnVjZOdFQ5cTJTNjhkSlFQTXZ1Njg?oc=5"
-},
-{
-"title": "« Honrar a nossa história e a projetar o nosso Clube para novos desafios»",
-"source": "Diário do Minho",
-"date": "2026-12-24",
-"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOenBsR2dNWGI3dmhNd1NwZWZoMzVvdE9Hb0ZMbDg3a29WM1VRekZIZjltcTA4WTQ3Q28tQVlOR1lHZXFHRzBzTExadlRZWHB4SFN5XzhSdDB1MzBMS1pmWWExSmNyOXdwRXlZWVRDc21NZzF3YjBBdFVQRHV4ZU9IQ3VLTzlqaEtDbUtYWTc5SS1WZUVCenhJSWEwYm84RlhaTTBqOTAtby12N0V2UFlYbFBfR0xVNXF0US15bEpPYTV0Mk5sbjdnS1ZGM01FLVRCRFZrSEpVQ0JrZ9IB3wFBVV95cUxPVGhUYXZpak5BUXlEZDhpcnBmRVFqM1B2dDZ6V0RlalhkbzJGZFI5MTNSVG81SF9YZDlrbGZGc1RrYlRWbGpWd2Vhdm9VYTVjU0wwTUNlTVlRT25BbnJHdVhhRV93NHcyVk1RajU4dHhKZkpHQWtGWkk5czF3NWtNZm9OQW5Pc0VkTi15VW93VDVjTkFwRkVMaEFaQy01YVpyTjVFaWZZOUdmVUxQX29EY2ljUWhfcmcwX1o4N05zTnpTQWFJTGIzWUxpcmxCeUJ1bTlObmUzRTlaakx4aV9n?oc=5"
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY1k4a1hMZWF3ZW9PT3ZVVl83VHR4b0lNZVpqLVZJZUVQSWg1VTlwekFoSkk4N3k0b2RrdldkZ29qbXN0d1poUU9kMFpTdkwtU3ZwdmxUM1VManhFS0o2dDBqdE1BTExUUWVUNVpka0FUQ1ZNRnp0eUJXYUQ3c2ZsTjNDcTBDWHJ6TTlKS0wxc3NLWWpKU1hCTm5sRVJEdmktaTdiY2VnMnJDX2o4VmtxaWhBRjZONDJ0MDVZMEhIbEhhcUw2dnV0QWExSjEzNTNZenc?oc=5"
 }
 ],
-"created": "2026-12-27T11:50:36Z"
+"created": "2026-12-28T14:23:46Z"
 }
 },
 "fdb2a62776da25e9c6cfea171b08cec0": {
 "fingerprint": "golos1",
-"created": "2026-12-27T11:50:36Z",
+"created": "2026-12-28T14:23:46Z",
 "kickoff": "2026-12-28T20:45:00Z",
 "analysis": {
-"resumo": "Antevê-se um jogo de sentido único, com o FC Porto a dominar por completo as incidências ofensivas frente a um Nacional remetido a tarefas defensivas. A alta produção de golos dos dragões em casa promete um encontro produtivo no marcador.",
+"resumo": "Espera-se um jogo de sentido único, com forte pressão ofensiva do líder do campeonato e elevado potencial de golos. O Porto cria muito volume e defronta um Nacional com carências defensivas consideráveis fora de portas.",
 "casa": {
-"momento": "Líder isolado e invicto, o FC Porto atravessa uma fase avassaladora, marcada por vitórias recentes renhidas mas muito produtivas em golos.",
-"estilo": "Equipa extremamente dominante e vertical, com uma média de 2.7 golos marcados por jogo e um caudal ofensivo avassalador no seu reduto.",
-"abordagem": "Vai entrar pressionante e com intensidade máxima, sufocando o adversário no seu meio-campo defensivo desde o primeiro minuto."
+"momento": "Líder isolado e invicto, com uma sequência impressionante de vitórias caseiras e alta moral.",
+"estilo": "Ofensivo e dominador, com fluxos constantes de ataque, elevado número de remates à baliza e enorme eficácia.",
+"abordagem": "Entrar a pressionar alto para resolver cedo a partida e colocar pressão direta sobre o rival na luta pelo título."
 },
 "fora": {
-"momento": "A meio da tabela, o Nacional vem de um empate caseiro e procura gerir as emoções numa deslocação de grau de dificuldade máximo.",
-"estilo": "Equipa recuada que sofre bastantes golos fora de portas (1.5 de média) e aposta em blocos baixos para estancar o caudal contrário.",
-"abordagem": "Vai abdicar da iniciativa para se fechar com linhas muito compactas, tentando resistir à pressão e saindo esporadicamente em contra-ataque."
+"momento": "11.º classificado, alternando resultados na tentativa de se distanciar da zona perigosa da tabela.",
+"estilo": "Bloco mais recuado quando joga fora, apostando estritamente em transições rápidas e bolas paradas para surpreender.",
+"abordagem": "Maximizar a concentração defensiva, fechar linhas interiores e tentar resistir à avalanche ofensiva inicial."
 },
 "chaves": [
-"Poderio ofensivo implacável do FC Porto em casa",
-"Diferença abissal de qualidade e momento entre os dois emblemas",
-"Capacidade de resistência do bloco defensivo do Nacional",
-"Gestão emocional dos visitantes perante a pressão inicial"
+"Poderio ofensivo absoluto do FC Porto em casa",
+"Fragilidade defensiva do Nacional como visitante",
+"Diferença abismal de remates e golos esperados",
+"Necessidade do líder de alargar a vantagem pontual"
 ],
 "noticias": [
 {
 "equipa": "casa",
-"texto": "FC Porto retoma preparação para a receção ao Nacional com apenas duas baixas"
+"texto": "Líder FC Porto busca vitória contra Nacional para pressionar Benfica no dérbi"
 },
 {
 "equipa": "fora",
 "texto": "Técnico do Nacional apela à gestão das emoções na visita ao FC Porto"
-},
-{
-"equipa": "fora",
-"texto": "João Henriques: «Vamos tentar parar o FC Porto»"
 }
 ],
 "apostas": {},
@@ -4020,115 +3671,107 @@
 "source": "gemini:gemini-flash-lite-latest",
 "links": [
 {
-"title": "Notícias - De volta aos treinos a pensar no último jogo do ano",
-"source": "FC Porto",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUjJWUzFBTFFRYWduQVZyRnBCQTZUb2VEdGZTUEZpaXFkc0t5MDNnX0dVclk0cmpfOVE3MUFKRG5jT0JkVlZ1enhCczR2b2taWGF3OE9VSG04bUdNc2g1NE41LV9fcmNFLTYyaWpoODJRajJXQTVFX0tOWGN3aFRsbDB4emJTT3hZUTZLNl9BRUZwQUEtS2FFZEhSYUFqT2M?oc=5"
-},
-{
-"title": "Apenas uma opção contrária a Farioli: o onze dos leitores para o FC Porto-Nacional",
-"source": "A Bola",
-"date": "2026-12-27",
-"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbjZsdkdJSlhWUFh3VDJFaDlaRnViS1dMWFo5UF9GZXg3VFpUN3JITlJpYkxINzUxYjdCV2JUVUpJR1NpT2VKbUZEbzB5ZUVDV3FlQS11bGZnU21OdlFQLWg1SWh1OURfY3NyX3RIbVk1TF9Zb0ZRYkdDZW9YTy1HYWhyZ1pETl9fNnFyQ19MQmU0OTRNcDVsVWtOOFUyYlNFd1hVaDJnazdCdmp0dEk2UGtNcG1rUkNuUlZya0p3cmxkNExHSVliSWJYbw?oc=5"
-},
-{
-"title": "Técnico do Nacional apela à gestão das emoções na visita ao FC Porto",
+"title": "Líder FC Porto busca vitória contra Nacional para pressionar Benfica no dérbi",
 "source": "RTP",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcUUwOGp3blV3NnZndnZob3AtMzloRGZ1WVdvbVRvRXd0MF96OHhrSXVodHh6OGVTa1NhVXVVRUJTQ3VTMGdyNVhfeHVtd2IyZHprNDhrTDYzWjBRaS1MMmx1TVgwQl9IbUdfZlIwUnlRZzFFNlNzY2hRNmVReWxrUkgwcW5YSURjY2FBZVdSaUVsMThhcExIRUNpV3dTQkVNeG82R1RJS1F6UExDMTVaRjNnTXRiY1o0a3BmRVhMQQ?oc=5"
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQUlsaDNESTUxd092WGI4QTg0UjVsbklQU1Rkcjc4Z1BuYmdZei05TnRyWlBxWHdlZlhBbzd6bWVNUTQ5a3lFQXkydVN1ZGhfejdVb01WNkRBejZsa1VZU3dHbm1US3pDaGpTVW9Bak5RREk0WXZ5RHhCTm5wM3hsNFJUdWpwd2NWbW8xRHJUWEwycmtQOFZVN3VEcndCeWhOTU01Qi0xbTRWdmd4QVR1N3Rnenc1ZXlDUXE5OC1KUQ?oc=5"
 },
 {
-"title": "FC Porto retoma preparação para a receção ao Nacional com apenas duas baixas",
+"title": "Os onzes prováveis para o FC Porto-Nacional",
 "source": "Maisfutebol",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUWxCb0Jyb1NLYTZpOXY4OFJrZzVnbWZjbzltYll3NWlOdzdkNF9jeFUweENLenN3cEIyd0ZFMHBoZ2hqYklLR0t5dVVFWWNsUDhuT0Z6OWpTLTVUU3BZTVdMN1ZjRXQyd05FZW1HZ2VSUUt2aHAwV0QybVZvN0xxN3hDN09iamxFMTRmem9CdnF5ZktfRWRGV0NDVWdvcE5OSjRvV2g4dFRWWXprVzNMTTlaTk5wMy1U?oc=5"
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX0FMczhyMHd0U0NQVG1iZHVmZ2N2YjZLVmxCY0NoM0RVSUVRTmNzWkk5YUU4bDQ0R1VMUzhZbTRkU3piNWxmclA4V1NOZGhSUF91WmtMb3E4OUVlZjcyY2hQdVFVYVRzUFdaVHJtb1JaYmhkZFZyYy00clBfTkk5eUZYcGcxSHBSU0Nfak1VaE9Cd0padjI0bmlhMUJHM2R6Mk5GRDRmcS1lN1E?oc=5"
 },
 {
-"title": "João Henriques: «Vamos tentar parar o FC Porto»",
-"source": "Record",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc3NMSVRIcW56ak5PbDZadG1wQjVrVkNqWGJCY3hoX2pqQXB4LWdPcE1FeTJfaE5ldDVSWnZUaER0ZkF6Q1VTQ2ZsUFZPMVgydTZEVHpQdURsMGlfa2xWLUxwVFh2VTdjczNmdW1NZjJxSDdHeEFiQWVJTjNNdzNod2hmSDVYN0lhakZucGp2TE5fb053QTJ3RjRGS3J3bFlyRU1DRlV6WkNnMXJoZHc3VldLeGlESTVqNnA3d3BR0gG4AUFVX3lxTE5FaWlfd25FWW4tLWlacWxTZ01qbFQ3cEdTT1BrQlMyLWY3U3FMTjVfd21iUG4yZlF5dHZmOWNVUjhVaER2bGZoVGFseTdGOXBPbEJLWEotdWg5NGFmRVFmZ0JzOG94RXdTLUs1czZRV1RKdFpfN0prdXFTbk1DTF9oSThnRVdPQ0NLU1EzMy1pM3RNYmI2aVNpZ1UtcWxPUF9LLXJCa2RfNzFuWEhxNHJlSEhROHlyUmE?oc=5"
-},
-{
-"title": "Prognóstico Porto vs CD Nacional - Liga Portugal (28/12/2026)",
-"source": "Observador",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY2FsMmlyVnBzS3NSb2t5MFB6X2t3OVJrNml2b2g1bmlodnJqbWdXZWpyLXVqam56bTdCN0ZwcWVNQjRJMjF2cTUwQXk0SGgySHZYMFpndHNXeXUtTGp0anZYMUlUS2txdmZIN3ZpM3NTRUJ3MlVrcmU5RFdnSG9RVEF5RlNpVU9HTG5mQVBVNU9raUc5SkpHUg?oc=5"
-},
-{
-"title": "João Henriques: \"FC Porto? Não há impossíveis\"",
-"source": "Sport TV",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSFdkU3NTSzFmOFFsc244OGtSSlY2NHh6MlRVQTd3bDJIQ1hjeldNRXZDN0kxRERDT3lFaU5zTVRTTWlselB2UGxGQUo1a0FjeFhzeHdlem5iVkxJQllkU1VZZG1tTDJvMF9mcFJkWUgwYzE3akJtS25QY0lGVzlfN1htY1h4c1NP?oc=5"
-},
-{
-"title": "«Preferi treinar na rua do que trair o FC Porto»",
+"title": "FC Porto-Nacional: dragão quer fechar o ano a sorrir em casa",
 "source": "A Bola",
-"date": "2026-12-27",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSlBLVzBuMGNGZDJ2T2NIT1BVN0hYeFdqaFB6VmZTdUxNQ3JRRzBCM3h1N1A4NFRCWk95Sk9IVkNWN21yOVpXS0F2UmsybnQ0WDIzd1RxV21oM3V1dkZldDJsZnFKaEFfRDNyd0FTaE9FR3RVLTk4anVKUFBuNW5hUGpnaTdlV0gwNXpwSVZLZkUzYzFDVy1aTmdaNVk?oc=5"
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyY2JKTy0zaWJMekllbmZKV0R2SE4zanlNYUxtVmpJZ19pQ3BraVczd05oU1d6VGJyY2pEUEVrQ1NDOHhpOXA0aUNoeHdrYzF1dXVvSUx2RnBzZkl1eDJvbFBDbEJqRTF3TzRXVFJ2VUxWOGFNdTVnMw?oc=5"
 },
 {
-"title": "«Ficou claro que o grande lema deste FC Porto seria 'contra tudo e contra todos'»",
+"title": "“Nada nos pode distrair deste jogo”",
+"source": "FC Porto",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOckExNGNuNlNSOHFPZlZ2clNYMGhMTzc0ZHhDWUpaU2V5V1NEOG4tZ0NYNzh4eFJ1bkdobzFrcURGMDJEYzhYcTlta3RzNG15XzFMXzNacGNqaWFqUVNhRmV3NmtFeC0yN3RFRnpHcUtQRnhhOEdXbkxRc3JFWEJ2MjVPcjRHUDA?oc=5"
+},
+{
+"title": "FC Porto x Nacional: onzes prováveis",
+"source": "DAZN",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQ3JLNUdVbF9wMDJuQnl4NnpRVzFtMDZwOWNuWlhSZm9qYmw5S09VQWtpbWFkZHJQXzVjUnlUeHg1YklnNE9oYkcwbDRHRmFvSG51aGtIZm96Umw5UmVwREFWN2JEYjlHZkowM3M4aHNzdHdJbWpvUmhibV9WY283am93eE5xM2ZLYi1HOW01Tl8waTRrOHBYVFZHUGFVaVZZWUlYOU92QkJFNkcyUWRkZVJZR0Y2Z3cyTm5LRFhFSkFnZ2w3Q0FEWjdOeDcwTW92OS1icVFaa1BOX0VsSmVERTBKcWZxQVFWUi1QOTg4cmM?oc=5"
+},
+{
+"title": "FC Porto x CD Nacional: Onde Assistir e Provável 11 Inicial",
+"source": "Observador",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdlRsQ29maTdrSmk4RThqdUliNkZJUnlwQjcwNU9lbmtjWTdzcU9qZGQwcTNHUXVxdzFJbTk0MDA0YW5BbXpFUWpWYmx0MHJyMHNYQWozWjVvMkxfb1REN0xiWk0zYXkyY09WVzhQZ1JDMkMxdEdrRU9lczU3bVhlM0xmU1o0c1BzZktULWQ5OVNrU2hNaFpBS25odjIydTFNQWxoVzhPNU9wM3czS3lJQWtOejVjQnl5MGZj?oc=5"
+},
+{
+"title": "FC Porto busca vitória contra Nacional para pressionar Benfica no dérbi",
+"source": "dnoticias.pt",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRTdPU1JpVTc4RVRpVlJ1Y3dmTmozRXcxRzdwTTNpckUzNDBKR1BXc3hoVEdDQU83dVBUMGdUcV91aW1WUklTeXNOWW1ZRngxV1JCeU9aX0FqWXVyNVYwWmdUaUxacDhfQWZZRFlVSHd0bzJhQi1mcjlHaHVnYmZiVlZDLUVmemJmSERMVjgyWGJoMzE5ZWtaTGtIT2JhU3Vqb0dKUm1YOUVJbjc3SV9Yem1WWUJ3QQ?oc=5"
+},
+{
+"title": "FC Porto-Nacional: Fenómeno meteorológico aquece Dragão... e a Luz",
+"source": "Notícias ao Minuto",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ2VvaldscloyN1N1S3l1Q2s0UkF4RTRQY3FjOTc1dGRpQ3BIaFA2WGdjLUJLaGNuZEw4dnZZM0psWlpfLVI2MDROOEYyTWdWNWFkUFA3aDJyd01oM09Zal9samRQakw3MnVQNEVGNTg3TmNwbzRQSVdSeTFCNzlGMHY2VnFZNlVUdlFteWtENzJpbHdVVXpSNVVwNXEyV2dvNVZPMjhiY0xzT0gtaURnMGlR?oc=5"
+},
+{
+"title": "FC Porto empresta Prpic ao Levante com opção de compra",
+"source": "Público",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbmhCcWZHTjMtTlFBMTJvM1ZUcVlKVlRFZ0FEaE03c01ybkw5UWFhbFF3b1dzWEpkbWFhUXZFbzFMNnF4UmEtamdQSnE4NVF3SWJVWHZZT0lMM01lNEVicXo3YWhOb2d6aFJQbFp3a0todDFhbjBSa09ESnJ0ZzZlaXN2aG9FVGF3cUlfMG51UHVkbmRraDhKNGcxUFl0Q2c1bFhRWVVn?oc=5"
+},
+{
+"title": "«O homem que mudou a história do FC Porto»: dragões celebram aniversário de Pinto da Costa",
 "source": "Record",
-"date": "2026-12-27",
-"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUEJTalVWYUtBOXAxOC1mSXhROU9YYURsZmZDVldEejZhOExiX0UwV3FOU2x1SmxzdWl6Snc5aFFfdUliNUpxaXduTlY0NEtpLUFCM0JmR2RiaWFSYjRBZ1BNY3JYQ01tMXR3LXRTRGsyYnhaOEM2ZTRvNzlBTVZpMXdDYlc0TG11cnpIOTR3dnA2TUF3YWh0N3UtekZ0RkgwT0lTb21FUzl0SzBpSEdpdG13aEJjQURRSFVEclpaWGhqUE3SAb4BQVVfeXFMTTVLZ2NSQzdYNngyZHRiRi1MX2lFY2xTNDFLRDhHOFBEcHRrVGdkNFVWa3djeFg3Y094RDNmVEd2SFZvMm82ZlpkWTdBQUJSeGJjeEJIVk9vTF8zTERmS3dJLXhkY25BY1h6Y0dhaU5lU09HS3JETDY2eVRNYmFIOV8tY2lvUEx6NlZiWExoaVk2V1hzWTEzLVRtdy13M0F4a3g5Z3NhdE5mNjFBRThMaW9mSjM5LTNQaXVLdWdMdw?oc=5"
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPM253MlNnRWYxSzBUVXp2VWVGYkJJbUpzWEhwMjhudUtXYkZ2cElFSEVyZ040emNKcWpCTVI3SVExMGZNXzREbzJseHU5U05LZkYzOEhsSGpReVBIOWx6SlQteVhwUERBWTIycXptNFM2ZG1ZTlYzRGlCWGQ5c3MwWUFfWDB6N28xYzVpcUo2blFWbzlhYmJRY29hbmtqd2ZsTnpLeDU2R1ZtYXhsLUwwT2M4Yk5jVXVnOTllME5nOGIyNFhockZYcDk2RUhmNDJ5MGlFTHNUR1o5aFd5OEI1Z1ZZcEg3T05UTVRCc1hBMDQ5TmRuc0I40gHyAUFVX3lxTFBLQkVtM3dFdFp2STQtS3JaUURTcnI0Mk5ycDVxREg1ZHozZWxYeVdNU2FpaDNRVUFSeEdBNzNmT3VIdUhPc2ZCYi1VV2NPM3E1YWdXWHJlOXlzdnNNaUVGbHlORG9sVmxPaDl3aldrX2pxZnlNUktYVkpmcE5RQ2dSSGxZN0NFN196dnJLX1k0cWVkcS1wVVVxQ0xBd3lWM0ZEakE3NkR2U2ZSbWRkTTdlVGxESl9UOHVfallqOHpuZHl2Mk04andDeEtKWF9mTGVDNjQ4ekdYZVpncS0yaHp6dl9QSmJNVEZ0dHRoZTlhaHZn?oc=5"
 },
 {
-"title": "Avançado do FC Porto apontado à saída em janeiro",
-"source": "Sport TV",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONm9uaXRJMzJZejFxR2JuM0dxdkpXMzF6X0ZYdkd3S1Y1dS1ZMW9ZYnlWZno0ODc3N2NGdVB2VEJTdEZVOWFZbWdfUnNUSjUtMUF5VW5MY2NfSDJBX01LanBCcGFRR1ppUnRDeDZ6SHlEZGE3aC1yQmVndzRmem96SDUweXBqWXpDV0Jyb1YxSVI?oc=5"
+"title": "FC Porto tenta engordar a vantagem: conheça o menu futeboleiro dos próximos dias",
+"source": "Renascença",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQkxBRGg4b2NlLWc1aWZaNjRYVHVrTUxlbXNHbWU0Z2NwUWE1V2RuN2JWaGo0TzlwOElUR3lCendlRkFvRUJmN3NiNEl0czhSOW1Ea1lLejBIektKTXlQbXpnWlFSakNVeGJoelBMQmdqQkRXUGhPVl9FOWxwdGhjbkxpOGdqdFFsRjBUcDNzeXRMdEsyVk9UZElseW5qUkE4T3M4NzFqc0tzRTNtYWIyZzNNUGt5M3JlREN0YmpIYTdmeXQ3Nk16M3dWanFkT0J3TEM5Ni12andpTmtQOF9PZUx2d9IB6AFBVV95cUxNNG5jRnlNVmZhMHBIZk5BU2g5Yy0tVWVzS3Q3eGxuNWtkSVdtdV9tanJLVThjdW01TU40SlhadW1hWVNMQU0wU2EySTVnV21tbkNXdFoyN2FiZkR2WkdrWVlQcjBmeWlUVm9FUGFNRVl4bWcxa19GUWVpM014ZWRoelRIQk5OU04yNnB5RlBKQVpkbldtY2dzdkNpVGtvc2pqUkNjdjRidEI1clc1ZnFsbE10Y0xLcmpsZkZMMTlLLXYtamVHVHJ2VkpRZWQ0YWg3d3hKU1VaanoyM3lVa3JPUGF3ekFMRkVh?oc=5"
 },
 {
-"title": "Um homem de missão: ex-FC Porto quer voltar a jogar... aos 53 anos!",
-"source": "SAPO Mag",
-"date": "2026-12-27",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaTRvZUsyOTYxdEVXSUhUcGtjN2d3UFdsX3pwU3JCOTJGbEdHUXZzT1FzNU5zVTFrRWNueVlsTjlYVzB4TUtMTnBLOTBnWUJQZHFWZ2VnNml2dG56QzBaYU4wbjVlWUtIb2JTMTZCYldrUWo0a29YbllENkFnTUlhVlktZ0pvZnh3b0ppc2V6bUp5X1REeUNtVlB6VmNFdllZbVhVSHhuSERpQ19CZjBn?oc=5"
-},
-{
-"title": "FC Porto já marcou mais de três mil golos desde 1997?",
-"source": "Polígrafo",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVjFYZHNXbkU2ejRqanJVdFpvSklsRUJGZVhXampfMDRoYmtralozUFVhay03ZkpYcl9hekUyaWhGVk9oeFJVRkZnVlRzckFtSWFRVEY2SHZKVkhueWpaTWVIc0ZuS2FJRHhRcEZwajlVdEptX3VHSUZIc2lyN0dXRVpnMnVXenE0ZzFXTGJxdjJZbVlZN0pNR0tKeDMtQQ?oc=5"
+"title": "Benfica e FC Porto integram elite da Champions",
+"source": "Correio da Manhã",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNekpBemNfdGFtdm0tdFhJYzVxSEpibUo4UUxWUG4zbzhEb09RRWNOWWE0WU1kcGFaUVcwV0otQTVvM29ZdkRQd25BVHNPLXNVa21jUTg2OEVLbElMdEdpWWxxTzdJTmQ1bVlJaWxYOVZvdzladEJYNDNpbXQzbGw3Ykw4dEo2dnpqcV94MWc0YkZzelo2aGhSSGlaSdIBlgFBVV95cUxOZ2ctRjRqcXB3MXQxMzY0TzltMko5dUhHWkJEM1lkNDl5VE5lUVgxUTNoUFNaMFc1OWtiX1lOZDBOM0hzeDRMR1V6a09fTnY0cDhwVkV5SWlCbWJsQTNodEkwWklZa3FRbnVyZzUwNUxDd3JQYTFqemptbk1VTkpwWG9nanpoSlNfX2JXVXFRaXJmR0xyckE?oc=5"
 }
 ],
-"created": "2026-12-27T11:50:36Z"
+"created": "2026-12-28T14:23:46Z"
 }
 },
 "e071b095b2c65b9f2657cef50f475b7b": {
 "fingerprint": "golos1",
-"created": "2026-12-27T18:14:05Z",
+"created": "2026-12-28T14:23:46Z",
 "kickoff": "2026-12-29T18:00:00Z",
 "analysis": {
-"resumo": "Prevê-se um encontro com intensidade disputada a meio-campo e oportunidades repartidas. O Wrexham privilegia uma defesa sólida no seu reduto, enquanto o Blackburn exibe fragilidades defensivas consideráveis fora de portas que podem abrir espaço a golos.",
+"resumo": "Jogo com forte tendência para under e poucos espaços, tendo em conta a solidez defensiva caseira do Wrexham e as dificuldades do Blackburn fora de portas. Espera-se uma partida física, típica do Championship, com cautelas acrescidas de parte a parte.",
 "casa": {
-"momento": "O Wrexham tem mantido uma excelente consistência no seu estádio, somando vitórias importantes.",
-"estilo": "Equipa organizada defensivamente, concedendo poucos remates e apostando num bloco compacto.",
-"abordagem": "Procurará explorar a fragilidade defensiva recente do adversário através de transições rápidas."
+"momento": "12.º classificado, muito forte a jogar perante os seus adeptos, onde sofre muito poucos golos.",
+"estilo": "Pragmático e organizado defensivamente, priorizando a segurança na retaguarda e aproveitando a eficácia caseira.",
+"abordagem": "Assumir uma postura cautelosa no arranque, impondo intensidade física para desgastar o opositor."
 },
 "fora": {
-"momento": "O Blackburn atravessa uma fase negativa, com derrotas consecutivas e muitas dificuldades fora de casa.",
-"estilo": "Apresenta uma defesa muito vulnerável que concede golos com facilidade, contrastando com um ataque regular.",
-"abordagem": "Terá de assumir riscos para colmatar a má fase, expondo-se inevitabilmente aos contra-ataques caseiros."
+"momento": "15.º na tabela, com resultados irregulares e uma defesa permissiva quando atua fora de casa.",
+"estilo": "Equipa que concede muitos remates ao adversário e exibe debilidades claras nas transições defensivas.",
+"abordagem": "Tentar estancar a sangria defensiva recente, apostando num jogo mais direto e contraincendis."
 },
 "chaves": [
-"Forte desempenho defensivo do Wrexham em casa",
-"Elevada taxa de golos sofridos pelo Blackburn nos jogos fora",
-"Regresso de ex-recordista de transferências traz novas opções ao ataque do Wrexham",
-"Necessidade urgente de pontuar por parte do Blackburn"
+"Excelente registo defensivo do Wrexham em casa",
+"Elevada permeabilidade defensiva do Blackburn fora",
+"Ausência influente por castigo no meio-campo adversário",
+"Falta de espetacularidade recente nos jogos de ambas as equipas"
 ],
 "noticias": [
 {
-"equipa": "casa",
-"texto": "Return of former record-signing is massive for Wrexham as their play-off push continues"
-},
-{
 "equipa": "fora",
-"texto": "Blackburn Rovers 0-2 Birmingham City: Blues earn seventh away win to get back on track"
-},
-{
-"equipa": "jogo",
-"texto": "Preview: Wrexham vs Blackburn Rovers - prediction, team news, lineups"
+"texto": "Todd Cantwell’s red card rules him out of Blackburn’s Wrexham trip"
 }
 ],
 "apostas": {},
@@ -4136,28 +3779,28 @@
 "source": "gemini:gemini-flash-lite-latest",
 "links": [
 {
+"title": "Todd Cantwell’s red card rules him out of Blackburn’s Wrexham trip",
+"source": "Leader Live",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOX18yOFNoYmtlUW41TGJwcV90RXdLRTJybWc0TkoxMGxoMDVWMm0zOWF2MzZfckJVTXlaOGtZaklQdEpKcmRSSmVia3BIV0d0LWo5UWI4YldNNFdyT2h2ZUF2U1AwQks1TVNSUlF5MlVpZy1vVE5oVDR5SWQzbnNwcEZ6LS1OTk1qRC1LbEtfaWgwel9MZ0E?oc=5"
+},
+{
 "title": "Wrexham AFC vs. Blackburn Rovers FC",
 "source": "Decrypt",
 "date": "2026-12-25",
 "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDOEN3YkRyOThyVkJ6aF9iWmU5U1VBMXFXZXRCVnFleW9yMTBDMUdTaGtwdGgzbzgyanNGUXI1Qk8xLTZfdGt4QXVEeXotWklTV1Y4SGd0ZjNaNWJUUjZiLWhUYlFKaEd0M0hTTXFvd1dzLTRueTVB?oc=5"
 },
 {
+"title": "Wrexham vs Blackburn Prediction, Betting Tips, Lineups & Odds | 29 Dec 2026",
+"source": "Sportsgambler",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYzNwQkJYR2g5Vk8tbE40RHdVN1QyVHdBOGpXeE91dmFlRkt0akZGeWxWSnVpNHA5WUtjTERYYmVFQy1rZ3R0NWpNel9RRjgyOEp3dVlqX3J5Z2lCQ1VlOFJJYXl0UjV2X0NHS1B5X1hCRUlNMTY3bEZmdHZBSk94YjYtd1lkVjB6Ukd2ejFCRm9iTHFVSUxtMnBOZ2QxdGYtUHVKQ0xfS2l5aldU?oc=5"
+},
+{
 "title": "New Wrexham Kop Stand footage offers ‘different perspective’ on expansion progress",
 "source": "Football Ground Guide",
 "date": "2026-12-26",
 "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV3ZnQnNpUmJKV3NlOTFXSUFNM1VIWHZZaFJTMmwwZVhiMXRRTTNweW9vbDVsUllpbWp3ZTlQTmczdzZiR3JqSUh3U3pIcXBQcXpfQ0lxNGNhS3dHYUtLeW5iX2gxNTZyUWQtRW1qSlBpNnVaWUYzMEFhalgyTWN0bXBZb1lOd3daR1VVOVlpV1AxbkotYlRwdjdxRDVxN3BmTjJLQTM5bFdDWTFjTkwyc2VrQ0ZBc21SZnBrZkdnYw?oc=5"
-},
-{
-"title": "Wrexham AFC vs Blackburn Rovers on 29 Dec, 18:00 in England Championship | Football.com Nigeria Live Betting",
-"source": "Football.com",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc3Y2U0duZzZiNmJXV0FFRkRCazdyVFJhUmw0N1BVSUtQd200MDlzWnEyTlUweG10VG83a3N1bXZ0elBOOFNLZGNJWkdFcVJxMmp3S3JTWDFMZDVNQWZRNGtsTUF0RTkwOVVEbUJEZlRlYmpSQVVObnpsNkhaTjRFTFQ3RWhGNTVxRmlCX1RKQ3pSQ1pxdExJX2pVV0pTTE42OXNsbmhLLXFmM3B4THRqaDJkMA?oc=5"
-},
-{
-"title": "Blackburn Rovers - Birmingham City FC betting tip & best odds | 26.12.2026",
-"source": "Futbol24",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSXJwN2dnelA5NEoxVUM0RkQ3Vjd0TkdvbC1OaHNKUElPemt5dmVlbG9HbEpuTVJnY092OUpjN0RBd3hSZEk3SkVhMTRFQm04YXFFVlJudWRSMEdyYjNVOWg3VmFHeTl4aEtxSFI4MjVwOURrUUE2eDlJQXlXazh0dHZ2ZllNQ1RfTmljdlJKdG9ZdXRTd0VJZWhZdDZtTUJNdlRGdVNXYnk?oc=5"
 },
 {
 "title": "[LIVE STREAM] Blackburn Rovers vs Birmingham City Live Free EFL Championship 26 December 2026",
@@ -4172,22 +3815,22 @@
 "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRzZiRHVRVW1jdEFsb25BRWExZzhIeVR1SE9wdHZEWndMRzV5UFVRb2xXWFg0N0prMHhUWE9EeHl5ajBVU3VrX1Fzd3d0MnF5bXMyUHlLX1F2V2NHb1RHRUcwREtPRF9yU21WeG4ycjBQNE5BcFpXVGF4aUp1MXI1OWxqOFM2UXlCZjZsd01KSQ?oc=5"
 },
 {
-"title": "Blackburn Rovers land five selection boosts for Birmingham City clash, but concern persists over 20-year-old",
-"source": "The72",
-"date": "2026-12-23",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTk03cnRmZ0wyZEp2dV9rZkR4NEVpNlhVNUtYVDNXV3dpM3VTLXpSWVVyLVdSNkZmSTkyd3hoUHlDS1BWZ3ZDZ3RxUEF3RjczdnBPTVRhTWFyUTlwWjRFNXBMdG9yYmNhUndRR1Y4R281R09jczlfQU1abTZqWTBidjdqcW16SmdIek9EZlFYY2g?oc=5"
+"title": "Why Wrexham won't replace every seat at Racecourse Ground despite major stadium redevelopment",
+"source": "Football Ground Guide",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcE43NUVraVF1aGVRWlBjSTNCQk1rTzh3bFZsOUhST2N0N2xQVnoxVzhlVUpubUdhaDZ3UEl3QTNMOGRHSFpmTXNEa25ld19RS1hTVHVSeTdmcm9vX2JRM2tNODhEa0xtcWY5cS0zbUJRa2g0ZS1FN2RWdWJjdFpXVlY0SVgyako4Vmh6V21CTXJUZUlsSTRzMjhWeElQaGFuQVBFLS1CN1RyLWh6aFk4UWpsdTF4cnQtaW9WZE9TYnF2WHE0dW9ldW1uTWFRNEk?oc=5"
 },
 {
-"title": "Return of former record-signing is massive for Wrexham as their play-off push continues: Opinion",
-"source": "The72",
+"title": "Blackburn Rovers - Birmingham City FC betting tip & best odds | 26.12.2026",
+"source": "Futbol24",
 "date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUEhvMkFNVlhzdnBiQ08wYzllY3BOSXFIYlYzUVlwSWduZXNETFhwLVJvQWNVc2s2dWdiQlFEbkpZX3hZMUZMN24tMi0yV09VQWRXMnpwY3JHLUdSNl9uTnBXT3ZfaXF0NC1VODJkSkttblo0RWp0N0lVdzZUQWFSelFpV1dDVFFkZXZIUXlSS0djdw?oc=5"
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSXJwN2dnelA5NEoxVUM0RkQ3Vjd0TkdvbC1OaHNKUElPemt5dmVlbG9HbEpuTVJnY092OUpjN0RBd3hSZEk3SkVhMTRFQm04YXFFVlJudWRSMEdyYjNVOWg3VmFHeTl4aEtxSFI4MjVwOURrUUE2eDlJQXlXazh0dHZ2ZllNQ1RfTmljdlJKdG9ZdXRTd0VJZWhZdDZtTUJNdlRGdVNXYnk?oc=5"
 },
 {
 "title": "Wrexham Association Football Club",
 "source": "Wrexham AFC",
-"date": "2026-12-25",
-"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcHItU2lXM0Nyakh2d0JaQ0lQVDR2a0c1OFBQVjBUNl9fcVZHOUlxVXhWYlpGazcydXdNdDNVYVc5cFMzSjRrTmJLYXZZaHlRUnZIbmthcXZHeGZsa3BReVI5dF95V2Vic1AzMzJBbWxKRnNwLTk3QU5OczFUZG45cWhRUm41a2owUzdmd1pyRkJJRVJxTXdzX0dOcTZLNW8xZ1h3S0YyQkx1MzFfR1Vhaw?oc=5"
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY3hhdUNlaHVRX3Zhdk5YTTFIUktIUFFxaVBEdW1SbUkxaDhmaUxWcDRnUE1QQkZDdlhwaldiV195RmN6SGNNdkc1TUI0bERjT19qcTZTVVNtMDRTZTFuZUpSTVpNdjBfUU91a3lCem5lZ3p4OHhSYV82WUt5VTBLUm54Q0FhdmVwdEFMM3JFeHRrLXlGbThKQlFRWkl6Zw?oc=5"
 },
 {
 "title": "Wrexham Football Club rebuked over building work begun before planning approval",
@@ -4196,19 +3839,1380 @@
 "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQnRabm1mNEczSVJ1SS1ET3NrdUdQYnhhTlZuN3MyWGlsTjNYU0NNODJndlBDb045cjB4eXZfbE1oTVhfTXdvWnFDNkhWNTNjTWNiSEdUcTZPUTFyWmc0bUctdlVDRjlDRnZmX1J5U2Qxczl4QTBvWEFTOEFzdjRRSEFyS1RVV0NCM1dac0JDWHM0YUp5QUtDMmN5RmFSRnRhTnhKMHBNNXk5V2J2dUppRFg2QV9FRVBrMjhtTy1ncExwTG9UaE9mVUF0UmFjUQ?oc=5"
 },
 {
-"title": "Wrexham AFC vs Bolton Wanderers on 01 Jan, 15:00 in England Championship | Football.com Ghana Live Betting",
-"source": "Football.com",
-"date": "2026-12-27",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdW5hc3BpMjItM21OZWVBUWlmNTVKQzRURWR1V21BOTQwLS1BbG1qS1A0Q2NVU2hfYllCU0dUV2dsRWgxanoyUDRLbzVnaHJYSmw2YmFyVTNra1hZaDllYTlzdkgyU25xWXh4UktxaTZuaTFzWENkdS1JSTRMYTZLVUxqNDFxWUpTeVNnTk55S2NqM0h3UUtmandKVjZqMnc5TjRfMW5yeVB0NmVoVGhHd2xZVQ?oc=5"
+"title": "Watch Stoke City vs Wrexham Live Free EFL Championship English…",
+"source": "Steady",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVzVnOHVRdFJTZjF6aXJVTko0WlBLd3dwMW1KN3p4aVlUYzFneWVROWctQ0g3V3cxcm1BWTFZUkZXWEJSNWI2YkxQUkRDMFpvQU1MRlljZmE0blVHaVBwMllHbmdmX3BnTndneUxMbk1YRUJWa2ZPcmdnam5ma1YyZ0FkNVFqMHlmMXhuMk5JX1Y2c0hIa2M3cHJHY0dnTlZ5aU42VDVWWXRPdw?oc=5"
 },
 {
-"title": "Wrexham's Chelsea clash and Mold restaurant closure among March headlines",
+"title": "Reflecting on what a wonderful year it's been for Wrexham women",
 "source": "Leader Live",
-"date": "2026-12-27",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS09TYU94VHA0ZzY2bzFvRk5KZnNxOWZhMlktMjhzeHVSNjRyS0V1b2ZYVE0xa2hERUVUSGFNU2NIRXQtenFGMm5YTVkyTmpvSGdaQ2JsdHlySWoxcVRUWHFhaGF2R3hibVoxS3lRRkVkeWFnSzVNUmdhZ18weUNLNG00QmkwV2RLR0w3OTdFd1d1b0FoSF9rNVZMdw?oc=5"
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYjMyRGVoUUlULTVEYmotOWFmSlhJWU5TZW5zX3hFZXN4MVhCRW9XSWpSb3E5WHhZbkxnVHNYclZCX1Q1eFJKSzdkaGJJVGc0THlQbFZXZVJ3VUZRQUVkNU9OSUJzRGVWWVExazl6MG5RclVteldPZnA0OFcwQnByVzFnUzdpWldfZVZVY2IzcEJWQ1lBN05ZYw?oc=5"
 }
 ],
-"created": "2026-12-27T18:14:05Z"
+"created": "2026-12-28T14:23:46Z"
+}
+},
+"56324234c01b12331f7df6a9a8afcca7": {
+"fingerprint": "golos1",
+"created": "2026-12-28T14:23:46Z",
+"kickoff": "2026-12-29T18:45:00Z",
+"analysis": {
+"resumo": "Prevê-se um duelo aberto com oportunidades para ambos os lados, alimentado pelos índices defensivos muito fracos das duas equipas. O Casa Pia procura desesperadamente estancar a hemorragia de golos sofridos em casa, enquanto o Famalicão exibe uma média alta de golos marcados e sofridos.",
+"casa": {
+"momento": "16.º classificado e ainda sem qualquer vitória em casa, com uma defesa extremamente vulnerável no seu reduto.",
+"estilo": "Equipa com enormes dificuldades para fechar a baliza, acumulando um registo muito negativo de golos sofridos caseiros.",
+"abordagem": "Entrar com foco total na solidez defensiva para tentar quebrar o enguiço de dois meses sem jogos sem sofrer golos."
+},
+"fora": {
+"momento": "10.º classificado, moralizado pela excelente réplica dada recentemente ao líder do campeonato.",
+"estilo": "Estilo dinâmico no ataque, gerador de muitos lances de perigo, mas simultaneamente muito exposto a erros na retaguarda.",
+"abordagem": "Procurar maior segurança defensiva sem abdicar da agressividade ofensiva que demonstrou frente aos grandes."
+},
+"chaves": [
+"Péssimo registo defensivo do Casa Pia em casa",
+"Elevada média de golos nos jogos recentes do Famalicão",
+"Necessidade premente de pontos para fugir aos lugares debaixo",
+"Capacidade de reação dos visitantes após exibição positiva com o líder"
+],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "Missão do Casa Pia é clara: fechar a baliza dois meses depois"
+},
+{
+"equipa": "fora",
+"texto": "Treinador do Famalicão quer mais segurança defensiva na visita ao Casa Pia"
+}
+],
+"apostas": {},
+"confianca": 4,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "Treinador do Famalicão quer mais segurança defensiva na visita ao Casa Pia",
+"source": "Portal Impala",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNFhSRU1VNjlvcnVPQWxkVjl0eWJTeHVyQXdCb0VQSXpFOVhMVzZkZks3X25OemFrT2toZkpMSnJfel8xWnJMd1owTDN5ZE0zMHBNVWxOLVpMOG5mQWloVGRPMkc5LWJPXzV4T0NpZDFJQ21ZbzFzdS00WnM1SmxRcmZWMFIyajlzY2x0eVRCSVVwVXVtRDBmdkhuMkd5aDB5cUlYS1dzdnlJZw?oc=5"
+},
+{
+"title": "Ricardo Silva lembra FC Porto e projeta Casa Pia: «Indicadores muito fortes...»",
+"source": "A Bola",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSTM4cE1EUHNKOGd2RDR6bk02cFZkNkdNUjM0bFh1NWt4YUdFaElWOUYxcDNWTENhWklFeml5LUNqNkNuQnJ5YTFoMkNmSXdlSXFyZ19tMVJWdEozZ2VqYkhaY2tmNEZNQkxsbUhONDlQOFAtU0ZnOEh2bW9kY1Y5MmF0OGRFWXhpVjZmS0Q3UWxDbER6U0VNSmdWcjRGQmFuOUx1RDlFTnpBUkRrdU9JSjVQS0JPMHdIR0hvOUtvTXE?oc=5"
+},
+{
+"title": "Central do Famalicão: \"Jogo bonito para mostrar do que somos feitos\"",
+"source": "Flashscore.pt",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPLUp2amREM3RDSW1ncGdUWjFYNjdNRjBocU0yT0x0blN5TEVMaEcwWFFYcmdwV0VYOXZ2azluZUdJYnpGcG9fazdBZXJFZ2Ezb1ZSQkgwMEtabHFyYWFZUHBucmJBbDVHS21feEM3cG5sR1c1VFpCWGNId1RIUmIxTFZjX1VIeGFYdlBDeHEyUFFOY1N1aUVIbUFEU2owSFI5SEZONXRfOS1kNlVBWElVTjZ3b3Nublk1eWNCRGM2bUllUXM5cDBFeXc1N0xMcDU5ZUF0LUFGQW13bG1ESU1RTFR2Q29pU0F4MEl4Qk9kcFQwYjY3LWQxQWRn?oc=5"
+},
+{
+"title": "Casa Pia vs Famalicão: Portuguese Primeira Liga stats & head-to-head",
+"source": "BBC",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KZDBRRFczUWJyS1AxY3FmaHVnSUUzdHJsTDI5WWNkQ2pmT3FLT2x3Um82Nzg0U3pscDdsd1dzaHo3NnZGdWduZVFNeko5MnNiVm5XeDZjV1JGOUdlNE80bmd1cUdZdw?oc=5"
+},
+{
+"title": "FC Porto busca vitória contra Nacional para pressionar Benfica no dérbi",
+"source": "dnoticias.pt",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRTdPU1JpVTc4RVRpVlJ1Y3dmTmozRXcxRzdwTTNpckUzNDBKR1BXc3hoVEdDQU83dVBUMGdUcV91aW1WUklTeXNOWW1ZRngxV1JCeU9aX0FqWXVyNVYwWmdUaUxacDhfQWZZRFlVSHd0bzJhQi1mcjlHaHVnYmZiVlZDLUVmemJmSERMVjgyWGJoMzE5ZWtaTGtIT2JhU3Vqb0dKUm1YOUVJbjc3SV9Yem1WWUJ3QQ?oc=5"
+},
+{
+"title": "FC Famalicão defronta Casa Pia em Rio Maior na próxima terça-feira",
+"source": "Fama Rádio e Televisão",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcy13dzhUVWxZZURKN2oxOG5YYXZYaDgyLWNxdFlCNGdteDZtWFFjZTNTNFNWOGpnaHRXcHROWjJzWUktNFdpam9keG1OSy1fOXNZSVo3MWtPNldsa21BZjN1OTNlX2xjdDJycGd1U3dnSWUyQUtUNDVIUU45X19mVU1VbWl4RFdXTk9XMlRvQWhjT2xPZElTdEZra1BTNFRpVjgtbHVR?oc=5"
+},
+{
+"title": "Abdu Conté está de saída do Casa Pia e deve regressar ao estrangeiro",
+"source": "Record",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYWVRR1VoS1pPSUhXTC1WRXkwTFRQdzJDbmtkUTBJcmZ2SzZuelNBNUJ6U0d4blo1QTFLc0NXUXU2QmNGdVE4dTJkZHItUXBab2pPVlk2emlxOUFCQWl3ZHlhR3ZWVmRuVVZ6T3FLVzZLamNEMmZ0OXZDSWd3LTBjMy0ycWVnelFNTnhodVdvQXVPNWZlRlF3UnRCamZ3bUtFSjAtc0RWaXl1Smdod3F3aHRETFFiY3doekFCalNTNGJQNFZfTFVHQjBpRG5OSjR3YUp2Y3FoQUdjNXBhTmfSAdgBQVVfeXFMTWhjaV9waFhzclN0bG84aXBBWUhEYXhCSmZyek1abmhPYVJaNm1MNURfQk41M1JkTlNmMFowRXNaUGhfYkh3bVBENkRXb1FmN2N5dHlFWVY1V3daOVF2b1p3YktvMzc5emE5Z2tSUjJoa3duRHBpd3RaaDBUOWNPYmMtUkFtajEzQmlQNEE4V0djeTh6MHBFYklxY1Z5WUpsYmsyMURfcGdyeXNDa3NoSmx2WWNkSUw3cW4zT3RzYmV2S1VyXzF0LVJXbGNERGJSektQTmFjZUJT?oc=5"
+},
+{
+"title": "Abdu Conté de saída do Casa Pia após apenas três jogos",
+"source": "jadwallive.com",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9MYzVHalA1UDlxVl9faENGUW5HVXBJN2RxRTVpQmhhX2I4MFllNmpCeUVXemU2a3FWMU1zRzBDN3J3RHhEVlpsRGN0eWU?oc=5"
+},
+{
+"title": "Missão do Casa Pia é clara: fechar a baliza dois meses depois",
+"source": "A Bola",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWEFsNE13d25zZC1MaFNxWmZ5RTR1aHV5aklaeUhVMW4zSEROVVI1T3J2YlExWFhoZEs5Ym5VYUtRajVPUWZIdHZEaUtaZkx5TlIyQmdfT2ZhNnhGMWE4OVFZQ05ScHZVSklRZ2dVejJVU2pqN3dxa0VLckxUbWdnR25yX1F2T2hvV0VIdl9nOHpWYVkydXprUDcxbWlXTU5lQVBIZldJTTc4dXJkSkZZ?oc=5"
+},
+{
+"title": "FC Famalicão prepara visita a Rio Maior: transporte até hoje e bilhetes disponíveis até terça-feira",
+"source": "LUSA",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNc0ZIUGY0cHVUVnc4MDdxLU9ZUFBhcjJYRGpReDh4dkpGWjBQUGVoX0lBTnoya0Ywd3BJX2tKVlBxY0RJRjExamhqRTVwZFN2a1FQYllzTERlUjFFRzJvOTRlbnk5UnVBNXM3NUxBSG01UVFfUFVmclRLM3BoYXJyOWd5NFZMTnF4LUhHWHNsSklYQjlzOVhFcU0xc3hoc05qaWdPVDIyZDh3bEpoTDZuVjk5RUtQQnBvQVRMem5tejhxSmhLX01lZHJ5N0M0ZzM2VjNQWGNsbzFEMjlLSUow?oc=5"
+},
+{
+"title": "Léo Realpe tirou pontos positivos do jogo com o FC Porto: «Deixámos uma boa imagem»",
+"source": "Record",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZUIyUjM4MDRtNTJGS0x6eHhtS2dsRVUwdmdmR2dqblZ3a0dRMlhqekY5TjRmZFg2M1hrY05DNGZ4VjVJMy14anFXVWNYM3FUYmVxQjNKNXBQbDNzOUtRR3FfSFNIbVZBbGsycHpvSk1VX3FjRFFSeEJxdDZUZHFuMDRPbTdudVhBZWlMVVU3U3VQTVdmTE5Mb0Qwa0R2TlRMWFRQYW5pUnpmZ1BBcUhNZjJ0T0FEUklfNG9XdVpTcjhPY3dDSVQ5X0hrZU1vQjJ5STFqcnJIMnkzbGVxLVdDUWJ0RXRzNDAtNFE?oc=5"
+},
+{
+"title": "Santa Clara visita Famalicão na estreia",
+"source": "Açoriano Oriental",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOEo0N0NDYmQwcjN2a2VaTS1NMVcyRV9WcGcwMWp5OGlsSHR6LWNFU1V4OWM0TGNXZzR4OHF3TkxxdXdza3EwQ0ZBX0lhU1Rsa0Z5LU05U3VrNWxRaGNLRHBGNnlCeERXbVRzVlNXWERqWmNTSUt4UWQ0bE9tZjBBUU1iZGY4Tl9JQV9yWkw5TdIBlAFBVV95cUxPeVoxSGVFYjFqSUkxelhQZVZ4VWNmcEFsQWRoYzJNNExvX0hGWlBqQlZmaXZUeTgyc1ZMRkNSS0VoTlFsV0xGVkFPUjNNNFlVNDdaR2FpbU1DdDdxNWJtejVOaG9nQ3BlVFF1c0NBY0xSVnJnSlZUcktYXzZBLUcxVkx6b0xWbVVVUXhjYnQ5WGNwaHFv?oc=5"
+}
+],
+"created": "2026-12-28T14:23:46Z"
+}
+},
+"7b8e9fbe2e01f6d226912da50200056b": {
+"fingerprint": "golos1",
+"created": "2026-12-28T14:23:46Z",
+"kickoff": "2026-12-29T19:30:00Z",
+"analysis": {
+"resumo": "Espera-se um jogo tático e cauteloso, com tendência a poucos golos, refletindo a solidez defensiva recente de ambas as equipas na Premier League. O Tottenham tem tido dificuldades ofensivas e o Brighton privilegia jogos debaixo de controlo, embora o histórico recente aponte para alguma alternância no marcador.",
+"casa": {
+"momento": "O Tottenham atravessa uma fase irregular no meio da tabela (12.º lugar), somando empates e derrotas recentes contra adversários fortes.",
+"estilo": "Equipa que cria volume de remates (16.4 por jogo), mas com pouca eficácia e dependência de soluções ofensivas.",
+"abordagem": "Precisa de assumir despesas em casa para subir na tabela, mas terá de gerir o perigo do rival para não se expor a transições."
+},
+"fora": {
+"momento": "O Brighton está num excelente 3.º lugar, vindo de uma vitória categórica por 4-0 sobre o Ipswich.",
+"estilo": "Bloco muito sólido defensivamente (apenas 0.6 golos sofridos por jogo nos últimos 10), com forte capacidade de finalização.",
+"abordagem": "Vai entrar organizado defensivamente, apostando na solidez para explorar os espaços deixados pelo adversário."
+},
+"chaves": [
+"Solidez defensiva do Brighton fora de casa",
+"Dificuldades do Tottenham em marcar golos com regularidade",
+"Média baixa de over 2.5 nas estatísticas recentes de ambas"
+],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "Roberto De Zerbi names the four Tottenham players who must 'play better'"
+},
+{
+"equipa": "casa",
+"texto": "'Spurs need a striker - but must protect the ones they have too'"
+},
+{
+"equipa": "fora",
+"texto": "Van Hecke or Vuskovic? Fabian Hurzeler gives verdict on Brighton and Tottenham transfer deal"
+}
+],
+"apostas": {},
+"confianca": 4,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "Premier League: How to watch Tottenham v Brighton - channel, stream, kick-off time, referee and VAR",
+"source": "SussexWorld",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPcjNlT00waUtPajRKSmJtNUNNRjZ6WUs3T0Y3QVlNWUhFaW03bGtBNnBOS1ZMbHc3aktCM2FObDY4MERRREJOWEFDUldmbWhyMmx4QUFaQnBwcnJOY3V6SUtMTTRHdkhieklPanpnNDU3cTR5ZUREOExGYXVjaEw2MTRLTzdFbDVCc0tWYk82dWFjNFRQVjRaVWJ6RXB5Y2lkX0ROdFBnWG1qVDl5cTZOS0NBUnlqN2RDR3Q1Zm9tMWNMYThfdG5HYWxTLXlTSllEaWUwWTJnclNFbHp0MWxJS1hNVXpVeWNTS1BmS0plZlNyQmhBZjNRNjdTNi1RaGR1bDJB?oc=5"
+},
+{
+"title": "Travel information | Spurs vs Brighton, Premier League",
+"source": "Tottenham Hotspur",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWlZmWXlMdE9xeExETTZkeERyanVNYURfXzhzSlpXSUpxZDh6dFVOQzdaRk80MUtrcXlYTzc0QnJWV0FySmNHLW5PcGNaUTg4ekpwTV8tc29fUElCbklSaEpjc2JMSW01OW9qcURXaGNyQ09PS0ZUb1VKSkxFVkljeXNVSnVud0JuWEU5emFNN3gxbF8zVkdxdWZZcndJQQ?oc=5"
+},
+{
+"title": "PREVIEW | Tottenham vs Brighton & Hove Albion: team news, lineups, predictions (Premier League 29/12)",
+"source": "Yahoo Sports",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbDU1eVk3Z3h1dUs1QW9zeXNSbTR5UXhBRmZqaTNZb1pZRzJDN0Z6Vll1Nm45MTZaN1NJQl9GWTVqeThkZ21fUTlDaFBsNEpyTHNnQ2s3am5MZXlKOElfMXhCa1NObVFqQWk1X3V2NWpRdWJhbTZxcV9qcmVsYllibWFkVDVwb3Vsdm9ES3hYSDVpZUxl?oc=5"
+},
+{
+"title": "Brighton fans face £80 bill for Spurs trip at Tottenham Hotspur Stadium",
+"source": "Football Ground Guide",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdlNLdEl3MkxDeUJSVTBSV3lsVnVkTVJJb3hPSEpHTERLX3h1Q09GTGNsbWNBS0ZlLTBrVkRMcE9UNENqMXNCQjVGck1yWnpGYVFDaklqZm40TXZzUUhnME5sTXFra0dsWUk4aU9waHZrWlE1cW5jazJuR21zdjVXOXp1VDhGNEc5MEloM180c25CT1VU?oc=5"
+},
+{
+"title": "Tottenham vs Brighton Prediction, Stats & Lineups",
+"source": "Squawka",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmdOQ3VkWHJfamxXZ20tU2M1NjkzeG5iSUEyeFlrSEFPYnhFZ3plLWp1dnBfYUpXeS1uNUtacDc2TzZ3bFM0WUNhV0h4aFQyUU9mZEs1clNTcU94Y2F0OGc2RnA0YTBaNGFPNmtyWFNzNGt3SWJ5ZjdsRXBmcDAwRVhRcUxFWGRWUE9CbHBCc1JpcUJFM0toVF9veTd2S3JKdWlqVC1xYnBCWUk?oc=5"
+},
+{
+"title": "Van Hecke or Vuskovic? Fabian Hurzeler gives verdict on Brighton and Tottenham transfer deal",
+"source": "SussexWorld",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPNzJjNDktMXdDa1FUREtzSW1kLUhoMnNVV3VETDMwRllCblVaTHJZX0s3ZWlNT2p2NlJiUHlBaHJfdXhXeWVvekNzRHlrNk9rMXdHenZLalR5SVNtQk54ZkZRZFVZTjh6RGNDcEZGMXhnT2ZIaUZneUlTQW1ra2wtTnRHUXJrS2prUmpTT0FNdEpsLXNlSGdnUE5henVCc3dOVlhmSXBlbkZaLVh1MEJjMEwxQ1JWc3dUMUsxc2xoYW12a19reF92VW5FaXRVOHEyZ3AzcnlrXzgzUlF1Nkk2WG9LRzJvdTNWTG9UbWJzeDlEelJxR0pLYVZ0RE5BdTdW?oc=5"
+},
+{
+"title": "Where to watch Brighton and Hove Albion today? Live football streams and TV channels for upcoming games",
+"source": "Goal.com",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTndyMHVxdHJlMjBBcjh2bEk0VjJjTEFGVy1JaXpwYzZQVnVlOFVfOTgxVTRzMC1fREdxVEstLVUyM3dscjJHcWF3a1BoMTVsQmZENHRLeUEtSE1oNDJuQ1MydTdXMjg5NlhRcEkyNmhGY1ZhUWk3SHNpbUdacWhlWnhZeDU3ME5UTXNkVUpuYlU?oc=5"
+},
+{
+"title": "Jack Hinshelwood to score vs Spurs: Back Brighton star to strike again at 10/3 (4.33)",
+"source": "Football Whispers",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN2tzWmdSZ2VnZktGQmpoa3RFYTlHZ0RrdUNsWHJDTVUtVGYtanF3ZUUxbDdCQ2V2R3pwRlVHVE1pNEpOem5kTmpocGJWVXlnaktXOFd1WDE3N3hvU0dSM3VvdmFTeWdDVEtmQnlhTHV0a1lHcmhJME5tdTloQzlqYUd6ckVMM3A0bFhN?oc=5"
+},
+{
+"title": "Tottenham Hotspur - Brighton & Hove Albion Live - Premier League: Football Scores & Highlights - 29/12/2026",
+"source": "TNT Sports",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYnZCVjRpQkNRV0NFT3FWcm9rTGpuSEk2bDZocWZGbi1vR2xxTTF2YlJWRnh6dGxDaHJzUXF1RFVMZ19zbnhYRFJoaTlLWUJOMjEwWG1nUHFQTm5TeDlDNGFkSGhzTlp1dXNKVFZqcmU3MS1rdjlGLWV0a3NqNDVUQUFYS2lGVkMxSFJWY1hWNDlQRkpBVGZ3b1hLenoxTHpfMDBndThfZTQ5cTRkNG1Kd2lGYmNIeXRLaEs3U280ZDM?oc=5"
+},
+{
+"title": "Roberto De Zerbi names the four Tottenham players who must 'play better'",
+"source": "Football London",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQzFJMWZ4ZEgzVUkxLVZZVEVkZXo4cTJqemNLcDZrbmQ1Wkwzai1ud2hBRHdnMFZvTlpWODFfYmlMdjI1N3o1WGV6Z0xNVnVMWG9vMUZFV1pMazFmcG13aTZHa19KOEJ2Q0laUU56eGI4UUZ4dkJzQlplM2xLUnpxRW1xdklMMUxSSTlobURxS1JvMmZJaHpr?oc=5"
+},
+{
+"title": "'Spurs need a striker - but must protect the ones they have too'",
+"source": "BBC",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQODRKcDY5TC1NWmtWMlQ3MzRBMHFyN3ZBdjg5MkNOemhoa1NveXJUWlFyYUtHV29kQ2F3V2tFU2FvR29PckJYVzZYYzB4Nk81OF8xYU1VT3ZfNERaRHdKQWppQ3RzcmZUa3lURFBERkxmQk4taFBXMGRDdV9NT1h4aThTN3phT3Nsd0N6bEZvZTNRUEgtNTU5UVJRU3NKNkphMmNMSzlBV1Z2UHpDWUREWjNxN1BBYlBmVTRWZ0FvNWpSakN4bWlYV0ppM2ZQbUJZYmRqM1dMS3BGUTl5cFhWLVJn?oc=5"
+},
+{
+"title": "Spurs 1-0 Bournemouth | Roberto’s verdict",
+"source": "Tottenham Hotspur",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaWNjMm16ZFhLbkpJaHIxeVJkMTRzeWZzbzFXZjdUdEVWeGl4V1lOWTZTYTgzemxxWHJsWHBKVTNXQzJsc1RXTmdoa0ZDWFdYdVJQakRUNUpSTWdvelNfNjFGR1lXUFVPU1I1R3ZaMnZyeW9DY0Y4V1RjTXViNGMwaURHdzN0dGstZTY4Rw?oc=5"
+}
+],
+"created": "2026-12-28T14:23:46Z"
+}
+},
+"11f8dde7b5944d106be79aee8c88f4db": {
+"fingerprint": "golos1",
+"created": "2026-12-28T14:23:46Z",
+"kickoff": "2026-12-29T19:30:00Z",
+"analysis": {
+"resumo": "Prevê-se um duelo intenso e muito disputado num ambiente de dérbi, com fortes condicionantes físicas devido a ausências prolongadas em ambos os plantéis. O Leeds chega com ligeiro favoritismo competitivo, mas o Hull é tradicionalmente forte e difícil de bater no seu reduto.",
+"casa": {
+"momento": "O Hull ocupa o 9.º lugar e mantém uma série positiva em casa, apesar de um calendário preenchido.",
+"estilo": "Concede imensos remates aos adversários (17.4 por jogo), o que evidencia vulnerabilidade defensiva apesar dos bons resultados.",
+"abordagem": "Vai tentar fechar os espaços no seu reduto e aproveitar as transições rápidas para surpreender."
+},
+"fora": {
+"momento": "O Leeds está no 5.º lugar, demonstrando consistência defensiva e bons resultados fora de portas.",
+"estilo": "Equipa equilibrada que concede poucos remates à baliza adversária e aposta num bloco coeso.",
+"abordagem": "Vai procurar impor o seu ritmo e aproveitar as muitas baixas do adversário para controlar o meio-campo."
+},
+"chaves": [
+"Elevado número de jogadores lesionados ou em dúvida em ambas as equipas",
+"Contraste entre a quantidade de remates concedidos pelo Hull e a eficácia do Leeds",
+"Fator casa do Hull que se mantém invicto"
+],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "Staggering amount of Hull City players ruled out of Premier League showdown with Leeds United"
+},
+{
+"equipa": "fora",
+"texto": "The 15 players that could miss Leeds United's clash against Hull City, 11 definitely unavailable"
+},
+{
+"equipa": "fora",
+"texto": "Farke gives updates on Ampadu, Okafor & Gudmundsson ahead of Hull trip"
+}
+],
+"apostas": {},
+"confianca": 4,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "Farke on Hull City data defiance and Leeds United's big challenge in derby",
+"source": "Leeds United",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNejFRU2pGcFZwUTFVbE41Y1pRQlhDQmVKUzQyWE1Idk9uejQtNUdjV1hTM3NfenoxT2t0cXhObF83Y09STWlibXpQREd2RWwwUHI3aWdpbnBnX3p5eTR2LWNtYmhyb29tVENYb0Z6aUlvNm8yTXhNRXNRNExGazBwWnJCTE9EUVl0dEFZbWdsVDN5SFJVVi11VGNZaDNMak1oUWY4TVJ5dTVyWXYxRnc?oc=5"
+},
+{
+"title": "Premier League table predicted with Leeds United, Hull City, Liverpool, Aston Villa & AFC Bournemouth verdicts",
+"source": "Yorkshire Post",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLXJ1TUtNR2FIMnlYWXdWbnhaWERpNzY5UzhuOUxwUElqdWpzMUhpcDJBZU9RcVpTQ1pmZ0p4MUV6WmxycE94TVNmRkRGLUp6bTBvNHBpbVZ0WjdhLWdJdDBZaTBhTDRFOTlpUjA3YWFBZlhKRkxxZkl6QWFaSmdtSHpXQ1pzOTFqUjBoWEN1YkdMZWh6RFBFLUdFNWEwSHhCREpOZlZvbjEyV0E1VzZXOGFLUGpFSDJsZzJCREQzRFV2bE50dlFJVFlrbkMweVBhNnB6YjJxSUN3S2VZWG40?oc=5"
+},
+{
+"title": "Daniel Farke press conference: Hull City vs Leeds United",
+"source": "BBC",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hSGd1Y0RPd3d1c0lHSFNYT2VYY1o5R2ZWem1CaVlmMFhCV2hHYTNEOS1lNU5YcS1KM2VRclVYdGxOMEZGTVVpTEhZSEl2SEJqenFlbzIwbnk4OGNwa1psd0hPSHoyQXBX?oc=5"
+},
+{
+"title": "The 15 players that could miss Leeds United's clash against Hull City, 11 definitely unavailable",
+"source": "www.leedsunited.news",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUF9lV3dCRXExWVN6LVhYUU1sdkRpNmpBeDZZODZ3VG14MVkzYjM3a1k2eG1KT1ZodlVWSmQ2d01aT2VvWDQ4QTl6X0hkQy12RkJBdy1xaVpXSkRyWDdzNmk4UU55MS1Pa1dsSE5PTnFxUFZVTnFTTV9vc0dSSTBPX1FvOXlDZUZPNnJnazhfOVQ4TElsWldlWGZUNHlXWFFaRkdFRVFmOW96LUJuMVp3b0ZBUGVxd0dGVWNsaUZHVXREcTk2M3RrTTkxckI4LU5qWVZ4WVZn?oc=5"
+},
+{
+"title": "“Thirty per cent” - Farke’s brave Leeds call in pre-Hull press conference every word",
+"source": "Yorkshire Evening Post",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZVNDeV9saXhsSzgwNHhYenpKbTBDdjJTc3ZfaHowNF9qM29kNkRXRjZNbGlSanl0LVMyeFFPejFzOTI1Q2ZYNDV0MmRtNFU1R1d3SjJaTEs0OWpwUFhjdXBpQnB5TWM1Yi1BYTIyRlpIYTVFMG9fdkJPSk81MmF6RXBXYTZNWlVuNHF2QVQxUWhlX2gtUTNzdmJ0NnZyWkVLSlllV0VXcmRLRVhramRN?oc=5"
+},
+{
+"title": "Staggering amount of Hull City players ruled out of Premier League showdown with Leeds United",
+"source": "Hull Live",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM0lFRGxXTXBCTmh6bFJ1ZW8xWERBVG14WktBZ08wNXlDd1BtM3RnRzl0aW5xVjBLRUJYTDRaNElUa3ExX0tZdGJ6ZFpZMUhJcFo0dU10YzBNU2t3aGFZbzF2dnJEakNaRXBVQjhVTHlETXVNeWh5OHo0RlJfY3huQUt3Tm5hNkFIallFUkRGcG5lTmZfZ1c0TjRZUHJiY0pza2lKbTZtVFY?oc=5"
+},
+{
+"title": "Preview: Hull City vs Leeds United - prediction, team news, lineups",
+"source": "Sports Mole",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZllicWp6RnZfN0lmZzdPaVJWeGR3LW96d3JJWUN5Y0h5WEJURFFoZmlPbHdZVUtkMXhBRFpqLVNoaGdZX3lwU1p3ZjIwSmlVWF9WcVFwWjFWYzU1OHNFV1htem1yYzNQcmh3NzdlbWdnRXpRTGlUTWhHZzVmaWZ4UWlHOVR6VU1hQnBtY0pkM0xabGJRdVZQcVFPLXVCWXZDRV9GUl9obXNPdUFCeDI2SDE3eFRSZw?oc=5"
+},
+{
+"title": "Harry Wilson among three Leeds players who should be axed vs Hull City",
+"source": "Football Insider",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQajc3eG1GWkZDeVhrbEtySXZYQm9CUi0wQzdYMDM3QXJGVmM0ZTRCUFRlNXBwZFlFZklRSTFDc05tYlc5NUFOUUZQb2IwYWNPdXRlM0Jjdy00RVdrZlV1Vm0zTkJDVjFhMThGQVdodWZvNjRYWXZfYkdPR2s2dWdCVzU4YWpKM09iWUpKOWt4TW1ROEJlOGNDSnNwVnJIWlpCZ0U3TDZ1WTB0dmJZR2gycWZuc0hpdGNyZkE?oc=5"
+},
+{
+"title": "Hull City 1-1 Liverpool: Watch free highlights",
+"source": "Liverpool FC",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNekF1Uk1VNXoxTFVwbnJwTEpXZExUM1NoM3VvcDRVSUNQcXlmMEd5cklZYXpiNjdEZXdxY1ExREZFb0V6d3ZZLUtJYnE3b2hWZ0hPSXM1amE3MWpJMzM5Q29Ed0Y2a2JiMWdpN3dXVW11M2wtclViWjRpam4yb3JqQ1oydGNmY01hR2g2QkZYQ2RpVE0?oc=5"
+},
+{
+"title": "Dean Holden press conference: Hull City vs Leeds United",
+"source": "BBC",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtZGlYRy1WdnNTX2p4SDRCRWVUb09CVnNKeEdna21oTHRHRUY3Y2hZdE5uTEZtRlIyZFNoZy1VSFhhOFJKd3l2SzROQmRaQlItdF9QbEZfRnl2eGsyRkVvV0NhRWl1a2hV?oc=5"
+},
+{
+"title": "Ref Watch: Were Liverpool hard done by over Joe Gomez injury at Hull?",
+"source": "Sky Sports",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeFdEd0x6R19wcnZhZmJLS0doWWVuZXVWX0lvbzc5OHotdHVBck5QYXJMV21DR3VDS1JZSF9EY0VsMzVHZFRDZHI1c3c0eWxlUzktbko4TmljMVNxcDdDcGJkdVBjaXE0aU1CODFpS1hfZnEtOWxsdlJuTlF4cDFXV1hjZG81VkswdEgxek5ITjRPMXcxbUxlS3RkRjd6NlA2azNVVXp5aWhSQXJPTk9KVmVJVTI4SFVR?oc=5"
+},
+{
+"title": "Hull City 1-1 Liverpool: Tigers extend unbeaten home record with controversial draw - as it happened",
+"source": "ESPN",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSVNOODAxQU81Q2hJS1ZRbVc0M0g3eXk4RHZSMUtXWHlYOXN2em9IeE81UEZLM1o3bHRWUHVFcEZWSi1fN2R1Ym1FYUpMVXp2aEstTFhnVGVwVklhMGl5Y3lCb284WjBJWGRGcjdsS3pHLXVzcnl1V1o1cDZubjQ2bHB5cmRxUU8zeU1BVUEzOEtQN09vWGZ5cWVR?oc=5"
+}
+],
+"created": "2026-12-28T14:23:46Z"
+}
+},
+"1464e5b2d666925ef7cf20fdc9540e0e": {
+"fingerprint": "golos1",
+"created": "2026-12-28T14:23:46Z",
+"kickoff": "2026-12-29T19:45:00Z",
+"analysis": {
+"resumo": "Espera-se um encontro com tendência ofensiva e propício a golos, alimentado pela excelente veia goleadora do Bolton fora de casa e pela solidez do líder Middlesbrough. O historial recente de confrontos diretos e as médias de golos apontam para um jogo aberto.",
+"casa": {
+"momento": "O Middlesbrough lidera o Championship de forma isolada, tendo sofrido uma derrota recente mas mantendo um registo caseiro impecável.",
+"estilo": "Ataque muito produtivo (41 golos marcados), criando muitas oportunidades por partida (15.9 remates).",
+"abordagem": "Vai assumir o comando do jogo desde o apito inicial para recuperar dos resultados menos conseguidos."
+},
+"fora": {
+"momento": "O Bolton ocupa o 13.º lugar e vem de uma vitória importante contra o Burnley, exibindo um rendimento exterior muito forte em golos.",
+"estilo": "Equipa de transições muito perigosas, mas altamente permeável na defesa (concede 1.7 golos por jogo nos últimos 10).",
+"abordagem": "Vai explorar o contra-ataque e aproveitar a saída recente do ponta-de-lança adversário para criar perigo."
+},
+"chaves": [
+"Média muito alta de golos esperados e marcados pelo Bolton fora de casa",
+"Invicção do Middlesbrough a jogar em casa",
+"Impacto da venda do avançado Strelec no plantel da casa"
+],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "Middlesbrough accept offer for striker Strelec"
+},
+{
+"equipa": "casa",
+"texto": "Peart-Harris, McGree and Jones - Middlesbrough injury update ahead of Bolton clash"
+},
+{
+"equipa": "fora",
+"texto": "Ryan Hardie reckons Wanderers won't be 'looked down upon' in the Championship"
+}
+],
+"apostas": {},
+"confianca": 4,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "Pick of the stats: Middlesbrough v Bolton Wanderers",
+"source": "BBC",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zWkRqY2RzdzZaZGthcnZJZ2dRZkhIQ05OS1RmWnpBSUVNVEp1LVlpelFXTmUxc29McjZhTGxjUEVET3kwRG9yVHBmVUJ0LXRkMEZJWER5NDdDQ19iMFBVYkdpVG1YcGdjS2lF?oc=5"
+},
+{
+"title": "Middlesbrough boss Hellberg’s honest admission ahead of Bolton clash",
+"source": "The Bolton News",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ1BSSndkWkIxU2FDY1M2czNLdHBkcVNONWtyUHhHclNoRV9HaEd2Zlgwb2U5aGlsZ1lsYzZuQ09XZlFsNEM2U2pBVFB5ckQxZndCYUNBTEIzdGZMeXdFR1hMNWtqZ19fYW1FTXR2NjJWSkhPek5YMDBNSzg2SG9QazdOeUgyWkItM2ZfR2EzM21lZFpGeEh0S19XR2tFTEV4ZXZDc2FYUQ?oc=5"
+},
+{
+"title": "Middlesbrough predicted team vs Bolton Wanderers with two changes after Sheffield United loss",
+"source": "Teesside Live",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUnlPVFhiaVRnbUxPUzVyWHZmZjR0RUNBT0NrTzNKUnN4cWNQcWtkRmstTFFjYmp6dHhraDZENERDeXJkRG1tZWFpZUQ3Tm9SbmxuZDEtbzVJU0d4RXY3RktfY1c5WmhrWmdRU3dxNGcxNG9yWU0yTlhxZ1R6Y0hxUmJaSnRvRGRxbElCUG9WNlJ6NnZ4M0lCTVFWNG9BbEtQOXp2YzA0OWZ4QdIBrwFBVV95cUxNbUh0SGhudDJfU3p3YVlXM25ISjRDa19BTXhjOHZqTTMtTUwyd0pBWXhVa3hOYllyV1NVNHBEZ0FHTEsxWnYxdUNrblo1S2pnLWlyTEhGWVY5UnRaU214UFN0dWk3V2pxR1o3aTBpZlRDOFV6bDJFNUNOallYY2xKLTlOLXl0X2ZxSkJWTWF0dGpOZHF4b3FBTmhtaXJqN0hfVWNFM3hJZ192amRRXzZB?oc=5"
+},
+{
+"title": "Preview: Middlesbrough vs Bolton Wanderers - prediction, team news, lineups",
+"source": "Sports Mole",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOWs4V3BqRmxPY2xlejJvNzFkV3Q5bkw3NXcyZ1lMc0tTN0Jia1BRclJ1UHRRTzVIMTI1QW54bEtad0JBX1RYaGRkazdTNFpyMjVXRXhfb1RITGNZSjJBMEZSNkNZX1N4dmhvZkJEUWE2QnRIMW0zSXJ2VzJJay1FSmZoM1VjNzdCX1o5ZDNuQkhyN1VVSWp2YTI5c19hM0tobWQyQmxEMExscDlCN3p1YTZLek1ydkxFZVNpc3hnSWk4UQ?oc=5"
+},
+{
+"title": "Middlesbrough vs Bolton Wanderers: Championship stats & head-to-head",
+"source": "BBC",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tMkdPQmw2clZLdkhyZmxpTndSTnYwTFBqSEktUzVlc2VfSmNON2VYVlc4RW00ejEyWHNTa0ltQ0htM3ltRmUtZzVuZFVuVWJ3bS1zejRHRHRLaU44Y0ZFUmxsb1B5UQ?oc=5"
+},
+{
+"title": "Middlesbrough FC vs. Bolton Wanderers FC",
+"source": "Decrypt",
+"date": "2026-12-25",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZamI0TGJhWDEwRUxLYVZoMDJkUU0tcC13LURjczlTeVIyajd3cEttRTZ1V0RORXFzcUR2SWxwRXdsZ2s0QnNVNlQ1WnhUemVNTUE3NFpGSFotVVl6QUdHYXRmaGRBQno5ZGpPblJmRUxqVWpnbXVveTFJVlVHUQ?oc=5"
+},
+{
+"title": "Peart-Harris, McGree and Jones - Middlesbrough injury update ahead of Bolton clash",
+"source": "Teesside Live",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0o5WE53STZvYmNTSGJUVV9QaUtxRUtHUFg0NjhTVVR2OXJ5Ui1pbkNSTGpRZTAwQVA3OFJEZWw0Ynl4djhsUXJOSmVXU2RSSFBTS0JUckEydW55cG80eGIwLUZfVm5CU0tQeU9NQkpyY3NsWGZ1c0lJVEFtd3Z3c1JhTWV4Znl0Qi1uUHJxMXdfdFp1QXZvMGU4VzhaWnJJZ1F6WmJBamEwdTjSAbABQVVfeXFMT012S2djS2haMnhuX2l5N2ZSZUJiWDRTcUh4ZWRfaktWbUlyWHVCMzlxdTgyY204VUhnUEViWFpkNjdUWnNNcWxaYW50VUdkdTgxOEtoa3hQTWtxUkhvSjZXYnctN0NEUVpJek5vMFNYLUNCcHRSNk1pbDVNcWpWNzZIOEhTOGJzSGlKNWpNbmdjdVJiMGUxR09sTnZOQ3NaN2NldDFLRUtPVzJwd2tyd2o?oc=5"
+},
+{
+"title": "Bolton Wanderers v Burnley",
+"source": "Yahoo Sports",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcnFwVXZkWjdlaGRDQ2xNZXYwRVJIbXNQTlBIbDdMTTBubjBMRjNGdUM1VFR5RUFtQzROcjFaM1FyNEJ0SmloaVRmUW43b0hiWG9ENzhwdG9Mb3JBSWRlSHRoY2R5eEZSSEZzQzJjNDFEWk9UWTA3QkdsUkJlTWo4RkxVckswbTFlUGc?oc=5"
+},
+{
+"title": "Chris Wilder on 'a glint in the eye' of Sheffield United players ahead of milestone win over Middlesbrough FC",
+"source": "Yorkshire Post",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPOHpTV2lJMHpCN0pZeFlkR3VhR1BZWE9uNmhtVUxNS0w1VnZ3X0k4NWR4VW81ZkJ0QkZlU25kU2hEd2l6cmthRUZMcXJsWmdBQnBoeXBKVFBMcnljV3JmTG14Rm8xMHI2VEs4YTBmN21aWTNuVkkwVnY2SHRTRnVsRHFod1JlNFc1RlZJUXhtb21LZlBKaEh0alkzNW1nX1Q3V0d4ekF1TlVwUGx1OFg4TFB1NmFzcjJKVlAxczZqZE43X1BXZTNiWWZTS21IOTVDNkk4NDUxX2FUVFN0Uy03Y21ndlJVekFBM0gxZjU1dkRKOEEy?oc=5"
+},
+{
+"title": "Sheffield United 1-0 Middlesbrough | Championship highlights",
+"source": "Sky Sports",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb2ZhejU3VmNheml4U3plVi1ROVlVaGd2MVVaa2NqdDhaVkRkSElQYmpXRGxHSlo5X3lYM3NHVHpwU0VPUG5vSV9xRVA1Q0dkVEptUDAtZUNQMFZlUTd0QldBd3J1UkhkVGlJVmE5b05FSzZqeG1yR0U3aG5WeHZvSUVrcElnYllhOUpUcDVYbklaLTFIMlNVcFRoaDV2UDQ1TmNheElfWG0yc3NE?oc=5"
+},
+{
+"title": "Middlesbrough's January transfer needs, their position of strength and David Strelec sale reality",
+"source": "Teesside Live",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmdIZGJPSG5XR1JNSzlwM3VQMERoc3FFblNaSU41RHQ3eDdZOHR6OXBjdVN3OGd5RDlTRUNrd1JqdTdwU05qUEVmVjBSRGRXOFUyV3VzdTc2d1RzbEMtOFBwWkNkcmUwR24tTVJxbE9XUU9ZejlEemttN0JIaG1hWjlkemlpTnNHRXpBenE5STBxTFk4WFdMNjZZb2RUZWVZRkxzTjJLNmlqbHJPWE5wd2RuMEPSAboBQVVfeXFMT29iT3N0enYtNmo0MGxuYmJGcVQ3OGEwY0tjaGEtYVl4YjNBUWdMU3dGeVZZNmlCSDhoZVcwN3V0NWhqcHVaR1JHTE1XeGp0ak9ING4tNFQ5YVB6OUxiMlRfSXBYWUhZM1dVX2ZKamhwZjhycFBmeHVxS2NYUGxpTGZGUnJGRkNEM3dUT0JXZkxzZmpReDlCUC1lVnNhcjYwNGt3TWdGVWE4cnNvenRoSEtIdmc3aGhLUlJn?oc=5"
+},
+{
+"title": "Middlesbrough accept offer for striker Strelec",
+"source": "BBC",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NRV9kMHRWRmxHanRtc3luWEdqZEt4MFdVb3NYYTFQZGZ6ZlZQbjBZT19mNVdWZWhvRFZ3MG5RWC1tOUdlTWVUZWdBTW5TaV80dEZvaDUxVHZzUng5cFItTEl0VHZKbmVT?oc=5"
+}
+],
+"created": "2026-12-28T14:23:46Z"
+}
+},
+"d81204c5ccbb5c398f828485430bd212": {
+"fingerprint": "golos1",
+"created": "2026-12-28T14:23:46Z",
+"kickoff": "2026-12-29T19:45:00Z",
+"analysis": {
+"resumo": "Prevê-se um jogo com desequilíbrios acentuados, onde o Stoke parte em vantagem teórica face a um Bristol City em crise profunda de resultados. A defesa da casa tem demonstrado enorme fragilidade, o que pode abrir espaço para golos dos visitantes.",
+"casa": {
+"momento": "O Bristol City está afundado na zona de despromoção (22.º lugar) com uma sequência desastrosa de derrotas consecutivas.",
+"estilo": "Defesa muito frágil que sofre uma média alarmante de 2.6 golos por jogo nos últimos 10 encontros.",
+"abordagem": "Necessita urgentemente de reverter a dinâmica negativa, mas a falta de confiança defensiva deverá condicionar a sua postura."
+},
+"fora": {
+"momento": "O Stoke está no 4.º lugar da tabela, mantendo-se competitivo e bem colocado na luta pelos lugares de topo.",
+"estilo": "Equipa pragmática fora de portas, capaz de gerir resultados e aproveitar os erros do adversário.",
+"abordagem": "Vai procurar explorar as debilidades defensivas profundas do adversário e controlar o ritmo da partida."
+},
+"chaves": [
+"Péssimo momento defensivo do Bristol City (sem jogos sem sofrer golos)",
+"Busca de novo treinador pelo Bristol City em paralelo com a preparação do jogo",
+"Solidez e posição de destaque do Stoke na tabela"
+],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "Bristol City given permission to speak with Oxford boss Aaron Ramsey about managerial vacancy"
+},
+{
+"equipa": "casa",
+"texto": "Aaron Ramsey: Bristol City hold talks with Oxford United head coach"
+},
+{
+"equipa": "fora",
+"texto": "Stoke City agree Chelsea signing in intriguing promotion transfer window prediction"
+}
+],
+"apostas": {},
+"confianca": 4,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "Preview: Stoke City (H)",
+"source": "Bristol City FC",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWeWdVX2xKOWR5NElmNzh0bE00TUt4QmpIWWxETVdQeUtYWjA0QzdJWW1DNUx3ek9TdlRkNHM2YmdINUlOUUd3NEhzSjAyekpXVUJ1RUtyUThHc2U1SDR5bVJwdjFnWC14aHROMw?oc=5"
+},
+{
+"title": "Bristol City vs Stoke City: Championship stats & head-to-head",
+"source": "BBC",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02ZlhUY1Nta3g5NXBZNTNyRXN1SXRFZTlodUdhWjQ1REZpWjJ4M19faG8yanRUaTlJNlhia2x2bC1ELVdTYUcxamJWNzdBdGJxcDloTFRNcVA0cXRqY1RtcU4tbw?oc=5"
+},
+{
+"title": "What’s on: Stoke City",
+"source": "Bristol City FC",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxbEJxUlJZVTEzLVpzUU02d21WbTFQRmlGdW9aa3JUdEtsa2h6aUlHcnB2V2NYZ3ozLVlNV2FpZzlwd181MEFSRjhWZm1lVzZIbUpzbG1GdEVJMUNwWXZxUE9uSExjV24xbkE?oc=5"
+},
+{
+"title": "Pick of the stats: Bristol City v Stoke City",
+"source": "AOL.com",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9iT0l1TTF0dHZHUGZSdlBOMHI1UTM5UXQ4alFrZkdwMTQwRjA5N091WXZHd3M5Smp5VU5VdU53WVYxdXNHUS1zTU96NGgzcVA2a0tIOEpYNEtCclNDY3Utak53MEZDNEUxQ01VU3ZUMWxxakh1UE5QYg?oc=5"
+},
+{
+"title": "Preview: Bristol City vs Stoke City - prediction, team news, lineups",
+"source": "Sports Mole",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd05BNEw0Zy1XV04xbFNWVF83YUFEWWZ0SXRRZGdkWlhFTzRIZXYyeW85VHpyc0ZqRXRnRS0waVptSUlWQnl4N2ZEajUyYXFyaFFyS2xVZ0RBRzM1LW9zcHBscEwzT0VSd1BTVjJTLTFNWTY1SVB2R2lsWGUtTU5vcWVLZ1BsVUhxUl9JdmlwRDhTeWtLMUl5SzdBOVdqQU9FLUVGOHVVSmxYNThyTlNVdlFQRUZEZTdJcVhmX1Fn?oc=5"
+},
+{
+"title": "Bristol City given permission to speak with Oxford boss Aaron Ramsey about managerial vacancy",
+"source": "Bristol Live",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ2o0bWJsSzVsMHN6M3Znam9zbTRVRUR0cHFNQmswWWVBSjUxa1IzdS1WVGRBZ3M4T29aYXNMWGlHMERQOTNJVVl5UmVRWGpTZ0FYM1lod2tBSUN5cTMtRnl0NmlHOGdNUE9SLWI5aVFNOTNsSU1WWDRZaGh5Rkc4Szh0ZldXT1dWZThmbUl0clBSZ2xXNDd1cVo3eFFfSTNUbG5NUEp3?oc=5"
+},
+{
+"title": "Bristol vs Stoke Championship Match Centre",
+"source": "Dave.Sport",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcF9nSW5DekFHLXNGVUN2ZnFjWUtPUGs4ZmdMbFJqZzlBdmhQX2MybHJqeGtuRjAyMENRNF9wVThDNE1zUWszRWhNdmdOOGR1Z0xaUzkzcllUWkdSbFpQV25ha21nNlN0dndoTW1oMUtZcWE4NkxOWXRjdGlUMUswS0hTMHV2cWRQ?oc=5"
+},
+{
+"title": "All 108 EFL matches from three festive rounds exclusively live on Sky Sports | Football News",
+"source": "Sky Sports",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM0U5ek9ZV2VSVTVFSTk3eDVTZjRDbTN3TkRzSUNHWnYycE9oVnJOZzFnaEtGdFM0YjhQQ3R6RWcxbmtFaEVSUlBJd1lfV1BJdUNBaTZ4UmMzRzRlQ0NKWmhib19pTURYci0weGR1V3psN0ZaeF9KSW41N1VnNG5TcXJaU3E4bHkybkFlUF9McllFcXdSbjZMQ2dyTEMtZElvbnZQc2ppeTNHdWlBYVp0WFdhVWticlZNbS1CVnVSVGRCRFE?oc=5"
+},
+{
+"title": "QPR 1-1 Bristol City | Championship highlights",
+"source": "Sky Sports",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVGhVVGw0Z0gtaU9nSDE2ZW1KRWdqeGZpN3J3UnV5dDBRS3ZadGRyTElRUUM0cFlPOHgxSVFFZ2hSYWdZSGtDTzBpY1pXZThtdUJrZ0J0d1M0bWdFNHdXWWwxeTJxd2k5Vm5TanZTZnB5QXpMRVJzcDRhQmd6ZDYtSkZxNXI1S01mX2pwYzNtZXZsaEVROF9CNnhn?oc=5"
+},
+{
+"title": "Aaron Ramsey: Bristol City hold talks with Oxford United head coach",
+"source": "BBC",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0REd3bHJ0SFVHdG1fdjBDVWVaYVNIT3NaMFpCSUltUWJFT3cxMGZMaEFIRW1qZVhIYjZCeFpWeklDX1dWZ1pNRTNfeGd6eFVYUjdWLVRmQmxQaXhqaHJPQ29ybV84T3ROU3ZB?oc=5"
+},
+{
+"title": "Bristol City 'given permission' to talk to Oxford United manager Aaron Ramsey",
+"source": "Oxford Mail",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaFdIX090NkMyQ1FvT2VUcURRbWRhd243TnJNZWpBdFY4blV6UnllTk1rTEhSb1ZzT2NfenpNSU5GSnRNbnpiYWNDcXBDanplVWY1NEhBSTFYanNQY0ZuYmdNRWJCUjdwbVQ0dDdJcXJOem9mckpGWEJBclp5LWNRenM0Z18zUGxzLXFob2xPNnlsMmhMZGVUZmg4bWNmYmtERVZVU2ZZNUt1LWpfT21FMEFzVQ?oc=5"
+},
+{
+"title": "Addicks rue missed chances in Bristol City loss",
+"source": "Charlton Athletic Football Club",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UdVA3ci1QOFpJWUM5WVQ0OVFYN0Fva3ZqNTNfSm9DTnVlYVU3M2JWNkFQSm02ZEJyWWdkZEtJYWJuLTdYXzZldElZWV9IUDJVMGgybktrNnRIdnFWU1VkYzRPMGhTVExrd1JXVm1mZ1FwYzY5bVRwY2FnRV8?oc=5"
+}
+],
+"created": "2026-12-28T14:23:46Z"
+}
+},
+"99af2e7079e930122d2be1d425da4bb7": {
+"fingerprint": "golos1",
+"created": "2026-12-28T14:23:46Z",
+"kickoff": "2026-12-29T19:45:00Z",
+"analysis": {
+"resumo": "Espera-se um jogo tenso e de resultado incerto entre duas equipas aflitas na tabela do Championship, com forte propensão para golos devido às debilidades defensivas de ambos. O Burnley ainda procura a primeira vitória caseira, enquanto o Lincoln tenta pontuar fora.",
+"casa": {
+"momento": "O Burnley está em 23.º lugar e ainda não venceu em casa esta época, acumulando muitos empates.",
+"estilo": "Concede muitos golos (1.8 por jogo nos últimos 10), revelando claras dificuldades em fechar os jogos.",
+"abordagem": "Vai entrar pressionado pela necessidade absoluta de vencer perante os seus adeptos."
+},
+"fora": {
+"momento": "O Lincoln City está no 19.º lugar, com dificuldades notórias nos jogos disputados fora de casa.",
+"estilo": "Sofre uma média elevada de golos na condição de visitante (2.0 por jogo), embora crie oportunidades através de remates de longa distância.",
+"abordagem": "Vai adotar uma postura cautelosa, tentando explorar as fragilidades defensivas do Burnley em transição."
+},
+"chaves": [
+"Elevado número de ausências por lesão e dúvidas físicas (13 jogadores fora e 5 em dúvida)",
+"Incapacidade histórica do Burnley em vencer em casa esta temporada",
+"Historial do confronto direto com goleada recente do Lincoln"
+],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "Burnley v Lincoln City team news: 13 players ruled out and 5 fitness doubts"
+},
+{
+"equipa": "casa",
+"texto": "Fabio Celestini addresses Burnley’s perilous position at midway stage"
+},
+{
+"equipa": "fora",
+"texto": "Lincoln City Boss Outlines Approach To Crucial Burnley Clash"
+}
+],
+"apostas": {},
+"confianca": 4,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "Pick of the stats: Burnley v Lincoln City",
+"source": "BBC",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YcGxpLWJoNE5Ta092VHFGeEhTUHlwbEpyWE5qaTFNYUc1VmFXYm5ieFJZTlNMMkFTZUF2dHl5eUh2dGNNTWNqZmNuLXpyeE9yakdseGYxRk1CU1dCeDdXeUR4OWhuMExS?oc=5"
+},
+{
+"title": "Burnley v Lincoln City team news: 13 players ruled out and 5 fitness doubts",
+"source": "Burnley Express",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMHVXOEM5d2hVbUZTbFlVaG55NFNYUEstZ20xRGdfbDA1SFV1TzFpc3FJRHV2bTJELTB0ZmJhVFh0Q1JHZ2JFUk41aHhYRnIwNEg1Mkd0cTF3TDZNaVE5azNJRmVmOFRPbXVHd3FqRFlMOFFmTkNOTnp3eVgzQUk1d0dPeUMxT0FWd3pZME9aUW5lUUkzYVgxdG02ZUR6UQ?oc=5"
+},
+{
+"title": "Lincoln City Flashback: Hobson Hits Three As Imps Stun Burnley",
+"source": "The Stacey West",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR3pCUGlneGtEUEhYbERHcjdZQVNicWgtTnBRelhFcHVkS0lqMmtTT2UtQ1RmRTlnYVFxdFQ1UmMySDZheHRPR3ZuY3ZIb1J1S1FWdWlyZUlCZzZwc054V3dzYTZTcVRvMUN4X2J3V09aSFdidlhqc2xoRG9uUkNnVWtzbGVYMFp4X2MycDZlQ3BCZlNRdmlHckRJMmM?oc=5"
+},
+{
+"title": "Burnley (A) streaming options confirmed",
+"source": "Lincoln City Football Club",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fS3ZJMWprODZUYVpYNW1zOXp3dDBRNzgwelNCckUzVHpvaVY5ZTJWS3h6akpIeGpZLWtiT0FyTjJYMTRVb2dpT1ZGUGtjeVE1X1JmLVNsdl93QTJOTTZQRXJGdVpqNGVja2JWTUpZN1lyeWF1?oc=5"
+},
+{
+"title": "Preview: Burnley vs Lincoln City - prediction, team news, lineups",
+"source": "Sports Mole",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSGtFOVNqMDVsOGphUXFoenBLTXVwMnRhd2ppcFctXzNsemRmRFdIdFhlTW55dnJucl9teWVLdDVqUmhucjFiLWViUnVwdmdncUxzMENLNEpRaklLZmNvS2dsZk1IYzZsLUlHSG81VUlHNDRkb2lPYUMxUlNuZDhETnhaSk5EX0Q2RGotRzZDTGNuZ3hleFlSTG5MbG1UMzhoMzJ1dDdwelJ1VkllWVgzSWZIUQ?oc=5"
+},
+{
+"title": "Burnley vs Lincoln City: Championship stats & head-to-head",
+"source": "BBC",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yZm8wZENNUk01U0ZzLXRPWkVHcFlCOF9SSzBvNk9ENzZYbDcwOGtkTTRlTFQ5SU00TGdBN2FuSnVGQl9GcjE1eUJzOUkxc1JubTJNSkt1VnlMOEtqa0RLT1ZCcw?oc=5"
+},
+{
+"title": "Lincoln City Boss Outlines Approach To Crucial Burnley Clash",
+"source": "The Stacey West",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeDdud2FodjNMVDBrVDVDVDJoYWNDSUNlQTdBX3R4QUNtbzN6RHJuUkx3dlFudDNUZWJQWTY3Z19YLTN3YTR5RndBb19FTzlfbUo0cnc5QnJrbFRJSF9VQng2SFMtVk1xdF9MWFpNVEZ6R0tiRURYTFQ4Yk4zSFZ6Zk5jX19QVzVfWlNQNDV1Z3FOanRUMXo4VHFPUQ?oc=5"
+},
+{
+"title": "2026/27 FIXTURES CONFIRMED",
+"source": "Burnley FC",
+"date": "2026-12-25",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMDI4VGRydTI3UnduN0U2SGVOY2xqdXFYSGpUS1ZZbHRGMDQwclpORXpxcV9xMzVjdl9xMzZJWmQyaXpDczRMRzZDald0MFRwTmw4dkZaWHhJV2JtZ01OVEktZFQwYUVoSGx1UmZIbURvandtQ0VybEtva2UxMl9qR2pR?oc=5"
+},
+{
+"title": "Fabio Celestini addresses Burnley’s perilous position at midway stage",
+"source": "Burnley Express",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN1Y5RGV6RV8tQ2l4ZDFWbzdWM05lV1VSWTl5dW9rVkhhSGZFS1ZzNmtzdUJCUjhJQldtVkpZem04OTJCY2o3TmhrWkZPblZua1I3Q3RjbDlrNzRwS3dJNFNERXF1UHpjS3Vkc202S3AwYWVsVFNGRDdteXlWdFZIWkJRNUNkWTRlNlN0cmdvOW44NTBobGp4eS1iRDZJcVJacGdiS0tQMjFhSUJyYWZUcV9ubmVpLWhIOHdzNGUxZFlPdHZHOU5xWHFoS2x2QQ?oc=5"
+},
+{
+"title": "Match Report | Wanderers 2 Burnley 1",
+"source": "Bolton Wanderers FC",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IeWhhTHhUbnhZYWlqbVkyamszZ0tWdkxLdDNaMDFzZERLZDJBb2cyN1Z1clRIZ2pVYTVub0hPLXVVRW8wc3VRajdTdWdHWnp1dUhyMmRtSUFpMXJMLTRkdHlady1jVzBUSkR5ekNhOA?oc=5"
+},
+{
+"title": "Bolton 2-1 Burnley | Championship highlights",
+"source": "Sky Sports",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZEQ4cGczTTZLcVByZC00Y21VYkFtX0xaQ1pwUDg5VVJURDNucEVOVWd2RnFVb2tzZ2tBeExoT0YxcVhhQlJwMEh4N01xN3JJRXNfV1hvWTNlNUlKZkptUWI2bThyZ21nMWJ2S2Jfb2NrMDBBZjlpeE1IUzRHQktvTEt0aEVIUUljM2h0X3RtcnNoOFNHbk1z?oc=5"
+},
+{
+"title": "REPLAY | BOLTON WANDERERS V BURNLEY",
+"source": "Burnley FC",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa1h1eFBkbjBtQjlESTNzTnIzY1kwck50OHhDWVVsakV6Y24tc2c3SDI2a1FrN0tSNVVfMVlSUzVndkJwNGY5M29xMjBobkp0WE9BTWVob2F3UHprOE1KX0ZOczNuNlZMdDZWOVJ2UlBiRHNqR0JVRmNGZ281VGM1RjQySmNZUnc2?oc=5"
+}
+],
+"created": "2026-12-28T14:23:46Z"
+}
+},
+"329f6584171248cf65e86ad42b7934fb": {
+"fingerprint": "golos1",
+"created": "2026-12-28T14:23:46Z",
+"kickoff": "2026-12-29T19:45:00Z",
+"analysis": {
+"resumo": "Espera-se um jogo aberto com tendência a golos de ambas as partes, sustentado pela alta média ofensiva do Norwich em casa e pelas debilidades defensivas do Charlton fora. O histórico recente de remates e golos esperados aponta para uma partida animada no último terço.",
+"casa": {
+"momento": "A equipa vem de resultados algo empatados mas rubricou uma vitória sólida por 3-1 contra o Wolves.",
+"estilo": "Apresenta um ataque prolífico em casa (1.62 golos marcados por jogo) e cria muitas oportunidades com uma média de 15.6 remates.",
+"abordagem": "Vai entrar a pressionar alto para explorar a fraca solidez defensiva fora de portas do adversário."
+},
+"fora": {
+"momento": "Passa por dificuldades nos redutos alheios, onde ainda não venceu esta época.",
+"estilo": "Encontra enormes dificuldades defensivas fora, sofrendo uma média de 2.0 golos por partida.",
+"abordagem": "Tentará fechar os espaços no meio-campo defensivo e procurar transições rápidas para surpreender."
+},
+"chaves": [
+"A superioridade do Norwich no volume de remates.",
+"A fragilidade defensiva externa do Charlton.",
+"O histórico de golos esperados elevado (3.11)."
+],
+"noticias": [
+{
+"equipa": "jogo",
+"texto": "Norwich City v Charlton match previews and team news highlights."
+}
+],
+"apostas": {},
+"confianca": 4,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "MATCH PREVIEW | Norwich City v Charlton",
+"source": "Charlton Athletic Football Club",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWVkJFTzFDa0ozbF95dnpIR3hkbm9WNDZkaDB5bDd0NkU2Y3ZhVm9fYXVoanIwMThETzlEWU1DNU9VUFhHTXBvQkc1MWZXSFd5QjRMR3pMVGV6ZDFNdzhTdGxHamg3bnJYamQyemJ5dHJDRklUOFE?oc=5"
+},
+{
+"title": "PRESSER: Norwich City vs Charlton Athletic",
+"source": "The Pink Un",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZlpzVEJmMU1tekdFb3RBWi1rRVUtWTFfV1BNTjJBQnV1a055YVpGVHZvUEtjS1V6OGFhcVRRb3BpaVdyeF9HSXkzME9fLVViWTVvQVh6VjNkeTdkOXc3QW83eGNrX2tTcmNZMXFhZ0lfcEN5aWFfaGxRQkdWMWNDWTllRjREQV9tZDVwLVRVNU5EY2RTbkd5T3E2Q2c3QW5SU25NTE42RkgzaW05dXZCYw?oc=5"
+},
+{
+"title": "Community Hero | Norwich City v Charlton Athletic",
+"source": "Norwich City Football Club",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVmRHSXMzWEVBNm9NYmtlemttTk9TNmxReVVhb3gwMk5pQTBDSFd2NWVqb2toQk8xa2lvaVNkc1d2NkszQW9NQ0hpZkVfZEJIdTMyOVR3dmdzSkd4T0dZYWtFSzlCTktWRmNybGhNcnc2VUl4MmJCWGNSdVFENzdydzZtNjdpUQ?oc=5"
+},
+{
+"title": "Norwich City vs Charlton Athletic: Championship stats & head-to-head",
+"source": "BBC",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lV2lodkZLQlNJMGQ3YXV3eGQ2Z0F6N19iYmFYUndTTGNPSkhKQW12QU9fSzFLMVh2WjJDMXYxN1JFZjRvalFXdVJYZnVVaXFvNzJkN1NuZGJGMEpfT2ZOS1VJVQ?oc=5"
+},
+{
+"title": "Norwich City v Charlton Athletic: preview, betting tips and best odds",
+"source": "ToffeeWeb",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONGZrNERaQTVfT0RkN1FDbkROajBCc1FXRWE0U2g0UC12b04weVlQV01GYTU1eFZkaXV4enNxVHRfeGNFVmVHaHRhMXE5Z0JRQXpFb2tkRjVYeGNzVHI3M2trUWhEZUFHUmVXcWxiSi0ta3ZZd0ZUbVNDY1Vrd0lVbkd6TmpUaWlWSU14angydEFMZjZuLVRwMWxyUno?oc=5"
+},
+{
+"title": "Preview: Norwich City vs Charlton Athletic - prediction, team news, lineups",
+"source": "Sports Mole",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcVF1aFI5M3lSdlNtbVJfUHV3UVZTbkM5V2JzMVZ5NENSaTc2U255aGdiWk02cHpkQ05Zc2s5WFFKV1lqN2dXRWJPY0YybW9NdWE4b3I1RExhZmM3X2hpbHpRdDBVMVhoRlh1RGhOMElrdk1PYzkwWDdvaURhNmFUMm1YOXhjVXBiLVdQYmNfSmo1S3hsSkJYUm5UbVNHMkZNUzd4WjJkNzY4eWdDN20wT1k3ejRiYVZvXzdn?oc=5"
+},
+{
+"title": "Where to watch Norwich City today? Live football streams and TV channels for upcoming games",
+"source": "Goal.com",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLWgzczNTQmNsVThFNkRScjVXOVJ5NTBLNzR5TFRoTEo0ZS1xdUFjNEJpY010aTk3VExIQWpVMC1vbHZVbERVcE16alphZmtabzN3QUt3RTc5c052eG40dlBnMml4aUV5Rlo0LURoVTlVenhaVUlMcTlMZzZLTEplTWxYaWVQM1h4M0lfZmpMSENHWEljWUE?oc=5"
+},
+{
+"title": "Pick of the stats: Norwich City v Charlton Athletic",
+"source": "BBC",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaGc0MGZkN2luRU5rcVJ2azBYRlVnQ1NWdDdSeWxjYkRWSHptR0Vkc0hJOEluVHR0WFhnY2EwUDd0a3dMTXBDQmhaaFVfWGZHbDdSRlZhRVppaTIwTlhSTGhtakszZE5fVXB4LWpmZjZuQllUbTBWVE51Y3JETUc5bHM0WVhzTHp0RnRvRFJlWmJlSVh0cXpTMWVzUjN4SkNDVG1GQko5aVl0Wnc5NjNYQVBRVVRQcnNUUEV5cThIbUVmeGVMSXR6Rmhzcm1ZVW8xVWRaLUVjclBJYzFkOVpqTnFnMjZwOFBGeE8ybmNSSk50UQ?oc=5"
+},
+{
+"title": "Norwich City and West Ham supporter groups unite to condemn 'shocking' London Stadium decision",
+"source": "Football Ground Guide",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbV9rbDgzLUgzMUZoZDZmOEFrbEdpOGlOME1WRl9za3RjMXN4WnZBbFEtZTdMZTctLTRFUGdkQ25lZnJSd2RxZTdudzNXX1lKLXBZay15S20xTjNBVEpqTDlFR2xybFRiWWFpdWl5MW9XUDlaajk1NTdGS0xxVVdOMm5rc09OVWJkN2ZURVRxdF9TNWZXSGVZNkxDdVZUaXRGbnlPd0M4YVZwejM2NEo2Q2M4d01yX0tDVWp2WjhhdEpfdjI1S2RKYnJlU0hYclk?oc=5"
+},
+{
+"title": "West Ham 1-1 Norwich | Championship highlights",
+"source": "Sky Sports",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNU1kdERhT3BoeEpNeUdWc2duMlZGbHRjVHNMOEI1QWhkVFNqeWs4Nk84RlhGWFZSaTUwdmhCM3h4dzUxQnd1ajdMcWtNNWpOaG5jTXVzXzA4dnI5Sml1a0V2c1hYRGIyOWdqM3I4YWVPWnNsZnFsT3JOakFZOTN2YkRHdlo5VVZQNlNRMW1oemtFeWpvamV3dWV3?oc=5"
+},
+{
+"title": "What channel is West Ham v Norwich City Championship match on? TV coverage, live stream and kick-off time",
+"source": "Radio Times",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS2VFbGg3cGZoMnhkNmNuQXZ3TUNrbWxnbFRoRkl6RjBNd2M2bnY3RVVBZDZWc0cwZmt1YXpadzZ4bEhGUlpvaXcyMFBTMU1wYWZtbjFtd2g0UG9xSVdtLUM1YWNEN01ZOW9aUGpsVGlwV1lBRlBtVG5qQVNDclV2UlVaWi14R2pVQzhwaktESTJRSWR5clFjYjJIdHE?oc=5"
+},
+{
+"title": "West Ham United - Norwich City Live - Championship: Football Scores & Highlights - 26/12/2026",
+"source": "TNT Sports",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVjNSTU9tNURsSThMVk91UVdudEJCM0tXV0xGQUprYlNMcEhaYkh5VS1zcWZkZ1NiOVdyZzJ2NDhMcHVGc3RHNS13NVpkeXR3TXItUHA4WlhaZnBkNjZJTFBsbU9JakNSLXZ4Nk5WeU9CbEtjUkV5TjhjWTkyVkZzN3hXaGhTY2tBbXUzWkdHTjdERVVTOFpHc2FqSzN0TXZleWkwLU5HSUo2WXdhSllQMQ?oc=5"
+}
+],
+"created": "2026-12-28T14:23:46Z"
+}
+},
+"052cf565c951029b5c3a3fb75ba31b62": {
+"fingerprint": "golos1",
+"created": "2026-12-28T14:23:46Z",
+"kickoff": "2026-12-29T19:45:00Z",
+"analysis": {
+"resumo": "Prevê-se um encontro fechado e de poucos golos, com o Derby a tentar estancar os maus resultados e o Sheffield United a adotar uma postura calculista fora de portas. As estatísticas defensivas e de remates contra reforçam a expetativa de um duelo tático.",
+"casa": {
+"momento": "Ocupa a zona de despromoção e tem tido dificuldades em concretizar as oportunidades criadas.",
+"estilo": "Estilo cauteloso, com baixas médias de golos marcados (1.0 por jogo nos últimos 10) e dificuldades perante defesas organizadas.",
+"abordagem": "Procurará explorar erros do adversário e manter a baliza a zeros para pontuar."
+},
+"fora": {
+"momento": "A equipa visitante tem alternado exibições mas mantém-se na primeira metade da tabela.",
+"estilo": "Jogo pragmático fora de casa, com boa organização defensiva e transições moderadas.",
+"abordagem": "Vai tentar controlar o ritmo da partida e explorar as debilidades psicológicas do adversário."
+},
+"chaves": [
+"A ineficácia ofensiva do Derby.",
+"A solidez defensiva do Sheffield fora de casa.",
+"O histórico de confrontos diretos muito equilibrados."
+],
+"noticias": [
+{
+"equipa": "fora",
+"texto": "Blades boss gives Derby County assessment ahead of Pride Park visit."
+}
+],
+"apostas": {},
+"confianca": 4,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "Pick of the stats: Derby County v Sheffield United",
+"source": "BBC",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CWGI5ZENYRWc4M2hVSWhjbnlDNjgyME8tR1gzaURUN29ZSHdfekh2ZlBFNU4tT2dOQXRodVNJSFpaaGtfOTI5bUlYYTFjbWlWRVlTM0x3bzFkZDA5c2tSRU5ZUTJRc3R1M2JV?oc=5"
+},
+{
+"title": "SUTV - Derby County",
+"source": "Sheffield United FC",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xSm4wMGJ3c21zSU5GdVh2cVFQaDRTX1J2YlEwTDh6MzMybUJ2QkN6OWJ0V1V6SWV3bHhQZndGRThjQVZ4bW1zRzU5VGw3NVVTQWdraTBoNmMxamdfVE51Wkp6bFRpcXozeThVaWVnZUNrdE1tMGJvbHM5cWl3QQ?oc=5"
+},
+{
+"title": "Blades boss gives Derby County assessment ahead of Pride Park visit",
+"source": "The Star",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMUFudHRHU19VQ3EwT3kxaDJ1eGZzbmd2elE3a1A4OXk3RGNvUk41NmVybndEcUs4M3RsalFzazV3OC1RRmNUb0xDZ0VWQUxrS1pYU29WdUJycmNsLW03NEtZcEV4cDN6cUVkVVZVTkxtdFF4ekdOSFdNYlpaZGJETlhpT2J0a0tLQXk1cjhKdjBEYVBDUlF3dXZISmhIaWN4RTJ2ODl4MTlkNXRHRXRoNmpuRlNnLVktQzR5TlZjQklpdDgzTk9nZVB1WlJERUlNd0kwMHpScS1hT1dxWUhVaDRLSW42WGxJbjMxNDhoWnh3UEtpUlBR?oc=5"
+},
+{
+"title": "Preview: Derby County vs Sheffield United - prediction, team news, lineups",
+"source": "Sports Mole",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdzZpUzRERHFIeXdPZ3h0NHRfc2FINUhNdTctOFFkbzhoOFp0VndxcmxFVERieVJIZVdWNkYzYndNM3U0Y1NoeWJTd0xIckZVN3dUeWZwWmVvaEJYdXBQRTNtVmNid3NYd2piOUNEQnJhMEY2alM0WTNtWWJaLW5PVlVyejllODFHMDB0N3k5U09CbEh6X0o0Nl9DSU1zcTF6eWI3UHBaT1hJWGVSdWlRVGw4OUFNWENoalE?oc=5"
+},
+{
+"title": "Derby County v Sheffield United: preview, betting tips and best odds",
+"source": "ToffeeWeb",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ2RJaU5lVHV6XzRaMkZEMmVDX2VhQVZVV1RKR1lYdEswRFkxQVl2SWxDeUZNNWdJWDdod2FtT21EVDZic3VlbXljekF6dEQzVGxyRUpjNWcxemdZajEybTY3aFFxYi1tWjdiUm4ycGpzSWpvYlVBMjlSclNXTWF4OVR3T3V6NEhIUFEwUVRObUE3T2F4bUZCSHZIOA?oc=5"
+},
+{
+"title": "Derby County vs Sheffield United: Championship stats & head-to-head",
+"source": "BBC",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xaTcwTzdYXzBCN1RSdkRzZUxJbHU5bDlhdko4OXZBeG9acVdQdnAyeW1YUE1WRHhqSnpMOXZBNGpOYzExdDRua19LZWlNeUtzWGdYTlJiS1B0VE1KaUg3cHpWdXE1Zw?oc=5"
+},
+{
+"title": "Where to watch Derby County today? Live football streams and TV channels for upcoming games",
+"source": "Goal.com",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUWxnc053T2s1VzNqRjF4Z3NfMGlzYlF5OXpzSF9waHZfMnJqLVBrSFV2c1FzWmh4WTBJMzVQMWFRd2RncVpuNEQyRVQ3cWtSWWt6V2pmUkFjNWFsRjY5b3F1cVRrRmd1YlA5RTRVNERJV2Q4RHI4UFZtNjh3SGEtb19RV2NEdFVPVjZmZzQ0dWtOaDV0SUE?oc=5"
+},
+{
+"title": "“WE ‘SHOULD’ BEAT DERBY” | Derby County vs Sheff United – Match Preview",
+"source": "Yahoo Sports",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNldNUXY0Uk1tZmVWQ3IwR3VubHcwNjdXV1E2Z3c2TmRQaEFwRE9aZE50Q0U5UFBYY2MxUE01N0tGYTNaVnZWS0ZoNGZzZmJvb3ZON01aQzVGTUtBM0psOWh6TzR5U1lSNmMwLXNlRU80Y2F5YTR2S0gxbWZsSmJDTU5FenBZcVMtVUE?oc=5"
+},
+{
+"title": "TEAM NEWS: Preston North End vs Derby County",
+"source": "Derby County",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeFdFNmY2cXJfTXdVZmx1ZWlpNmdfTzhtYmpuUlRlOWxWYjh0Sm5ta2tDVHZEV2pMdEV6MEx6U2tPQVliVXFNRTNGR0FVMU9UUWtOazdGSkFRUkRpbmllc0FtZjI4cUxtNlF1c1l4YU91elB5QzJnWmY3VWN1bF9hWk1hZjM1VjhET29JZ05wWQ?oc=5"
+},
+{
+"title": "PLAYER RATINGS: Preston North End 1-1 Derby County",
+"source": "Vital Football",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNampLaEZBUDNBREgzVk9lcHB4eFlteGpVMFBBZUhrQkhvbGFDNlI2eWtzZkx6enp5WFhOR0J4Rk5jLWdFMTUzRVhrQXFLdUVQNGFXM2lMZUFocjA4TDFKUE12RlVZN2d0MEJXQld5Ukk5ZmluenNiWmphX2ZUQ3JYVGdPQXQ?oc=5"
+},
+{
+"title": "Fan Gallery : Derby County (H)",
+"source": "Preston North End FC",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPanZJWGoteTRZTFVkSDd2c1ZGcGJLbm9IcTFpbDB0cGJYMWJoZlJIQzdCcE1TUWo0cFNBQnNSazBPeFpEcGprenVPTzA5ZXE4ek9YRTFjVnE4blhpc3BqMVAybUVaSG5MT0VjVnNJOUYyWDBIanRNTlVqaFFocFVpRw?oc=5"
+},
+{
+"title": "Preston 1-1 Derby | Championship highlights",
+"source": "Sky Sports",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNlo3eGZKZzRhckQxRWMtMW1oWTlVLU9IcTdBT1BXMnBRNVE0bWJJdFp5bXNNWG5SMWhRbTNOZF9VUmUtTklPZDlxQzdTZEZUc2dSYmw3VnJqUVlKZDhxbkgxd2JnNC1EakJ0bVRHaGEyRlYxcXAxMHd0cHU1UDFHbmM2dDBtLWNqR01vU1BjeTM3cFdjUXc?oc=5"
+}
+],
+"created": "2026-12-28T14:23:46Z"
+}
+},
+"4ab02caf3f250a3f93f2bef187c94082": {
+"fingerprint": "golos1",
+"created": "2026-12-28T14:23:46Z",
+"kickoff": "2026-12-29T19:45:00Z",
+"analysis": {
+"resumo": "Tendência para um jogo de baixa contagem de golos, refletindo a inconstância ofensiva do Millwall e a forte propensão do Portsmouth para partidas decididas por margens mínimas. Os números de remates à baliza são baixos para ambas as equipas.",
+"casa": {
+"momento": "Conseguiu uma vitória importante recentemente em Cardiff para quebrar uma série negativa.",
+"estilo": "Jogo físico, concedendo muitas oportunidades ao adversário mas mostrando dificuldades em marcar com consistência.",
+"abordagem": "Entrará agressivo nos duelos individuais para tentar impor o fator casa."
+},
+"fora": {
+"momento": "Vem de um empate espetacular mas vinha de um ciclo de resultados negativos.",
+"estilo": "Defesa coesa fora de portas (apenas 0.62 golos sofridos por jogo), mas ataque muito limitado (0.5 marcados fora).",
+"abordagem": "Abordagem prudente, privilegiando a segurança defensiva e o empate."
+},
+"chaves": [
+"A solidez defensiva do Portsmouth fora.",
+"As baixas médias de remates à baliza de ambas as equipas.",
+"A ausência importante anunciada no Millwall."
+],
+"noticias": [
+{
+"equipa": "fora",
+"texto": "Pompey boost as Millwall suffer significant blow to £2.5m man ahead of showdown."
+}
+],
+"apostas": {},
+"confianca": 4,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "Pick of the stats: Millwall v Portsmouth",
+"source": "BBC",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzaTRFeDJCX0t2UnpvdjdGZW1obTNBYnc3VjRUVFk3UzBvOGJ1WHl3YUpmZnZoT0FtLUhCbzNIbmFoM3BtU2N6UzUtVGc5REpQWWJ5OFJmdGw2Y3lLeUxsNjBPVGVRWG1MUlFn?oc=5"
+},
+{
+"title": "Pompey boost as Millwall suffer significant blow to £2.5m man ahead of showdown",
+"source": "Portsmouth News",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcW9WTmtGVzkzbWV4SE1waHFWd1pMbWllWWl4cENTQ1ZtOG9JbjhXSVNGMk9NQ0N5Snl4N0dsY1N6cjMzVG53SkdwbDFUdjU5U21MbGtMb3BoWEdCZ1A5S3BWY0xOYlBMY2ZRbE5zUVl0OF93THRiSHVBeHlWLTVneERXc1MtSFJKT3hnNC1tYlhaMXA1anBJQzhaRUpfWnZOclJGSEczdjZXTFJadkNULXZVTWhNcWNrbGk4NFVSRXlmLWltWHNTd3ZYTGlDZXZaVF9qdTFHYm4yN3NBcG53M3pObFJwUQ?oc=5"
+},
+{
+"title": "Millwall v Portsmouth tips and odds, 29 Dec",
+"source": "ToffeeWeb",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSGljME54V2hVYV9oczFXTEdNQnpvb2x5R2o0YVZuVjVIOVNOdEh1eUlmRkpxeThqS0dscUxPVEpYWjFYaG1RN2dRYjJyTDJLUXlEMDV3VEFsWXc3cXdtdzdRbjAwTk9sN0FTNXZEbGx3bVZYREJaWnlyWVRTZklUVE9nRWtXMjNISHhSOEh3?oc=5"
+},
+{
+"title": "Preview: Millwall vs Portsmouth - prediction, team news, lineups",
+"source": "Sports Mole",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZzB4M21lMi0xdUFzTVJPMEJvYl9sWXpDY3p1WW1fVWNlRGhYcWxmeFZTZFF6Y043U2ZMeDZ0enNyUnhpRUFEaW9zN2Q4V0lBRlFlWkotVFEydTFPN3p3ZlFhSnlDdG5KWDBsWmFjeDR0TWgwNGRac05Nb1JzTFpDd0U2a2ZNWWtoNlJ3ZmRDQUxYY1lmbUVGTUVSd1BJTWZQZFZMM0ZtUUFSSnNxalBaTm1uUDQwdjh0S2c?oc=5"
+},
+{
+"title": "Millwall v Portsmouth Match Stats, Hit Rates & Bet Builder Data",
+"source": "Andy's Bet Club",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTXVaX3M5N3ExTDNEN01QVTlQNHpKN1VLZUVRcXg4MFU2WEpkbWN5NXZfXzhUX0hZVzdrWW9XZDR4YU5WSlFWT2tqOFNRWno1SHZ1Z0hwcmNDVWhhQWlpRnJsYThVQzN4SFRUWU5CYlhlN1NjbVhrZjFWOGVlUTJxMG5PRGpqb0x0WlUxejE3aFk?oc=5"
+},
+{
+"title": "Millwall vs Portsmouth Prediction, Betting Tips, Lineups & Odds | 29 Dec 2026",
+"source": "Sportsgambler",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeHloTllEb25JdFhLQThtRGJlUG93aXlSdWk1MkZfenRZR2staDMybkh4UUlBNmtTb2JkYnNGWk5yRDBVODhHMlBuM3hVelo2eWwyZEJjbHNuelltZ2kyellNVUp3d2x0N2RMSkRMN2NWLVZTYWltM3BPVUdQMlRJYzN4Tm03ZjJBdDktTTNvQTNMT1NSMThFNUtDRmhWSmtaN0FBVkQ1VjE3VEVldWE0?oc=5"
+},
+{
+"title": "Millwall vs Portsmouth: Championship stats & head-to-head",
+"source": "BBC",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43WUhkUkhHUklONzNjOEVQSUJSTW5ZYnRLOGt3VjRtX2d1Ml9xR0ltZE5WeTR5MF9JNjZzVW95aFBoMzRqUXE5U2pjYkpwU0dyeXdZY2NaZjRVUUpOM0oyV01pT0xFQQ?oc=5"
+},
+{
+"title": "Bid on a matchworn shirt from Cardiff City v Millwall",
+"source": "Millwall FC",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUS02c2tyMTlCendtV01Ya3ZGSGZnSTc4WGo2Ul91RlBGYXVVVTdteVpvZExXeGNIQUNQSFgxUndXbDgtU1NnMnlNY2F2b3pFcURKREVYcFZ1d1J2MjNEYWJOZkJNeUVpUHRwWjl1MG1TbXVidE1ZTmVIUDFuRmVUcmhJbWxsMThNQU5uTHh6Q1RvTXpEQlR5WkxfOGpjWDZCeU1zRXUyQ18?oc=5"
+},
+{
+"title": "Millwall’s Alex Neil discusses Mathis Servais’ match-winning display against Cardiff City – and explains early",
+"source": "Southwark News",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZ1B0UlB6dnlSSVdWOGpuMVliZ2Nfcl9MMHl4aGJYMkRuVVg4dUZJS29ZMWlyVVBLU0g1ZkhfZl82WUNEQU83SVFyV3A0R0lmdHBDdXJXV1ZsbHpPbTd6OS1BN3owNVNBNEQzekJ2OGNNTlZtemhFNV9hMENMVzl2aWhjRlhwSElRUzM4NmZhRFE1em1yU1p5X09VbmF3ZlNvQTY1b2dHVmtJV0JoSUNHcjBzdnlmUWl6dy1WREdtSmxlR3dlQlplTGR4eXZhTnRkQktXd1hDT2dnenlWMDlKSTRnS0QtR2pNbmYyRVhKVTFsWUdBd1V0b2ZKTXdTZ0UwalE?oc=5"
+},
+{
+"title": "Sports News, Transfers, Scores | Watch Live Sport",
+"source": "Sky Sports",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNanJWQ29KV3k1UVRBeVhtSFR1SVFsX0Zacm9NRWNLeGJiQnpiYU4wd2pLb3BXaHZ6aFVlcE9EM2xlRjk1Q2V6SlRqN1Y5YjVOZ19UOGlWS2ZtdlVZOFJIMXExaVRvdmFKYjlUUEFoWjd0NWRhNXl5TVlZTTRCOFphU1VnNFpCSmFVNllFb2VLTTZlZWl4VFA4UW5reWhlamI4WlVSeUR6ZXNISDQ?oc=5"
+},
+{
+"title": "What channel is Cardiff City v Millwall Championship match on? TV coverage, live stream and kick-off time",
+"source": "Radio Times",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObURSOFE1T0pwNFdid3p3aHJnbjltVWxYX25QZllkRHZDWmplYzU2YW1XWHpwcHBXSEk4aGRGMG9wZzdhdExzTWZmZlQxV003VlRhM1QySHpaT2cxLUpnU3o0aDJQcy0zSWttQUsyNXBQR2VUbTBJZnRNMC1iYnRMWmpUWHBGUk50eGdHUUlTbW9MUU9QTXc3ODZhcEc?oc=5"
+},
+{
+"title": "Cardiff City 0-1 Millwall: Lions earn second Championship win in 10",
+"source": "BBC",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zN201eEtPa19hNkJNZEVrdzI2LWZlNWxqcGlLRmN1SThwWG1fSXhCNHlPOUZRWVhoQ0hnSlBsYUFVUXJQS242bXpmTE9VRFJjWW81R3E4SHhYVlpjTlNVdUlicw?oc=5"
+}
+],
+"created": "2026-12-28T14:23:46Z"
+}
+},
+"9ff1eae910f9d622906b6d019f1a6569": {
+"fingerprint": "golos1",
+"created": "2026-12-28T14:23:46Z",
+"kickoff": "2026-12-29T19:45:00Z",
+"analysis": {
+"resumo": "Espera-se um jogo controlado pela equipa da casa, com o West Brom a impor o seu favoritismo perante o último classificado. A solidez defensiva dos visitados contrasta com a fragilidade defensiva externa do Preston, antevendo golos do lado mandante.",
+"casa": {
+"momento": "Em lugar de subida e com um momento defensivo excelente (apenas 0.7 golos sofridos nos últimos 10 jogos).",
+"estilo": "Equipa dominante, criando muitas oportunidades de golo (média de 16 remates) e sólida a jogar em casa.",
+"abordagem": "Assumirá o controlo da posse de bola e procurará desbloquear cedo o marcador."
+},
+"fora": {
+"momento": "Na última posição do campeonato e com sérias dificuldades fora de casa.",
+"estilo": "Sofre muitos remates contra (média superior a 20 por jogo) e cede muitos espaços na defesa.",
+"abordagem": "Bloco muito baixo e recuado, apostando unicamente em contra-ataques isolados."
+},
+"chaves": [
+"A grande diferença na tabela classificativa e momento de forma.",
+"A solidez defensiva do West Brom.",
+"O elevado número de remates permitidos pelo Preston."
+],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "Lincoln City 0-0 West Bromwich Albion: Imps hold high-flying Baggies to draw."
+}
+],
+"apostas": {},
+"confianca": 4,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "Pick of the stats: West Bromwich Albion v Preston North End",
+"source": "",
+"date": "2026-12-28",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b327177b5ba4da2b149810d03a7040d&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fpick-of-the-stats-west-bromwich-albion-v-preston-north-end%2far-AA2ktiXv&c=5564488193754459831&mkt=en-ca"
+},
+{
+"title": "West Bromwich Albion v Preston North End: preview, betting tips and best odds",
+"source": "",
+"date": "2026-12-27",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b327177b5ba4da2b149810d03a7040d&url=https%3a%2f%2fwww.toffeeweb.com%2fwest-bromwich-albion-v-preston-north-end-betting-tips-championship-29-12%2f&c=225049369813442638&mkt=en-ca"
+},
+{
+"title": "Preview: West Bromwich Albion vs Preston North End - prediction, team news, lineups",
+"source": "",
+"date": "2026-12-27",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b327177b5ba4da2b149810d03a7040d&url=https%3a%2f%2fwww.sportsmole.co.uk%2ffootball%2fwest-brom-albion%2fpreview%2fwest-brom-vs-preston-prediction-team-news-lineups_611914.html&c=9417295058543259606&mkt=en-ca"
+},
+{
+"title": "How to get West Bromwich Albion vs Preston North End tickets: Championship prices, fixture information, last-minute sales & more",
+"source": "",
+"date": "2026-12-09",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b327177b5ba4da2b149810d03a7040d&url=https%3a%2f%2fwww.goal.com%2fen-qa%2ftickets-travel%2fmatch%2fwest-bromwich-albion-preston-north-end-tickets%2fA~bltdea2575b3fbcf7e8&c=14981987868312663862&mkt=en-ca"
+},
+{
+"title": "The key pre-match stats | Albion vs Preston North End",
+"source": "",
+"date": "2026-12-27",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b327177b5ba4da2b149810d03a7040d&url=https%3a%2f%2fwww.wba.co.uk%2fnews%2fkey-pre-match-stats-albion-vs-preston-north-end&c=3532696971772762690&mkt=en-ca"
+},
+{
+"title": "West Brom vs Preston North End Prediction and Betting Tips | 29th December 2026",
+"source": "",
+"date": "2026-12-27",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b327177b5ba4da2b149810d03a7040d&url=https%3a%2f%2fwww.sportskeeda.com%2ffootball%2fwest-brom-vs-preston-north-end-prediction-betting-tips-29th-december-2026&c=9259525621500482614&mkt=en-ca"
+},
+{
+"title": "Albion vs Preston North End | Sky Bet Championship match preview",
+"source": "",
+"date": "2026-12-26",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b327177b5ba4da2b149810d03a7040d&url=https%3a%2f%2fwww.wba.co.uk%2fnews%2falbion-vs-preston-north-end-sky-bet-championship-match-preview&c=11824528479564324042&mkt=en-ca"
+},
+{
+"title": "Preston denied win by West Brom's Heggebo",
+"source": "",
+"date": "2026-10-24",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b327177b5ba4da2b149810d03a7040d&url=https%3a%2f%2fwww.bbc.com%2fsport%2ffootball%2flive%2fc689zdgxlx2kt%3fpage%3d6&c=3316030423398716946&mkt=en-ca"
+},
+{
+"title": "For the fans | Information for supporters attending Albion vs Preston North End",
+"source": "West Bromwich Albion",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS1hLdW44UFpOS1htN0RQeFUtbGVyN3E5NFZtc2pNeHJldFdEZk1rMUs3TEtsNjA5Q3lfUmJBUlMxWi1xQkN0cVVBS2hlTWRidlZiVkVxaVhJX2FxRFE5cnFoa0pTcS1fcUlNdWlpMEVwVXhFalFVZVZmdFhCRUJjSGoxS0lDbjdMSHhKSkdHNmlkdXNDcGo4?oc=5"
+},
+{
+"title": "MATCH PREVIEW: West Bromwich Albion vs Preston North End",
+"source": "Vital Football",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORHVNZkYzbXFJREpRX0YzTDhfOEExTUsxOG1Rdk1wT1h2X0VtNDFCcEdlZ1FQbTVQbmtoSVllUjE4UldIcUgzUW1nUFNiYlNVX09na1NyR0hFbndhdmV6ZWxGLWE0V2Z1djVvWktRVllTMmxxdmlXcXBXeHl5VEJYc3lKeXc0MWtGNmtQaw?oc=5"
+},
+{
+"title": "Where to watch West Bromwich Albion today? Live stream & TV channel for upcoming games",
+"source": "Goal.com",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOXJtTmR3YjAtSXpydnlISVlnZ09MbV84N3Iyb3dqTjFvTk5QZ2hMWWZqTHY1QnZlUlg1VkxpQmdXMjNDQVoyY1ctbnl3dFFEeXlsaGZTLWI0S1NtQks4TXNacGVkUzRSMU1LbndQM0xoM0p4TFZfOG9vUkVBQWkyTEpCQVFEY3lfSTBaUTdnYUlQTXJST0kwenNjYnNwLXRS?oc=5"
+},
+{
+"title": "Fans gallery | Imps 0 West Bromwich Albion 0",
+"source": "Lincoln City Football Club",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzWFR0dFJzYkNuUW9FSFQyUXlIcGJDTTlWMk56SDg4bDlkZUpocVNMYmZpN2lMU2RGRzhNZDBTcTd4ZFA2LVlrVkttWGF6S0YyTi1JdE8tODFjb3RtNEZfOHp6bHNPYm1DV1lxdzBIclNGazZDYUNHZjZ3Y2EtUQ?oc=5"
+}
+],
+"created": "2026-12-28T14:23:46Z"
+}
+},
+"4e17fad141a9395cd652d186d98607ea": {
+"fingerprint": "golos1",
+"created": "2026-12-28T14:23:46Z",
+"kickoff": "2026-12-29T19:45:00Z",
+"analysis": {
+"resumo": "Projeta-se um jogo aberto com elevado potencial de golos, tendo em conta as estatísticas de ambas as equipas em termos de 'ambas marcam' e médias superiores a 2.5 golos. Swansea e QPR privilegiam processos ofensivos mas mostram debilidades defensivas notórias.",
+"casa": {
+"momento": "Posicionado no topo da tabela, embora com alguns empates recentes a travar a subida.",
+"estilo": "Ofensivo e perdulário em termos de golos marcados e sofridos em casa (média de 2.0 marcados e 1.0 sofridos).",
+"abordagem": "Vai procurar impor uma dinâmica ofensiva forte desde o apito inicial."
+},
+"fora": {
+"momento": "Alterna bons resultados com derrotas fora, sentindo dificuldades longe do seu reduto.",
+"estilo": "Cria muitos remates (15.4 por jogo), mas sofre golos com facilidade fora de portas.",
+"abordagem": "Tentará explorar as transições rápidas para aproveitar os espaços deixados pelo adversário."
+},
+"chaves": [
+"A alta taxa de jogos com 'ambas marcam' para ambas as equipas.",
+"A vulnerabilidade defensiva de QPR fora de portas.",
+"O volume ofensivo elevado de ambas as formações."
+],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "Ross Stewart: Swansea City must become more ruthless in both boxes."
+}
+],
+"apostas": {},
+"confianca": 4,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "Meet the officials | Queens Park Rangers",
+"source": "Swansea City",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLVEtVWEJnT2ZwNmJZYTZwWGl1Y1RoNHhEdnN1a21xeXRDTUltMjdkUXhvcGVkeXN5ZEZCM2pPaWdyWVlmSnBaYWdYajBIZzV3RzA2czU3UWxEa25pZ1BabktIZVQzTmU2NzdUVnlTODZtVWlEdjBkc0tB?oc=5"
+},
+{
+"title": "Pick of the stats: Swansea City v QPR",
+"source": "BBC",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GQWszR3VOTUFkdks4Y09la0FXVV9uNlhpVVQwVjBoR3o0QWhsbWhWXzUxdV9vd2pFaU5KaFNiTzlaRmd5cjV6NHVlRUk2WjJMM3pwQVk2bXZtVzQ4bmVGaEJrZEJGUGw2OC1Z?oc=5"
+},
+{
+"title": "Preview: Swansea City vs Queens Park Rangers - prediction, team news, lineups",
+"source": "Sports Mole",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdElwNnRoOU5zTDFrU2sxSXYweXpvZFNMcm1NOVp1NWFDMm9zTkhrWXNQc2QybFdYVWRxRXBVeklPNVVlVjFkRXRndWZIWFNyU1NFSjljVGQyZGpmZlQyRmp6ZjM0Rl9xdHJmRFVtR1lLOTYxOHBvdHVGdEg0US12UHUyZ1JpUV9wdWx1N0V0Nk5vTFJuZ09zSU9NTTJwbW5Qa1ZYWFljSHRkeWw0VUVJVTF0VnI?oc=5"
+},
+{
+"title": "QPR game available to stream in majority of international regions on Swans TV Live",
+"source": "Swansea City",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQndkUVlMM25OZ0w4MzlMbEZQQjJnU2NfSVY2UzhWc1p0dGxMVDQtdzZmWUw1VDhjVW96cVJxazBOeG9KaGNaUjNicEV6TEdCSVlkQjBkQlVWajFxR2FKVXFZZDd1NWZUdTFscmVsT3lnZ3BvT1FzSmRjYk10WTlWeFRWcGZTUVlnSVZWT2NnSk1GajdSUFl1LW5LQk5SV1RvNVBjd3ZXcnY?oc=5"
+},
+{
+"title": "Swansea City vs Queens Park Rangers: Championship stats & head-to-head",
+"source": "BBC",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xTklFR3JGeHZaUXhkbk1TWXc2ZmMtQTdaVTFseEc4elFQZVNaU1RRZDdsbHJKWjg0Nm5jVERGQzBjeFhqS3R6cEZqUlAxUThQSUNibFk4RXQzUGs1R29XbnpWN29tUQ?oc=5"
+},
+{
+"title": "Will Arsenal’s Form Give the Premier League a Title Race?",
+"source": "Opta Analyst",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ0FRYWkyME4yOWphTzZXVjNQZWw0YlpRMlcxcWJndW1DaC1CX3hkbG1ueDJDbjNMT0N6RjA5bEk2RnJHTkhFbmRVUkFDRVV5a0RLZU9jRExoRUg3a2t4eTZIOHVpQTZYUG1tYUF5SlNaeWQ4aEFjT0dtdTNlVkhzblFmd3diTkRxMWJrZGowZnhHZTFjY2VSNlZ4UnpTRGc?oc=5"
+},
+{
+"title": "Where to watch Queens Park Rangers today? Live stream & TV channel for upcoming games",
+"source": "Goal.com",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVFlVcHhqekl2Y05fSGp1TEdhN1c2STJzTnRGWEkyS1YtSFM5NnJZT29uWUVsbjc2Qy11NXpTNDQ5eGxwUy04anV2bEdvR2pCMXBIZ3BVa3Z3WVVjekZsWWtEanV1Y1VaUXdEVDZVYjF1dkZGOWU5SlRPSHpZcXZvYTlzc0JkeVBvUUE?oc=5"
+},
+{
+"title": "Queens Park Rangers",
+"source": "BBC",
+"date": "2026-12-25",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Zb3MxMWQtTS1aWHp4VVl5b2QxdEpzMlZkcEhFTms1Vk1Ya3dtNEdwbFZDakkwakFGWWttVkdEZjFURzBjdS10NVpRSHBqcVRKOE1OV2MwVXBuajNnREtEdG5wS2FEX1BiVDJveDJ6UQ?oc=5"
+},
+{
+"title": "Ross Stewart: Swansea City must become more ruthless in both boxes",
+"source": "BBC",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPN3YzN09nUDlaYzlzTlM4VHZfaHpnUlB0Z3lHUmItUHZtdVE5eDRxWVhZTnQ1NlB4MkluQklXeEhnYlUwRUFIV3piRThxczZ0RldodGhETDdKMzZTRW83Y1dSeEl3X0JfMmxzeXR6NF9FN3J1OWdPVUxPdGdGZ2ZKdExRUk9jWjV3dk9EcDlkRXR4YmVwbWtfbkZWZVJubXBDbFFPYmpOeGFONUZmZHZmdGxZYVRwQV9WaFdqZk9oUENPSzRqbjh0VGg0YklkazJwRzZWX2g4SW1DZjBidW5vSGtMYTZvQTJOVThpYlV2TkRsUQ?oc=5"
+},
+{
+"title": "Freyr Alexandersson discovers 'insane' Swansea City set-up and reveals agent's research",
+"source": "Wales Online",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUkVqSWk5NDRLQmYyQVMtMzdUMU1HNDgwbS1DclkwZ1dkdjg0WVh3RU5qRzVzWnYwSmMwLVB3LXJzNU96ZnJaeDdoVHJFaktNbmtScEdWN25HZjVuekRQNExwbTVwZEJjUzI0bkFaMVZHd3JUN0l6Wjc4ZkxRWDZuakhhRUd3djNwTFJzWFM1U2R5SjFLRzB6MTVhMWNVQzg5U0J5OGRBSGlBZHo2MFhHelZR0gG3AUFVX3lxTE1LcVdGNHZwQ3ZHWUk1bkZOX1lPMC14R0hmUzZIcWJIdFpObVNBTzVzS0h0VTRBbmhCMzdrRV9MYUJnS2VfdGpDS1BnSFAzVXpLaGR4cTNWbHZjSnRfd1RLV1pSblV0cEVCaGQ1QWZLRlIzZ2tFTS1kMUhQQlBwSXg5dlZFR3IyVW5pNGF2ZDdHRmIxanhIZm9GVXVJbzVTWVZlMHVRN2xNUm9pUGEybWNZSFY2V29Zaw?oc=5"
+},
+{
+"title": "Wolves 2-2 Swansea City | Championship highlights",
+"source": "Sky Sports",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMlZyMml3Y1ZjVXVFc18zVjhsRzNJdDlhZDN0dVUxMkY5RzlfRW5TYm9NdEs2QmRwakoyM3JTZFZWcHJSQV9xeWJqcHJZSmswWnpXbk1la0stYzhEMlVUSFZsNHp2ODF1WEhXc3ZrQUlOalZIY3ZPZGo2bkdGRnlWR2NLeXpWLU8wV0lvWEIzdGhvdG9YRDNPMlJValk4QQ?oc=5"
+},
+{
+"title": "Preview | Wolverhampton Wanderers v Swansea City",
+"source": "Swansea City",
+"date": "2026-12-26",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRnpwVVU2U3kxbWFFMHhSLU1MUHc2YWNKYUtPcXhvb2syMGVsT1dLdmIteG9mLWhxMU9NZDV6WUNya0h3b0NzTlhYWWtSNVk3MEwtbEFFVXFLR1l4bnZRbDItOTdGbTgxYXlocHNjcV9VaGVzOUF2Z0ppM2dOZTMtdEM0eUhpdw?oc=5"
+}
+],
+"created": "2026-12-28T14:23:46Z"
+}
+},
+"dd1720cb77d181b17fd0b9da9685f471": {
+"fingerprint": "golos1",
+"created": "2026-12-28T14:23:46Z",
+"kickoff": "2026-12-29T19:45:00Z",
+"analysis": {
+"resumo": "Espera-se um jogo com número médio de golos: 2,9 golos em média (1,5 do Watford e 1,5 do Wolverhampton Wanderers). Mais de 2,5 golos tem 56% de probabilidade e ambas marcam 59%.",
+"casa": {
+"momento": "20.º da Championship com 20 pontos em 22 jogos, na metade de baixo; 1V 2E 2D nos últimos 5 jogos; em casa soma 3V 1E 4D.",
+"estilo": "Jogos equilibrados em remates (13,0 feitos, 14,0 sofridos por jogo); defesa permeável (1,8 golos sofridos por jogo); jogos abertos: 60% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Jogo equilibrado (38% contra 38%): deve entrar com cautela, sem se expor, e procurar o erro do adversário."
+},
+"fora": {
+"momento": "2.º da Championship com 42 pontos em 22 jogos, no topo da tabela; 2V 2E 1D nos últimos 5 jogos; fora soma 4V 2E 2D.",
+"estilo": "Costuma ter mais iniciativa do que o adversário (21,1 remates feitos contra 7,9 sofridos por jogo); ataque produtivo (1,8 golos por jogo); defesa sólida (0,8 golos sofridos por jogo); jogos abertos: 60% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Jogo equilibrado (38% contra 38%): deve entrar com cautela, sem se expor, e procurar o erro do adversário."
+},
+"chaves": [
+"Confrontos diretos (últimos 5): 1 vitórias do Watford, 4 do Wolverhampton Wanderers e 0 empates",
+"Mais de 2,5 golos em 60% e 60% dos últimos 10 jogos de cada equipa"
+],
+"noticias": [],
+"apostas": {},
+"confianca": 1,
+"source": "automatico",
+"created": "2026-12-28T14:23:46Z"
+}
+},
+"da614c397d7e606863247ea98b998b13": {
+"fingerprint": "golos1",
+"created": "2026-12-28T14:23:46Z",
+"kickoff": "2026-12-29T20:00:00Z",
+"analysis": {
+"resumo": "Espera-se um jogo com golos: 3,4 golos em média (2,1 do Birmingham City e 1,3 do Cardiff City). Mais de 2,5 golos tem 66% de probabilidade e ambas marcam 64%. O Cardiff City está invicta há 4 jogos.",
+"casa": {
+"momento": "6.º da Championship com 36 pontos em 22 jogos, na metade de cima; 1V 1E 3D nos últimos 5 jogos; em casa soma 4V 2E 2D.",
+"estilo": "Jogos equilibrados em remates (15,0 feitos, 14,3 sofridos por jogo); jogos abertos: 60% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Favorita (56% contra 23%): deve tomar a iniciativa, mas sem margem para facilitar."
+},
+"fora": {
+"momento": "16.º da Championship com 28 pontos em 22 jogos, na metade de baixo; 3V 1E 1D nos últimos 5 jogos (está invicta há 4 jogos); fora soma 1V 2E 5D.",
+"estilo": "Jogos equilibrados em remates (17,1 feitos, 16,3 sofridos por jogo); ataque produtivo (2,1 golos por jogo); defesa permeável (2,4 golos sofridos por jogo); jogos abertos: 90% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Parte em desvantagem (23% contra 56%): deve ser compacta, defender em bloco e procurar as transições e as bolas paradas."
+},
+"chaves": [
+"Confrontos diretos (últimos 5): 1 vitórias do Birmingham City, 4 do Cardiff City e 0 empates",
+"Ambas marcam em 50% e 70% dos últimos 10 jogos de cada equipa",
+"Mais de 2,5 golos em 60% e 90% dos últimos 10 jogos de cada equipa"
+],
+"noticias": [],
+"apostas": {},
+"confianca": 1,
+"source": "automatico",
+"created": "2026-12-28T14:23:46Z"
+}
+},
+"bcbe960e6a5b39536305f784e72be6c9": {
+"fingerprint": "golos1",
+"created": "2026-12-28T14:23:46Z",
+"kickoff": "2026-12-29T20:15:00Z",
+"analysis": {
+"resumo": "Espera-se um jogo com golos: 3,0 golos em média (1,2 do Everton e 1,8 do Manchester City). Mais de 2,5 golos tem 59% de probabilidade e ambas marcam 59%. O Everton não ganhou nenhum dos últimos 5 jogos. O Manchester City não perdeu nenhum dos últimos 5 jogos.",
+"casa": {
+"momento": "14.º da Premier League com 18 pontos em 16 jogos, na metade de baixo; 0V 2E 3D nos últimos 5 jogos (não ganhou nenhum dos últimos 5 jogos); em casa soma 3V 3E 2D.",
+"estilo": "Concede mais do que cria (11,8 remates feitos e 17,7 sofridos por jogo), sinal de equipa que passa muito tempo a defender; defesa permeável (1,8 golos sofridos por jogo); jogos abertos: 60% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Parte em desvantagem (25% contra 52%): deve ser compacta, defender em bloco e procurar as transições e as bolas paradas."
+},
+"fora": {
+"momento": "2.º da Premier League com 31 pontos em 16 jogos, no topo da tabela; 2V 3E 0D nos últimos 5 jogos (não perdeu nenhum dos últimos 5 jogos); fora soma 3V 3E 2D.",
+"estilo": "Costuma ter mais iniciativa do que o adversário (16,5 remates feitos contra 8,8 sofridos por jogo); jogos abertos: 60% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Favorita (52% contra 25%): deve tomar a iniciativa, mas sem margem para facilitar."
+},
+"chaves": [
+"Confrontos diretos (últimos 5): 0 vitórias do Everton, 3 do Manchester City e 2 empates",
+"Ambas marcam em 60% e 80% dos últimos 10 jogos de cada equipa",
+"Mais de 2,5 golos em 60% e 60% dos últimos 10 jogos de cada equipa"
+],
+"noticias": [],
+"apostas": {},
+"confianca": 1,
+"source": "automatico",
+"created": "2026-12-28T14:23:46Z"
+}
+},
+"3cbc4bf7f4501bec1088b15aa1fd19e7": {
+"fingerprint": "golos1",
+"created": "2026-12-28T14:23:46Z",
+"kickoff": "2026-12-29T20:15:00Z",
+"analysis": {
+"resumo": "Espera-se um jogo com golos: 3,2 golos em média (1,8 do Southampton e 1,4 do West Ham United). Mais de 2,5 golos tem 62% de probabilidade e ambas marcam 63%.",
+"casa": {
+"momento": "5.º da Championship com 39 pontos em 22 jogos, na metade de cima; 2V 1E 2D nos últimos 5 jogos; em casa soma 6V 2E 0D.",
+"estilo": "Jogos equilibrados em remates (16,2 feitos, 18,0 sofridos por jogo).",
+"abordagem": "Favorita (46% contra 31%): deve tomar a iniciativa, mas sem margem para facilitar."
+},
+"fora": {
+"momento": "8.º da Championship com 34 pontos em 22 jogos, na metade de cima; 3V 1E 1D nos últimos 5 jogos; fora soma 3V 3E 2D.",
+"estilo": "Costuma ter mais iniciativa do que o adversário (18,4 remates feitos contra 9,4 sofridos por jogo); jogos fechados: só 30% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Parte em desvantagem (31% contra 46%): deve ser compacta, defender em bloco e procurar as transições e as bolas paradas."
+},
+"chaves": [
+"Confrontos diretos (últimos 5): 1 vitórias do Southampton, 2 do West Ham United e 2 empates",
+"Ambas marcam em 70% e 50% dos últimos 10 jogos de cada equipa",
+"Mais de 2,5 golos em 40% e 30% dos últimos 10 jogos de cada equipa"
+],
+"noticias": [],
+"apostas": {},
+"confianca": 1,
+"source": "automatico",
+"created": "2026-12-28T14:23:46Z"
+}
+},
+"f5387f42bf1e682bd490c4fd05c42f4b": {
+"fingerprint": "golos1",
+"created": "2026-12-28T14:23:46Z",
+"kickoff": "2026-12-29T20:45:00Z",
+"analysis": {
+"resumo": "Espera-se um jogo com golos: 3,2 golos em média (1,7 do Benfica e 1,5 do Sporting Lisbon). Mais de 2,5 golos tem 62% de probabilidade e ambas marcam 64%. O Benfica vem de 5 vitórias seguidas. O Sporting Lisbon vem de 3 vitórias seguidas.",
+"casa": {
+"momento": "2.º da Liga Portugal com 40 pontos em 15 jogos, no topo da tabela; 5V 0E 0D nos últimos 5 jogos (vem de 5 vitórias seguidas); em casa soma 6V 2E 0D.",
+"estilo": "Costuma ter mais iniciativa do que o adversário (17,8 remates feitos contra 9,5 sofridos por jogo); ataque produtivo (2,8 golos por jogo); jogos abertos: 80% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Favorita (43% contra 34%): deve tomar a iniciativa, mas sem margem para facilitar."
+},
+"fora": {
+"momento": "3.º da Liga Portugal com 33 pontos em 15 jogos, no topo da tabela; 4V 0E 1D nos últimos 5 jogos (vem de 3 vitórias seguidas); fora soma 5V 2E 1D.",
+"estilo": "Costuma ter mais iniciativa do que o adversário (17,0 remates feitos contra 11,0 sofridos por jogo); ataque produtivo (2,0 golos por jogo); jogos abertos: 60% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Parte em desvantagem (34% contra 43%): deve ser compacta, defender em bloco e procurar as transições e as bolas paradas."
+},
+"chaves": [
+"Confrontos diretos (últimos 5): 1 vitórias do Benfica, 2 do Sporting Lisbon e 2 empates",
+"Ambas marcam em 60% e 60% dos últimos 10 jogos de cada equipa",
+"Mais de 2,5 golos em 80% e 60% dos últimos 10 jogos de cada equipa"
+],
+"noticias": [],
+"apostas": {},
+"confianca": 1,
+"source": "automatico",
+"created": "2026-12-28T14:23:46Z"
 }
 }
 }
