@@ -1738,111 +1738,466 @@
 },
 "dd26c58d8d16d61459d2f466db206ed5": {
 "fingerprint": "golos1",
-"created": "2026-12-29T20:27:27Z",
+"created": "2026-12-30T12:53:39Z",
 "kickoff": "2026-12-30T19:30:00Z",
 "analysis": {
-"resumo": "Espera-se um jogo com número médio de golos: 2,8 golos em média (1,0 do Fulham e 1,8 do Arsenal). Mais de 2,5 golos tem 54% de probabilidade e ambas marcam 53%. O Fulham vem de 3 derrotas seguidas. O Arsenal não perdeu nenhum dos últimos 5 jogos.",
+"resumo": "Espera-se um jogo controlado pelo Arsenal mas com espaço para o Fulham tentar surpreender em transição, antevendo-se um encontro com intensidade moderada a alta. A fragilidade defensiva recente do Fulham pode abrir caminho para os golos dos visitantes, embora o Arsenal privilegie a consistência táctica.",
 "casa": {
-"momento": "18.º da Premier League com 13 pontos em 17 jogos, na zona de descida; 0V 2E 3D nos últimos 5 jogos (vem de 3 derrotas seguidas); em casa soma 1V 2E 5D.",
-"estilo": "Concede mais do que cria (10,5 remates feitos e 14,5 sofridos por jogo), sinal de equipa que passa muito tempo a defender; dificuldades a marcar (0,8 golos por jogo); defesa permeável (1,7 golos sofridos por jogo).",
-"abordagem": "Muito em desvantagem (21% de vitória): é provável que defenda baixo e aposte quase tudo no contra-ataque."
+"momento": "Em zona de descida e com uma série muito negativa de derrotas consecutivas, a equipa procura desesperadamente estancar a hemorragia defensiva.",
+"estilo": "Bloco mais baixo em casa, sentindo dificuldades extremas na criação e concedendo muitas oportunidades e remates aos adversários.",
+"abordagem": "Vai tentar fechar os espaços interiores e explorar contra-ataques rápidos para surpreender o líder."
 },
 "fora": {
-"momento": "1.º da Premier League com 38 pontos em 17 jogos, no topo da tabela; 2V 3E 0D nos últimos 5 jogos (não perdeu nenhum dos últimos 5 jogos); fora soma 3V 4E 1D.",
-"estilo": "Jogos equilibrados em remates (13,7 feitos, 12,5 sofridos por jogo); ataque produtivo (1,8 golos por jogo).",
-"abordagem": "Favorita (56% contra 21%): deve tomar a iniciativa, mas sem margem para facilitar."
+"momento": "No topo da tabela e com resultados estáveis, embora com alguns empates recentes fora de portas que retardaram a fuga.",
+"estilo": "Jogo pausado de posse, forte circulação de bola e elevada solidez defensiva, com grande perigo nas alas.",
+"abordagem": "Assumir o controlo territorial desde o primeiro minuto, instalando-se no meio-campo adversário e gerindo o ritmo."
 },
 "chaves": [
-"Confrontos diretos (últimos 5): 1 vitórias do Fulham, 3 do Arsenal e 1 empates",
-"Ambas marcam em 60% e 70% dos últimos 10 jogos de cada equipa"
+"Diferença abismal de momento e classificação",
+"Fragilidade defensiva crónica do Fulham",
+"Capacidade de criação do Arsenal nas alas",
+"Pressão alta dos visitantes"
 ],
-"noticias": [],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "Alvaro Arbeloa vows to turn relegation form around"
+},
+{
+"equipa": "fora",
+"texto": "Bukayo Saka’s return can turbocharge Arsenal"
+},
+{
+"equipa": "jogo",
+"texto": "Arsenal predicted line-up vs Fulham as Viktor Gyokeres starts in seven changes"
+}
+],
 "apostas": {},
-"confianca": 1,
-"source": "automatico",
-"created": "2026-12-29T20:27:27Z"
+"confianca": 5,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "How to watch Fulham v Arsenal live on TV",
+"source": "Arsenal.com",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTTBsaUU4WmtvNTBJY2hoYkZyRHpOeXBhWFFramJkMjBfWHBQV0hMTmhDVUZCZFo4ZmhwMVc3aXVTT29TZ3RNMzlmTnZvbzVuR2Y5YTJTMnd5anlvZVBKblFLbzYwbWVnaHNBNENXOWlPR0x6Q1RWRjdhb282M3ZabmhNeUZLeEhibVE?oc=5"
+},
+{
+"title": "Arsenal XI vs Fulham: Predicted lineup and confirmed team news",
+"source": "London Evening Standard",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcDhyTGE0XzJnWGZwNTlHeVQyY2lVcjhvTEVIYV8zdXVMVFIxUS1QSzUweVIycFNnRW10WXpKUUxiYWxZSDdZazFDWEJMLXE5UkFqbmM2V2lGM2EwUzUzaDlrQml3cXZQdVd3VE1mN0F2Xy1wV3NxX0hxcUZGUVZvYklHM1hrWjdxdTVFUnJXbVVORHVITWMxNV9kUll5enNhcTdIU0tjTlZUcmJ6bzVaTnUtR0FIVlI5MGt4dHByTnBBNGhGVUdOQnVNN0x5c1JudUR3Rkt2T09ZWkNWNlNtRXZyNXRDZ2xJXzIyYw?oc=5"
+},
+{
+"title": "Fulham vs Arsenal betting preview: Prediction, tips & Line-ups",
+"source": "The Independent",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaXdmb0NjVGh5SGN2WEs0ZkV0WUR6X0FCUzFleXFFZWYwWEp4cFZyQkxCSUptZGEwZi1JV0ZpaW9WalFndjlISWdZY1dxcHI1ZnZUODFVTkFacVBEaG5pZGJLQ1hxWVRfdmNiWDl6YXh2TVNqX1hocUFJTzlpMFU5cExQNlRZZW94WGpqTVJ5ZnJCVGc3M0xUc0RfY3lFUQ?oc=5"
+},
+{
+"title": "Fulham - Arsenal",
+"source": "Flashscore.com",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT2gxV01xVnlQVmltaGlzMzNHWDhQWWQ3cHpVckZaYkU1czM1ZXM5ZTdMYnpqMDZzQkt2M0pDQWFmTFl4MFNaVW1xNkJEUEQybERlRjdHNjRfZDBiVzZUXzRVRXptdHVNR3ZHc2pNR3RBa1hLc3Z0SlhjUVJBcW1vXw?oc=5"
+},
+{
+"title": "Fulham vs Arsenal: Premier League preview, team news, stats & head-to-head",
+"source": "BBC",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIc3NDWXE2bktuLUtFNGdOak4tMVVZWkJWQWhvODQ5cmE4NmpwdkRKaC13MWdjQWpMRWJUQVdSVC1hSXhvYzVBVGdBWkNFR1Q3QlBSZklNTHdwdWVOQ1BPMTlubw?oc=5"
+},
+{
+"title": "Arsenal predicted line-up vs Fulham as Viktor Gyokeres starts in seven changes",
+"source": "Football London",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaDczRUcwR1VOSVdFN1pWTEQwRlEyWlBzM0VDUnpjaGRJNnlaeGJOQVVpSVI3YVFxR0tBd210M1VKV0tZTmxhZXBYQ3l6MlFPeFZoN25mZC1ITWt4Qi1YUFY2MEVyelNPa0tUV2lqTW5WanMyTzVCTUszNlJNSU5jeVlKLUVIV1Bk?oc=5"
+},
+{
+"title": "Preview: Fulham v Arsenal",
+"source": "Arsenal.com",
+"date": "2026-12-29",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94NXRHbmdGc1FBdE1FRXdHNF9Gc0s1bi0zVVFpRlNpcHdwWmdfUUxKQjJhSllMUTRGTG5pNDQ5cDNtc0lYTm16U0RGVFhxZGZ5UjZzUDhxV0lyb1hydmpWNVNlRGt6RlBLdDR5VmFKakUxSzV3?oc=5"
+},
+{
+"title": "Fulham vs Arsenal predictions: Premier League bet builder, tips and odds",
+"source": "The Telegraph",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNakJjRDdSRnRtSUt3UVA4NEJBNlhFblFzVTJoV3BPOWxHeTA0c0djQ2FpQjlWREJ1VEdUd19fY0JrVWdWYlN0UnY3VFJ6b1B1SHV6TTJUVGNITGFLSFcteGxyZUpYOExkSkJObEdIRDMxd3NSV29zS1hmbzUweUl0LVZJVEJZblRnbnRhVWNwUkp1NFdv?oc=5"
+},
+{
+"title": "Official Club Website",
+"source": "Fulham FC",
+"date": "2026-12-29",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sNUJ4TjdvYkp2ZEdLd09qbmxlNHU0RzM3eVloNk1FMjd5SEpoV2FRVE5zdEZKRlZOTkFWRjZGY1ZLZmR0ZE1HdzBxQS11NTFCZWJJX3hPU0xvSXdsODEyNEdSV1pTOFZMZWVwcnY1V1hwMUdZ?oc=5"
+},
+{
+"title": "Nottingham Forest FC - Fulham FC prediction & tips 02.01.2027",
+"source": "Transfermarkt",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQejAweDlyRjREYkNNZnprb3JtSEtDZlZ1YW5RM3BTOGhQWE5CZVJucjR4TjJyeGJNd2EwTVNOM3NJQ2I2ZC13UVlPQUxJaEYxVFkxQmFob1NaamNjSVN4c0xqRGpiQ29WcWxCaTE3N0s3RTBfNklBS2dtSm14RlRhdXIyd0QxUURsR1FVbTNVU2RZZnF1RlRhTkpWLTBVOWVuR2tOUnlTMA?oc=5"
+},
+{
+"title": "Fulham latest: Alvaro Arbeloa vows to turn relegation form around",
+"source": "Sky Sports",
+"date": "2026-12-29",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY2lib2tBam80Y1J1clNsWlZZRFRqXy1Bb2hBWXdnR0NnLUM3YTB4QnpwVUZ0TERITnlaNDFST2g2Q2xYQlB0Sjhvb3RRcTVaWHlDTFlaUnRDMFJKV2kxUFFjd1dvVkxhM1g5QlR6YVRyYUxwUFZYNWNzb2Rtal9TVVZ5bmpTVjAyTXF3X2M4OUxaQ3cxMHY5SjhSRnR4LVNtc3pBQ2JUelZuTUdRSHlJN1ZUT2M?oc=5"
+},
+{
+"title": "Ticket Forwarding: Arsenal",
+"source": "Fulham FC",
+"date": "2026-12-29",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51ejV3UGpzLU5QU0M5SDZ0Q25HeXd6aUFtcUpmLU9QTzRraDY2X25HZkNzdUl5WGhISVBzNEZOWEU3REN5S3h1UUF4dS00YkVBbHNUclMwcXJnNmxzVVBoNlJEd3BiOWpNaWMtT3c3UUwxT0NjYV8weFhZeHVSUQ?oc=5"
+}
+],
+"created": "2026-12-30T12:53:39Z"
 }
 },
 "614e16c3fea8e90c03ccb61f5f66eea7": {
 "fingerprint": "golos1",
-"created": "2026-12-29T20:27:27Z",
+"created": "2026-12-30T12:53:39Z",
 "kickoff": "2026-12-30T19:30:00Z",
 "analysis": {
-"resumo": "Espera-se um jogo com número médio de golos: 3,0 golos em média (1,5 do Crystal Palace e 1,5 do Bournemouth). Mais de 2,5 golos tem 58% de probabilidade e ambas marcam 60%. O Crystal Palace está invicta há 4 jogos. O Bournemouth não ganhou nenhum dos últimos 5 jogos.",
+"resumo": "Prevê-se um jogo aberto e com oportunidades de parte a parte, potenciado pela debilidade defensiva das duas equipas. O Crystal Palace sofre golos com muita facilidade em casa, enquanto o Bournemouth cria bastante volume ofensivo nos seus encontros.",
 "casa": {
-"momento": "19.º da Premier League com 13 pontos em 17 jogos, na zona de descida; 1V 3E 1D nos últimos 5 jogos (está invicta há 4 jogos); em casa soma 2V 1E 5D.",
-"estilo": "Concede mais do que cria (9,7 remates feitos e 18,2 sofridos por jogo), sinal de equipa que passa muito tempo a defender; defesa permeável (2,2 golos sofridos por jogo); jogos abertos: 70% dos últimos 10 com mais de 2,5 golos.",
-"abordagem": "Jogo equilibrado (37% contra 39%): deve entrar com cautela, sem se expor, e procurar o erro do adversário."
+"momento": "Em zona de aflição, mas a tentar reagir com empates recentes importantes e alguma capacidade de marcar.",
+"estilo": "Equipa que expõe demasiado a defesa, concedendo um elevado número de remates e ocasiões de golo aos adversários.",
+"abordagem": "Entrar agressiva na pressão para tentar mascarar as debilidades defensivas com eficácia no ataque."
 },
 "fora": {
-"momento": "12.º da Premier League com 23 pontos em 17 jogos, na metade de baixo; 0V 2E 3D nos últimos 5 jogos (não ganhou nenhum dos últimos 5 jogos); fora soma 3V 1E 4D.",
-"estilo": "Costuma ter mais iniciativa do que o adversário (15,4 remates feitos contra 11,8 sofridos por jogo).",
-"abordagem": "Jogo equilibrado (39% contra 37%): deve entrar com cautela, sem se expor, e procurar o erro do adversário."
+"momento": "A meio da tabela, com uma série recente marcada por alguma irregularidade e dificuldades para vencer fora.",
+"estilo": "Procura criar muito volume ofensivo e remates, embora frequentemente sofra golos na condição de visitante.",
+"abordagem": "Explorar os espaços deixados pela defesa contrária através de transições rápidas e remates de meia distância."
 },
 "chaves": [
-"Confrontos diretos (últimos 5): 0 vitórias do Crystal Palace, 2 do Bournemouth e 3 empates",
-"Ambas marcam em 80% e 40% dos últimos 10 jogos de cada equipa"
+"Elevado número de remates sofridos por ambas as defesas",
+"Necessidade urgente de pontos de ambas as equipas",
+"Histórico de jogos com golos entre as duas formações",
+"Problemas defensivos do Crystal Palace em casa"
 ],
-"noticias": [],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "Disasi rescues point for Crystal Palace against Arsenal after Havertz’s controversial opener"
+},
+{
+"equipa": "away",
+"texto": "Tottenham Transfer News: Spurs Eye Bournemouth Striker Evanilson as January Hunt for Goals Intensifies"
+},
+{
+"equipa": "jogo",
+"texto": "Crystal Palace vs Bournemouth: Lineups, Prediction, Odds & Bet Builder Tip"
+}
+],
 "apostas": {},
-"confianca": 1,
-"source": "automatico",
-"created": "2026-12-29T20:27:27Z"
+"confianca": 5,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "Crystal Palace vs Bournemouth: Lineups, Prediction, Odds & Bet Builder Tip",
+"source": "WhoScored.com",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaVFIUG1HeV8xWVppcVhjOTB5WWJTMjh5QURaTjhhSnRycWlYZUVrdTZUanpYRGtqVHRXQW5ZQjBoMFNOSWMwd3dOYnZZV1B6ckFZUWRSODF5cGFLcUdoQ3lCYjVOX256ZWFkUEpYM1VRT0Itd1k5QlVMZGRzY3V5U0Y0cmxYT3ZrTXZ4QTlaXzh4TTBJbWZjcmdwSm5uYkFOeWxXNEJwam9BWWE0bDNUXzZaNHJtZjA3MmZNbC11cUtaeFByekx1c2Z3?oc=5"
+},
+{
+"title": "Crystal Palace vs Bournemouth: Premier League preview, team news, stats & head-to-head",
+"source": "BBC",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jU1RfNE0zQlpmaUhnN3dNZFFZS2JrSHRmMTJJVlNJby14aGQ0NWlQSjl5aElJYUZDcHdJRXpocHo4eG15dzVETkNZRmFILWZFWTAzcTlveUtqYy1ZVDI0dk9UVQ?oc=5"
+},
+{
+"title": "Crystal Palace v Bournemouth Match Stats, Hit Rates & Bet Builder Data",
+"source": "Andy's Bet Club",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUlUzNy1QcVk5cVJ4bUdwVGIyYTJqMzBVRkY5WDVvZEEwa3BMaHZSWVI4SFQ4NDJwWHZtRGRiUDgyZjZFNnJXOVI0b2JiZzRDdlhlYU9EZVM3MWJBLXdGUVF5ZEYtNnMtUGZQaUMyU2hkRWJhYkh2UkRXVHdnYllVdXpEQjZPdWE5U3BabDZEa0Eyemo2TjdFTkFn?oc=5"
+},
+{
+"title": "Team News: Crystal Palace vs. Bournemouth injury, suspension list, predicted XIs",
+"source": "Sports Mole",
+"date": "2026-12-29",
+"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaU5IaWVzRjVWU1k3WUdOUWduUnhsX2ZqV1oxaHlnUngxT2p1eG42OHZJQ2pXckE5djZBVnZuOGgxUFZTQWh3Sm82MEhGOFBRSXRjXzZNNnpubU5ESXhHdWt1LWhCUzN3bEJMdXpNZG5xcUdEbmhmQVNDa2tuQ1JoeUszVVpGUEE4VjJISlFNdW1GR2ZMeEhYemRvTWJ1bWtMQXA1ZC0wdGFZXzQ0V3hWS2RxdG1FVm9jSTFIQnFxOTJTbjBHdWpBTzRHWUJLc3NkRzJQNU9HeTdhYWR4RVlrVW1xb0NFR2xB?oc=5"
+},
+{
+"title": "Crystal Palace vs Bournemouth predictions: Premier League bet builder, tips and odds",
+"source": "The Telegraph",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbUo1bkIza1hxb1BaOUZ5N3VDOXVxNlRuMlhDa3JzNGR6VUNvVmhkckdRQkk0cjhjNXREM0Z0QnR1TGlWelZ5eUFEZXAtYVd6SEE4UVdneHhDejB4N2wzTGlxRmd4dy04dzFpcWhRVmtYOXJKbU4zODYyNjhtMGVSemZnWkxuRWhObVZLbjA4QkJnc3VUaHNVeW9FcFZoYVhwS3FVOQ?oc=5"
+},
+{
+"title": "Crystal Palace vs AFC Bournemouth - Prediction, where to watch, kick-off time and line-ups 30-12-2026",
+"source": "OneFootball",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeU1PLUtjWXU5ckhTZ3IzR3o0QXpOVTRKd3VwRXhfdE9hSko0SU5BNGFFU1FrSGFna0YxekF2V3BBZ29wc2JlUG4xbDJBOTFqc3Z1cFpUZ19vR3lwYk5HMWYtZ0lXR2hNTjVEYnB4dzc5U1I2dzdCeV90WEozYnNkQkliVHNPeERCRUpiTk4yM2lDa3FkYnc?oc=5"
+},
+{
+"title": "Crystal Palace vs Bournemouth: Team News and Predicted Lineups",
+"source": "Last Word On Sports",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMHl2dGsxMDR5dERkcnNVOWUza0JfNDl3QldLSU9xZVVadUxKZ2JQTFMwcTdZQ2t0eEM3alZULURKdlppS2hLZVpHblZVTkhvVHI0ZEdPRzlVbV9FRnN4ZUEzcFh1dU1Ianc4dFlxQU9TLTM2dzlGVnhWbUpqNHlobE9VOUxhUG1ud0FveXVR?oc=5"
+},
+{
+"title": "\"So Difficult to Win\": Thomas Frank Eyes Seventh Unbeaten Game Before Bournemouth Clash",
+"source": "Read Crystal Palace",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWEpaOEpKZmxrVGRFdXpMNmJZbUE3N0hIeWF4UFI3UmFsTjhIdzcwLWxNSmdOQnFrNkM2NFBvRzAybWZyNk96LVh5VlBMcFZtRUE1bUVSM0hQazlKdUZDWkVYd1hkTUw0RmYteFRQZzllMzdPYVIzam1Ea0hBc0N0YnBrZEtfQjFUTHlRU3lxMEtwVG81MVJHS0NpUjl4Y0xQY2s5SkpwbVd6YmU3dnBBR1BjVlFNVU1pNm5GQmw2NDVIQ1My?oc=5"
+},
+{
+"title": "Crystal Palace v Bournemouth: Key stats and talking points",
+"source": "BBC",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzNFp4NXlRY2NkR2RqSUVJNFZGcEpEYWJBLXpNWE5IUEhhOEV0MUdsYzlOVEd1bEJpbHpETmRtandIdnZzQ3hraHlVTFQwWDhPUUMzVTVrM0JvSU5TLXkyaXJjZmliTzFn?oc=5"
+},
+{
+"title": "New footage reveals ‘foul on William Saliba’ before Arsenal concede",
+"source": "London Evening Standard",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSzNLWV9VYmZaVk5IcVZwbjF4eXZDTUxINmlRbUhyS0NPX1JEQVZ0c1NZc3VCT3hvbkl1MG9XZnl1YkRNbXNuRWpKTkZSc2hKLVpHSDFGdXVXOVExdGxuQW9KVUl6NDRuRHh5cldHMU5tQ21fXzVnX2RldFZZSnZXUnZic3ZHYmRZVWpEUzRNS3FUNFBjVWVORA?oc=5"
+},
+{
+"title": "Disasi rescues point for Crystal Palace against Arsenal after Havertz’s controversial opener",
+"source": "The Guardian",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTnZGWUNhWVhFdDB4X3N3Q2dCMV9jUkFFUmJCT1B2ZGwtTENtNm9WRXNCQnFQQXBGVUREWExJbEdMeWdsVDR2VTJiTld2MDFTcXRZRFV5TTRLSmhHcUU2SUlkRk1DMHBJbWNVaUxJdTlqTmlBWFFhalpXMVdLZE1fdUNwMzRlN0RqcmxHbjh0UUFjdzdpRVZPVVhPc3ZfelNV?oc=5"
+},
+{
+"title": "Crystal Palace vs Bournemouth – Match preview and team news",
+"source": "Yahoo Sports",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQzQ2NzAtb3pTa05QQ1dwRjRrdDRaQ0szV2lDWUMxcUJmelV6eTY4QUJpN2NUQTI5eDVKTTI2dkxXTzVYZkowcGg5bVJMQWVqUjF0Tm5QandOZGRMZk1ZOS1aNF9NTEd5NnhLeVcwN0ZsTTIzekk2QXNxajQyampXZFlhQUVJSW9kNmV6VDR2QmlJVmppbmc?oc=5"
+}
+],
+"created": "2026-12-30T12:53:39Z"
 }
 },
 "59173e89b34c91bdb63264dfe7bc8d44": {
 "fingerprint": "golos1",
-"created": "2026-12-29T20:27:27Z",
+"created": "2026-12-30T12:53:39Z",
 "kickoff": "2026-12-30T19:30:00Z",
 "analysis": {
-"resumo": "Espera-se um jogo com golos: 3,1 golos em média (1,5 do Coventry City e 1,6 do Brentford). Mais de 2,5 golos tem 60% de probabilidade e ambas marcam 62%. O Coventry City não ganha há 4 jogos.",
+"resumo": "Espera-se um jogo com tendência para over e várias ocasiões de golo, dadas as fragilidades defensivas profundas do Coventry em contraste com a solidez relativa do Brentford. A defesa da casa sofre golos a um ritmo elevado.",
 "casa": {
-"momento": "16.º da Premier League com 16 pontos em 17 jogos, na metade de baixo; 1V 1E 3D nos últimos 5 jogos (não ganha há 4 jogos); em casa soma 4V 0E 4D.",
-"estilo": "Concede mais do que cria (12,2 remates feitos e 17,0 sofridos por jogo), sinal de equipa que passa muito tempo a defender; defesa permeável (2,3 golos sofridos por jogo); jogos abertos: 70% dos últimos 10 com mais de 2,5 golos.",
-"abordagem": "Jogo equilibrado (37% contra 39%): deve entrar com cautela, sem se expor, e procurar o erro do adversário."
+"momento": "Em zona de perigo e a sofrer goleadas pesadas recentes, demonstrando grande instabilidade na retaguarda.",
+"estilo": "Jogo algo inconsequente defensivamente, permitindo imensos remates e ocasiões claras aos adversários.",
+"abordagem": "Tentar ser agressiva no ataque perante o seu público para compensar as debilidades defensivas evidentes."
 },
 "fora": {
-"momento": "7.º da Premier League com 26 pontos em 17 jogos, na metade de cima; 1V 3E 1D nos últimos 5 jogos; fora soma 2V 5E 1D.",
-"estilo": "Concede mais do que cria (12,8 remates feitos e 16,2 sofridos por jogo), sinal de equipa que passa muito tempo a defender; defesa sólida (0,9 golos sofridos por jogo); jogos fechados: só 30% dos últimos 10 com mais de 2,5 golos.",
-"abordagem": "Jogo equilibrado (39% contra 37%): deve entrar com cautela, sem se expor, e procurar o erro do adversário."
+"momento": "Numa posição confortável na tabela, pontuando com regularidade embora com alguma falta de acerto recente na vitória.",
+"estilo": "Equipa pragmática, organizada defensivamente mas com capacidade para ferir o adversário em contra-ataque.",
+"abordagem": "Aproveitar os erros defensivos do adversário e controlar o ritmo do jogo a partir de uma boa organização colectiva."
 },
 "chaves": [
-"Confrontos diretos (últimos 2): 1 vitórias do Coventry City, 1 do Brentford e 0 empates",
-"Brentford não sofreu golos em 50% dos últimos 10 jogos"
+"Média de golos sofridos muito alta pelo Coventry",
+"Organização tática do Brentford",
+"Problemas de lesões no meio-campo visitante",
+"Capacidade de reacção da equipa da casa"
 ],
-"noticias": [],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "Frank Lampard 'not ruling out' Gustavo Hamer decision after Sky Blues heroics"
+},
+{
+"equipa": "fora",
+"texto": "Coventry City v Brentford team news: Andrews confirms Jensen injury"
+},
+{
+"equipa": "jogo",
+"texto": "Coventry City vs Brentford: Premier League preview, team news, stats & head-to-head"
+}
+],
 "apostas": {},
-"confianca": 1,
-"source": "automatico",
-"created": "2026-12-29T20:27:27Z"
+"confianca": 5,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "Coventry City v Brentford - Match Preview, Kick-off time & More",
+"source": "Brentford FC",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQal9oZmFCazRWMVBELTNEY21CSTBKczRsaEdMbHBMUVJ1cXNGeEZlSi1LWnpLY3E2aEZpU1JFWUp5SWFHaHJPSlRNUjBPUDZIREdjYmhkY244M05vWlNKSkZNcmJCajRHUnVmdzZhVzNDMEVRZ19VVkN0UHJ6TUFsNHBhRnQyWTAyRF9IbVBIb1NMX2tJc09XUk05ZDB3T1VJeGZiZA?oc=5"
+},
+{
+"title": "Matchday Guide: Brentford (H)",
+"source": "Coventry City Football Club",
+"date": "2026-12-29",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaU9JMmVJdVpEMEpZMjIxdjZsYnhEeHZPcUxJelAtTjdmLW5nenlScFB2UTN6UnpKUGJ3RlJ6ekw5bDBmX3ppV0llWERsSjJnVkgtUUoxbmpWWnh5enJPQ2Q2WTMwbXdkQzlteFluTXZaVEVJRnNVLWhGSmppY1I1bw?oc=5"
+},
+{
+"title": "Coventry City v Brentford: Key stats and talking points",
+"source": "BBC",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTTJxcHhjbG51b1ljaS1GXzR4OGNJWTlENUlmN1VhTzJwZzlzd253OGpkbmRMTWtIMGdjWkFPS0pBUlBNMy1WS1czbEZCWkJuQ25uMlN3V1lXN1pjVDRfSUJIRXFLZ2xILVBFU3Jpc0tvRWtIa2szdjBJcGlpX0RsY05BUGwyYTNHQ28yOW1XSGMyaFNlcXhhdFRKQWFJSmpZOXFDWDh5U242WkhLRDlXMlh1LWR0ZEZjcTIxaGV4ZU5pazM1YTVORTV1TXB6dHVCMjhYTUtSdlExTFVXMVVTLXNteUFTNDJPSEtReHowbXNLQQ?oc=5"
+},
+{
+"title": "Coventry City vs Brentford: Premier League preview, team news, stats & head-to-head",
+"source": "BBC",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aaUNPX3pPVDF6SEs0UVBZeGQwNXVzZ2paUC1XaDRPYTF2SEQzYVZpbURRaVlraHk1MS1Yc2pwYXJPT3ZCbzlWZ2pFZU1EZUJtbG5ZWG9TN0FSUVFnTlJ2WDBEMTMzZw?oc=5"
+},
+{
+"title": "Coventry City v Brentford",
+"source": "Brentford FC",
+"date": "2026-12-29",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORXBSekxlbDdnYThZMzNkaG16ZzNyekh2NnRQVUVqLU5wa0tYc1UyM1gxSklVSXM3blhBUVVCX2NmWWtXbnhZY0FjU0NGdDVQRTVrME1OWFhvS0N3N190OW9IcllpVjZzUlJGMmVVaGxUT3dhYWtYajFnTG16Y0NkM0FNNEdBdDFNQ0ZzQVhna0F5UTVtYzlFMA?oc=5"
+},
+{
+"title": "Preview: Coventry City vs. Brentford - prediction, team news, lineups",
+"source": "Sports Mole",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRVdBT0dSSzk4eHdGM2s2czVyb2VNejRManIyZ3U4VzA1M0dFLUVQSmdEOHJfZ1VLaDVpdTJmQ0p4b1pIQWMwZExCVTl1YlVEZ1FHQkNKZEctUFNmbThPSGN5TVJ1RXVlWUlMdjFIcjNmQ040U3BuM0NBNEtUYUNfWmp4aEE1Q29GTV92UHFVbUtiQW9QTlpwaHpGOW83X1pWZzFRRzJkNFFqWjBnR2VGZFFGbFhWR2F6aDBRcFZDbUFVdldnS2ZsU0dUR1AtdElJZnpvQ1ZIWQ?oc=5"
+},
+{
+"title": "Brentford XI vs Coventry City – Predicted lineup and team news",
+"source": "Yahoo Sports",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcG1JaTNBLTlXcEdrOGFKZUp2NjB0ZEhkazVLN2tCY3lFUWxmT1lYVEZiMWVFbjRVOE5CWFNLcWpDQ29HaVEtNHVNSGk2bzYzNEE2enMtOThmQk5hdzlPbXZkX1U3OWhFQTFrNlRaaU9QdE16MEcyWWdVQ29KZk1QallYMEJYa0duOXY2M3R3?oc=5"
+},
+{
+"title": "Fan Village: Brentford (H)",
+"source": "Coventry City Football Club",
+"date": "2026-12-29",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmV1lXZnotUUNucEFwaVV2XzkwcDNHMTNGZ01EME04ZEpvR2dVSTdWbVIwMUxEbHIweDZaMUtRRlRFUXpwS29GdGRSeE1VMlZheDEtSGFNYVMyVlpqY01qX2Z6MWxIWVNMYnFjd0NFc2N1RmFPbVZYS3oyQlc?oc=5"
+},
+{
+"title": "Match report: Coventry City 1-3 Chelsea | News | Official Site",
+"source": "Chelsea Football Club",
+"date": "2026-12-27",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU2VJMWJjRlUtMFJPcExUNEdLaHZGSllXRzlpZE5BbFdzaF94YXQ3cnVQNy0tSVRGVHAtbTlUWlNXd3RwRDU1QjRXN2VlNC0xcjlNZmp6eXR4WGxDb3Q4QXpyLWFVejhrcDg4Z1ZNeWtXZ0NSRGhYd0Y2VHZlYjVPU3lzeGVkWHM?oc=5"
+},
+{
+"title": "Liverpool / Coventry City - Premier League - Anfield, Liverpool",
+"source": "Liverpool FC",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSEljWHlfcG1LQjBpT2g4TUs1SzBIOXVQdHhCX0lJVHdHWVN5bTJRWEMzYVUtYWMwc1RrT053dE1HYm9kV0RmSU9UeU5jRDRoaHdYTFRsSzFueTJBaGxGdWUtX1B6SmdOelpKZ3hMR2Z5U21UZGVaSkFJbWtscHJQQmV2YTFSTXlsbGtuSG5TNzFoZDRkT01YTWEwcHluY205UWRUWWtR?oc=5"
+},
+{
+"title": "FOOTBALL - Quinton Fortune hopes Coventry City boss Frank Lampard will stay in the Premier League for a long time",
+"source": "The Coventry Observer",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQ1BKSlRqRXpuT180X1J6NXFDbzVZejZWUHZ6NFJUT0RHZHA1VzJMYU14bFg5NkZPbzBzeGFxWjZoRnFNbjNvUEhjM2FiYVE2RWlJMy04WW1CbEJiZi0yWmVteW1HRTZpako1TlhCWm9zTXFCc3pZbkYyTkdBWnRBWjdEQ2cxQ0Z0cG9EUVJHRlRaTlN1YkQ3dG9XV0xKbzQ1M0JVNzd0RnRXaWk2OXBlV0VzeW1NeG5rVUh6N0hydEVuVkd5Yno5V1JGVWpqSHVMWnZvSlBWcGdqb0Jjam01N0trRQ?oc=5"
+},
+{
+"title": "Frank Lampard 'not ruling out' Gustavo Hamer decision after Sky Blues heroics",
+"source": "Coventry Telegraph",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU1VzZUFTTUVUN0RSNTB5WS1famdlZ2RaWFphUnlsLW5lZkpOeEQ1Y1Y2Z01lM05jcDlZU3lDU2QwbF9NNE1jTmVnUm54TnU0S0ctUW94bWx3M0VRWG5XZ1FVMTZVTDhDeVVmQ2xWNE1ORHY5SVp1WEptUFVKakR6aHduclhWb3NPREloc05xRXl1RTVWOENBa2Jld2JNXy1iYjdXZ1FDWVllcVE?oc=5"
+}
+],
+"created": "2026-12-30T12:53:39Z"
 }
 },
 "f75d58e41afc77de7f5e1fbf892a579d": {
 "fingerprint": "golos1",
-"created": "2026-12-29T20:27:27Z",
+"created": "2026-12-30T12:53:39Z",
 "kickoff": "2026-12-30T19:30:00Z",
 "analysis": {
-"resumo": "Espera-se um jogo com número médio de golos: 3,0 golos em média (1,7 do Manchester United e 1,2 do Sunderland). Mais de 2,5 golos tem 57% de probabilidade e ambas marcam 58%. O Sunderland está invicta há 4 jogos.",
+"resumo": "Antecipa-se um encontro com intensidade ofensiva alta por parte do Manchester United, procurando contrariar a muralha defensiva que o Sunderland costuma montar fora. Esperam-se oportunidades em quantidade para os visitados.",
 "casa": {
-"momento": "17.º da Premier League com 14 pontos em 17 jogos, na metade de baixo; 2V 0E 3D nos últimos 5 jogos; em casa soma 3V 2E 3D.",
-"estilo": "Costuma ter mais iniciativa do que o adversário (18,5 remates feitos contra 13,6 sofridos por jogo); defesa permeável (2,5 golos sofridos por jogo); jogos abertos: 80% dos últimos 10 com mais de 2,5 golos.",
-"abordagem": "Favorita (49% contra 27%): deve tomar a iniciativa, mas sem margem para facilitar."
+"momento": "A atravessar uma fase muito irregular e pressionada pela tabela, apesar de vitórias pontuais recentes em Old Trafford.",
+"estilo": "Cria muito volume ofensivo e remata bastante, mas expõe-se excessivamente a transições e sofre golos com facilidade.",
+"abordagem": "Assumir total iniciativa ofensiva, pressionando alto para sufocar a saída de bola do adversário."
 },
 "fora": {
-"momento": "15.º da Premier League com 17 pontos em 17 jogos, na metade de baixo; 2V 2E 1D nos últimos 5 jogos (está invicta há 4 jogos); fora soma 2V 2E 4D.",
-"estilo": "Concede mais do que cria (11,0 remates feitos e 14,7 sofridos por jogo), sinal de equipa que passa muito tempo a defender.",
-"abordagem": "Parte em desvantagem (27% contra 49%): deve ser compacta, defender em bloco e procurar as transições e as bolas paradas."
+"momento": "Equipa organizada que vem de bons resultados fora e demonstra maior solidez defensiva que o rival.",
+"estilo": "Bloco compacto, apostando na segurança defensiva e em saídas rápidas para surpreender.",
+"abordagem": "Fechar os espaços interiores, baixar as linhas e tentar explorar o nervosismo da equipa da casa em contra-ataque."
 },
 "chaves": [
-"Confrontos diretos (últimos 4): 3 vitórias do Manchester United, 0 do Sunderland e 1 empates",
-"Mais de 2,5 golos em 80% e 40% dos últimos 10 jogos de cada equipa",
-"Sunderland não sofreu golos em 50% dos últimos 10 jogos"
+"Volume ofensivo elevado do Manchester United",
+"Solidez defensiva do Sunderland fora de casa",
+"Problemas físicos e baixas no plantel visitante",
+"Pressão emocional sobre a equipa da casa"
 ],
-"noticias": [],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "Pochettino ignores Premier League table as Manchester United focus on turning their season around"
+},
+{
+"equipa": "fora",
+"texto": "Sunderland injury latest: Le Fée, Xhaka and Brobbey return dates ahead of Man Utd"
+},
+{
+"equipa": "jogo",
+"texto": "Manchester United vs Sunderland: Premier League preview, team news, stats & head-to-head"
+}
+],
 "apostas": {},
-"confianca": 1,
-"source": "automatico",
-"created": "2026-12-29T20:27:27Z"
+"confianca": 5,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "How to watch and follow Man Utd v Sunderland",
+"source": "Manchester United",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVWprcVl0NGRJN0FPak5sTmRMZ081c3RxUHJ5SDJJTTROUzBJUFpJR3dubkJpM2xkdTQzZkFYcUtKM1pDZlQ4eFV1X0tpQnRGRHdxQWwzT3VxQ2lHSUVUVnk4QU14d25idlBSWTdURVVkX0pqY2laLTlFQmUtdWNEbWNsSEJJM0tBRmZHaXlMRkVpdnc?oc=5"
+},
+{
+"title": "Man Utd XI vs Sunderland: Predicted lineup and confirmed team news",
+"source": "London Evening Standard",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbEJ2MWJoTTVGX3FPUTI5aVV4M3dHMGpETUtCSDVjSFhOWU5TLTZJNEVLR2M0TXU0ZlpDTXQ5RmstZ28zVDBRS3dtZU01NEJNREdUVlRuS01XckNjOWdLMHB4RzVZdk55VFRNbF9yT1ZnMHZ1WGVGTFlNSG5zaVpMUnlwOWNqQ0MwQmVzZ0pHSDk4Z1VyakRTYWFwTEo1S3F2VUlmN3RMQ0FWMVB3R3hwYVNCYjZkZk1yQm80MU5FMWJMMERweG5TT20tbEpPd2RIRDFyZ3l4NEU2QV9LRXpjeHR0cW1ldFN4aEhLRC13?oc=5"
+},
+{
+"title": "Manchester United vs Sunderland: Premier League preview, team news, stats & head-to-head",
+"source": "BBC",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFOGt0OEIzZzd5VnhCYXpaSkt4TXZwU1JNbkZwbUdGS1dVVUEzUW1NZzk1al9ZRzVGclhsZmhOVWxEX1pydHZXeTVMZnFsdGFOdzI0eGVHMG1yZnUzTDJhVWZPUQ?oc=5"
+},
+{
+"title": "Manchester United predicted line-up vs Sunderland as Mauricio Pochettino forced into change",
+"source": "Manchester Evening News",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR213QW40czFXUUJGWEh1NkhBY21PYUl0RXRwOWVLZkc5bGlNOFpXVEdzaHJNVTFhaG1EVmhxcTExN2szb0RiVEYxaGFZTGhhSzh6OEd6Nk5kVHZJY3h5RUtoczlBTXpBNmo2Nm1JUnFVTnJXZm1QSkZVR2dZQWF5SzlQc2ZVbkVKNzJPVGo5QXFIaUdvMG50eUNYbXVPcnNH0gGmAUFVX3lxTE1IS2FiV2c1dTVjTExQdE9FUTFHdThNRGotTXdkem5BQ3JCaXVSeXhWanhrLUxkOVIzdzJrRXNGWFJDT19BZnZGU1RmYXFBendhc0lqSDJuY0U3N3dwYXhBVmZrdlgxblRZQVFFSUptOEViNFJEb1c3Tnprc2puQ1ZKRlNSbHhTdjltamhrLUFBM1B6dzQxS0NNX0tjczRweGRkZkNYOVE?oc=5"
+},
+{
+"title": "Manchester United vs Sunderland predictions, tips and odds",
+"source": "The Telegraph",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU21PdUxmaDgzWXl3R1lKcy1oclAzTXNFNmlLY3lmei1rQ1psOWZCSEJiTVNqNDZKdWRGSUVvVWtKaEtiSGlTWExzNDYxVlR0Tm9jV19FbGg5UUdhWTFfWHhrOHBCc0VYT3dZY0RHMVhTNFhQSG82OWRnM19ObUNEcUk3ZVAzVW1CRGJrR291bDRnVnlxRC16TjVDTmhzbmxEY2hRTVpiZw?oc=5"
+},
+{
+"title": "Match Preview: Manchester United v Sunderland - Not A Usual Trip To Old Trafford",
+"source": "Roker Report",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMTJMc01VWHgzaDl3TWotdlJCbi0zT2VtaTFka1h6TGpwbXhFSjExejZURE1yMzNMVEZ1WDlldmx3WF9NNm9hOEhMRzg2d1FQMHlPVnJfNnRoT01taXN2TGpHdHVUaUp1dkh6dE9lakVVeV9CRm1rZkhkaURNanpFMTJ3SGhxNG5GMEd2dlNXQ3lFV2ZJOWlJQjlhNTdPN2FBVzFMSG1xbmpOQlBLcm04djhrc2Q2emFmZXA3aXZ0dUtrZ3hESjc1dWtBMGI?oc=5"
+},
+{
+"title": "Manchester Utd - Sunderland",
+"source": "Flashscore.com",
+"date": "2026-12-29",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaEF6YzRxNkd0VVZpbTlaSDFQVUJxTkxqcHFHY1F2N3lJZ3Y0YXQwV2ZWemJMa0taNzRsQm1MR2V0MVRCZlI0RVZkalhrbE9WaVZ2c3ZJOU0zQ18zaE0yOEE3NnhITFhlWmZ1TDlfY1lPXzJIeDhMeGU2YWVGT09CNmEyMDR5ZFdyeEs2YVpMWmpGdTQ?oc=5"
+},
+{
+"title": "Manchester United v Sunderland: Key stats and talking points",
+"source": "Yahoo Sports",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVVhGLVdSTUNxODBLUnBDbFU2YUZpSTJMSnhGRjluYmNyaW10blRnOGltN0MyZHBNWEsxQjY5MVU0MUZCUEltNDd2X3RXcFNoMTNpd0dFajhKblJ3U2pZRHBSM1dlanhVNm9rZWtoTWFwc2ZnMjRCckp0TDc0S24taURrUm9PZFhsZFBiZExYSlhGSllH?oc=5"
+},
+{
+"title": "Man Utd ready to sell £50m forward to fund January striker hunt",
+"source": "The i Paper",
+"date": "2026-12-29",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQODdscW9oc3hHMTNfTmxlQ2pHMTU5aVVQaVdlRjNhSENocTcwMEtkS3pwanJXMllzRFhWU2tCdHBfd1F5Q1puOS1vbUpXR3pXXzlyb3lQNUsyTS16VWVIb3hkY3hGV2tQZkVBYkVYY2R6NmNtQjhhMTNENlN3T1ZwWXlUQ1FaVkk?oc=5"
+},
+{
+"title": "Pochettino ignores Premier League table as Manchester United focus on turning their season around",
+"source": "https://www.footballmuse.com/",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbnRoT0VBbHNLeE5NMmU1UC1ZZ0lNVlRKMXBxZVpkRW0zX1lwRE1kaDl1eFVSQTRFYi01R2tOeEV6N3pwbUMxbmU2TzBwOE1YMmwzTmJ0M3M1TWtsY1lRdDNoNFFkNFpVY1NzZzhuRmFSSFF4YkNVMWwtaGwyOER1ZmV0bDJWbE9GTEpfY3Z0Q3U5U1pHX3J2SHdpbGZWckxTMXMxLUx0LXJsN2ktdV9QY2F0YVNZd1VmbW9wdmFGWVRnXzJQcjRNN2pIdw?oc=5"
+},
+{
+"title": "Former Manchester United player Best died at the age of 59 in 2005 💔",
+"source": "Facebook",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcWMwckFIT041S3lPV09ncHN6ODhuYUVCMHFyNnhuM1BkOWFuY3lJSkRoaksxMDJvLXhjV3hPcFZzSDkxekFTdlR3V2ZuWDhCTlZlNHFlM3RxRzZqbWxWWjVDMVdrS0JhUDBJUFlidjJON3JxTV94VDJ1YzVBTVNzUUhmY01xZ1pnUjkyRXNOM0dQeThmZEZkV2NBczI2aGtWVlJMcllxemUtU25vdTBPR3lmbVJsbHQ4N2gtMUF5Y24wX1NDYjZ6dkZ2MkZNZnN1b2pB?oc=5"
+},
+{
+"title": "Michael Carrick set for swift Man Utd reunion as sacked boss 'lined up for new job'",
+"source": "Daily Express",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQelpvSmp4R2lQSlYxZUZwbmxkOTA4WjQwX0xYVG9ZWWVWR0VPV3lIWmhJYnc2bGhST01yak9vbXFJWXFnbEdjMnJfVEY3a0lvbDR6MktiN2hyTS1FeVlCa1hQZWc1NTRJb3JQQnktaDQ1MHQtM3JzTktmUGtUMVVnT1ljUnl3QTN0Nldwc0xZeXnSAZYBQVVfeXFMT1o3WXhTT19wYXcyR1JkQXUyNGtCdFZPakNHd2tDdzNpbGdfWm9ycG9mVkVWMWNuSHFhX3VmWkx6UEthZ3pnTXk4Qktqcnh4VUt3OEFzVHpfM084NVFMbUZKWlZuRHJ3MUdmTnVGclo5WE05b190NzNxNW13ZFcwRGhDMHcxWDhBWUpjdGdheWVlWWJJM1h3?oc=5"
+}
+],
+"created": "2026-12-30T12:53:39Z"
 }
 },
 "7173e037440dfe4d2677523af25d7a9c": {
@@ -2299,6 +2654,122 @@
 }
 ],
 "created": "2026-12-29T20:27:27Z"
+}
+},
+"3db4d9ab526996b32653b5a59ab623f0": {
+"fingerprint": "golos1",
+"created": "2026-12-30T12:53:39Z",
+"kickoff": "2027-01-01T12:30:00Z",
+"analysis": {
+"resumo": "Espera-se um jogo disputado e tendencialmente físico, com o Wolves a assumir maior iniciativa e o Millwall a procurar fechar os caminhos para a baliza. As características das defesas podem ditar um encontro com golos de ambas as partes.",
+"casa": {
+"momento": "A lutar nos lugares inferiores, mas com uma dinâmica positiva recente após vitórias e empates importantes.",
+"estilo": "Equipa combativa, muito forte nos duelos físicos mas que concede espaço e remates aos adversários.",
+"abordagem": "Jogo de contenção e muita agressividade na recuperação, explorando bolas paradas e transições rápidas."
+},
+"fora": {
+"momento": "Em lugar de subida directa, a fazer uma excelente época apesar de alguns empates recentes fora dos seus domínios.",
+"estilo": "Dominadora em termos de posse e remates, criando muito perigo no último terço com grande volume ofensivo.",
+"abordagem": "Pressionar alto, circular a bola com paciência e tentar desmontar o bloco defensivo compacto da casa."
+},
+"chaves": [
+"Diferença de posição e ambição na tabela da Championship",
+"Volume ofensivo muito superior do Wolves",
+"Resistência do Millwall em jogos em casa",
+"Intensidade física e duelos directos"
+],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "Alex Neil's assessment of Lions v Pompey"
+},
+{
+"equipa": "fora",
+"texto": "Watford 0-0 Wolves: Adam Armstrong sees late red in goalless draw"
+},
+{
+"equipa": "jogo",
+"texto": "Preview: Millwall vs Wolverhampton Wanderers - prediction, team news, lineups"
+}
+],
+"apostas": {},
+"confianca": 5,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "Preview: Millwall vs Wolverhampton Wanderers - prediction, team news, lineups",
+"source": "Sports Mole",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYV9wZ0ZHNlI2aEh4aUZKYUFYYUY0ZGliWXBWT2Y2Sm9aal9pZ3RGUTFZSWl4MGR2WS03VE1QaUZTNkFUUDRkTXhsbzBXcDhCTmlURFBrUU14cklYMVBzaXdySmZKR3RTTlBoRzlkMEVIT2hEdXVPckFzNUZTLVJoQXctRWFxdkxjZGx6V0NyQ3NSRFAxUnVNaDZvTlRTdG1Fc0x5X01sNEkxX1IyWjV2ZE1R?oc=5"
+},
+{
+"title": "Millwall Overview",
+"source": "Goal.com",
+"date": "2026-12-29",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01dFZzWG50LXd6bmNDWWRPYjVtV0pNcnJtS0RpWmhpSmE1Zm9mRHhMVnFVc0JsQmJjZk5fMkJTUkFyVDRmOGQ5a3IwSG9ILU4yVVZxQzJMMzNnV3pCX3Nld1Z3bEh1SVRtalJqVzMwbGk?oc=5"
+},
+{
+"title": "Millwall FC vs Wolverhampton Wanderers Prediction & Odds - English League Championship",
+"source": "OG Prediction Markets",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdWlQdTlDcG1EbmppeENPRGg0b0pEZkdLX3hRWlpMdTlZWFVtSlhLb2hYdVhxc3Y4OWh4RFJRNWN1LTMwbFNVU21wSm5LMUZ4RUxNZGJid2liWUZZeVRxR3B4Sm92TG1jQnVNRXo0ZnVOSmYzQ2VMLVN4QV9WYkNRWVBxTkU1dw?oc=5"
+},
+{
+"title": "Who is Estéban Lepaul? From Late Bloomer to Ligue 1 Goal Machine",
+"source": "Opta Analyst",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fUmN1aHNxaUwwWUNOQXA2a0R6c3lpTDVhN19SVU1IWVdSUDJvbE5qckNhSkE0SEpHVUJnVDA4STA1MHlwZHREcWpxVXJMN29TeXAxaW9DUEZCQWRETElycm5OcTF3NklTczQtazA4VU5Tc2FSWVBwTjNPRDJFbm8?oc=5"
+},
+{
+"title": "Championship 2026/27: news, fixtures and standings | VAVEL",
+"source": "VAVEL.com",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PQ01mNGN3ME5ZQ1JzSk9SeDFyM1pvYkE3ckZJOE80WjhvRUZxRlB3SUtoMFBJRWVyeGw3dkVfRUh2Sm92MW1LeHVDMmgzaExoMlgtUFhXTW5VUQ?oc=5"
+},
+{
+"title": "Millwall v Wolves Odds",
+"source": "FanDuel Sportsbook",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdWREVHlhNXQteEpwUXlWSXJWYzNrVVlJd0dnT3ZkQkc0U3FXcmpWQUFVMW1BeUxDR2RPQ1puWFRtc1RzM3VkVEtMOGtUVHRhckR5TXV5UVBraExuclhBZGFZSENmQUN4d29tcEVVMHZGZlE5SG9LU2FNLWZRckZUeG1RdU9mRHhVdm1xR1dpM3FLWE45N0xRRjlhY0plRkRVTXpxcFJWLVlBeTlS?oc=5"
+},
+{
+"title": "Referee appointments: 1st January 2027",
+"source": "EFL",
+"date": "2026-12-29",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVzRGQ0hJWlRYU1RRRDd6VUlZZzBFUUczdFlSN1VtZEFnRGE0U1AxV1BOcmR1RUMxRUpDUEl6cXcwQ0NaT0lZQ0thRzhpVWlDSm1GTmJWRWZUbjBHc1YzLUpQMEl2SU1qN1VyM2tpVkZzYnVKTDNEU0R0bHc4SUlMc3UwaTU0SWF3TjRPdmIyaVhEQQ?oc=5"
+},
+{
+"title": "Championship news, transfer latest and gossip plus EFL updates from League One and League Two",
+"source": "Sky Sports",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb2VkdWxmNGtNRDdpWXJfbDgwakQxYmV4eE1GNDdFbmdaVy0yeGJYQTQ5MXJETXVObW1xcW1FSUFOU2NxRU5ydzQzalk2REJ3YjRzdEFCNjRIbktsWmh5a1pGZ0JNUDdxa2ZYMW5qZnY0NGlBbE1PRFJ6NXpUWVJhUVpTUWhwOG1NRFQwamFpU0VMam9kakR3ZHRYSHhhajJBcGowSzgxTHJDYWxXRkFQbktRZFVfRW9xU18tQmt3bWtGVnpGcXRLVEFwa2o2REx3TVpWeDRrdE9hNmRIZ1lz?oc=5"
+},
+{
+"title": "Millwall v Wolves | What's going on...",
+"source": "Millwall FC",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVzV5RmlZWEEyZUlZNzFOd3ZyV0FsMU5xR1JRUWJpcXlwa2R5TkFLSXhmSlBoVE5EOWJsUjNQNGNJejFxYXhsUHNwdHN6WDBSaFhLOU1maGNaRHhiZUltdmppTU9sdzJnOFpSNGktZ2p3cDFUcXB5RWtnYkN2VlR2UHhxc1h3ZldPNFI4ZTViNGlJZw?oc=5"
+},
+{
+"title": "Millwall 4-2 Portsmouth | Championship highlights",
+"source": "Sky Sports",
+"date": "2026-12-29",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNekcyYS1Cdk1NZjNzNEg0Y0FRYVFlb0V5ZmU2YmE1cHhDYVlDdWRXZktNcGVPemtUaEN5N2dXR2RUYWE2ZEEyamlqVW9NMVlKRDNKa2pLaFlObFVBcTJ1UG8zZU5uMVJDQ1d1eEN3SWxjY2liSlJCcXY4cFRuVTh1QXlpckpDRVBjM2dfdTF3NnA0X2JhOENobFpuY3lQZw?oc=5"
+},
+{
+"title": "‘Overloaded at death’: Pompey player ratings from Millwall defeat",
+"source": "Portsmouth News",
+"date": "2026-12-29",
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNU1KUWc2dVlKOUo1MnByOHV2Ry10Ukx0UVBveEJXLVBlWUlzbkJVYVBTb0U2dVlxRGpkLWh3MUF0RVIxUFg0OU9JTnM3SDItQUVIM2FYbE9vdjhQZzZSbEpYY0hMbjVQZU5WcmVoREVNdF9yRE51V1ZVWUtibHVTN290U0trT0xuWmx5MHMwVjFOUHE5cXRjZ2owS0wwQ24zYlMtMGZ5aHlGMlVwdzRJdGJxNHplaHBqS1NQVzhwUGlaMjd0SnJCa2lfRk85MzRsTVE?oc=5"
+},
+{
+"title": "Alex Neil's assessment of Lions v Pompey",
+"source": "Millwall FC",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSVNUbUZCd0JyaWRPTHY5aXV2ODk1SlZRLUUwRHJTZkItalFsVUkzdTcwOHNyYVZ0aTlNTjFzQWNGRlI5QXZuRVdVYTJGa3psZC1xZUVNUTFJdmlIWjV3QlNid2l3a1FoZW56OG1IZjlCXzE0NFpRa2RKTm4wcDlUckFmUzVIaVBvYnQyWDMwOVNWNkRpWW9J?oc=5"
+}
+],
+"created": "2026-12-30T12:53:39Z"
 }
 }
 }
