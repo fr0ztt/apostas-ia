@@ -1,21 +1,21 @@
 {
  "last_fetch": {
   "soccer_efl_champ": "2027-01-01T13:42:45Z",
-  "soccer_epl": "2027-01-01T13:42:45Z",
-  "soccer_france_ligue_one": "2027-01-01T13:42:45Z",
-  "soccer_france_ligue_two": "2027-01-01T13:42:45Z",
+  "soccer_epl": "2027-01-01T20:27:36Z",
+  "soccer_france_ligue_one": "2027-01-01T20:27:36Z",
+  "soccer_france_ligue_two": "2027-01-01T20:27:36Z",
   "soccer_germany_bundesliga": "2026-12-20T13:35:00Z",
   "soccer_germany_bundesliga2": "2026-12-19T13:24:48Z",
-  "soccer_italy_serie_a": "2027-01-01T13:42:45Z",
+  "soccer_italy_serie_a": "2027-01-01T20:27:36Z",
   "soccer_italy_serie_b": "2026-12-27T18:14:05Z",
-  "soccer_portugal_primeira_liga": "2027-01-01T13:42:45Z",
-  "soccer_spain_la_liga": "2027-01-01T13:42:45Z",
-  "soccer_spain_segunda_division": "2027-01-01T13:42:45Z",
+  "soccer_portugal_primeira_liga": "2027-01-01T20:27:36Z",
+  "soccer_spain_la_liga": "2027-01-01T20:27:36Z",
+  "soccer_spain_segunda_division": "2027-01-01T20:27:36Z",
   "soccer_uefa_champs_league": "2026-12-08T15:54:41Z",
   "soccer_uefa_europa_conference_league": "2026-12-17T14:29:35Z",
   "soccer_uefa_europa_league": "2026-12-09T22:36:42Z"
  },
- "remaining": 492,
- "updated": "2027-01-01T13:43:02Z",
- "used": 8
+ "remaining": 485,
+ "updated": "2027-01-01T20:27:59Z",
+ "used": 15
 }
