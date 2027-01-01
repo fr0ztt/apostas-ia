@@ -1,254 +1,4 @@
 {
-"bcbe960e6a5b39536305f784e72be6c9": {
-"fingerprint": "golos1",
-"created": "2026-12-28T22:57:30Z",
-"kickoff": "2026-12-29T20:15:00Z",
-"analysis": {
-"resumo": "Jogo desenhado com forte tendência para remates e golos de ambas as partes, com o Manchester City a assumir o controlo territorial e o Everton a tentar explorar as debilidades defensivas adversárias.",
-"casa": {
-"momento": "Em posição desconfortável na tabela e com a continuidade do treinador sob escrutínio devido a resultados negativos consecutivos.",
-"estilo": "Bloco mais recuado, com dificuldades em fechar os espaços interiores e sofrendo uma média elevada de remates por jogo.",
-"abordagem": "Vai postar-se em bloco baixo, apostando estritamente em transições rápidas e bolas paradas para surpreender."
-},
-"fora": {
-"momento": "No topo da classificação, demonstra grande volume ofensivo embora com alguma permeabilidade defensiva recente fora de portas.",
-"estilo": "Domínio absoluto da posse de bola, circulação paciente e subida intensa dos corredores laterais.",
-"abordagem": "Instalar-se-á no meio-campo adversário desde o início, circulando a bola até encontrar falhas no bloco compacto do Everton."
-},
-"chaves": [
-"Capacidade de resistência do bloco baixo do Everton",
-"Alta taxa de posse de bola e remates do Manchester City",
-"Pressão sobre a equipa da casa devido ao momento negativo"
-],
-"noticias": [
-{
-"equipa": "casa",
-"texto": "David Moyes mantém o apoio da direção apesar da contestação e da série negativa."
-},
-{
-"equipa": "fora",
-"texto": "Notícias apontam para movimentações no mercado de transferências e gestão de opções no plantel do City."
-}
-],
-"apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "On Demand: Moyes’ Man City Pre-Match Press Conference",
-"source": "Everton FC",
-"date": "2026-12-28",
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQklPTTR6ZjBfOVJxOW4tVHBWV1ZITml0N0VRa2tOUV9CRjd4dmlUeGQ3eEtKeVZuREhjd0MxQXMyRm9oOUJjTnlMQmhmLWZ2Z1YyS3JuVk9sRUk2X2VlXzAxV0hLU0MyTE1HdnhzTVlqQ2lxZnJocDJLZXo5al9uZVNQU0kxbGd3Xy1WOHU1Rk56ak5xUjk3bFpBWlJHNVJhdlpSeQ?oc=5"
-},
-{
-"title": "Everton vs. Manchester City: Prediction, date, venue, and how to watch Premier League match",
-"source": "DAZN",
-"date": "2026-12-28",
-"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcVFwWEZVTkV6MHZWazNmY0FsRmZTbzkxaUJDd2xMWU5kRFNDaXJKY3NMM3RtQ2wyUnlDQ3BkVjhJNHVrcjY1TTBabkR1dE1IbWdfMU1jMlczaHZFLWFPLW04YXc4S3BVeFNOU0toTUkyRjBTME9mTGotUVdFalFnN1laZlJvcEprTzFndDd2NWxianpkajVnYkw4TWZCRHlfazhrYTJGeU1RTW1SS2pER1QyTzAwUTBRS2F5ZGZlY216ZnZtelBCZ1plZlhXWEpCNUFqQUpidFhQREpaZ0pxODdvVHVUdw?oc=5"
-},
-{
-"title": "Everton vs Manchester City – Match preview and team news",
-"source": "ToffeeWeb",
-"date": "2026-12-28",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQajFOVUh2TWZ2WVgzQUZrWTRha0ZDTzlISUN5UEdOWFRvdmRYMjRjM2NIS2hlYW4zcVlsQnBwNHd5eGlOdDVxUmFGenNYWURnY29URUtJcGR2SWlULWtiMkxOOWxmWWZlY0FNLWxkMHpfU0NPLVp2bnFaZVhLdW82UThVUUk1US1HXzU4Smk4U01Na1kzcU55U2pCRzZ5dW9G?oc=5"
-},
-{
-"title": "Everton vs Manchester City: Prediction, Tips and Odds | Premier League",
-"source": "TNT Sports",
-"date": "2026-12-28",
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR3dQdEVoTVlNMVRoS3FtcThBdXhVQ2ctYXFCSlFNdXY3SzFQWnZEc1ZlU3NoTVRjdmE4eW9uNm5meENvRUtFdWF6UDc5VXBaNVNLMFV6Rk1tSzFqYVdOQnNkZWZGQlZGekxRbm1Xcm12SXRWUEZLdnBHcm80VHNFNjhLWHk4RFhiS2ltR0xFZG5WWGozUVgzV3hJbi0tb0JYUWtLUA?oc=5"
-},
-{
-"title": "Man City XI vs Everton: Confirmed team news and predicted lineup",
-"source": "London Evening Standard",
-"date": "2026-12-28",
-"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRnFZMVY5ekZXTV9WcWFvRUk0REZjM3Y4SDQ3cl9tR0xlYnRpanRiMmdkUFZfRmNGYTJIeWpRRFk5UGZ0UDRQTVZ0UGpUd251VF84MEI1VWJzUS0tRVNIMUc3eWF6azhzSXJENmVNUzlBdi00YUUyZ2kzcWRzQ1JxN20xLWhrc3N2YWZnMWtDZGxtQ3hxWkE5ekpObUZzRzNWcVYteTZkSERydVd2SVlCQjVUVjVqWVpfcWx4OGNERTJUNWp6UlBJMg?oc=5"
-},
-{
-"title": "Everton vs Man City: Where to Watch, Kick-off Time, Live Stream",
-"source": "Goal.com",
-"date": "2026-12-28",
-"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaW1BZlpIcDJtZG5ZdGRrbXdJRmdzbk1fbzdRNjh0NkxEM0l1VXpwTDdoVWVETGFFanZwX0Z4bThMMkppNngtb0FpTkFfYXVaQXMwcWdSTzJpdUVEcnJrSGdsZzF4T01ycTdGeTVQQUVLT1lINkJvQ080LS1JWTVXSEFCVm5rcVN1eVhsbVFOTUk2eDAzMUxsYUozMXVwYUhHcGJXa29rVC05eU43QTl0Xw?oc=5"
-},
-{
-"title": "Team News: Everton vs. Manchester City injury, suspension list, predicted XIs",
-"source": "Sports Mole",
-"date": "2026-12-28",
-"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWHlUVm8wZzFxWl9KWXhyNW1FTm1xbi1kaVlyQV9DU0V0SW42UWZNdXBMZjR2VnhCTDF2RjJ0YklvdnJPN1JIcTBENkpQczNHUy1Wei1XV09mT2M0VnN5T0tIdUYyRkhiNlpHMUxMcm9pQ1dVRjNNWEFCclV4QkgxOGluSERmZ1FDeTRlZ1g2S1NkXzVyTjI5cFJhWDdHMlJNMVJGdHVoU1JvdmJsUkVBc2x3bkFjR0ozTGFrakR4LVJxZkxhajI3SENHTWN1UDlqbHc?oc=5"
-},
-{
-"title": "'Upset' expected as Manchester City face Everton on Tuesday night",
-"source": "ManchesterWorld",
-"date": "2026-12-28",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNczhpU054MktaS21sZEVyOG1tQ2dNeGJFSEhOVnVKbXk1UGNwRGNRbVlHNTJxVDctS2dTb05NSG5Cb0ZWbUFpY3A0bm1GZEdOc3hpQ3B3Z1FfTHVHTy0yaDlQc1dCSFJGdzhKdUxZM2lBNF9lWUlrYnpaZnBOaWZMMVJXT3dPWS1fRFFCUElreEJSWU5sbGsycFFMSGJpSVpZ?oc=5"
-},
-{
-"title": "Everton owners at heart of crisis - but Moyes must also take blame",
-"source": "BBC",
-"date": "2026-12-28",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0ei1kcTZHQUlLLTNQaHoyWW81RlRudE9OWXBEeUpRYTd0UXRvb3lUTXhneGUxSm9IbFBMQWEtR1hPbHFscFFDUjNsTmxnaGFGaW1wTHpTdTFtVjN5bkZHN3B5eDl4allR?oc=5"
-},
-{
-"title": "Everton ready to move for £29m Espanyol striker Fernandez",
-"source": "The Telegraph",
-"date": "2026-12-28",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUElnLVFBY1YwNVVPZGhCeG1nbWllejBQdVJMRDFsN0V3ZzRHTndQT2R6U1R1SG5BWlRySm9GaHBRLWdOTVR4bnAwcU1kX0N0cVJsbEJNNG5ad3dCVVJqUTBSYm9IUUZ2bmhUVWxiODkya092b2xOQ3VUWUVrSXpqNzM0UE9kSkFwZ2JwYkYtX3dVMWFVX0pRUG9wcDFSV01wR0d5aDRkMFc5UQ?oc=5"
-},
-{
-"title": "David Moyes retains backing of Everton leadership despite poor run of form - The Athletic",
-"source": "The New York Times",
-"date": "2026-12-27",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVEJlREp6dXB6Z25XNW9paUYtSkxIaVJHdnJNQmplTmw4UUpaek5WOGtDWTdOS0tWUkRVbFVnaFo2d0UxOUUtNmN6OW9TRGxlR09vYW94Y01RV29pVl9SM1FvMHVjdjNKalMtRFNOaE1MalNOYm5kbXJpX3dXWHdYU3BoY1RRZ1RGb0JJTXRkMmQ?oc=5"
-},
-{
-"title": "Everton players let the fans down against Sunderland - I hope they watch the full 90 minutes back",
-"source": "Liverpool Echo",
-"date": "2026-12-28",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR1hZTE8wQ1A5ZTBpX19ZaGJHSS1fR18zV0FBSmZYTjByRGpZUDJwVXljZXJDcmpTbDJMbkh6X3IxZ0pQWF84endRcEplSkFvTnA1RUpuSk01am5lclE2a1NBZnVVM2xlMW9TcUpjWm0tSmxhVFNhSjlmWnU5ZDFicG5ZWDR5emM2VzB3cldKb1dlMnRYLXhnTEh6OGJXRXk0aWN2NkNB0gGrAUFVX3lxTFBWdldWUWZUczRRLVBtZGEwbXRkRGQ2cGRtYXAtYm1UblEwdUZCUUtOaGhMbkdMek96SERpNjBXZFc0U1NPZnc5RzFNMmtJRWpoYnpGclZMaV9GWHhRVzdQSEcwaUFzRkl2dkVMSi1vRHBodEFhaDRVMkVBMklPemJiODgzWGx6NHF3WGpYS3M1S1JiWUVxSWZsWUJLelhPNTdRc1dDTnE0YnVzMA?oc=5"
-}
-],
-"created": "2026-12-28T22:57:30Z"
-}
-},
-"3cbc4bf7f4501bec1088b15aa1fd19e7": {
-"fingerprint": "golos1",
-"created": "2026-12-28T22:57:30Z",
-"kickoff": "2026-12-29T20:15:00Z",
-"analysis": {
-"resumo": "Espera-se um duelo aberto e com incidências ofensivas relevantes, dado o excelente registo caseiro do Southampton e a capacidade produtiva do West Ham longe do seu reduto.",
-"casa": {
-"momento": "Em zona de playoff, muito fortes a jogar perante os seus adeptos, apesar de um desaire recente fora de portas.",
-"estilo": "Equipa mandona que cria muitas oportunidades e remata com regularidade, embora conceda espaço nas costas da defesa.",
-"abordagem": "Vai tentar impor uma entrada forte, empurrando o adversário para zonas profundas através de ataques organizados."
-},
-"fora": {
-"momento": "Posicionado na primeira metade da tabela, vem moralizado por exibições consistentes fora de casa.",
-"estilo": "Aposta num futebol direto e dinâmico, registando médias ofensivas notáveis longe do seu reduto.",
-"abordagem": "Vai procurar equilibrar a contenda a meio-campo e responder com transições rápidas sempre que recuperar a posse."
-},
-"chaves": [
-"Inviolabilidade aparente do Southampton a jogar em casa quebrada recentemente",
-"Aproveitamento dos espaços nas alas por parte do West Ham",
-"Batalha pelo domínio do meio-campo"
-],
-"noticias": [
-{
-"equipa": "casa",
-"texto": "Southampton procura reatar os triunfos caseiros após derrota na jornada anterior."
-},
-{
-"equipa": "fora",
-"texto": "Discussões internas sobre a estrutura diretiva marcam o atual compasso do clube londrino."
-}
-],
-"apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "Southampton v West Ham United | All You Need To Know",
-"source": "West Ham United",
-"date": "2026-12-28",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQVFMdlpRV3dVZHNESkJ1eVNPUFhBR0ZmaHM2ZGtyRlZzLV9GUUpVdDFEajdtcm1BZDJUalprZkZCaGdBbktyY3JDTEs1bWJNYUtuR3ZWdmt4NmJ5RHlXWFpuanlZNFlQMHVBN0RhS0hkWlREa01pSklmWXFvcFVrYTVxVE9hSzBEWHd0djdxdU5DN2RWaDJz?oc=5"
-},
-{
-"title": "Pick of the stats: Southampton v West Ham United",
-"source": "BBC",
-"date": "2026-12-28",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfNHUxZmstRWRkX0xrbWVqUUxBQThUdW0yZ0x5d0JRYm9nZHlLZVoxX2piaHRrdXFZTWpDQVI3M1AtVi1UZnpjbjBkd045UnZQR2hLQVFSdXoyNFRzd19rOUgwNDU3Q3ZB?oc=5"
-},
-{
-"title": "Over Land and Sea to... Southampton",
-"source": "West Ham United",
-"date": "2026-12-28",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16U1hDOG13c0hPS2UwaC1SMFRWaTlFRC1DNWJtRWhYQnY5REw4bjFTckxVZ19xV2IzWkJyUVlMb1czMXhjcXlHT25ycXBnWm41VWJVUWZJd3NIcGFzZ3ZvbUNzcERsWkhsMTJwXzBRMjhSUGhwVlAyRUJQUQ?oc=5"
-},
-{
-"title": "Preview: Southampton vs West Ham United - prediction, team news, lineups",
-"source": "Sports Mole",
-"date": "2026-12-28",
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV3RSc3JWczFyRE9INjByZ2V2c1R6NC16ZU1PTEVONFpjZGpNYmZ0YzZDLTZIdHRQcUxSenp4anZvTk5ZUGdMQkIwUDJkb05xNFQ0TVI5RTdfSUZVSlcwbTV0a0pMUndWT2xZUl9PVmJDLU1sRTIxeFM1YzE1YjYzZ0liV2JHTU5OUnp0U0hlTk1IcWJET2w3cy14NW9ZZC1DNnQyTXotaEE4WWp4RTd2ZkRzQlBaZV9VSDVST1BNYw?oc=5"
-},
-{
-"title": "Southampton - West Ham United Live - Championship: Football Scores & Highlights - 29/12/2026",
-"source": "TNT Sports",
-"date": "2026-12-28",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDRRN29mbE1zZnlEbS0zeG1EQU9kZTFERklDOFd4WU5Wa1o0blM0bGRKUnlKbjNlbDVMYm5naHhyWHVSMDBSc2hkVklFeUlfZ3hFQkdCSVpXd2o3SjdGRjlscjdiMlZ4MVVDaWI0eVRBYjFtZFZSLXBpRWJWdy1XUzJUNU5hbGJSaDQ5cFN1TXpsOWVoWHo4UWFHVFVDS082TlhmOWJXZ0czckM4WV9N?oc=5"
-},
-{
-"title": "Southampton vs West Ham United Betting Preview, Tips, Predictions & Odds",
-"source": "Compare.bet",
-"date": "2026-12-28",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kc1BHYnVRZm84dmZzb1NYUnVvYTNxWl9ScXZ4Q3p2blBCTWpHN0gzWXlWaWs5Y1VtdGdxSDFkaXFxRGxjcUlzRWpKRVlDUUtTTzF4eVJZMGxJanF1YjVlb0xSRi1saG5FV0gw?oc=5"
-},
-{
-"title": "Southampton vs West Ham preview: 2 big decisions",
-"source": "Dave.Sport",
-"date": "2026-12-28",
-"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ocklmWWdrelpNaWJNNTRyNzIyZEFVU3EwZEVVTmg2Q05ibjVXWS1LUmJ0VmFoQTU2UmxzUk5jVVh6X0VmYzRUd2ZEWkEwT1N6N0RFVTN2NHAtSjRTTFRVMUhwVkJZckZmbmNJenl4TlN4ckc1V3Zv?oc=5"
-},
-{
-"title": "Watch Southampton vs West Ham United live today: Who is broadcasting the match on TV and via live stream?",
-"source": "Goal.com",
-"date": "2026-12-28",
-"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUk5PRDA5SUpGOF9tV3FBWkREMUw2SVhoZUpBbXBmVHBkVFV2Y3JoSFZMY3ZYczVQTmhXc0JyN0FJN2ppenBpZHF5emFMb3UyRFgxNGxDZXM5S2dOYW9heDBfUlpoNzY4X2VjRUVScjhySGQ5QzFELUxZZ25wcGJHSDhack92bzZqRmhrX2RHdHVIOFZBZjdhZEZENkhqS1BtTHI1TTNFNHNLTVRaVUJQQzY4N0tHQ2F4Tmc?oc=5"
-},
-{
-"title": "Audio description highlights: Charlton 2-1 Saints",
-"source": "Southampton FC Official Site",
-"date": "2026-12-28",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX1VOME9aZGIzOHZ2RWZCMTVVNW1ZWmxPVThCUldWZkxSSHdrTnZ0dW9NYlZpclNFYkU0LUxxbV9oUkFjTjk2Y0l6cEZYSzlGU3BBbldUem9yeXpDd01pZ0pWVlhBcldTdlpOQWNyeC11VEVzM25vTWZqVnRKMzhfN2ZVcjZYZGN2eHZhbkVPMlY?oc=5"
-},
-{
-"title": "Charlton 2-1 Southampton: Matty Godden nets twice in Addicks win",
-"source": "Sky Sports",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX2xxVDk5VjdGbEhlTFlkZnRsREJDUVBzRC1vWUNOenpBSjZYMUNBR1VNLWxkUjZUeUhsaVJ4SzNXSENobDVVc2l3cV9kMjMyUmZObTZpQWlmSER4WWFVc1JXNUM5WEN1RjBDdWNpanR3aDJCa3hpek5GTGlsZnVEY2h5aThjTnpucWpaTFV2TmJSQkY2cW9UY0lhamZSRzl5SFktcGlTSTF6dnJrdHE5Snh3?oc=5"
-},
-{
-"title": "Saints legend Rickie Lambert to share football memories at city restaurant",
-"source": "Daily Echo",
-"date": "2026-12-28",
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU0lKTG1PR3I2aHpzeFFGelFfbC1SM1RQNDkwdW1DbEs1emVLR2JlWEJhWml2RW1OVHNIUFdTM3ViY0hpc25BLTBxS0VhTGZyVEUtOWkyTG9FcVRiQWthczNFZ0NZUHBhRW5RZmhiQ21lX0plUmMyUjRBTXhhMm9XMmZrWS13UGNPRUt3LVZDSDFtR3RXcWhyYg?oc=5"
-},
-{
-"title": "Report: Saints fall to Boxing Day defeat at Charlton",
-"source": "Southampton FC Official Site",
-"date": "2026-12-26",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ1RBVENfQXhuV1h3ZUlWMng0ZDhvcERhdjJDeXhRdnA4UVdxbFFhRjBJTVpwd0d5RTlZOGduM0NwdlNpTV9kMnpsZ0ZNX3J4OExhaThqRk1DWkZxUXBWMU9PYVBROWFzWjRZdmx0YU8wRy1KS2o2U0paZ2V0Z0pqQkJ6YXVxM1hEeG42dVFXaWdVSDhQQVJscXRReXozZw?oc=5"
-}
-],
-"created": "2026-12-28T22:57:30Z"
-}
-},
-"f5387f42bf1e682bd490c4fd05c42f4b": {
-"fingerprint": "golos1",
-"created": "2026-12-29T20:27:27Z",
-"kickoff": "2026-12-29T20:45:00Z",
-"analysis": {
-"resumo": "Espera-se um jogo com golos: 3,2 golos em média (1,7 do Benfica e 1,5 do Sporting Lisbon). Mais de 2,5 golos tem 63% de probabilidade e ambas marcam 64%. O Benfica vem de 5 vitórias seguidas. O Sporting Lisbon vem de 3 vitórias seguidas.",
-"casa": {
-"momento": "2.º da Liga Portugal com 40 pontos em 15 jogos, no topo da tabela; 5V 0E 0D nos últimos 5 jogos (vem de 5 vitórias seguidas); em casa soma 6V 2E 0D.",
-"estilo": "Costuma ter mais iniciativa do que o adversário (17,8 remates feitos contra 9,5 sofridos por jogo); ataque produtivo (2,8 golos por jogo); jogos abertos: 80% dos últimos 10 com mais de 2,5 golos.",
-"abordagem": "Favorita (43% contra 34%): deve tomar a iniciativa, mas sem margem para facilitar."
-},
-"fora": {
-"momento": "3.º da Liga Portugal com 33 pontos em 15 jogos, no topo da tabela; 4V 0E 1D nos últimos 5 jogos (vem de 3 vitórias seguidas); fora soma 5V 2E 1D.",
-"estilo": "Costuma ter mais iniciativa do que o adversário (17,0 remates feitos contra 11,0 sofridos por jogo); ataque produtivo (2,0 golos por jogo); jogos abertos: 60% dos últimos 10 com mais de 2,5 golos.",
-"abordagem": "Parte em desvantagem (34% contra 43%): deve ser compacta, defender em bloco e procurar as transições e as bolas paradas."
-},
-"chaves": [
-"Confrontos diretos (últimos 5): 1 vitórias do Benfica, 2 do Sporting Lisbon e 2 empates",
-"Ambas marcam em 60% e 60% dos últimos 10 jogos de cada equipa",
-"Mais de 2,5 golos em 80% e 60% dos últimos 10 jogos de cada equipa"
-],
-"noticias": [],
-"apostas": {},
-"confianca": 1,
-"source": "automatico",
-"created": "2026-12-29T20:27:27Z"
-}
-},
 "dd26c58d8d16d61459d2f466db206ed5": {
 "fingerprint": "golos1",
 "created": "2026-12-30T12:53:39Z",
@@ -2518,561 +2268,137 @@
 },
 "13207f9928ae7f8b9c7649a7cd22d9db": {
 "fingerprint": "golos1",
-"created": "2026-12-31T13:10:51Z",
+"created": "2027-01-01T13:42:45Z",
 "kickoff": "2027-01-01T20:00:00Z",
 "analysis": {
-"resumo": "Prevê-se um encontro fechado e de pouca produção ofensiva, muito marcado pela solidez defensiva do Leeds em casa e pelas dificuldades do Everton no eixo do ataque quando joga fora. A solidez de processos do Leeds em Turf Moor aponta para uma partida controlada.",
+"resumo": "Espera-se um jogo com número médio de golos: 2,5 golos em média (1,5 do Leeds United e 0,9 do Everton). Mais de 2,5 golos tem 44% de probabilidade e ambas marcam 47%. O Everton não ganhou nenhum dos últimos 5 jogos.",
 "casa": {
-"momento": "Excelente momento, vindo de uma goleada por 5-0 ao Hull e sem derrotas em casa.",
-"estilo": "Bloco muito sólido defensivamente em casa, sofrendo apenas 0.5 golos por jogo no seu reduto.",
-"abordagem": "Bloquear os caminhos aos visitantes e impor o seu ritmo através de uma circulação paciente."
+"momento": "5.º da Premier League com 30 pontos em 18 jogos, na metade de cima; 3V 1E 1D nos últimos 5 jogos; em casa soma 5V 3E 0D.",
+"estilo": "Costuma ter mais iniciativa do que o adversário (13,9 remates feitos contra 10,1 sofridos por jogo); ataque produtivo (1,8 golos por jogo); defesa sólida (0,8 golos sofridos por jogo).",
+"abordagem": "Favorita (52% contra 22%): deve tomar a iniciativa, mas sem margem para facilitar."
 },
 "fora": {
-"momento": "Instável e a lutar para fugir aos lugares inferiores, embora venha de um empate sem golos contra o Man City.",
-"estilo": "Estilo reativo fora de casa, com dificuldades crónicas em marcar golos (0.75 por jogo como visitante).",
-"abordagem": "Adotar uma postura estritamente defensiva, apostando em transições rápidas e bolas paradas."
+"momento": "14.º da Premier League com 19 pontos em 18 jogos, na metade de baixo; 0V 2E 3D nos últimos 5 jogos (não ganhou nenhum dos últimos 5 jogos); fora soma 1V 2E 5D.",
+"estilo": "Jogos equilibrados em remates (13,3 feitos, 15,9 sofridos por jogo); jogos abertos: 60% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Parte em desvantagem (22% contra 52%): deve ser compacta, defender em bloco e procurar as transições e as bolas paradas."
 },
 "chaves": [
-"Insuperabilidade do Leeds a jogar em casa",
-"Extrema ineficácia do Everton no ataque fora de portas",
-"Boa exibição recente do guarda-redes do Everton"
+"Calendário apertado: as duas equipas com 2–3 dias de descanso",
+"Confrontos diretos (últimos 5): 1 vitórias do Leeds United, 2 do Everton e 2 empates",
+"Leeds United não sofreu golos em 50% dos últimos 10 jogos"
 ],
-"noticias": [
-{
-"equipa": "casa",
-"texto": "Leeds United & Everton injury news with 3 out as key men return amid Noah Okafor ‘question mark’"
-},
-{
-"equipa": "fora",
-"texto": "Everton 0-0 Man City: Geronimo Rulli justifies replacing Gianluigi Donnarumma as saves earn a point"
-}
-],
+"noticias": [],
 "apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "Supporter information for New Years Day Everton fixture",
-"source": "Leeds United | Official Website",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOenJyenA5WUlqM3lYZEFmWngtcGx0MmY2eUlPSGpNVmoxLS1WT3lyc0ptNUd4MlI4QVRwTGUyQm10bkkyMGtja3NpUWwyLWhWb2JNZGNWQllTQWU4RDBuOVFuZmFIVWV4dFg5RjYwS1pScWQweTVxQUFIXzU4OEZUN3kwX3FTVWV2WXRQZlRaeFRieXJ2VUE?oc=5"
-},
-{
-"title": "Leeds United & Everton injury news with 3 out as key men return amid Noah Okafor ‘question mark’",
-"source": "Yorkshire Evening Post",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeTJxZVlEd0F6QUhfeEwtb3VBbEo5TzhNbjhVeUNmdDRzbGVRMWJvQ2FVRWFPRTdLSElIemhnOGQzcUltWjhPa0JwNTJkTGlJWDNNNWFqN1lUOUp2QlF2RFdxUnU5VHdINTU2SnptQkJTZ1o5aG42LUNIZnI3Tmh6S3J5TURhVlVNVzJEQnVNLTJHMl9vYzNZZkhrQnJtVUUxVnpEb19tdUFaM0RJRjZCTkVn?oc=5"
-},
-{
-"title": "Leeds United v Everton: Visitors to be haunted by familiar foe",
-"source": "Betfair",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVFdYYXNGNFg4RGV1LU54elJPU3FwVmk1NGpnOG5WY045aVlCdUVQckdMMG1jbUkyNlpub0RVX2FhVmE1bVlUTjhhV24wRm9NeUozTVZMZG5jazFqNloyME5XUXBXLWFSd0l6MVh1ejVRTllZbXdEb2h6WEFGbmpqWXVIbkxweVFXUXpkcmRYOEh6aThCNzRkcVRPRk5SZUVGOHB4Y1otOXhXRXFLc2o4c1ZYWDVhRzhrQ2tITmpEZG5lWGx4d2VjNmJrclRhNzA5NmfSAdoBQVVfeXFMTWctTGhBUGpXaEFaRlRZVFNfTTNLR1NySUZCdVJQVjB5cHBRNnRmamhLZ1J1UmxtRVNWR0REQ2RuOGRlVTZRc3Z2eTd4WEdqVjRyTndxN1JkTnFralhEOGtxLUdJNVM1N3pRdVE5cjZtUXU4VjJENWpzV2xlVDg3X3VqOWFwR21hNkVEUjNoMUp2cjZJdklMaGFKSDV5UjY0VTVnTklEOGk5M0hFRTFuQW42VXNsa0xwTzR4ZmFXU3dYM1kyQ21NWHEtdEpHZDNQM0RqYWt4YzdMUFE?oc=5"
-},
-{
-"title": "Leeds United v. Everton",
-"source": "USA Network",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XNFg5WHJPNVhaMGg2RU4wcnJ3cm1RZ2NScFlxNnVaeXZJVlhLZUFJaGdtb0RPSmtSS3EyVHl4aFlSby1wWmZPY2pBNFNXWEN2T1ZVRFk1bTlqa2FVMmJpcENwS05paGc5dEdsYlNYWk1KenM0UC1z?oc=5"
-},
-{
-"title": "Matchday programmes on sale for Everton clash",
-"source": "Leeds United | Official Website",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcjczeVJ1Nk12eTVUeDB6cHp5bDRsWFZhbk9LSXB5ZXVTandGSDhnM0pEdG9SQ1NvWHhjdXg2WDFULWNFZDRmY21PdUswY19QVk5tNmRRdGFjcnhsQ1FObFgzbTVpSEpRQW83NTdlUmFPM1Bncndnb1hxVktaVWpZZ3FDd3JNSTVy?oc=5"
-},
-{
-"title": "Preview: Leeds United vs Everton - prediction, team news, lineups",
-"source": "Sports Mole",
-"date": "2026-12-30",
-"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZDluUG43SzcxNnJ4QmtkbFJPZ3BRRGFGQWZaZGNCTTNzZVVHckM3dnozWVUxT3Q3ZVFidkhyNUpVLTJhT2RzdUxYNVppUnB5MmJYenhUNHFmQkl1clB3ZHdiNDRBc3dTd1NOZFlWTGVvdHVxUU1HWjhGSThzLUR2aXlsWjNfWmNaV2ZVRGdtRW9zb0wzQUJjSDRyLW5PWnEtMHliWndEX1NTUU81bHJpR2hQUXh1MWZPNVBfUVJzMHphVWc4UkE5eFRR?oc=5"
-},
-{
-"title": "This midweek's Premier League fixtures and channels",
-"source": "Sky Sports",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQVnB2R05OVDBDRzVTMUpTRk56bjdJSi1LUDAxMWdfSXl1VzVxZ21CbEt6TFBYaE95U3Ywei04VG9VanRiRi13SVhxbDZuM1doSWMxUEp5dGtPWmFFOWxYS3FEa2x1eHJqVHhHeHI2RjdrVTQyX19NOTRoV25rOGpJeW1xNzY3U1J0V1F6UDBRSE9oYmVfYUUyZHFYZ3hUSmVBSy00eUN1ZTcxNElLM3l1WERpbjdmaWtuN3JpR3U4QWRqU1JKSURKajFqQWRzbkRZZ1I4M0MzUjlPZU0wQmhsWEdmRkN1OU1BQ2lmS3BwY1ZoODlBMmtMeDhGeGo4OUU?oc=5"
-},
-{
-"title": "Anton Stach is prime example of how Leeds United can smother Everton amid 18-month feat",
-"source": "Leeds Live",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOak81dk1BOGw0cWpza2gyMEMtc3U5NXZuSTVvYnlCdTdyNV8yLWxYSFNqUUJpYlc2LVkwekRScWozYlhZalk2ZjhzVWE1UFQwWUhTb2VaVml1SmdfUE1XbWJwSDkxa0plSmNiaFVCb09tbENVVFl4OFJxNzBTR3dzT0xRN0xvdW9Lc3V1N1VfVQ?oc=5"
-},
-{
-"title": "Gabi's apology, new contract, new hero and 'Air DCL' - Leeds United's best images of 2026",
-"source": "Leeds United | Official Website",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNE0zblMyWGJtajROT0RsM2lMOXFwU3J2Z2hiZHpEQnlaS2c5NEJFS0o3OEFUck1WclpnclRGRDJPT1NScHlCei1CT09rRjByVm9mRWU0S1BnQThBTHFOU1pBUDlEcHMwQThSQkxEcjVpdnRVaHg0T2RRdTdNTmJOR1Q3OVJvWkZuZ1ktbTBaUmJBR0hRZGU2NzlWTzRvUWNzazNPaTRNZmJJOWRjWFBUV1RXS0JfYm5D?oc=5"
-},
-{
-"title": "Leeds United’s 2026: Unstoppable Calvert-Lewin, Old Trafford curse and European dreams - The Athletic",
-"source": "The New York Times",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUGI5U2RhckNJb2N0SlBSNGRJMzVuYUxqSFY5OW9EZktLOGlzajJ0V3lob1hlbDdwZENLWVRyaXBLOThnNm1kbFc1YVhzTHNodkxzMVo1dmxhcUxDQVdlUmhjbHhqMVhaTkFsa0tTbnltNGdEbVFudFkxLXNZdS1VU0E0OA?oc=5"
-},
-{
-"title": "FPL: England international continues to impress",
-"source": "Leeds United | Official Website",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZmJ6M1RaYnJxTjJQb1dtNUdBcHdycDNzdHB3OVVUZHFQVjZiMThOLTlTY2o3aWFxVzdGb0k2VEhUVHEyVDRtWW9DdXdROTgxQ3M0TGJHN0UzVk9lNFo5eENjU2dVVE5yUHQ0SlZTX3RHSDRDYndBZ1JTRFZUNjRWSzNLakhOQ1UwYnc?oc=5"
-},
-{
-"title": "'Fans can dream big' - Elvedi",
-"source": "BBC",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHTVROMExsMlh5R0NOdTNtWlc4SUwxVTBiMXdtZ2tTYm5JSWJ0TXowb085MWFnbVVVZEpHam1BYjIteWt3ZUpMRDcxeTZaVVI4Rkw1TDM3Zmt5OGs1eFVaQmxlUzk0clFsMGdv?oc=5"
-}
-],
-"created": "2026-12-31T13:10:51Z"
+"confianca": 1,
+"source": "automatico",
+"created": "2027-01-01T13:42:45Z"
 }
 },
 "af77ba575e7ab544baf7f063b89d1d3c": {
 "fingerprint": "golos1",
-"created": "2026-12-31T13:10:51Z",
+"created": "2027-01-01T13:42:45Z",
 "kickoff": "2027-01-02T11:30:00Z",
 "analysis": {
-"resumo": "Espera-se um jogo de baixa espetacularidade e muito disputado a meio-campo, refletindo a ineficácia crónica de ambas as equipas no ataque. Duas defesas permissivas encontram dois ataques com enormes dificuldades em concretizar.",
+"resumo": "Espera-se um jogo de poucos golos: 2,2 golos em média (1,1 do Cagliari e 1,1 do Genoa). Mais de 2,5 golos tem 39% de probabilidade e ambas marcam 46%. O Cagliari não ganhou nenhum dos últimos 5 jogos. O Genoa não ganha há 4 jogos.",
 "casa": {
-"momento": "Fase muito negativa, com apenas 11 golos marcados em toda a época e sucessivos resultados em branco.",
-"estilo": "Jogo direto e com baixíssima produção ofensiva (0.5 golos por jogo nos últimos 10).",
-"abordagem": "Tentar estancar a hemorragia de resultados, apostando na chegada iminente de reforços para agitar a frente de ataque."
+"momento": "13.º da Serie A com 17 pontos em 16 jogos, na metade de baixo; 0V 1E 4D nos últimos 5 jogos (não ganhou nenhum dos últimos 5 jogos); em casa soma 3V 2E 3D.",
+"estilo": "Concede mais do que cria (11,4 remates feitos e 15,9 sofridos por jogo), sinal de equipa que passa muito tempo a defender; dificuldades a marcar (0,5 golos por jogo); defesa permeável (1,9 golos sofridos por jogo).",
+"abordagem": "Jogo equilibrado (37% contra 35%): deve entrar com cautela, sem se expor, e procurar o erro do adversário."
 },
 "fora": {
-"momento": "Em queda livre na tabela e com derrotas pesadas recentes.",
-"estilo": "Frágil fora de casa, sofrendo em média 1.75 golos por jogo como visitante.",
-"abordagem": "Entrar cauteloso para evitar surpresas iniciais, tentando integrar rapidamente o recém-chegado Lucca no eixo ofensivo."
+"momento": "14.º da Serie A com 17 pontos em 16 jogos, na metade de baixo; 1V 1E 3D nos últimos 5 jogos (não ganha há 4 jogos); fora soma 2V 0E 6D.",
+"estilo": "Concede mais do que cria (11,5 remates feitos e 16,3 sofridos por jogo), sinal de equipa que passa muito tempo a defender.",
+"abordagem": "Jogo equilibrado (35% contra 37%): deve entrar com cautela, sem se expor, e procurar o erro do adversário."
 },
 "chaves": [
-"Pior ataque da prova (Cagliari) contra uma defesa muito frágil (Genoa)",
-"Impacto imediato dos novos reforços avançados em ambas as equipas",
-"Falta de acerto geral na finalização"
+"Confrontos diretos (últimos 5): 0 vitórias do Cagliari, 2 do Genoa e 3 empates"
 ],
-"noticias": [
-{
-"equipa": "casa",
-"texto": "Cagliari, apenas 11 golos e Vitinha praticamente preso do Genoa"
-},
-{
-"equipa": "fora",
-"texto": "Genoa: ufficiale Lucca, 'spero di trascinare i tifosi'"
-}
-],
+"noticias": [],
 "apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "Verso Cagliari-Genoa",
-"source": "Cagliari Calcio",
-"date": "2026-12-30",
-"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FR2pZZVVtRzVqVlRjbmNMckdpQU9jVHM4cnRwMURiVFp6MHN3YWFIZFE0bE1DckdDNFRPcVFVNkR4bXRVbTZqTmg1QnJwS0FTVmgwejBFQTRfRXdMNkFMMDRsZGNQZFRSOVd6cklXNjJZNUZERWlNSG0ydmU0QQ?oc=5"
-},
-{
-"title": "Cagliari-Genoa: probabili formazioni e statistiche",
-"source": "Eurosport.it",
-"date": "2026-12-30",
-"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeFFIbmhLYjhJamc4eUw5M1ZXelR1MW5wcU94dzNXRXdXbWc1TVM2S21oS01DczFpVFk0Vk1PWXd1TGJ5TXJFWEc4TnU5S3FxLXZ4ajdGblpfdEhkYmhVOVlqRGNpNVVreHlRZE9JQnpfUmdIdzNONUw3NUpaOGVGM09CTkZkUkpTTURHX3lDZjUxN1dXcHJVS2VvRDhGNng4dG4wR2tUSkR5WmtLRGc4OUFoWEtWOWNmR19XUFg1ZzV1ZGhuNXdFLUpETE5UbjJpUUJiVngtZUpwMDA?oc=5"
-},
-{
-"title": "Probabile Formazione Cagliari - Genoa - 17° Giornata",
-"source": "La Gazzetta dello Sport",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbGgxSWRWdjZzemNfMV9raElMWkI3clF1V25zQUxGcmgxREZKbVJDdEhZeEw1Qlg0aEk0R2hULTdvY0lTVjdoeklYSWhWQ3k4UGdKcWJlUkJsUWNQYU9NM1ZucmRRR2RCMEtFRjBocjFqNW5Jc1VwS1dxZGkxcFdqelMxcw?oc=5"
-},
-{
-"title": "Cagliari-Genoa: orario e dove vederla in TV e streaming",
-"source": "Fantacalcio",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUUNwQVRBbzBybWdaaGY3RjBVWTFNY3EyeW9uN3FKbUxDQXlscHpWcWYwY2ZQendfemFNaU41ZS1YeEphazFpZHMxdnlRc1FpdVp4NWk3V25sZWIwT25SMXRCUVc0eXNNVi14aFpmY1pMNkh5OGZDM05oSVNWbkd5cmJYX09DbUJ2MXhoUWI5Nmlac0FoMXhpbDNZbzA2Umc5TklzWHNzYm5RSGFtZmh6QzNTX196MjlGeDhlQ3ZTTUlWWHhqU3FFam1IMTLSAdIBQVVfeXFMTi1ROGY1MHpMTUZhNTRldEQxUkpibDVFeVFHbTVfQkRzWVMyd0ktSGR6OUJ0LURacUJRSkpzTTZPUHFQLWlBODBOZkxhZnBwUEt0M2lwNk82ZE1jbGVNY3ZIdDZKM3NrR0hUQWhLcmNyV1VUOTQyNWZ4MjdXSUtLQXZRT2VOajFqZWFYaFBPcHR4SFlLVU1TYWYtMnN6cUk0THUzbTFJN3ZxWXVqVHRqeDRsMU5EOWt4UlRQemtRdjZPZGFzbFlhcnQ4d0c2eDg5dVJR?oc=5"
-},
-{
-"title": "Cagliari-Genoa inaugura il 2027 della Serie A Enilive",
-"source": "Lega Serie A",
-"date": "2026-12-30",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY1A1UTBsUVRtbV9IakpmTzJMWWxpN3FfX1JzcERkR2V4TXlLd2RlbV9YVnRYT3lvQWtDcG9YY2szRUV6VU11eFZOOGVKZV9XQVVBaVdwTC0zZ0ZNR1FRajgtbzJTbl9tUmFWakY4R0Nnby0wcS1hQjJFY0JPUXNZU1BoLTJQMUZEVnN4TVcyLXJDckJDWWpj?oc=5"
-},
-{
-"title": "Vitinha al Cagliari solo dopo il Genoa. Mina all’Inter?",
-"source": "L'Unione Sarda",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQek9vWGJab0NpM3VzWGFWSW5RNnB5QjA1Qk15TkFZeUxSXzVySVVrbl9oaWJaMGpxQl9Fb0E4bUxXY0tkUlFDMzExTGxJdUVwTnFRRVNRYVhBc1NWVGJVX0hPc3l4X040ODFad0hwVG5WR1l6eUJrazhnVHI4a3VhX2l30gGKAUFVX3lxTFBKWmZJMzJwc3JRb1poSDZGSFQzNWE4Zy1VT0xlUlhWZGtLeGlUMjJRUVRuNzg5clZkbjIzaXM1dDJMSmk2ZGl5NktKTFRKVzNGcDVudXAxTl9qejJfaF9pOEo5TUJKV2hXVWt6QXlETXM2bDFpVjNLVFRZX05sNmZ0TXZUa0pMTkZjZw?oc=5"
-},
-{
-"title": "Pronostico Cagliari-Genoa e quote, 02 gen",
-"source": "ToffeeWeb",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQeTRJV0t5S2ROMXZuMldiTHZfbHlYZDFPS3dXdE5zMFFVNkhWcldZZ3VFVV9HNjdCc2MyMllCc2I2U0ROS0pleUcySm9lWFpQbUxqX05KU1hXbWVyTVNweFZJUGR6cVQ3Y2pEXzlpLXNZYXptcGotdDluei1LVkU?oc=5"
-},
-{
-"title": "De Rossi: 'Lucca voluto da me fortemente'",
-"source": "Sky Sport",
-"date": "2026-12-30",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVE1ORFhDNzYyOWxXcklPd3EzT1dBTTlPZFlVZF9td0NiLXVxNnVROXpKalMyNGtLdTFNY3NfUmR1TWFTV3VpRTdoSDk2alhKWGI4VGc4VkdFX2ZKVVBVNldXR0VqZHFCM2Y3NXR4Y1owaHJKX05LbXdxa0tfTG53XzJHZXR0RVROZ3M3dDlOSmw?oc=5"
-},
-{
-"title": "PODCASTEDDU | Due storie rossoblù: Robert Acquafresca e Francesco Pisano",
-"source": "Cagliari Calcio",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbF9BUWdZTVZRcFRkcEpmaEp4bFBoTmtFTklTNk4yOElrYWNHRVdRYWQtQ2k3dGdBa1RjZE1GT1E2RndMckxpc1A4cVlvVGEyV1NrUXh5MGhXRXBSd0R0YnhETzlTVVhYQ28xbDNBOHZac2M1Y2wwbTFBWTdvamxyVkd1Sm4xSkFhV0h5NkFuZ1JNZ1JKZ2JQczlzWDdMaEdWU3dlUQ?oc=5"
-},
-{
-"title": "Cagliari, in chiusura Vitinha dal Genoa: i dettagli",
-"source": "Gianluca Di Marzio",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOUZITDdySmdIVVZpRXA5cEwzWEprVF9SdFRRdk4tVG1xVENPRXF3cFAtV1JWMWVnWC1yZXgya2ozNXMwaUF3ZDVNbkNuOUV5dE5NUmJPVXB5SFBGMGVweEdzM3h1YzhNXzhoU0prZUE1SGszR0NiZTlfTTQ3UmhNVm5oeEp6WmtaNE1iZ0o5WkhUNUk?oc=5"
-},
-{
-"title": "Cagliari, appena 11 gol e Vitinha praticamente preso dal Genoa: Yerry Mina adesso è più vicino all'addio",
-"source": "DAZN",
-"date": "2026-12-29",
-"link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZnMwRWlpb2Z6cTRxZ3pUTk11WkdmdU9wamRNS3Y0SlU3Y3hCNlZZbVh1b0JjcjFJRHNsT0ZZaTNYSmlPR1NJMzhtNldjZWNkTjFiM0QteFpOOHZ5azB2dG1TUWtELUFHNmY2eUJrZHAtdFRBTEFUODJxdHFYTW1OWmdfMVkzdXU5RDdtUGtONks2Q2FvdkVGQkZhTkRVS2tBXzlKR05PUF92OXR0RzZCc3NFNnZpMTNQQnJEdFBUNnFmR2NLRFVOTkEwdFotSE42NlA2U3B5bVVHYVM1Q3c0dWFZYmhlZ3Q4YlY5WkJvUjltLVlGblBibHFB?oc=5"
-},
-{
-"title": "Calciomercato Cagliari, è fatta per Vitinha! Ecco formula e dettagli del trasferimento",
-"source": "Cagliaripad.it",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU0pjMVUtMkVMbVNMZjBnbElyWVJsb2E4aE1zZnFUUEJTR3hJd3EwSWxxNm5DVm1GbDNuQnpoTE0wS3cwcnR5LWJ6SkNzUnVvb0ZPQ3FuU3A2WVhIMTE1ckJaNHdxUDk1UkkzRHc1QXJuOXdaOTZ2R2ZTNjJJa1BWZHU0aTVsNWVQYXFWR2hKd3ZpVzVRZGdoV0lGVWRiMGtpYVdIemd6RlpaZzdNS1lucG00eUlGTVBiOHhz?oc=5"
-}
-],
-"created": "2026-12-31T13:10:51Z"
+"confianca": 1,
+"source": "automatico",
+"created": "2027-01-01T13:42:45Z"
 }
 },
 "463e4b62d1ce56e5db8c960ad4543782": {
 "fingerprint": "golos1",
-"created": "2026-12-31T13:10:51Z",
+"created": "2027-01-01T13:42:45Z",
 "kickoff": "2027-01-02T12:30:00Z",
 "analysis": {
-"resumo": "Cenário altamente propício a golos, cruzando uma das equipas mais fortes e concretizadoras em casa com um Manchester United vulnerável defensivamente mas em crescendo anímico. O Brighton cria muitas oportunidades e o Man United concede golos com facilidade fora.",
+"resumo": "Espera-se um jogo com golos: 3,2 golos em média (1,9 do Brighton and Hove Albion e 1,3 do Manchester United). Mais de 2,5 golos tem 63% de probabilidade e ambas marcam 63%. O Brighton and Hove Albion não perdeu nenhum dos últimos 5 jogos.",
 "casa": {
-"momento": "No top 3, com uma campanha caseira avassaladora (2.62 golos marcados por jogo em casa).",
-"estilo": "Futebol ofensivo e vertical, com elevado número de remates e grande eficácia no Amex Stadium.",
-"abordagem": "Pressionar alto desde o apito inicial para explorar as debilidades defensivas conhecidas do adversário."
+"momento": "3.º da Premier League com 34 pontos em 18 jogos, no topo da tabela; 3V 2E 0D nos últimos 5 jogos (não perdeu nenhum dos últimos 5 jogos); em casa soma 6V 1E 1D.",
+"estilo": "Costuma ter mais iniciativa do que o adversário (17,9 remates feitos contra 10,4 sofridos por jogo); defesa sólida (0,5 golos sofridos por jogo); jogos fechados: só 30% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Favorita (51% contra 27%): deve tomar a iniciativa, mas sem margem para facilitar."
 },
 "fora": {
-"momento": "Em recuperação anímica sob a batuta de Pochettino, vindo de duas vitórias consecutivas.",
-"estilo": "Equipa que cria ocasiões mas expõe-se enormemente atrás, sofrendo mais de dois golos por jogo fora de portas.",
-"abordagem": "Tentar explorar a velocidade no ataque, mantendo a guarda alta face ao caudal ofensivo contrário."
+"momento": "15.º da Premier League com 17 pontos em 18 jogos, na metade de baixo; 3V 0E 2D nos últimos 5 jogos; fora soma 0V 3E 5D.",
+"estilo": "Costuma ter mais iniciativa do que o adversário (17,7 remates feitos contra 13,2 sofridos por jogo); defesa permeável (2,2 golos sofridos por jogo); jogos abertos: 70% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Parte em desvantagem (27% contra 51%): deve ser compacta, defender em bloco e procurar as transições e as bolas paradas."
 },
 "chaves": [
-"Poderio ofensivo do Brighton a jogar em casa",
-"Fragilidade defensiva histórica do Manchester United fora",
-"Momento de revitalização anímica dos visitantes"
+"Calendário apertado: as duas equipas com 2–3 dias de descanso",
+"Confrontos diretos (últimos 5): 2 vitórias do Brighton and Hove Albion, 3 do Manchester United e 0 empates",
+"Brighton and Hove Albion não sofreu golos em 60% dos últimos 10 jogos"
 ],
-"noticias": [
-{
-"equipa": "casa",
-"texto": "‘Dunk, Mitoma, Boscagli’ - Brighton team news ahead of Manchester United and expected return dates"
-},
-{
-"equipa": "fora",
-"texto": "Pochettino issues Man Utd transfer plea amid injury crisis"
-}
-],
+"noticias": [],
 "apostas": {},
-"confianca": 5,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "Referee and VAR named for Albion’s home date with Manchester United",
-"source": "The Argus",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa3FSa1JrQktOWkNoWWl3MXBzeFQ3bDhXN1drYURnVkZMcnNNUHFpbFpMa3BtU2FmV1haNy15Z3FNQUtaeTNvLU9DTUJXN1RMLWJCY3pjdHlXYzctTTlzb0FJSUN0TkoxWERvMHBkYmhNZzBKTHRiUk9jVEhlLXJ3ZXViSUtzdWFiM1JXVHJuWlNmQktaMVA0?oc=5"
-},
-{
-"title": "Best Premier League XI of 2026 including Man Utd, Arsenal and Chelsea stars… as well as surprise 35-year-old baller",
-"source": "The Sun",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb1dPcFkzbUVOVzZjdUdIUHNCay13cjNkTC1XZTRUdkNST0pxSmdoNzUxYUtzU21ZbjZKcWI4YmxkOUc0ekV0RHIyX2JLdUFGaW1GaWJHNmNsSFVfM2tvYWEwRC1OYlNERzcxYzhVNHo1WUFnYVVQVkRsbWFOUHVKVTI2WGZSWHdPck9rbS1PVUp1TDFzeVhSSA?oc=5"
-},
-{
-"title": "Diego Gómez Brighton and Hove Albion Midfielder, Profile & Stats",
-"source": "Premier League",
-"date": "2026-12-30",
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR1pBME8ydW5adjllOU9rdWlLbDduRU9sWUNobzR0ajBCalFPOEFRUEJYLUpsQWlmVk5QNVVTbDg2U25TWGVlcjY1Z3VhWUhlTV95bktVSDVnTjRkNTQ3Y3JoZ1NnMmxpRzJNYU9YOG5xZ1BCV2VxNFhNS0oteUZtelU2TQ?oc=5"
-},
-{
-"title": "‘Dunk, Mitoma, Boscagli’ - Brighton team news ahead of Manchester United and expected return dates",
-"source": "SussexWorld",
-"date": "2026-12-30",
-"link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWXZmRzN1ZGtmUzNEX2YwYUJsTVpfR0ZfZUNvckRJNFVydUZFOVlaeDhMbkVIVURzOGFkSVlobTkxSVhXNVhiNkhsU3Vzcm5GYndidHU4ZUZ2dEdqaF85SlZ2bjBLN2VrOUtCREhrMk4xUkd5elVtMzRENWtpdUJDS25rQkF1NkRXOTZZdURpSkRJaVRQWUNOZ3loUWpDYjJKTWZocFd6NHBxeTVFM3NtQm5CU2dXRV9pVmVQZmdQbVN4S2xudWxTQ3I0THN0NndwVjVZMlIwQk1rZ0J4N0lvdWJjT0EybkhfSWRiN3RFSzRocTd2eVQweTViaUR2ZnlMQmYyeldqcw?oc=5"
-},
-{
-"title": "The Premier League's top statistical performers of 2026",
-"source": "DAZN",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZlY1R01TSExDUXh5MDZ6RDlKOXNGQ1BEVktXSmpORXhHbDVRLVQ0dVJjcG9zNVRVTk5nMXNPdFJacUNKYm1iUF9HZDEwbFh4UFdpV0hfM0xjeWxWLWFUUExyUlRRRWpnLVkyUlNxRU93cHJsMjQ0YmthLS1Lc1ozcy1CdkVhdTdRNzhFd2hwUGp2NjBsb01DMGhZamQ1SjVLOW5vSUp0TWpNM2YySTVZbGhn?oc=5"
-},
-{
-"title": "Senne Lammens reveals what changed for Manchester United in their last two games",
-"source": "Yahoo Sports",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdlZqNllYSGlkQUZzQjZidWh6MTRQWU1FZWpORGZVNngtTlBmUXJlQWJ3QkxoYTF6QUI3S1lXNTdHZE8zRTRPeE4wa0N5SHdDRHdnNThVRVYzeFdIRTRQNlk3Q2FySU9mZUZveEd6WENZUkV5VjJXWFBmMURyV283REhESE1HTm5KZVVHY2dTcFljeFZhSUJ4MFEyMnQ?oc=5"
-},
-{
-"title": "Where to watch Brighton and Hove Albion today? Live football streams and TV channels for upcoming games",
-"source": "Goal.com",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTndyMHVxdHJlMjBBcjh2bEk0VjJjTEFGVy1JaXpwYzZQVnVlOFVfOTgxVTRzMC1fREdxVEstLVUyM3dscjJHcWF3a1BoMTVsQmZENHRLeUEtSE1oNDJuQ1MydTdXMjg5NlhRcEkyNmhGY1ZhUWk3SHNpbUdacWhlWnhZeDU3ME5UTXNkVUpuYlU?oc=5"
-},
-{
-"title": "Liverpool star ‘hopes Man Utd don’t get relegated’ for two reasons",
-"source": "London Evening Standard",
-"date": "2026-12-30",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQmZaYnZ1SXE4R2Nyd0hHTERfQjUtV0UyTGd4bWQ1SlM1NlFNaEFxLUstTnZzLW9tZWdKUDVXUE45ZjhwT0t6SkpPQjZfQUpIZHlzZGN6czUxMHlQZFZtYjBaMmV5SG14VzBSbnlXVzVDSTF1VDdHaDljVlFZRklxeTdsYUJBM1RoMEh3TUc1UG5Hcy1DTDA1ZVVBUzNQYXhrSkE?oc=5"
-},
-{
-"title": "Brighton & Hove Albion",
-"source": "Brighton & Hove Albion",
-"date": "2026-12-29",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qdlJ4M2I0c1ZlMTRHU3QtbGptTGpKa2tLMC1vekJ6OG41UGdRVDl4aFVZZVZPTlY2V3lnMnlkcWl0a3JQNjJOZzg1Z2RnUmJudGxzazZSYU9PSTlxbzZIU2phOHVhWllJMFVnZnFidUhyWmM?oc=5"
-},
-{
-"title": "Former Brighton and Newcastle boss Chris Hughton to receive OBE for services to football and equality",
-"source": "SussexWorld",
-"date": "2026-12-30",
-"link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxONG1UX0h3b2pISVFSYlNmOFY5emhoRkRYTldlYXU1bVBEM05YSF9LMmZSWjFMSmhvWnRxT3J4RVRVblVTc2J2V1hEMTdlUElMTDNPVkJ3dUpHZ1ZUTlVkX2hndWJLekY4c281YlFKa1h0OHkydkVUZzZZN3R0T2VJNVRTY3lCcFFFWFJEdHVxcEpNMlkwYzdtSThWaVV2WkYtUWN5ZXA4M1hpcGtQdU9DV254bjFEREJNaVNjTDkwTS1IZFI5MWpJaEhaTjhXeWxvRm5rUnl5eGJoV0IzOGJUYWtMay11T3phb0xaRVB5dHVrc3FFMTkyS1pud3QzS1R0anFtRFdvUHlXcmlNVkE?oc=5"
-},
-{
-"title": "Best pubs for fans near Amex Stadium in 2026: Where to drink if heading to the home of Brighton",
-"source": "Football Ground Guide",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTm04SnBTamsyTkZuWmFLSDJEVWktWlgxeFp1T2NFVXEzRnBvcnVhbXNrR2Y4aEV6OWJEaXFSUHBWUDZfNFBIM2J1R3F4NTdDRXhiZzVDRmc3OGVjNXNMalFMVXhhZE1vWTJ2MHV6X0ZTQTQ3clJkUHZnOWJaM1Q1bTNGTnl6eUxHOWFBSzVybHdTSmQ2WmhfR2o0amtqNzNXT29jZGtUSnZHelFPVjFfSFo4QjJVZnpQLUZlN2VYMjgtQnVKejc0?oc=5"
-},
-{
-"title": "Brighton review of 2026: Evergreen Gross, 51-metre goals and Trump causes chaos",
-"source": "The New York Times",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMi1CQVlUYUNpS2hyeEJaR3UtOS0xLXUySHBjODZ0ZDRKUWNFcFk2dlk4cU0xU1BvNTRlWEwzZnBaWFk4Q2ZobjJ2ZWRVTHR1U0ZsQkV1RjRCWnloX3BLQXRENVRJTTJZeEFXNE01OVNSSDB2TVVzaUNGZllrRm5ENFZqdEI1cktHQ3E0Yi1ZSnQwMzNUQ2c?oc=5"
-}
-],
-"created": "2026-12-31T13:10:51Z"
+"confianca": 1,
+"source": "automatico",
+"created": "2027-01-01T13:42:45Z"
 }
 },
 "ff08e916069f446df13d7d0f27d89022": {
 "fingerprint": "golos1",
-"created": "2026-12-31T13:10:51Z",
+"created": "2027-01-01T13:42:45Z",
 "kickoff": "2027-01-02T13:00:00Z",
 "analysis": {
-"resumo": "Espera-se um jogo aberto e com tendência overs, dado o registo exterior muito forte do Atlético de Madrid em termos goleadores e a propensão do Rayo para jogos movimentados em Vallecas. Ambas as equipas marcam e sofrem com regularidade.",
+"resumo": "Espera-se um jogo com número médio de golos: 2,9 golos em média (1,2 do Rayo Vallecano e 1,7 do Atlético Madrid). Mais de 2,5 golos tem 55% de probabilidade e ambas marcam 57%.",
 "casa": {
-"momento": "Campanha tranquila e positiva, tendo fechado o ano com uma vitória emocionante por 3-2 sobre o Malaga.",
-"estilo": "Equipa corajosa em casa, que remata muito mas concede golos com facilidade (1.88 sofridos por jogo no seu reduto).",
-"abordagem": "Equilibrar a partida através da intensidade e aproveitar os espaços deixados pelo adversário."
+"momento": "11.º da La Liga com 21 pontos em 17 jogos, na metade de baixo; 3V 0E 2D nos últimos 5 jogos; em casa soma 5V 0E 3D.",
+"estilo": "Jogos equilibrados em remates (16,7 feitos, 14,4 sofridos por jogo).",
+"abordagem": "Parte em desvantagem (28% contra 48%): deve ser compacta, defender em bloco e procurar as transições e as bolas paradas."
 },
 "fora": {
-"momento": "No top 3, com excelente rendimento externo (7 vitórias em 8 jogos fora).",
-"estilo": "Ofensivo e muito produtivo longe de Madrid (mais de 2 golos marcados por jogo fora).",
-"abordagem": "Assumir a iniciativa e aproveitar a permeabilidade defensiva da equipa da casa para somar mais três pontos."
+"momento": "3.º da La Liga com 38 pontos em 18 jogos, no topo da tabela; 2V 1E 2D nos últimos 5 jogos; fora soma 7V 0E 1D.",
+"estilo": "Jogos equilibrados em remates (14,7 feitos, 12,8 sofridos por jogo); ataque produtivo (2,1 golos por jogo); jogos abertos: 60% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Favorita (48% contra 28%): deve tomar a iniciativa, mas sem margem para facilitar."
 },
 "chaves": [
-"Excelente registo goleador do Atlético fora de casa",
-"Inconsistência defensiva do Rayo Vallecano no seu estádio",
-"Historial de confrontos diretos com golos de ambas as partes"
+"Confrontos diretos (últimos 5): 1 vitórias do Rayo Vallecano, 3 do Atlético Madrid e 1 empates",
+"Atlético Madrid não sofreu golos em 50% dos últimos 10 jogos"
 ],
-"noticias": [
-{
-"equipa": "casa",
-"texto": "El Rayo Vallecano firma un temporadón pese a quedarse sin la Conference"
-},
-{
-"equipa": "fora",
-"texto": "Una guerra interna divide al Atlético de Madrid: ¿empujará a Simeone a marcharse al Al Hilal?"
-}
-],
+"noticias": [],
 "apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "Rayo Vallecano - Atlético Madrid | Pronóstico y cuotas 02.01.2027",
-"source": "Diario AS",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQVlWQTBaX0tjUUVNVXZqajZFNG0wSlhFa1BWUk9GWkpVYzZ0dG9yZU5CanZyd1prV1BqbHZKVy1fRkViUFVhWWQ3SWVsQ2JSZUhNdndvU19ROVJOaGtFMzFfVmFYWWxzeWdmR1VBbnA1Nmh3VkNwYUltdTVSUE5BdWdYSkJBRi1YdURLMHZPdm1XbU5NeDZObjUzcw?oc=5"
-},
-{
-"title": "Apuestas y pronósticos Rayo Vallecano vs Atlético de Madrid",
-"source": "MARCA",
-"date": "2026-12-30",
-"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYkw1Q0tUQlJ6dHFkVGw5eXVRelFoSk51UDNVcjgtSUZvdjc2YlI3aktCT2k4N2ZuSVNMbHdpX2ZicTI1aE05QldIM3A0djlpSVptdXY4eXg3cTlqX2lKcUdCVnBZNjBMNjYtazBydldFMXhyZExyMTl6ekZIS3pfekVSdTAteXRVQTdPa3ZBLWJZYk5LaW9EeGowWnZ5NUs0N3duWktYM2FaVGhjcmMwZ2JSa2ZBaEdQNVNPa1loNnlpZGM?oc=5"
-},
-{
-"title": "Horario y dónde ver el Rayo Vallecano vs Atlético Madrid: canal de TV, dial y opciones para verlo online",
-"source": "Goal.com",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaXZ5TmIwcDhCYTdLVDBYMGdFdVZzY3BMcjFaWUZNYjNCSnVhS0o1Rm44UkJKWDJkc19Ra2JneHVXVmQ2eHRoRkg1SFU5TTVUdlBLREIwWFp6V1JRS3kwb2ZpRUZlUHZOWTE4Y0JtYTNTa3dfUEx3VDJuUWlMZnNJcmRFSnJ3M1c0TzM3eEQtT08xNDVvSjNxOXNDM2pOTzlMd2NHVU9n?oc=5"
-},
-{
-"title": "Pronóstico Rayo Vallecano - Atlético Madrid - LaLiga",
-"source": "SportyTrader",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRkt4QkRJTUNlSEFsV1JudlR3Y0ZKek9VVzBDOVBDR2lINmZXTWI2N1F4aDJUNC1kdVZuVGozNUJNTlZxMlpRTE1FNUI4X3VYeVByU2owemVXZmhTcEEzb2ZVUnZieGZzSmhENUoxS3JyaVEwc0p3M1Y2c21HUy0tX3N3MzM?oc=5"
-},
-{
-"title": "Cuándo juegan Rayo Vallecano vs. Atlético Madrid por la fecha 18 de LaLiga: equipo, fecha, hora y TV en vivo",
-"source": "ESPN Deportes",
-"date": "2026-12-28",
-"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVnNNdS1NaFBwdkgwYUU3b1B2cWRyemY0MElrb1RqWEE1RURZa0VQV3RiaFpxVDZxQzZUNTRiMDh0NXI5SWFOMDlNS2xMZ1NEZGRtMG5zWWpzSjdNRHJIRmRZMUxjQ0VuZWlTRVNUOEhBR3dhVjlJMWhWU1NQdjZKVU16YjJZLUpJV3F6RFh0aXVkNUJ0OWRsVl8yY0xaUk9kZTlKeHBDc3pfT2JUUEZMZlpvMWM0bVFReVZwSlEycHBCVUtIWXJfYm9GYzJ1VXVpUmJFZDI5cDBPN2FP?oc=5"
-},
-{
-"title": "Pronóstico Rayo Vallecano Atlético Madrid - LaLiga 02/01/27",
-"source": "SportyTrader",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTnVVck1yR0pocGhZV2pfN290YTVGSnFXTEZKQnVtdk0xM1czcXBGMUZIM3pzRGQ1ZHUyWlYzREtuOVZKejlhZXlFRTZxNk11MnNPYnp3YXVzSnNyYllmRzh1dnk3UzA5SmVLWnh1NU9RajNnR1hKZ2hqSGR3VTVPRU0yQVptZXlGSkE?oc=5"
-},
-{
-"title": "Watch RC Deportivo - Rayo Vallecano Live Stream Online | DAZN ES",
-"source": "DAZN",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONURKSzEtN2lYMklPYUtTOUN0dmxHbjk2RVZLUnRuZm10cG51Z1VwalFuNm9QaG50Q3c0S2dFbmhfRDE4ckpGdEhkbHhPNk9ldXo0UTUtcWNUN1RPWUZ5VGxYTDJKZVg2RWxBbmlwZXRlNlA4WUtmbHRkWWVzUlZXN2t5aVJWWVU1a2dzZw?oc=5"
-},
-{
-"title": "Apuestas Rayo Vallecano vs Atlético de Madrid: previa de LaLiga",
-"source": "bwin",
-"date": "2026-12-30",
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS1BjNnREekRLLXQ5cGt4dUFNRW1wSk5TS09HRGpnTjZzYWp0RTB0Z3gySmlpam1sNG1yZUFGZzkxaGhQN01weGxPMF9TZzZIRVAtN2U2bVdEOW02R0RWTm1hX0tvclBWYjBJdjV4YTNOUWhxMmVoSWNOVVZOaU5jRlVodDJrNGtzSldNQnFZY0ZRRHlwcS1Td1JFWHFhV0U?oc=5"
-},
-{
-"title": "El Rayo Vallecano firma un temporadón pese a quedarse sin la Conference",
-"source": "Mundo Deportivo",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR09UNG9BOFpqMnV5VVRXbFd3WnI3SXFqd0IzbElqMFFlQlM1NXJnVkZxLTBDdFE3bXNSa0lMc1pLeXRRWmZvUEVOcF9FQ1NaRjkxY3gxYWVIS19TQzhsaTZyWEdCcU9HZFFDS3N0dk1uaUpib3F2TG1jV2laV254Tk1nNVNrblUzbnZYYjV0dWlJYVBKVXVfS1FLM2pPWXFSZ3NyWWczQnFfVmgxaGdTUGRoM0xKTy1ZY0RwVzlnUGxTRlhtV3BlbldwVXBOS1XSAdwBQVVfeXFMTk1Da3daMlRyeU9Kc3AyZjdtRUVxQ2Vwd1FkelZHR0pIZFJFbGIzODJWU0UxQ25tRnhIb3FPSjRhWXM5bEJMdUlaSDZSZ1ZQWGhTU0h5R1pNNnoxNndmODV6RmszaGdxQkVJR0JHOUNTVTNmUmY5eFpRaEZLY3J2V1E0eWc5N0ZqbkxIRkk2TjBzNmUyMDlQSEZhN2dVQ2QzVTNuRG51c3VKQnZFRHlRZW91M2pPMlg0M3FCdmFPVHpfQnJ6Nmd4eEw4MVBlUXBRelNSR1J5TUxSYVVBRQ?oc=5"
-},
-{
-"title": "Rayo-Atlético de Madrid: Alineaciones probables, previa, estadísticas y cómo ver por TV (14:00)",
-"source": "Eurosport",
-"date": "2026-12-30",
-"link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPWkFWVC1IMDgtSVdldzh2bGdlbHNsMXFCWmxuX1NxaDhoUmhJMlpGYXVfWjNjZ3FLQlE0YmRtTlU5dl9aTEZjQ1Q5VFVuUXlodWxJOXdMSUZyMVhkN0RwT0pyY004cFE4d28wSHdXZVRyWjZqSU9FekF6OFdhNm1sRzMxTE03UHV3bnJXSEpRN0dBX0VKNVVCVGFYenZPbkRSSFR6eHQzSnJSUVR6Q0NnckNYbjF6OEM4aWlyeUF6Rk5PZm1KcHRPREZ0YzVmT2g2ZHhLbnJUWV82OHEyMEZNNFR1Z0ZybEZjZ1BESWRUYkVHc2lqLWFsbWNTblk5NnJjZC1Hb3RR?oc=5"
-},
-{
-"title": "Rayo Vallecano - Atlético de Madrid: horario y dónde ver por TV la jornada 18 de LaLiga EA Sports",
-"source": "El Debate",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUWwzN1BzRGk1QldVUFpMQkxBVFYtOWRFbENFWklJUFBOcENJZXBmMjVFc1RmQ1Fsc3dSLXNJSWRnbnpfS0xHTEVKSG9Uc2poZjVZbm5IRVczZ3c4Q2RDTjhiNFFmS1BPS1hMaHpVZzJWVDNFdEM4aWJBOURocjlIcGJMYndzWVByMVMycFpHUVdWYWkwenZCeU13bTRBWVkwQ3FuWEdhbFpmREVzT2xubW9GRk5DclM2cy1WTVZoQ2hQWDBUS2N0SHV2eE1lbGhmc0ZzS0ZxbElydjE2VHlBRUdOSdIB6AFBVV95cUxOZnAwT0RCT3poSzJpeGpCeXR6TzlLUFpldnNrdDJ1eHFwVWF2ZUVXdTdKaTBrT1gwQ3N0bkg3bmx3djAyMVdLa2FuUFRqSzN2VGRNeHE0Y09HS0JWX2xQc211VHJ2RS1RclB3U3lTeVpnTThwQzhUYlFjWWNXckZVUkNQd1Q1SlNTb1U1Q1BreGRXbTlVc3I3aWpvZU1Vd0k3aXJsd0ptMndFTmRQdW92Q2Uwb2l6R3FQaHJXZnZCU3Z2U1d0UDdYRDdiLWp4Uk1pSzdEOGpBQ2d0M3pDVk12ZThfejB4Y19j?oc=5"
-},
-{
-"title": "El Rayo Vallecano se lleva la Aragón Cup",
-"source": "Aragón Play",
-"date": "2026-12-29",
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdmp2Yk00ZjFQSlJBMDkydE9zNmJhaHJNV2Z5eVc4SzA5bHc4aXF4UUMyMFlGalI2R2lpcFBWOERBbUljbWlTVHZpZ1Y4SDdYbm9TVTlJMWFDUW9jTlBzN0ZGaVBRY2NHLU5QWm15OUFEcFNKRE9OcnFtRVJyV0s1RVh6Qk92NmpEVVlB?oc=5"
-}
-],
-"created": "2026-12-31T13:10:51Z"
+"confianca": 1,
+"source": "automatico",
+"created": "2027-01-01T13:42:45Z"
 }
 },
 "0ea1d0cd4cc12174f3633f2004ce3747": {
 "fingerprint": "golos1",
-"created": "2026-12-31T13:10:51Z",
+"created": "2027-01-01T13:42:45Z",
 "kickoff": "2027-01-02T13:00:00Z",
 "analysis": {
-"resumo": "Espera-se um jogo com tendência moderada a baixa em golos, muito condicionado pela solidez defensiva do Eibar em casa e pelas dificuldades ofensivas que a Real Sociedad B demonstra fora de portas. O Eibar assume o favoritismo territorial, mas a fragilidade externa dos visitantes pode originar um encontro controlado e de poucos espaços.",
+"resumo": "Espera-se um jogo com número médio de golos: 2,9 golos em média (1,9 do SD Eibar e 1,0 do Real Sociedad B). Mais de 2,5 golos tem 55% de probabilidade e ambas marcam 53%.",
 "casa": {
-"momento": "Equipa no top 4, com boa estabilidade e apenas uma derrota nos últimos compromissos.",
-"estilo": "Bloco coeso, forte a defender em Ipurua, onde concede muito pouco (média de 0.62 golos sofridos em casa).",
-"abordagem": "Entrar a impor intensidade e controlo posicional, aproveitando a solidez caseira para manietar o adversário."
+"momento": "4.º da La Liga 2 com 32 pontos em 19 jogos, na metade de cima; 2V 2E 1D nos últimos 5 jogos; em casa soma 4V 4E 0D.",
+"estilo": "Jogos equilibrados em remates (13,8 feitos, 13,8 sofridos por jogo); dificuldades a marcar (0,9 golos por jogo); defesa sólida (0,9 golos sofridos por jogo); jogos fechados: só 20% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Grande favorita (60% de vitória): deve assumir o jogo, ter mais bola e empurrar o adversário para trás."
 },
 "fora": {
-"momento": "Posição de descida (19.º), com grandes dificuldades em pontuar fora de casa.",
-"estilo": "Equipa jovem que assume riscos, sofrendo um elevado volume de golos na condição de visitante (2.0 golos sofridos por jogo fora).",
-"abordagem": "Tentar fechar espaços em bloco médio-baixo e explorar transições rápidas para surpreender o Eibar."
+"momento": "19.º da La Liga 2 com 17 pontos em 19 jogos, na metade de baixo; 1V 1E 3D nos últimos 5 jogos; fora soma 1V 2E 5D.",
+"estilo": "Jogos equilibrados em remates (13,5 feitos, 12,5 sofridos por jogo); defesa permeável (1,7 golos sofridos por jogo); jogos abertos: 60% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Muito em desvantagem (19% de vitória): é provável que defenda baixo e aposte quase tudo no contra-ataque."
 },
 "chaves": [
-"Solidez defensiva do Eibar em Ipurua",
-"Fragilidade defensiva da Real Sociedad B fora de casa",
-"Impacto da mudança recente de treinador e saídas no Eibar"
+"Confrontos diretos (últimos 4): 4 vitórias do SD Eibar, 0 do Real Sociedad B e 0 empates"
 ],
-"noticias": [
-{
-"equipa": "casa",
-"texto": "Jokin Aranbarri, nuevo entrenador de la SD Eibar"
-},
-{
-"equipa": "casa",
-"texto": "Juan Bernat, nuevo jugador armero"
-},
-{
-"equipa": "casa",
-"texto": "Vídeo: Ulazia cifra en torno a los 3,5 millones de euros el traspaso de Adu Ares al Krasnodar"
-}
-],
+"noticias": [],
 "apostas": {},
-"confianca": 4,
-"source": "gemini:gemini-flash-lite-latest",
-"links": [
-{
-"title": "SD Eibar - Real Sociedad B | Pronóstico y cuotas 02.01.2027",
-"source": "Diario AS",
-"date": "2026-12-31",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSXBlc19OZEk3N3FxUzJOX0p0MnBGY045TDdvMnBDenh0WlJUYmN2bGF4cUJ6ZUlkbGhjR054RmdSXzVIS0dnekRJRUNWNWRja0QycmpNeUtVdnhuMmRUaUF6X3JRb0k3M3BCbHdELUpHY1ZfV1VQNzl1d1V2dEFYMzNqSC10RW9EU0lVUlNKZw?oc=5"
-},
-{
-"title": "Previa | La liga asoma en Zubieta",
-"source": "SD Eibar",
-"date": "2026-12-30",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4NkU0WWp2SG00M0JhMHhCVU9MZnFxSEROMVUyMThRSGFOWlVtUWFPZU9FejdybFZ2dlAxbzZMempvV1prR3JHNTItRHJqUFF2aTYzUW1xdHpoTjVWUVdXRDhRX2dvS2N1QXMzLUpyQ1dXRmlVOUE?oc=5"
-},
-{
-"title": "SD Eibar vs Real Sociedad B | Pronóstico y cuotas 02.01.2027",
-"source": "Transfermarkt",
-"date": "2026-12-30",
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON0k3S0R3YmhJYnhpeWhYLVpiNmwzUDhONUZndmQ2bzNLWmRacGY4bURhMUVtbWRDOElpRVI2eWF0Ql9fRkdFeDZfUGpkSU10empTMXJIQlJ6MlNwV1RPLU9fczd2aTRmdlZZZGVKQTItNW1pV3ozYUZKeGFoSDdCY29FQWtnVF9NeFhuMjJPcmlGYjU5STV4cGY3YXFlcTFJdzdUTENhUnhQcFlENXpXbEN4d1daeVBrMFhGdA?oc=5"
-},
-{
-"title": "Aranbarri: “Tengo mucha confianza en mis extremos”",
-"source": "Diario AS",
-"date": "2026-12-30",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcHB0SkU0bG1xUEhoMW51amswTndJOWpjYXotZXAxQVdsQnVGRVVOcFcxVTVnbl9wN2FnbWNCRWhCRUl2N2pjOFFlYkt0NGVEb1hhNXNUdXVwU252SGdWbFpuXzVUYVlqQnltUmgtVXlGR2Q5X1M0bEtCb0RRZWxVU3RaRV95aFXSAZsBQVVfeXFMTjlxVmY5ZloxVklad0NrQWJiYWMwUnE3eTQyY0RxQmJmV3B2ZDEwQkZsdXo5VkxxcEdfaHZRN0M2Sng2eUttaW5JZTZ5RFhXZTdzbklKLVJveTl2VkZjRktoMVRNd01jTUpMMHZ6U19BeTF1NllOV2lfQ1MyaXNKd1pJd0d5R1ZwQnNIQXlRdzdJeXZOVXdkM1RxNWM?oc=5"
-},
-{
-"title": "Entradas | Ipurua abre el año",
-"source": "SD Eibar",
-"date": "2026-12-28",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zOTNsSnkyakN5TkV4ZWlsS0dxdHFUWk5rcTFiOG1Pd3ZYQmVDRVVUWnlOODNUajBfaW9TZTRrX2hSUUVrR3JrMHAzVThTSVIzUHZnQ1pGaXVsZXVEelhhNW9kQktOTjctZ2E5OWl6TFY?oc=5"
-},
-{
-"title": "Xabier Garmendia llegó en prácticas a Metodología y ahora vive el Denok Bat como entrenador",
-"source": "SD Eibar",
-"date": "2026-12-29",
-"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdFFZUkZnOXN6ZmlrNnB0Z05LQmFtNzlqWVV6Yjl1WDFsN0pKUnM0YXcyOXgyLXB2OWpsVlh6UThCNWpZa1pCNnk5SjJNM3JXSWdQLTlJTmJkVzQ4X0RPeUozQnd3TktkcUptQW0yMTQyblVoMHFYUVJackFGTDZqc0F4Q24wazhFUnBHZUtCTEtla29ZZ1J4cnRjTXRna1dFTUt5VzFTTnA3R0Z3R1BqNXF2UzFNT2FVQnhodHZYNXZFdw?oc=5"
-},
-{
-"title": "Programación DAZN LALIGA: guía de TV y qué ver hoy",
-"source": "DAZN",
-"date": "2026-12-28",
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN09JQ1gybG5TdlhFZDByWWc1WThRUzJHeDNwTUthRHdVTHg2cXBUUzVPbFp4TmQ4QTh5dlJRSDZTN3VKU2RodmNMS01zeHZIRWl4UTgtaE5xQXBYejZ5YUFSWFJfeHoxMGI5RGNQelVjNlVaemJiZmZDTk1YMUtxOG9LcnFMQWMwVjFld2k1OHlkdDJvZ2swQ1MweklteFU?oc=5"
-},
-{
-"title": "LaLiga apuntala la campaña 'Reencuentro con lo que somos' con diez derbis para abrir 2027",
-"source": "Diario Siglo XXI",
-"date": "2026-12-28",
-"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaDBuTG1HY1Q1SjNCdWlrZ3RWOGlnTHRvaF9qVy1fckdERnJoeFNySnhMNEpBeENrTnhTaS1Uel81Ri1BLVBPdzNGMVlYSjVhY0VZcTdWYkJsSW85eUR2RzZlYTQtQkx5M25GX0xiS1FCamZQRi13a1lELXdVd2xSdVlTU0dsbzRwREVXQjJDX3NTdFhPQ0psbTZHV29CZjhCQnd4TGxqbG1YWDNrUzdsNTJQVllXWTk0MElPbmljVUlfYVdmV0E?oc=5"
-},
-{
-"title": "Jokin Aranbarri, nuevo entrenador de la SD Eibar",
-"source": "SD Eibar",
-"date": "2026-12-29",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNllvRS13UXJITGpEVUxqYkVSdUdLaG04Nko0T0d4OUNwUU5yUHlTQmd6N3B0Yl90YklaSU1ydkphbGVfRkxMeElYaDlPZzg0MWFObWkzUkxZWU90djFGSmc5S24tM0haUkxHZUhzNTdTQTgwTWpYUTBFUk9EUVctMFdlQmVXQlU?oc=5"
-},
-{
-"title": "Aranbarri valora el adiós de Adu: \"Es una salida importante, pero...\"",
-"source": "MARCA",
-"date": "2026-12-30",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNejRvSldXak1Ld09IYXdDVmNqNWhXNXRwQWVvVzJJYTdIU0JGX2NtcUZkcF9LMWdIVGZySkZiOUpNc3JWQ2MwTTAwUUZFbVNCd1V6eDMzRzdmQ1ZKOWNnZ0xJMmpZdFFLb0lHaU82OUMzTkpLV2JodjVSWHA2M2J1bXA4bFJ3anMwUlZiT0NsX2VuQUJjRG1yYThzMNIBmwFBVV95cUxOVnJlWEdfc2JYQUViVFpSelpHTWhjWk5lVHphNUtOZEt2RTdpMk9NVUM4eGRaWE1zNGp5TEdWTXgwUkd3RENUb0dTbVBjcWZZbkZRTWotYklNWVZkZ01JRXJteWF0MTBKc3BJeENJR2M5Ujk0dHgwNERoSmVGaTBleHJNblFGVG9sTjUzWmJQWmtuUzFtUlR4RkQyWQ?oc=5"
-},
-{
-"title": "Juan Bernat, nuevo jugador armero",
-"source": "SD Eibar",
-"date": "2026-12-29",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBucWtNUk4wTVU3MXYxOWluM3ZUczB2RFR2SWJ2QzgzcEYwWHJxcnJBbFIzeUhlSlB2N2JsMlJ6YkpQMDJVbTVrQlZCek50SDJMcFY4WUpJSDJXT1VPUzlUX2tFVThSVzRzT0xvOXpJaFJ3SWc?oc=5"
-},
-{
-"title": "Vídeo: Ulazia cifra en torno a los 3,5 millones de euros el traspaso de Adu Ares al Krasnodar",
-"source": "kirolakeitb.eus",
-"date": "2026-12-29",
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYk11dlZaNkY4NG04TGRTRW5XQU1yYl94Z3VZbmZwSFBRR2pFYUx3bHFUU05zSHRMQWMwTG5jXzB4WlRIa1REU2x0WktaM2tEVTlwMks2R0VCWGpnQkFKaGhqa3JjR1VZWTNjd2lmVkpUTzN1YnhpR1lhbzdzeHhPR3RSUDl5ZHhvZVJLMlhBZG1TVHBCZXpkbzNtN2F6ckxNMENfNHRrRl9hYUFOY3RpMExTbEJsOEhQWk5sU2pyZHc?oc=5"
-}
-],
-"created": "2026-12-31T13:10:51Z"
+"confianca": 1,
+"source": "automatico",
+"created": "2027-01-01T13:42:45Z"
 }
 },
 "19cd4e77eb4b0ccc0a46af26273d2cc6": {
@@ -6131,6 +5457,116 @@
 }
 ],
 "created": "2026-12-31T20:11:42Z"
+}
+},
+"d66b00c3bac71ea081458cfe0c9213c8": {
+"fingerprint": "golos1",
+"created": "2027-01-01T13:42:45Z",
+"kickoff": "2027-01-02T20:30:00Z",
+"analysis": {
+"resumo": "Espera-se um jogo com golos: 3,0 golos em média (2,1 do Sporting Lisbon e 0,9 do Santa Clara). Mais de 2,5 golos tem 58% de probabilidade e ambas marcam 51%.",
+"casa": {
+"momento": "3.º da Liga Portugal com 33 pontos em 16 jogos, no topo da tabela; 3V 0E 2D nos últimos 5 jogos; em casa soma 6V 1E 1D.",
+"estilo": "Costuma ter mais iniciativa do que o adversário (16,7 remates feitos contra 12,3 sofridos por jogo); ataque produtivo (2,0 golos por jogo); jogos abertos: 70% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Grande favorita (67% de vitória): deve assumir o jogo, ter mais bola e empurrar o adversário para trás. Tem só 3 dias de descanso, contra 6 do adversário: possível rotação ou desgaste."
+},
+"fora": {
+"momento": "4.º da Liga Portugal com 29 pontos em 16 jogos, na metade de cima; 2V 2E 1D nos últimos 5 jogos; fora soma 5V 1E 2D.",
+"estilo": "Jogos equilibrados em remates (13,1 feitos, 13,3 sofridos por jogo); defesa sólida (0,9 golos sofridos por jogo).",
+"abordagem": "Muito em desvantagem (14% de vitória): é provável que defenda baixo e aposte quase tudo no contra-ataque."
+},
+"chaves": [
+"Santa Clara com mais 3 dias de descanso",
+"Confrontos diretos (últimos 5): 4 vitórias do Sporting Lisbon, 1 do Santa Clara e 0 empates",
+"Santa Clara não sofreu golos em 50% dos últimos 10 jogos"
+],
+"noticias": [],
+"apostas": {},
+"confianca": 1,
+"source": "automatico",
+"created": "2027-01-01T13:42:45Z"
+}
+},
+"4a44ba4af189b53114dec27d2732e98e": {
+"fingerprint": "golos1",
+"created": "2027-01-01T13:42:45Z",
+"kickoff": "2027-01-03T11:30:00Z",
+"analysis": {
+"resumo": "Espera-se um jogo com golos: 3,8 golos em média (2,6 do Inter Milan e 1,1 do Sassuolo). Mais de 2,5 golos tem 73% de probabilidade e ambas marcam 63%. O Inter Milan não perdeu nenhum dos últimos 5 jogos.",
+"casa": {
+"momento": "2.º da Serie A com 37 pontos em 16 jogos, no topo da tabela; 2V 3E 0D nos últimos 5 jogos (não perdeu nenhum dos últimos 5 jogos); em casa soma 7V 1E 0D.",
+"estilo": "Costuma ter mais iniciativa do que o adversário (19,2 remates feitos contra 11,7 sofridos por jogo); ataque produtivo (3,0 golos por jogo); defesa permeável (1,7 golos sofridos por jogo); jogos abertos: 80% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Grande favorita (70% de vitória): deve assumir o jogo, ter mais bola e empurrar o adversário para trás."
+},
+"fora": {
+"momento": "15.º da Serie A com 15 pontos em 16 jogos, na metade de baixo; 2V 1E 2D nos últimos 5 jogos; fora soma 1V 1E 6D.",
+"estilo": "Concede mais do que cria (12,4 remates feitos e 18,0 sofridos por jogo), sinal de equipa que passa muito tempo a defender; defesa permeável (2,4 golos sofridos por jogo); jogos abertos: 60% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Muito em desvantagem (14% de vitória): é provável que defenda baixo e aposte quase tudo no contra-ataque."
+},
+"chaves": [
+"Confrontos diretos (últimos 5): 3 vitórias do Inter Milan, 2 do Sassuolo e 0 empates",
+"Ambas marcam em 70% e 50% dos últimos 10 jogos de cada equipa",
+"Mais de 2,5 golos em 80% e 60% dos últimos 10 jogos de cada equipa"
+],
+"noticias": [],
+"apostas": {},
+"confianca": 1,
+"source": "automatico",
+"created": "2027-01-01T13:42:45Z"
+}
+},
+"53155e04237a95a51fdf43b877839d10": {
+"fingerprint": "golos1",
+"created": "2027-01-01T13:42:45Z",
+"kickoff": "2027-01-03T13:00:00Z",
+"analysis": {
+"resumo": "Espera-se um jogo com golos: 3,2 golos em média (2,1 do Villarreal e 1,1 do Sevilla). Mais de 2,5 golos tem 61% de probabilidade e ambas marcam 59%. O Villarreal vem de 4 vitórias seguidas. O Sevilla não perdeu nenhum dos últimos 5 jogos.",
+"casa": {
+"momento": "7.º da La Liga com 27 pontos em 17 jogos, na metade de cima; 4V 0E 1D nos últimos 5 jogos (vem de 4 vitórias seguidas); em casa soma 4V 1E 3D.",
+"estilo": "Costuma ter mais iniciativa do que o adversário (15,6 remates feitos contra 12,2 sofridos por jogo); defesa sólida (0,9 golos sofridos por jogo).",
+"abordagem": "Grande favorita (59% de vitória): deve assumir o jogo, ter mais bola e empurrar o adversário para trás."
+},
+"fora": {
+"momento": "5.º da La Liga com 29 pontos em 17 jogos, na metade de cima; 3V 2E 0D nos últimos 5 jogos (não perdeu nenhum dos últimos 5 jogos); fora soma 3V 3E 2D.",
+"estilo": "Jogos equilibrados em remates (15,4 feitos, 12,5 sofridos por jogo); ataque produtivo (2,2 golos por jogo); jogos abertos: 60% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Muito em desvantagem (20% de vitória): é provável que defenda baixo e aposte quase tudo no contra-ataque."
+},
+"chaves": [
+"Confrontos diretos (últimos 5): 4 vitórias do Villarreal, 1 do Sevilla e 0 empates"
+],
+"noticias": [],
+"apostas": {},
+"confianca": 1,
+"source": "automatico",
+"created": "2027-01-01T13:42:45Z"
+}
+},
+"068144fa8f5b5ff0b6f9a9161eff6138": {
+"fingerprint": "golos1",
+"created": "2027-01-01T13:42:45Z",
+"kickoff": "2027-01-03T13:00:00Z",
+"analysis": {
+"resumo": "Espera-se um jogo com golos: 3,3 golos em média (1,9 do Córdoba e 1,4 do Andorra CF). Mais de 2,5 golos tem 64% de probabilidade e ambas marcam 64%. O Andorra CF vem de 4 vitórias seguidas.",
+"casa": {
+"momento": "8.º da La Liga 2 com 30 pontos em 19 jogos, na metade de cima; 3V 1E 1D nos últimos 5 jogos; em casa soma 5V 0E 3D.",
+"estilo": "Costuma ter mais iniciativa do que o adversário (16,5 remates feitos contra 12,4 sofridos por jogo); ataque produtivo (2,4 golos por jogo); jogos abertos: 80% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Favorita (50% contra 28%): deve tomar a iniciativa, mas sem margem para facilitar."
+},
+"fora": {
+"momento": "16.º da La Liga 2 com 23 pontos em 19 jogos, na metade de baixo; 4V 0E 1D nos últimos 5 jogos (vem de 4 vitórias seguidas); fora soma 2V 2E 4D.",
+"estilo": "Costuma ter mais iniciativa do que o adversário (14,8 remates feitos contra 10,6 sofridos por jogo); defesa permeável (1,7 golos sofridos por jogo); jogos abertos: 60% dos últimos 10 com mais de 2,5 golos.",
+"abordagem": "Parte em desvantagem (28% contra 50%): deve ser compacta, defender em bloco e procurar as transições e as bolas paradas."
+},
+"chaves": [
+"Confrontos diretos (últimos 2): 0 vitórias do Córdoba, 2 do Andorra CF e 0 empates",
+"Ambas marcam em 60% e 60% dos últimos 10 jogos de cada equipa",
+"Mais de 2,5 golos em 80% e 60% dos últimos 10 jogos de cada equipa"
+],
+"noticias": [],
+"apostas": {},
+"confianca": 1,
+"source": "automatico",
+"created": "2027-01-01T13:42:45Z"
 }
 }
 }
