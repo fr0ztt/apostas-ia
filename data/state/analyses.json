@@ -1949,142 +1949,557 @@
 },
 "cfbcaad691a9bb0dd489b71b3e36af54": {
 "fingerprint": "golos1",
-"created": "2027-01-01T20:27:36Z",
+"created": "2027-01-02T12:17:57Z",
 "kickoff": "2027-01-02T14:00:00Z",
 "analysis": {
-"resumo": "Espera-se um jogo com número médio de golos: 2,5 golos em média (1,3 do Torino e 1,3 do Venezia). Mais de 2,5 golos tem 47% de probabilidade e ambas marcam 52%.",
+"resumo": "Espera-se um jogo tático e fechado, com poucos golos, tendo em conta a pouca capacidade ofensiva do Venezia fora de casa e as dificuldades do Torino em criar grandes vantagens no marcador. O Torino assume o favoritismo territorial, mas o Venezia vai tentar fechar espaços.",
 "casa": {
-"momento": "11.º da Serie A com 19 pontos em 16 jogos, na metade de baixo; 1V 2E 2D nos últimos 5 jogos; em casa soma 3V 1E 4D.",
-"estilo": "Concede mais do que cria (12,2 remates feitos e 16,6 sofridos por jogo), sinal de equipa que passa muito tempo a defender; jogos abertos: 60% dos últimos 10 com mais de 2,5 golos.",
-"abordagem": "Jogo equilibrado (36% contra 37%): deve entrar com cautela, sem se expor, e procurar o erro do adversário."
+"momento": "O Torino vem de bons resultados recentes, incluindo um empate a três bolas frente ao Inter e uma vitória caseira sobre o Cagliari.",
+"estilo": "Equipa compacta, com dificuldades em manter a baliza a zero e com produção ofensiva moderada (média de 1.25 golos marcados em casa).",
+"abordagem": "Deve entrar a controlar o ritmo, tentando impor superioridade no meio-campo para desbloquear a defesa adversária."
 },
 "fora": {
-"momento": "19.º da Serie A com 11 pontos em 16 jogos, na zona de descida; 1V 2E 2D nos últimos 5 jogos; fora soma 0V 2E 6D.",
-"estilo": "Jogos equilibrados em remates (13,6 feitos, 15,2 sofridos por jogo); dificuldades a marcar (0,6 golos por jogo).",
-"abordagem": "Jogo equilibrado (37% contra 36%): deve entrar com cautela, sem se expor, e procurar o erro do adversário."
+"momento": "O Venezia está na zona de despromoção, com um registo externo muito pobre e sem vitórias fora de portas.",
+"estilo": "Bloco baixo, com muitas dificuldades defensivas longe do seu reduto (2 golos sofridos por jogo fora) e ataque muito limitado.",
+"abordagem": "Vai entrar estritamente focado em defender a retaguarda, apostando em transições rápidas e bolas paradas para surpreender."
 },
 "chaves": [
-"Confrontos diretos (últimos 4): 1 vitórias do Torino, 1 do Venezia e 2 empates"
+"Ausência de Zapata no ataque do Torino",
+"Solidez defensiva do Venezia em bloco baixo",
+"Baixa produtividade ofensiva externa do Venezia"
 ],
-"noticias": [],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "Torino: Zapata não recupera, é out para o Venezia"
+},
+{
+"equipa": "fora",
+"texto": "La conferenza stampa di Davide Nicola"
+}
+],
 "apostas": {},
-"confianca": 1,
-"source": "automatico",
-"created": "2027-01-01T20:27:36Z"
+"confianca": 4,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "Le probabili formazioni di Torino-Venezia",
+"source": "Sky Sport",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPajlkS1RuVkgtWUJXWnpabzJSM2VCS2FmcVB1SXVaODQzQVl6Vk9nREZZNjJUVWM2WlV6ZDFYNnh3TThqcDNENldjSXF0a3I3dFpja0ZoYnhja0Exa0lPZmkzUWhmRkl1Vnl5S05JNjZTY2xPZTB4RXotZW51QzJZdnRQdXRJbTVGUlFCU2lPYUxfSjljRUJZZTNn?oc=5"
+},
+{
+"title": "Probabile Formazione Torino - Venezia - 17° Giornata",
+"source": "La Gazzetta dello Sport",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81blZCOGVnWDUxZmliVmxqTFdPOVhwZElqSHhtMWpxMGpqY2gxYWxFazZJOUZPV1JiMk1qWWZWX0xlUDkzNy1xQk5BbnRKZ2JIckJOQmZKUENIbWVuQVpfdmJ3ZG56ZnBkOUMtX01zWWQ?oc=5"
+},
+{
+"title": "Torino-Venezia, Abate contro Nicola: dove vedere in tv e diretta streaming, orario e formazioni",
+"source": "DAZN",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdkYyTldubjBMVkxSTGVOQXM5OWtSaFZDbWhlc3A2UUF1TGhTSDQyYmFvYVluVkZjMjhjb0JkR3lQbk9LN2NXVVNtYnd1NTN3bnJPOHJYYlBmdjZZMno5aE1EdE0zLVBlQ2pjVWtvM2t4NXNZNHZNUVdvYWZlR3VjNk5wdHNKREdLY0xyc3ZzME1DdjhMTF9fZlNzb1REUWt0MS1ESjVKLVJ6OG01QVJncUR2TUJaOWI2SWdXblU2b2s3MzhiXzNVaEJwUVNabVNYZXdSdEZR?oc=5"
+},
+{
+"title": "Calcio Serie A: Torino-Venezia. Segui la diretta testuale",
+"source": "RaiNews",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYnNDTjl1V3MzX2F5WXhUZDVqSzNHTGYwSjljMEZTWmhUakhuVVR1VkJlMXRDQVY2TFdXdEhDdG11YVJKYjQzcVRkV1V3LThyMi1uZFE2VERwRXJyVzNrUmh4QW9ZcjQtbTlPLWxielg0c3JMcEtqaTBMa0xQMUg4NWtGWFFqVmZqbWtFNkFuUURIOGhIM09TZU1hMXNhM1pWZ08zTThpU3gyLXlPQ05NclZrUDFubGtOMTFoRHVyajluMW1Jb1ZhSENCXzVaNk11aTdEaWFqZWRBZ05NNWItcHUyNmFsV2hwRVMyVlMzLU1QYTlTRlM00gH8AUFVX3lxTFBEWDJvVUptWHc3dTZNMlNQY0hheXhqV05ubS1ORUpUSnk5UC1WSDRPdkhHeTVxTnNiSGtNckdLS3VXbkFsZW5fcE50VjAzWDk2akMyaEJYZThyWnlPU0tka0FxcUtvZVphM3Rud2hHYXhJMW5DRWFDM21MYVhSNkFvYkFlSFRLeU9GZkRfaGViTGF2Sy1yWFpMVm9LQV9hRk41UzhjSjFHMXltUWNJUFZaSjAwRThaWUJhcWNBbUdIdENBX3BXaTRkYkluVUhJRk9mTmo4SU03V2NkRzl1LVNTSjNjWWZLRUI4ckk1NlJ6TDFCUVhRT1cwQm5fbA?oc=5"
+},
+{
+"title": "Formazioni Torino-Venezia: le ultime sulla partita e dove vederla in diretta tv e streaming",
+"source": "Goal.com",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOVFUTHBITG5SRk1yc2M0ZUNHLTlxRGVqRFBkd3JzWTNqSzNFRFBuSHRJUm1ST01SaDVyemQ1eFpfQ0VvcjNoN1BVUkFtX3lQX2xFcFV3X1NXNnM5ZkVvU0haeUM0SnNDUThxWXZ3eUF4ajdSZlpwcHVoaUkxOGdIUGRKOE5xcWo5Z0tDVDI3UXBpcldZN2lDaFJqZkRFSDhsM1k3V2VwZng1WVJOOU80MTZsQXE2YXFCeW13bVpNV2pWcENSMXo3YlR4YjJLemhvZ0x6bmJsTEVOdw?oc=5"
+},
+{
+"title": "Torino-Venezia, dove vederla in tv e streaming: canale, orario, formazioni",
+"source": "Calciomercato",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZXBnaU1jWFIzamNuaFU3XzBOQTlTenYtdkFST3NOeGVtaUhlc0dwR2t4anc0a1lpWTE5R3pJN3dDQXp0cjRyRmlEYU45OHpDUFI2TkU4YkRLUS1vLVVWbTVyV1V6NlJrelRSYTVZNjNuOTlqQkFDRHg3X1M3XzFBN2tuak9hNUtSOEtyNGVqU19RSlFIcVVMT3RmQzVVb2M2eWk4MWFMS1R2UTJSa3VrSENlN2dTZFNYRVlrNWdmWUFvTVBUYTJJ?oc=5"
+},
+{
+"title": "Torino-Venezia, numeri e curiosità",
+"source": "TORINO FC 1906",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR0tFTU9xUC1aT2QxZHhXWXZPUlptZE9YRHJCb0ZaUjRBTFpoUl94VS1WRzVHenU1cDhhNHlIN3BYUUwwa2dLbkVDNGx5Vkc1cFFJV091b2ZnY2xsdDdWbG55clNxcjdTT1BnbGpKeFFGdlFEZndiYWx0ZkkzeGZFN1JCcGZpdw?oc=5"
+},
+{
+"title": "Torino-Venezia: le probabili formazioni e dove vederla in tv",
+"source": "Fantacalcio",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMXlEWV9wN2czWTZGRTdPOFd6bGZDaGNCVGdocEdQaFYtNjVLUEwwN2F5SjQtWHZfYzhiaFpWZV90SEtfUHZ1WlUxRlhfTjFyRXlSUGxsZWNlbDNnVjRfbUlyWU5GV0RHODluajd6UEVKWU5uZkdLU1M2bFUzQkQxMklfNkpHNl9vaS1uanZxVVNOYXM1ajlpR0xYWEhZUWhuQVNtNTFNODRMOW42UVBZbEtlV25NYkluUDVCZG5EUUnSAcYBQVVfeXFMTjFid0lMS29adENYTnBSbm8xdlo1a19HaTFRdDIzTzBOZkFfT3ZIOUN1bG9vZGhiU1VXRG9WQ1o1Z2N6dEstLW90VjFmRGJYRDlNSkNWMDBsbEZYZzVNNXR4c1RnMkZvalRkUUdPUFEzNU9JV05Qejd3Smd0Z2ZqRkttdU5iYjYtLVJEcmZjcThldDdOR21qZHcwWUsxR0pLMHhCUDVVQnUyQkNVVzVXSW1nd1pwRURYRnpJdHYzOTJWUHpBeHBR?oc=5"
+},
+{
+"title": "Quando gioca il Torino, prossima partita e dove vederla in diretta streaming",
+"source": "DAZN",
+"date": "2027-01-01",
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNemxxMzhZbmlCaVh6VVgyaGZkZVdlR0FjQS1JRzkwWWp0ZlJYSFJzbXB6aWtKa3BMdlFUR1pZNnNoLU1JVFdIRVdfbWh3RC1NZHI4RXZEaHZWTWlQOVh4S3p0OWVmb0l3ckpDVmU2QXBmbHBFTGNrUm9kMzdxckN0LVlHaVNXVFd3eHZrbFN4MHZzcUtNSm5xY2stTEpQdlZFaURoUF9BUVFlTWR6anpNRnpNSWN3eC14Y2ZaZnNKZXdfVFV1MmV5NTBVRnk?oc=5"
+},
+{
+"title": "I convocati per Torino",
+"source": "Venezia FC",
+"date": "2027-01-01",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54NFhsVzFWSnRsZXNOSTFIX2xkUFpWX2hwN0N3MVlJWW5OV0xpaFFzaEpqREJ0emFwNndWRHRfRy1IT3hGME5yTDJEVmhjWVY4RFY0eHhnRzdyVHZxVUJqTUo1S1pzc3VZWC1LczRzMjE?oc=5"
+},
+{
+"title": "Torino: Zapata non recupera, è out per il Venezia",
+"source": "ANSA",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObUlPX0J2bkxyMXRmNHJzV1F0elk1SHA3WEk3MVh1Y2trOGowSExzdDgyN19Lb3hSM0IxYng3LUZidDBmeUZRU1BQRDZiTFUtQlpobkZ3T09NamllcU9kdkUyOGp1YlV2d0NLNWc0ZWx1T3Ntbml3NlZBNFRmMmV5MUlTaFpsMlctZGY3RzB5bVQ2NlBKbEh5d1M2SlZFY3dTVFQzZ1RTOEVKZDZlcVZ6QnVGRHI0RmxudHJNZkVqNW9YUHdlVmcyVnJ1MXBvbndacjFydlY3YkhwNE9odC1N0gHkAUFVX3lxTE83c1VZemtSajRDeFBHWmZoaF9VcWxYRGN6T0I2UFUyd2hDZHFCbkhLLXVTRGlMUjVPMU5wNEc2Zk5mSlBCeFh5dlo2cFFfWG03Y0ppVUNOSThtZjhoRTJqbUpCbklnLS1YMzdqZHBWTlJRSzdoSl9OV2dDbmc0MnBlbDE4UkdrTFRHV0RvNXA0MVIyNEoweXJaWWRWckdIRlBTRkV2WUNpQ3ZKX2oyWGpic05RRkQ5MDlKdmd6eDBpR0VQdVYtRjMwN21uRUJ2R3NBNGFRM2xYb2tLOGo3T0dXclZYYQ?oc=5"
+},
+{
+"title": "Scheda squadra Torino Women",
+"source": "Tuttocampo",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPXzMxV3dDT3JObUJnSDZkdXpEUThyMVRvSEdxdDVMTm42MGpmdTNIaUhYRTU3RUxJRGNiQ09VVEZJN1pmZlpSX0ktR3dGZDBrWUNRNThVNmI1Qm50eERnN2dSWlhkdmRUWE42UmRwelVEbnRDVjJhMTNrR0Q2MGRWRDdzMFF1VEtLUDMxMEZ6VFZlM2dZX2VoT1B4VWU4Zw?oc=5"
+}
+],
+"created": "2027-01-02T12:17:57Z"
 }
 },
 "b8a1f873d3951ef7d81eac51e422e5e3": {
 "fingerprint": "golos1",
-"created": "2027-01-01T20:27:36Z",
+"created": "2027-01-02T12:17:57Z",
 "kickoff": "2027-01-02T15:00:00Z",
 "analysis": {
-"resumo": "Espera-se um jogo com golos: 3,5 golos em média (2,5 do Arsenal e 0,9 do Ipswich Town). Mais de 2,5 golos tem 68% de probabilidade e ambas marcam 56%. O Arsenal não perdeu nenhum dos últimos 5 jogos. O Ipswich Town não ganhou nenhum dos últimos 5 jogos.",
+"resumo": "Previa-se um encontro com clara tendência ofensiva para a equipa da casa, mas a mudança recente no comando técnico do Ipswich pode trazer uma postura mais precavida. Ainda assim, o Arsenal tem superioridade evidente em todas as frentes.",
 "casa": {
-"momento": "1.º da Premier League com 41 pontos em 18 jogos, no topo da tabela; 3V 2E 0D nos últimos 5 jogos (não perdeu nenhum dos últimos 5 jogos); em casa soma 7V 1E 0D.",
-"estilo": "Jogos equilibrados em remates (13,2 feitos, 12,5 sofridos por jogo); ataque produtivo (1,8 golos por jogo).",
-"abordagem": "Grande favorita (73% de vitória): deve assumir o jogo, ter mais bola e empurrar o adversário para trás."
+"momento": "Líder da tabela e em excelente momento de forma, com várias vitórias consecutivas e grande consistência caseira.",
+"estilo": "Futebol dominante, com alta pressão, forte circulação de bola e elevado número de remates à baliza.",
+"abordagem": "Vai assumir o jogo desde o primeiro minuto, procurando marcar cedo para desbloquear o bloco defensivo adversário."
 },
 "fora": {
-"momento": "20.º da Premier League com 13 pontos em 18 jogos, na zona de descida; 0V 1E 4D nos últimos 5 jogos (não ganhou nenhum dos últimos 5 jogos); fora soma 1V 1E 6D.",
-"estilo": "Concede mais do que cria (10,3 remates feitos e 16,7 sofridos por jogo), sinal de equipa que passa muito tempo a defender; dificuldades a marcar (0,6 golos por jogo); defesa permeável (2,3 golos sofridos por jogo); jogos abertos: 70% dos últimos 10 com mais de 2,5 golos.",
-"abordagem": "Muito em desvantagem (11% de vitória): é provável que defenda baixo e aposte quase tudo no contra-ataque."
+"momento": "Último classificado, a atravessar uma fase muito negativa com pesadas derrotas consecutivas.",
+"estilo": "Defesa muito permeável (mais de dois golos sofridos por jogo fora) e ataque com dificuldades crónicas.",
+"abordagem": "Com a chegada de um novo treinador, é provável que adote uma postura ultra-defensiva para tentar estancar a sangria de golos."
 },
 "chaves": [
-"Calendário apertado: as duas equipas com 2 dias de descanso",
-"Confrontos diretos (últimos 2): 2 vitórias do Arsenal, 0 do Ipswich Town e 0 empates",
-"Ambas marcam em 80% e 40% dos últimos 10 jogos de cada equipa",
-"Mais de 2,5 golos em 50% e 70% dos últimos 10 jogos de cada equipa"
+"Impacto imediato da contratação de Rafa Benítez no Ipswich",
+"Poderio ofensivo do Arsenal em casa (2.38 golos marcados por jogo)",
+"Vulnerabilidade defensiva do Ipswich fora"
 ],
-"noticias": [],
+"noticias": [
+{
+"equipa": "fora",
+"texto": "Benitez appointed new Ipswich boss"
+},
+{
+"equipa": "casa",
+"texto": "Declan Rice: England midfielder is Arsenal's 'thermostat', says boss Mikel Arteta"
+}
+],
 "apostas": {},
-"confianca": 1,
-"source": "automatico",
-"created": "2027-01-01T20:27:36Z"
+"confianca": 4,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "Preview: Arsenal v Ipswich Town",
+"source": "Arsenal.com",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ENzNvSzcxVWxkMWtPM1d6UDBOaVlTZUpfQTFnR2xIdXVWTDYwUmdEMzV6ZEtuWlVHN0RrT0RnalZyMjJfMmlxM3dmT2JIZGNUOHVpckFOa3JYdW9MUmtzSndIRUxOZnVWbTVpM1N2cHlaWEJWQXI5eTcyQUg?oc=5"
+},
+{
+"title": "Arsenal vs Ipswich Town: Premier League preview, team news, stats & head-to-head",
+"source": "BBC",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDc04yTWlYQmw0VTdCRy1VRVQtSl9abnptUWZXMzg4SkRBZzRtNkFERUk5MC1IWGczbDNPNkowZ2JWeHhNa2hiUU84d19DNl9rV3pNQ2IwN1dtY3JJSjR1YzRIUTY1Zw?oc=5"
+},
+{
+"title": "What channel is Arsenal v Ipswich Premier League match on? TV details and kick-off time",
+"source": "Radio Times",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbUVqUTlTSTZkTE5EclBleGFZcVJWenhXU3dfSVFHcXJWSEVWSDBBMWZ5SVE4MzdyU2Q0dzBWdDN1X1Jxa3plWFNHMUN6Yy1OM1hiSU01TkRFNTJEMWs2dm1IZllOaFBlWmhQVW5vVHlqUzhXa2c2YW03R1M2d250ejFLVThRYU10UVE2am0yeXZkWFBZR3R3?oc=5"
+},
+{
+"title": "Arsenal predicted line-up vs Ipswich Town as Martin Zubimendi starts in six changes",
+"source": "Football London",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNkFFZnY5a1BCSldxbi01NFRCRjhiWW9iRlN3SDRnd1hHQVFQWlBld3lFZHZuQ1NoT21VUnF1OEtkTV9oc3ZJUWNxckJ0NGd6SmpBV29hb21wZ3Axck9CY21OUlhONHEydnc5UnVTWVlldTFlOFljWWFWS0ZuVjVUMjF1WnMxN3dw?oc=5"
+},
+{
+"title": "Arsenal Starting XI vs Ipswich Town: Confirmed Team News and Predicted Lineup",
+"source": "Yahoo Sports",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWDVPV25rRkxPNzcwZVV0S05zM0Q4ZC1nVEU4V3Nhdl9Sem9palZZQkRZTDRfRVpqREtFRXJ3bU1wTXJaMWdkMGxaSk1Wa3VFdnNfZi1hSmZBdlREaktzQlQtUmhqbFVlWXduOXVnREpWSTJwQVFSN1k4VF9GQXNEYlNuOU5yYmZncEVERk1IZw?oc=5"
+},
+{
+"title": "Every word of Mikel Arteta's pre-Ipswich Town presser",
+"source": "Arsenal.com",
+"date": "2027-01-01",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX1JtcFZjX2RRR1Q1R1VhSjJ6NjM2Y291d2dia2kzRW51azZKdGdVVVk5bkRQSFdienBLUDVIcHcxRHdUMGcySnc1aUZWdWhleU0taXpIbHpCbmJsalIyRGY1Y2ZmVXEtVmtSSlV1TUQ0UVc3S0VRVHFIOHBTaEpyVnBoT0Y3Q2JVT25wSmRPZC02X1hEWndLRm9n?oc=5"
+},
+{
+"title": "Premier League: Arsenal vs Ipswich Town at Risk of Postponement as Update Emerges",
+"source": "GiveMeSport",
+"date": "2027-01-01",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeUNfX3haTE1IcFJnYlJjbWhYbWJXNkMwSFA0eEpoLVp4ZTFoc1RKV3o4UDc3M3YxWm1uczROQnZOYnJGcXdYTlhOOE9FSnM1MzZ6UGRPYldGRXFxdV9JVS1ibHZraU90bHd2V3RUdWpEcG50eVV1YUZWaS1LZUNWUUQzcVQwa2pBcmV3dDE1bF82akh5Nnlv?oc=5"
+},
+{
+"title": "Arsenal - Ipswich",
+"source": "Flashscore.com",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNTBfV1loRTJxVkRfcTdRQ2I3UTFsVk1IZDRkcWsta1NpR2tvbWNoeGdSQlZWbE5FRk5uNFh4TVBlOThGNjNiN0xwTkdhaV9vbHRPWWRTbXhremd5X2RUbW1OM3FVNWV5eGREZnBrMzJ0N1JJeFlvMzRWUmtvODI2ckNB?oc=5"
+},
+{
+"title": "Our best saves of 2026",
+"source": "Arsenal.com",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwbktLcnRCNkVtbjhUSHljUzhDTFpXeHlteWxQV2N0Qmw4U2FzUnVkT21jSnJ3S0xrTjdYY0w4RW1FV3pjYXdhVlF1eVE1ekJReHA4WjR5a0NLdWdfYjJv?oc=5"
+},
+{
+"title": "Arsenal XI vs Ipswich: Predicted lineup and confirmed team news",
+"source": "London Evening Standard",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcHJvUUhpaW1IWmwyUUdqWW9rWGZhNHJCS3hNaTBrazV5TXhkMG9sRUYyU1dZcVBBcXVaNnZEVzBtM1RoTS10c1lKZFg1VGZDZ3YwU3o4VEpEQU9OTXIwcWJzcFlqTHNpNDJQRjZ5TzBUUFdrWFIzbFBUUTdzaWxRdW9HcVNlMVc1UndmT2Nwa04wZHZZVGFncWZENlVsWGlmdTdkT0dDeTdEX3BtZWlmMm91YmpReTV3TTRia0VUdjdRYUk5NV9fR0wwLWc2ZldBUzBTWklIVzZsWUtGcjhWRGg2M3NlQQ?oc=5"
+},
+{
+"title": "Declan Rice: England midfielder is Arsenal's 'thermostat', says boss Mikel Arteta",
+"source": "BBC",
+"date": "2027-01-01",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zNzVJbTNUUFlxdzVyYm9wdzFfUXFGNFhWWHRmcVVLcmdHTUR1T1pkTERUSEg3Wmlva084Y2x1d05zMjVibVZhOWppRzhodzFhVTRnVTVyUlh6aFczaDBRdDZLVEdMemh6?oc=5"
+},
+{
+"title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+"source": "BBC",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLUNCUVlGQUNBeWpFbFNEdUpwMV9IT1BtaEJ5Q3BheEg1SllIQkJxcnJwWG9TanNwclZ3Nm9scEpTUkpUT3JsVGtEd05zZnFjbnhGV1lheDk2SzA4RE10blA2TDg0cDNBdHNJcjMwdF9OcnZIY0hhZW5DQ2pkVDlSRnRhZk10ck5BRFRPOEFkUnloaG8?oc=5"
+}
+],
+"created": "2027-01-02T12:17:57Z"
 }
 },
 "65fb374c9824e5fc73c075002d5bf2d9": {
 "fingerprint": "golos1",
-"created": "2027-01-01T20:27:36Z",
+"created": "2027-01-02T12:17:57Z",
 "kickoff": "2027-01-02T15:00:00Z",
 "analysis": {
-"resumo": "Espera-se um jogo com golos: 3,1 golos em média (1,9 do Brentford e 1,2 do Crystal Palace). Mais de 2,5 golos tem 61% de probabilidade e ambas marcam 60%.",
+"resumo": "Espera-se um jogo aberto com oportunidades de golo para ambos os lados, impulsionado pela fragilidade defensiva do Crystal Palace fora de casa e pela eficácia recente do Brentford no seu reduto.",
 "casa": {
-"momento": "6.º da Premier League com 29 pontos em 18 jogos, na metade de cima; 2V 2E 1D nos últimos 5 jogos; em casa soma 3V 3E 2D.",
-"estilo": "Concede mais do que cria (13,1 remates feitos e 16,4 sofridos por jogo), sinal de equipa que passa muito tempo a defender; ataque produtivo (1,8 golos por jogo); defesa sólida (0,9 golos sofridos por jogo).",
-"abordagem": "Favorita (55% contra 23%): deve tomar a iniciativa, mas sem margem para facilitar."
+"momento": "O Brentford ocupa uma confortável posição no top 6, mantendo regularidade pontual em casa.",
+"estilo": "Equipa vertical, que cria muitas situações de golo mas que também concede espaços consideráveis na retaguarda.",
+"abordagem": "Vai tentar explorar as debilidades defensivas do adversário logo desde o apito inicial, assumindo riscos calculados."
 },
 "fora": {
-"momento": "19.º da Premier League com 13 pontos em 18 jogos, na zona de descida; 1V 3E 1D nos últimos 5 jogos; fora soma 1V 3E 4D.",
-"estilo": "Concede mais do que cria (8,8 remates feitos e 19,2 sofridos por jogo), sinal de equipa que passa muito tempo a defender; defesa permeável (2,2 golos sofridos por jogo); jogos abertos: 70% dos últimos 10 com mais de 2,5 golos.",
-"abordagem": "Parte em desvantagem (23% contra 55%): deve ser compacta, defender em bloco e procurar as transições e as bolas paradas."
+"momento": "Em zona de descida, o Crystal Palace vem de resultados sofridos e exibições defensivas muito frouxas fora de portas.",
+"estilo": "Equipa vulnerável a jogar fora (quase 2.4 golos sofridos por jogo na condição de visitante), mas com capacidade para marcar.",
+"abordagem": "Terá de arriscar mais na busca de pontos, o que a expõe a transições rápidas do adversário."
 },
 "chaves": [
-"Calendário apertado: as duas equipas com 2 dias de descanso",
-"Confrontos diretos (últimos 5): 2 vitórias do Brentford, 2 do Crystal Palace e 1 empates",
-"Ambas marcam em 40% e 80% dos últimos 10 jogos de cada equipa",
-"Brentford não sofreu golos em 50% dos últimos 10 jogos"
+"Fragilidade defensiva crónica do Crystal Palace fora de casa",
+"Capacidade ofensiva do Brentford em Alvalade/estádio próprio",
+"Necessidade urgente de pontos por parte dos visitantes"
 ],
-"noticias": [],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "Andrews: Carvalho ‘pushing hard’ ahead of Crystal Palace visit"
+},
+{
+"equipa": "fora",
+"texto": "Thomas Frank Admits Crystal Palace 'Need Some Help' in January"
+}
+],
 "apostas": {},
-"confianca": 1,
-"source": "automatico",
-"created": "2027-01-01T20:27:36Z"
+"confianca": 4,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "Brentford v Crystal Palace - Match Preview, Kick-off time & More",
+"source": "Brentford FC",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeDVRampPckI5Tks3MlZYNjh4NTlUamliOTVrZ1o4WjJ0YldBaXFqWWhRUEJZU2FGNUFIYnQxeS1SQUFpOGRpWk1xOWpYRkp0TzhHMWJwd1V5dTNlcU1sbExZVFNyWVNJSHJtXzkwakMyUkhvckRKMmZJVE5PTjZJUjVMVDhsU3FfZDM1eFJSRlBrX293TkxyREUyVkFROHhWalYwN2Zn?oc=5"
+},
+{
+"title": "Brentford - Crystal Palace",
+"source": "Flashscore.com",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ05GdWtJYmtHSFg5VG5SeUhvRGhSSWpOTXBhdDh2TW1RUy1IZFB4ZkZoam9TWU9CMjlRcHlSUVJYZU1lcjhkZVg3cEtfRkl0akdVSEd5R3pQMEpCSk9ncTNLMkdEbWJlbWV4bnlxRVlnY0VrSVFjUmtYMVBjZ3F0Q0pjVk5nakZyNXlUY1FB?oc=5"
+},
+{
+"title": "Brentford v Crystal Palace",
+"source": "Brentford FC",
+"date": "2027-01-01",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONUZKeDRwZmE3bnU1MlJHdHdoX09RbnpleEZUYUFNYzVsY2JXYlhJMDVEVHEyR2liLVo3cC1FODRnNnUtMWVyNjdNRUhQREhsNWF2b04wMTlyVmNNNGRybW5SRzJlWVRqUVBkMk5idkprYjBicFl0dFlPQVV4dUY4ZTVuck5pU1d2a0txRnMzZGNXRlR1TmF6RDNB?oc=5"
+},
+{
+"title": "Brentford vs Crystal Palace: Premier League preview, team news, stats & head-to-head",
+"source": "BBC",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CQ1p1T3FQbi00Q05BWnBqN1BZVGhlZGozVHVGZ0ZNRS05c2Z4eFRYQzJFZHF0aE1UMG5mV1N6WUVmRzN4VW1Ya2lwc3UtYVBEbURHOXZsbU1faXZkeHNNU0l2MnpyQQ?oc=5"
+},
+{
+"title": "What channel is Brentford v Crystal Palace Premier League match on? TV details and kick-off time",
+"source": "Radio Times",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFlweVE5MWhZVEs2N0xSYnhmYXJacVZPRl9BY09sSEp2MTAtZXZqbnFjNWdLMmZuN19wbElENjhHRmlJeXpjUEhSeG02QVF4Z21EN29aVi1mVXBCQnJ5OVBWMUh3aWNMVmwtVTN4WVVoeTJKMjRUVVpTZjdiS0FYeWVqWFBLRHNEdUlhcjEwb0piQXA3T2ptWU5tRjJ5Vm1NLTFB?oc=5"
+},
+{
+"title": "Can I watch Brentford vs Crystal Palace on TV? Live Stream Details",
+"source": "FourFourTwo",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeThLWmFkUWFUQ0hkZTQ4amc1bmpCVmp3ZW5mY0ozTzljaV9CWEY2SmVLeGxJLV9mZVE4bmJxUFNFRVA2MjN6ZXgwYlZxbUs3QVZHUXlBbjJ2U04xUGRkRW9FSVprcGRWSmV1MnQ4cWNUN1NUZVRNMl80cWFhb1dqdG1mNW1uOWR3bGx6WDQydDJuZ0Jr?oc=5"
+},
+{
+"title": "Brentford - Crystal Palace Live - Premier League: Football Scores & Highlights - 02/01/2027",
+"source": "TNT Sports",
+"date": "2027-01-01",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNektfRXl2bTRUT3pWZTNTZEJVYVhpX2N2U2hsOFhiM1NibWZjVHNOMXhkZjFoUE1ZWWx5S0w3eGFUY1pKR1gxUHc1QTU0VC14QW96NEtUMEM5TDFnM1NlSm51RkFpeGNqWVRDbFVkbFQ0SlJCbG0tb09QMWZ6dHJOeDE4VGtoUkEtemIxSVpkLUE2SnE4dWlWUUJBb3NzY2pyZzdYdGQyVThjQ2J2d1E?oc=5"
+},
+{
+"title": "Brentford vs Crystal Palace: Team News and Predicted Lineups",
+"source": "Last Word On Sports",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZml5UDFGbS1LZ2hYSmwtYU1hQ3JoMDJNbEJaZ2taYzl6RFo2T1NwY3pZcE51bFI1a2MtRWRnb2s0blR2dDFOMHBwOTQwSzJkcUhOOWRLb3RYN3hqYzhRZXZyeVh1eldVRTdrUkpVaGRQaXBrQ0dWcFZPSHNhcndDUnpPR25NUQ?oc=5"
+},
+{
+"title": "Andrews: Carvalho ‘pushing hard’ ahead of Crystal Palace visit",
+"source": "Brentford FC",
+"date": "2027-01-01",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYUVVVktSek9ZMDNJUktPaXdBLW5TdUdCcFZjT19KUU9YM1IyY01tdGZLdGI4MVJzb254N3o2Q0dFc2RTeksxems1aXpHWFMzZjZQNjgtUlNoOWduLWh2Mi1ZcUVaYmdRX1dMZHFOenJEVWI4N2lSQ3RENWJxT2l6T1g0akNxaXdxYTc2Z3B2VkJtdmh0N0xWamJXZ2JMOEU4bm9QZVV0MXUzNTdzQ2dEZEdVQW1FZXR0bkVNQTdLUHlQdw?oc=5"
+},
+{
+"title": "Arsenal FC - Brentford FC prediction & tips 05.01.2027",
+"source": "Transfermarkt",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRDRKTVFpYmxtQm4tTHM3eWR3Wnp5NWdmc2JnUnhqakotNVBlSTBiQUgyZVB0WlZmdGQ2czd2Unh6cEZUZEhDWDV6WmlIMTUxbU1SMHdUMmhuMkdTMFd3UUJMQ3NPZkVIMl9xazVmT2VPS3ljM0wzLW5wYUtiZzJFZmhQenB5a1k0VXdQUG92TF8wX0ZiMHYtUVFQa3Q2S29EbEE?oc=5"
+},
+{
+"title": "Coventry v Brentford confirmed team news: Kelleher and Schade start at CBS Arena",
+"source": "Brentford FC",
+"date": "2026-12-30",
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcm9xX3VUenVzWEkwSHEyY3B6VlpyMUNMNlVxWENyNngtWTE2ajNXb3U5c3o3aWVLN2x4aWxNamlPWjF0MFdJVXExSHJhRUkxYWFoRlRTOTc2R21pdnd0RWFlNk45N2RlZXJLVG94NmRvc0JwdEZBOE5UVFpkM0p6bVl2RFk0c2Y0Mk8xUHpKblNLWGNmeFZzbDZvV1FWMDdUNkRNanhLZnFXSk1HeFA4ZFYtRU1lQjlvVExkNTFUZ3JTN1phTXZoQWh3emthUTZ3WF9tMw?oc=5"
+},
+{
+"title": "Stephenson's Crewe loan extended until end of season",
+"source": "Brentford FC",
+"date": "2026-12-31",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWlVteXVkYUFwaHJKWmJVQVE3bkYwQm1ZWWhuUlRDV1VXMVdBc3NjYV9mN3k0UmMxVTgtRThidHBfWTg4OWp3eVRGb3RXWExoSEdQM2ZIaEpqWC1nalNEN3BGZk52LWdwaHNLUi1rV3RWTDNKdG1NQlFkZkJhLUJVWFczNHYwX3hUMDd3bUY3Qk1YTDRTSXFPYw?oc=5"
+}
+],
+"created": "2027-01-02T12:17:57Z"
 }
 },
 "0adfaae378e6b3c226a470a9b771409e": {
 "fingerprint": "golos1",
-"created": "2027-01-01T20:27:36Z",
+"created": "2027-01-02T12:17:57Z",
 "kickoff": "2027-01-02T15:00:00Z",
 "analysis": {
-"resumo": "Espera-se um jogo com golos: 3,8 golos em média (2,4 do Liverpool e 1,4 do Coventry City). Mais de 2,5 golos tem 72% de probabilidade e ambas marcam 67%. O Liverpool está invicta há 4 jogos. O Coventry City não ganhou nenhum dos últimos 5 jogos.",
+"resumo": "Aponta para um jogo de alto registo ofensivo e com muitos golos, dadas as estatísticas altamente permissivas da defesa do Coventry e o volume ofensivo muito elevado do Liverpool.",
 "casa": {
-"momento": "4.º da Premier League com 33 pontos em 18 jogos, na metade de cima; 2V 2E 1D nos últimos 5 jogos (está invicta há 4 jogos); em casa soma 4V 2E 2D.",
-"estilo": "Costuma ter mais iniciativa do que o adversário (20,4 remates feitos contra 14,5 sofridos por jogo); ataque produtivo (1,8 golos por jogo); jogos abertos: 60% dos últimos 10 com mais de 2,5 golos.",
-"abordagem": "Grande favorita (61% de vitória): deve assumir o jogo, ter mais bola e empurrar o adversário para trás."
+"momento": "Em zona europeia, o Liverpool vem de uma goleada expressiva fora (5-2) e demonstra grande caudal ofensivo.",
+"estilo": "Ofensivo, com enorme volume de remates (mais de 20 por jogo em média) e forte pressão na primeira fase de construção.",
+"abordagem": "Vai entrar a pressionar alto e a empurrar o adversário para a sua área, procurando resolver a partida cedo."
 },
 "fora": {
-"momento": "17.º da Premier League com 16 pontos em 18 jogos, na metade de baixo; 0V 1E 4D nos últimos 5 jogos (não ganhou nenhum dos últimos 5 jogos); fora soma 1V 1E 6D.",
-"estilo": "Concede mais do que cria (12,3 remates feitos e 17,5 sofridos por jogo), sinal de equipa que passa muito tempo a defender; defesa permeável (2,5 golos sofridos por jogo); jogos abertos: 80% dos últimos 10 com mais de 2,5 golos.",
-"abordagem": "Muito em desvantagem (21% de vitória): é provável que defenda baixo e aposte quase tudo no contra-ataque."
+"momento": "Equipa aflita na tabela, com uma defesa que sofre golos com enorme facilidade (2.5 golos sofridos por jogo nos últimos 10).",
+"estilo": "Bloco frequentemente batido, incapaz de suster pressões intensas de equipas do topo da tabela.",
+"abordagem": "Tentará fechar os corredores centrais e resistir à pressão inicial, apostando em saídas rápidas em contra-ataque."
 },
 "chaves": [
-"Calendário apertado: as duas equipas com 2 dias de descanso",
-"Ambas marcam em 60% e 70% dos últimos 10 jogos de cada equipa",
-"Mais de 2,5 golos em 60% e 80% dos últimos 10 jogos de cada equipa"
+"Volume massivo de remates do Liverpool",
+"Péssimo registo defensivo do Coventry fora de casa",
+"Total de golos esperado muito elevado pelas estatísticas"
 ],
-"noticias": [],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "Liverpool injury update: Virgil van Dijk, Bradley Barcola, Hugo Ekitike latest news"
+},
+{
+"equipa": "fora",
+"texto": "Tatsuhiro Sakamoto signs new Coventry City contract"
+}
+],
 "apostas": {},
-"confianca": 1,
-"source": "automatico",
-"created": "2027-01-01T20:27:36Z"
+"confianca": 4,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "Liverpool / Coventry City - Premier League - Anfield, Liverpool",
+"source": "Liverpool FC",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSEljWHlfcG1LQjBpT2g4TUs1SzBIOXVQdHhCX0lJVHdHWVN5bTJRWEMzYVUtYWMwc1RrT053dE1HYm9kV0RmSU9UeU5jRDRoaHdYTFRsSzFueTJBaGxGdWUtX1B6SmdOelpKZ3hMR2Z5U21UZGVaSkFJbWtscHJQQmV2YTFSTXlsbGtuSG5TNzFoZDRkT01YTWEwcHluY205UWRUWWtR?oc=5"
+},
+{
+"title": "Liverpool vs Coventry City: Premier League preview, team news, stats & head-to-head",
+"source": "BBC",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hYWFvZUZJaDJBeE40UWJnby03RXZfOVY2SnpnN0M0WVhjbXk0VHQ0ck14aHpsdU8ycngxb19xY1NTeWJNQnRmSlFidUluSzg1MXo2RF9RYW15RUlUSGl6dEZMYw?oc=5"
+},
+{
+"title": "What channel is Liverpool v Coventry Premier League match on? TV details and kick-off time",
+"source": "Radio Times",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaVhyU1hvS2VNVzJtc241eXZsYnh3YkRKSW1nOVdSZHVkd0tHNUZTakdBWVMySE1NZFhleTQySFhyRFhXSEVPeklPSWhtMW5kNXQ0X0dQR2ttc21xRWo3ckd6cENuN0NVRXpHZW5OTHduNURmNGh5bmtWaW45Q3NSMXVHVlVucjZiT0FudTAwRTdsVV9NX3NVVmxLNA?oc=5"
+},
+{
+"title": "Where to watch Liverpool vs. Coventry City live stream, TV channel, start time for Premier League match",
+"source": "Yahoo Sports",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLXlzRmRqRWVjRi1pSzY4NTVkajQ0VWw3QkllRy05ZlE2T1ZsM3JaUmkyYm9mZlFYQUlHQkNmdF9iRi1ZOWVsVGZUQ1lXTWFYcUlOaGtoc01OVzZGdFpoR25LbG9Ud3pvNGxfQVpJZDdvRnB0Qk9tOXJmajJYV21yNndaOWlOazdPZkNTSkY5QktVUEE?oc=5"
+},
+{
+"title": "Liverpool line-ups vs Coventry as Trey Nyoni rested and Jeremie Frimpong move made",
+"source": "Liverpool Echo",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcU5XRXRDTXY1NHN4bDM4R1ZzaUpmdzFuWndaMlRTNWhZN0JBdF9TWVg3SWFrLURESWtlLWRlX2Mzdjk1MkNxYVNXSW5VUTlpM2ZHcVlZVW1hY2ZMSElMTEJTc2FhVWVsUVFicVhjOFFvVTNUaTlwMWdIWFM3c25MWjZ0aXBSbWlMbFVKekhTVmRBdXJVdDRUbG9rUW1XV3FwRHc?oc=5"
+},
+{
+"title": "Liverpool vs. Coventry City: Team News, Likely Lineups & TV Info",
+"source": "This Is Anfield",
+"date": "2027-01-01",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONnVLTVVqUFEwLThvZlBLemdMRjRkeUhGaTJhRGF2YlpHQlpQOHZPNGRaMDAwbGZfTEpuZGktUG1HWnNZTDdSSW1feTFnSFVqSGtFbDAwQVd2dTEtd0M1cDZVdkdJZDc4eXpfR2k0XzIzcWt3cFQwMThUVmNBZm81TmlLTF9ZeVdrMDVZdkphcVlFTjMwcHpqcW9sOUFxekU?oc=5"
+},
+{
+"title": "Can I watch Liverpool vs Coventry City on TV? Free Live Streams",
+"source": "FourFourTwo",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTjRPM01YeDVrMmlUZ0l3STFDVkNNQUVTQ0tsYUM4dmVsUXBSZnBJQ1BDVnMwNVlhTEhxX1pfQ3VxSUJEZE5Zd1BnVVItMUNrb0hzVS1HRGhaZkluelBFRHluOUpQbUpzLW1TMzJ4NnIxV2IxVlRTLVQ0dXJtS2dhQlNPNmlKaHJQTXVZcUxtRnVMUF9jREJXWGF3RVdtRC11aHc?oc=5"
+},
+{
+"title": "Liverpool vs Coventry City: Prediction, Tips and Odds | Premier League",
+"source": "TNT Sports",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbnhId0ZXU0lLUGFGaVYzVU1HT2t4TGl4TDJoaG43eWRZUTFmckxnUHRBU3JqNXluRWJtYkk3OU5SdHZBV25UWUZRbzZlZGFLMVFKOTI0RXNrODh5dE1tYncyMmdNR0NhanNyMjU3QzVmeThqUFpZdXRzd3owaFh6RUUzeDhaVHpkLWZyTEZCaENhNHg3WVljMmk1bnBZZm13M2FKdFpiZlRPa0s3RFB5d2thODh3RFdk?oc=5"
+},
+{
+"title": "Liverpool injury update: Virgil van Dijk, Bradley Barcola, Hugo Ekitike latest news and return dates",
+"source": "London Evening Standard",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOakxUT3RFZ3FTNW9aSk9FSnpiRFZnNmJDOWxsMlByUk9fMkNMdnB1YWRfeEVCVUpFV1ZPSkloQjF6MGxOZWJ0cnVBNVBoaFlDSW5qOS1nUDdCYWY2LUFrZHdDeFdiSDVUMFM5RTc3dEYtYUpyNFQtR1BKb3Q1eEYyR0tENktfb2FRUVp6NG1XamtnUmZYdl9fWlBqWWVLVEFmdmtBb1BPZlJhWGJTdS1iWmJYbW9QbFFWREtlQ1A4eE1qZzhPTXpHdTZoRng?oc=5"
+},
+{
+"title": "Rafael Benitez makes Premier League return as shock new job confirmed",
+"source": "Liverpool.com",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcjRCY1NjaWZYbGN1cGF5bWlwcUttaTFaYkQtd0tTYldpbklldW9ramxqVjhFalBTTWNMU0pDdFBWanZWckZCc1dweUFoQTF1Y3hSNEdEc1oyaUduZ01jSlJ5VGNNN0gxaVRtWW9CM2RqM2swYmsxUzMzY3RuLWtZemNCcFA4R0wwZnlCeWlrQ0lGTC14anNkb2Nyc29mTFczRV80Z3Vxd9IBrAFBVV95cUxOQUlXTXJDQVpabC1NRVBhMFBSNlBwZmNtWFNRRllvbUFzVWF6b05WZnpFc2Y3OVF0OG1GUDRmaU16aW9oc1hlbHJSdkRFYmFybWlfRWc0c2phbTg1eG9EUVNHZFVCdGUzNjRtMlozOXFtY01xWVo2MFY2Qzh1OF9wR3lFbWVzUE54R3RlX25LUDgzU0U3d1JTemZtdzhySzl5SFRwcF82T3A0NVE0?oc=5"
+},
+{
+"title": "Liverpool winger Kieran Morrison released from hospital after suffering heart scare",
+"source": "Liverpool Echo",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ1RrNzc3Ry1qVUNySEJFRlNWSGhndWlVd2V0WEJoSXpDWjZ4ekRwdVlPUDRNVnJPaEZLR3dmYjkyMVJsa1ViYU5qM2hCODJ0empmVldrUlFDdmtJVzNJeFlSbFNEblpRZ0hmdTUtUlExXzNJd3JEME8yU0NzRmdJUG5TaFh5OWlCa2Qya3Ayc2FWWXh3VDh2S3VwZzNnbnBGalR2dUhsR1QycUMyVDh30gG0AUFVX3lxTFA1UUZVRkxVUlV1eHNHSnNMOTNYaUJhRDU5YzQ3Wkl4UExGa2dnb3g3TlEyMmhzWFFLX2gwNklJTHRoUVJmU3FUOTg1WXh6VkZDaWlqQ09IclhSZlZ2NG1CVm9haUhXdzFKLWFUSUcteEo0Ql9VSG9nT0s3RzdCYkhnZ1I5c1IxZHNxMnNlcThzMGxDcnlQRHhHQUtpXzNEMTZFMHRkOTlDUVRid0pyNHp5M1Z4WQ?oc=5"
+},
+{
+"title": "Iraola admits ‘it’s normal’ for Chiesa to want to leave Liverpool: ‘Players need to play’",
+"source": "Football Italia",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ReXBKSExtV1MzRXFmSGdsRTVWVS1QNGc5TTdQU2I0ZHBHSVJSTWt6VHpnM1dENHJYM040WThXOW9laGxOU1d3bEZwZDBSbVR3ZmRFN1ZEOVVGVWMyVEtIY3h1dW10NU1KSXA1b3JabFlCb0ZHRDRSTGQtUXVjclnSAYQBQVVfeXFMTnNXLVBYM3RtWVpOeFR5RkM5ZnBGT2hQdHVMZDZ6dmlFNWdBdXV2TUNTMGNZelVPTUJlWV9rZ2Q0NnZjR3BHenAwRzdfX2ZlTFFMbTI1UVp4Rk9May1TTEl1cmtJRVdTU3dxNjlCc1l2ZWl6OVhKbDRlejFEd3BfNEdnZXA2?oc=5"
+}
+],
+"created": "2027-01-02T12:17:57Z"
 }
 },
 "cada5c8a52a62c6c13d3afe23ca1b4c5": {
 "fingerprint": "golos1",
-"created": "2027-01-01T20:27:36Z",
+"created": "2027-01-02T12:17:57Z",
 "kickoff": "2027-01-02T15:00:00Z",
 "analysis": {
-"resumo": "Espera-se um jogo com número médio de golos: 2,6 golos em média (1,4 do Nottingham Forest e 1,1 do Fulham). Mais de 2,5 golos tem 47% de probabilidade e ambas marcam 52%. O Fulham vem de 4 derrotas seguidas.",
+"resumo": "Espera-se um encontro tendencialmente equilibrado e com um ritmo moderado, marcado pelas dificuldades crónicas de concretização de ambas as equipas e por um estilo cauteloso.",
 "casa": {
-"momento": "13.º da Premier League com 19 pontos em 18 jogos, na metade de baixo; 1V 3E 1D nos últimos 5 jogos; em casa soma 3V 2E 3D.",
-"estilo": "Jogos equilibrados em remates (14,6 feitos, 12,9 sofridos por jogo).",
-"abordagem": "Favorita (45% contra 29%): deve tomar a iniciativa, mas sem margem para facilitar."
+"momento": "O Nottingham Forest encontra-se a meio da tabela, com resultados algo intermitentes e dificuldades recentes.",
+"estilo": "Equipa comedida, com médias baixas de golos marcados e sofridos no seu reduto.",
+"abordagem": "Procurará assumir uma postura pragmática, privilegiando a segurança defensiva antes de arriscar no ataque."
 },
 "fora": {
-"momento": "18.º da Premier League com 13 pontos em 18 jogos, na zona de descida; 0V 1E 4D nos últimos 5 jogos (vem de 4 derrotas seguidas); fora soma 1V 5E 2D.",
-"estilo": "Concede mais do que cria (10,1 remates feitos e 14,7 sofridos por jogo), sinal de equipa que passa muito tempo a defender; dificuldades a marcar (0,8 golos por jogo); defesa permeável (1,9 golos sofridos por jogo).",
-"abordagem": "Parte em desvantagem (29% contra 45%): deve ser compacta, defender em bloco e procurar as transições e as bolas paradas."
+"momento": "Em zona de despromoção, o Fulham atravessa uma fase de resultados negativos, especialmente fora de casa.",
+"estilo": "Dificuldades notórias no setor defensivo fora de portas, combinadas com um ataque pouco produtivo.",
+"abordagem": "Vai tentar superiorizar-se no meio-campo para evitar pressões, mas arriscará pouco para não se expor às transições."
 },
 "chaves": [
-"Calendário apertado: as duas equipas com 2 dias de descanso",
-"Confrontos diretos (últimos 5): 1 vitórias do Nottingham Forest, 3 do Fulham e 1 empates",
-"Ambas marcam em 60% e 70% dos últimos 10 jogos de cada equipa"
+"Baixa média de golos marcados por ambas as equipas",
+"Forte necessidade de pontos para fugir aos lugares de descida por parte do Fulham",
+"Pragmatismo habitual do Forest a jogar em casa"
 ],
-"noticias": [],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "Nottingham Forest vs Fulham – key test after 4 defeats"
+},
+{
+"equipa": "fora",
+"texto": "Alvaro Arbeola press conference: Nottingham Forest vs Fulham"
+}
+],
 "apostas": {},
-"confianca": 1,
-"source": "automatico",
-"created": "2027-01-01T20:27:36Z"
+"confianca": 4,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "What channel is Nottingham Forest v Fulham Premier League match on? TV details and kick-off time",
+"source": "Radio Times",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcnRoZnRobDhDaWxGRmZjbE1pTkRiVy1IRVJmUnlYdmkxTEJ3N3hHQUhaZG1rRTJ2WkZNYWZ5S2VBUUhvWUpwN01xbE5tQWZUTnlfNDE5bUV3ZVE4WS0wTm84cEJPcDNZZktLbjVfUkhkenFuYXZhMjBvX2hSMEtYSnB0OEFubmVKOWRDdHNqVjNXWDRnb0J1ZjFkN0JCYjZCRFE?oc=5"
+},
+{
+"title": "HOW TO WATCH & FOLLOW FOREST V FULHAM",
+"source": "Nottingham Forest FC",
+"date": "2026-12-31",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVGh4NHBsckk0XzA3TDB4QXZ4N2YySHBsbTFmS3p0VXVhbUlYSjNlUm1oVy1zM2RNUGFUekdCa2U1NDQ0Z01VTzFlU0RkSUFwM2o4ekstdjZCT3Y1RUphTVVGWVQzMUxMbDNpUmdtWXZ1UGQ4ZkxKWXAxNzgzQmhYU0tpTTZIWGVaeWE5RXB0aHdnYy1vX2xWeXhhVQ?oc=5"
+},
+{
+"title": "Nottingham Forest vs Fulham: Premier League preview, team news, stats & head-to-head",
+"source": "BBC",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuNEs4R1h6QWdmeUk2Y2RIblpvTjRyVDJLQ1QxTElobDFidGJMekltSjRhekwxZFlVMWxPVlhCbkltR09QZ3pmeFJmb1FRNlMzTFppd1Z5SWYzM2tjNWRxdkEyNA?oc=5"
+},
+{
+"title": "Matchday Preview: Nottingham Forest",
+"source": "Fulham FC",
+"date": "2026-12-31",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdVlnLTV2QlBqend1dDRscXpDUElrRnpYZGQ1VVEyZjRmOTdpbHJGSlRrQWlleV93SmVUTnFlTEVoMml0N1J4Y1lwRU9haDhUZHRKc05NNzVlWXZidkV3ZVBaUVB4YXNJbUhkR0pLdTlvcEVjeUdJTkJQMVNpRk04Wlg5WjZWZnEydlE?oc=5"
+},
+{
+"title": "Nottingham Forest vs Fulham: Lineups, Prediction, Betting Tips & Odds",
+"source": "Oddschecker",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUjRVN3pteGM0YllCLTlVU0dYazU0TFF5MEU1RlJoaUQwbUtmTlI4Xy05aDBhZHVpVXdZdFBUU1dNaGZEcG1pcUVvdExCM0ZiWWowTlhRR2FLV0VpQmVGTGlKYi1kWVdhdmctZDJkLXV4VnM1bkpKRmlqTW01UVZrcUlTeE16NnlDQi1hVkZWSnFhLV9USDNvczd1TXF6Y3NwTzdkd1ZIeUtaRXo3WE1HYUN3LXlOTTAwWEtJZmd1dHlwMlUxRHJiaWQ1V1JWT1Q0SG1heTczWFdTZw?oc=5"
+},
+{
+"title": "Nottingham Forest vs Fulham postponement latest as Met Office issues Storm Eric update",
+"source": "Football Insider",
+"date": "2027-01-01",
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUjkxMW9SQU1KXzI2MkY0X3Ztak5SSDVlTUZqek5tUGpNVlE3VktBdGs0Tm45b0hBdFRjMXAwd1dwWW9YWUtrdEdDQTd6M2JxdUZBYTc1QjBDZ0JlWW05dHBjVHlmVGE4bmpxaWhPS0N5elVXU1FDcGxzbXhwOFBRVmhkMkk5cUJkVC1BeFRXN3RNcnFxTWFLak5MLV9RekRsUEI2ekllY3E1czJiYzFQNTB3WWtTeE9CTU1HZEg2TVRmMUktSE9mcl9BSDdKN2lEUjE5ZC1R?oc=5"
+},
+{
+"title": "Preview: Nottingham Forest vs Fulham - prediction, team news, lineups",
+"source": "Sports Mole",
+"date": "2026-12-31",
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMlZzT1pUSzBZMUlUTmJIWW4yMVk1djRyaXY4VUREM002T3h6MGNsNlM1aGFhbEpUWE5tVHlsVTBZbThQOFdDU1Zsa05KNnNoa0wxTnJjTkVhOTU4djRRd0NaLXI2TGRxbkNBWkZDYVBDNmwtUk1Gc0lOM090N1hZRDJSTmpVdkJ3dGpncWUyVEVrZHNiUGprZHc1VktRYnFlUHFPQmxsMmdCQWx6Z3U5OGpDNDBkSDY1T2kza0hYNnBITVUzQUwzMXpSWWhWUkJQWWlFUDl3Z1M1TzFabWc?oc=5"
+},
+{
+"title": "Nottingham Forest vs Fulham - Prediction, where to watch, kick-off time and line-ups 02-01-2027",
+"source": "OneFootball",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM3pOQUVjUnRFaFd5cUVqOHhDYTZrVDNiWGZzdnktUnZUN0FaQ3BwMVRBWGhjRFJGaU1CT1J0ajNqRUtSSS1DMW05aldOOUdCNnlyYmVOUFp2anBzdzRwdVN2Z0RBZkd0MXNGb1NfNnhYUlhFZ19wNzRHaEdpaFplcGZCcTh5SXlIdFJtU0Z3?oc=5"
+},
+{
+"title": "Leif Davis: Ipswich Town reject Nottingham Forest's offer for defender",
+"source": "BBC",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41cHNySUV1Mlc1R0cxa0l1VjQ0VW42QnoybFozcWotOGpqcmZ2RTFISUFOODBRSDNicFZXRmU1UDhOSFZWMWRwUjVZYmF5Q2tRVVB2bnRqZlp3SHBNYngxRmstTjNBWXlVZ2s4?oc=5"
+},
+{
+"title": "Nottingham Forest vs Fulham – key test after 4 defeats",
+"source": "Dave.Sport",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OTHZ1aU1ITFhDM3JBTm1TVFFVWWhYYXl1VjdFQjN3RFlqYU5HZTItYVA2aGYxV3Z0bDdLenFVeGpLQ3g5bC1pV3FNeGl1cFVFV3lnWVNwZGc2d05DLU1IYXpmWFRXdVdVelltbA?oc=5"
+},
+{
+"title": "Official Club Website",
+"source": "Fulham FC",
+"date": "2026-12-31",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUnJ1YUQyb2JnMHppWXBzMlR4bndLUG50NExtQlpLekJFVmpTMWRJdF9XS3NGYVhVV3lfMExwTE1nZ244YThJX3BrQWd0Mk56SEV3clMwWnpSb04zWFBheGQ1bzJxcWNCNWlvU3MwS3lxQjhwdUVtWXlfa2JxcEdlUlUyYUhMX0M1RGpWWG1QQzAwLWVzYUxjZndXQTE?oc=5"
+},
+{
+"title": "Alvaro Arbeola press conference: Nottingham Forest vs Fulham",
+"source": "BBC",
+"date": "2026-12-31",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CLThJX2J4R1FxUTROUVVIVmFIajNKX2VlQ2g0TGRPZGR2MW4tZTM5OGNXNHhtRTdUaFNSOUJ0MlotM1U1NjNxT2N3NldSZUhfekZ1VDFQbVNicS05S1hsUl8yU283R3Vj?oc=5"
+}
+],
+"created": "2027-01-02T12:17:57Z"
 }
 },
 "ffc65ae8ead9100f9beb4b2f1733b70f": {
@@ -7050,6 +7465,121 @@
 }
 ],
 "created": "2027-01-01T20:27:36Z"
+}
+},
+"848908992ab1814b4f18ee9c32d9d3e0": {
+"fingerprint": "golos1",
+"created": "2027-01-02T12:17:57Z",
+"kickoff": "2027-01-03T20:30:00Z",
+"analysis": {
+"resumo": "Espera-se um jogo com tendência moderada a alta para golos, impulsionado pela enorme fragilidade defensiva do Rio Ave fora de portas. O Vitória SC tem capacidade para criar volume ofensivo em casa, enquanto os vilacondenses marcam com alguma regularidade mas concedem muitos espaços.",
+"casa": {
+"momento": "A atravessar uma fase de empates mas com solidez em casa, vindo de uma vitória num ensaio particular.",
+"estilo": "Equipa que assume as despesas do jogo perante os seus adeptos, com média de cerca de 14.8 remates por jogo.",
+"abordagem": "Vai entrar a pressionar alto para explorar a permissiva defesa adversária e procurar o golo madrugador."
+},
+"fora": {
+"momento": "Em zona de descida, com uma defesa muito batida (32 golos sofridos em 15 jogos) e recentemente goleada pelo Benfica.",
+"estilo": "Bloco frequentemente baixo e vulnerável a transições, com média de 2.1 golos sofridos por jogo nos últimos 10 encontros.",
+"abordagem": "Procurará fechar os espaços no meio-campo defensivo e explorar contra-ataques rápidos e bolas paradas."
+},
+"chaves": [
+"A enorme fragilidade defensiva externa do Rio Ave",
+"O volume ofensivo do Vitória SC no seu estádio",
+"A necessidade pontual de ambas as equipas para subir na tabela"
+],
+"noticias": [
+{
+"equipa": "casa",
+"texto": "Borevkovic não esconde desejo de continuar no Vitória SC: «Esta é a minha casa»"
+},
+{
+"equipa": "casa",
+"texto": "Cónegos e vitorianos ambicionam escalada na tabela classificativa"
+},
+{
+"equipa": "casa",
+"texto": "Ensaio com vitória (2-1) sobre o FC Vizela"
+}
+],
+"apostas": {},
+"confianca": 4,
+"source": "gemini:gemini-flash-lite-latest",
+"links": [
+{
+"title": "Vitória SC x Rio Ave FC: Bilhetes",
+"source": "Vitória Sport Clube",
+"date": "2026-12-29",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wSVRlZDVPUDBJMExqeHlFaUVwUnFfWmtGM3hwd3doNWFIQmFnM0pRRzFpTE5oOWdfUHhiRzJFaFM3ZEhfSHZCWEp3UGVoYTlJcGtCSWoxYy1SSk5Pd0pRZDdmejVxT1l5T0xPbmJxeXV0d1otTkE?oc=5"
+},
+{
+"title": "Assistências nos estádios por jogo, Taça CTT 2016-2017",
+"source": "Liga Portugal",
+"date": "2027-01-01",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdkZpWEZXSWhNZzA0VHJacHNSREZ5akVvVnRsWExOY0NINVBWemJGZlVBZ1VEekt4X3pZcFNlODFwdVAwMVpfYkRRLU9SRERySjE1QU9mNl9ZcHg0UUdQTmlfY2I0bnAtRXlxYVNqd3hWdmVfYWE2ajdjVHJmdEpSVjNwUXgzcnEyN2gxUENjRE9WUEc3aFE?oc=5"
+},
+{
+"title": "Bilheteira: Vitória SC x Rio Ave FC (Liga Portugal Betclic)",
+"source": "Rio Ave Fc",
+"date": "2026-12-29",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcmthSUZXTk42S3kyQi1Xdm9RSC1iYm1vdVRWQUpVSVFQNXNNeloza0JzZHBGOWp3bHVHd1pyREtRbjVZWVNnNXRpbERoalJrX25lbHdDaEpBNjVNbkdETUlEV0ZUZEpMQkp0X2lBQ2xSZHpEYW5JcE9DZEwtQk5RQWdFVXRSUklmYjdnZUFKdjBHUQ?oc=5"
+},
+{
+"title": "Assistências nos estádios por jogo, Taça CTT 2017-2018",
+"source": "Liga Portugal",
+"date": "2027-01-01",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa2hmVnlHNmRkSklPcG50ZFpBUG13clBaTWszOHRfX19XOElmeXdjVDdnNU9sWUhZNWI5LUJyOUR5Y0gtSnNqY0hIOVpWX3ZIQjkxcEtYMkNLQkV3NERQNW4zN1g5RW5qOHBvQWV6V3pEaXR4bUdyRk10elI0NlE0MlZGTC1Jb1NCZV95Tk5OeUEwSFdOMGc?oc=5"
+},
+{
+"title": "Feliz 2027",
+"source": "Rio Ave Fc",
+"date": "2026-12-31",
+"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwaTVjdW43T1gxcHZCUFkzM2pXenQtVXhqUkMtRFA3elNPRkxiR3ZnX09iTGxnc2hDUzFxYmdneEFsVE1wc01qNGRvdTJ0RVkxU1E?oc=5"
+},
+{
+"title": "Vídeos",
+"source": "Liga Portugal",
+"date": "2026-12-31",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUlhwWlo1TXE1eEJmNFp4dXFzSzhxS2xjRmFfbmVFRG9FWTJ5MWhhaktLVS03X19FTzY5SzcyMlNsUy1uVkxqaGQtQ2J1RGVVNVl1VVFoWmdSb0F5Ui0teXlsZUlTdlVrRmxzcXJFRExsVlI4dDFBelJXaTR1aGZkVWRNdy1fMXA0NHRLTWFOOWRqRlE0dS1Xb200WU9XU1lLLWpPdnBCNy1MSUtOVzNkdU9BSHJ5djNMWmE5RnJxb3N2ZFk?oc=5"
+},
+{
+"title": "Assistências nos estádios por jogo, Liga NOS 2019-2020",
+"source": "Liga Portugal",
+"date": "2026-12-28",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdGlrTU9TRXVUci1pRmk1eER0TUhlYmtpSHQ5cXBqNWFKUE9mM0I3VWt6NE05eVU0V3d2ZE5nb0hLVGJnZnhvNnRnZXZyU1JpLURQWXJLUE1lLTg0clJXMl8tNmhIZGF4dVUzSnJ1Vll4ajNyR21zc0ZVX1VZLWJacjRvb0pGU3A3ajBOTnlHYXI1UkI5TFE?oc=5"
+},
+{
+"title": "Hernâni Fortes",
+"source": "Liga Portugal",
+"date": "2027-01-01",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mOHAxUlZ1cXpWZU1kYVlIUnhxemNWb2RCbldVUEp0ZUc2NVZYWEZFUExKZUktdU1fTUpIQUU1Y3E5ZlZPN05raFdDTy1fOUpaSzdDeWpHY0RMY3dXZkFaY3lrUGpNWGdTUVM3M0piQklMUTNhYktKVg?oc=5"
+},
+{
+"title": "Defesas Vitória SC 2017-2018",
+"source": "Liga Portugal",
+"date": "2027-01-01",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNemkzZklpVXdpOGl4OTd4N0hRSHc0VGZJRVUzUnczaUtKMHVscWJIOHc5Y1I4cmdjZXZIY2t5eWVfcFNRWnNCYm1nMFZwVDM1dXpFM0lneFJteHc0cUU2bFJobHlHV2owUEdvZk9jV1NsZEgwbWROVHBxMWJjWEhLeUNKb0pjSEh0Y0hFRHgtdXpncVY0bHNPMmZmNDJrUQ?oc=5"
+},
+{
+"title": "Benfica-Vitória SC: antevisão de Ivan Baptista e Pauleta",
+"source": "Site Oficial do Sport Lisboa e Benfica",
+"date": "2027-01-01",
+"link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRzU2VjBheERZbGs0RUFRZXBaRTdQU3dCZlNiSTR5TzBadkc5THpwbzIwLXhZT1JsOXdUMnl3YktINkJqamRiUU5RSVN3Nk9tcVNZZmpzTElLMW1PWlo0bmlCaVZTTms5RC1nRHplQzh6SzM3TzgwVHVUZ2tldGZfeXg4WGdveFp2ZTZRc1dCOXF0anhoalI4anhqRVA2RkpfVDlWTWpOUXlZazl1WEMwQ0Z3bmpJSXBKTGYwRU1BZ3VVRWZQTFQxWHdyMWp3cWE2SE8tQ0RhSVhVY01JOGRtSFhMVTJjVnhGZXNtcFUwNkQ?oc=5"
+},
+{
+"title": "Experiência Vitória promove três dias de futebol feminino",
+"source": "Vitória Sport Clube",
+"date": "2026-12-31",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRWVucGY5TkNXVjlVU3FScEtJLVpTby1TLVVfRmdDYmdVM29Ec3p5aGE3ZllxVmhCLUd6SDY4Sk16Rk9wVWE3REROeVQ3TTJ5YThGMWJ2anpveThpUzhWSzNWdjZEd1RXdmdrTzlpYTAxSmtzX01oRXRvX2ZCZ2JQSE8tVmh5NG5FYlpSOWlxb0l4QXl5?oc=5"
+},
+{
+"title": "Cónegos e vitorianos ambicionam escalada na tabela classificativa",
+"source": "Correio do Minho",
+"date": "2027-01-02",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdzFLdExobkpVUHhoY2J5RkowVVplWmNWRUJERG9NUEhSWUs1QzlBdWU1ei1UMkRMNzk3a2V2UFdEUmd5dzFNMzEtZVpoaUNCZWxXS2JTbTM0b3JWa1FYOWF1U1UzUTY0UmNuT1N5WXY0ZjFveWNzNXpqcGxJSXBPSzBhczVzbXhZX3hJeHpPcmFxc2U2NHZEdmo5Q3Ita18tYWJsbGFPMjB6akk?oc=5"
+}
+],
+"created": "2027-01-02T12:17:57Z"
 }
 }
 }
